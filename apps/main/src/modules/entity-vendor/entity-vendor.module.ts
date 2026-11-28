@@ -25,15 +25,23 @@ export class EntityVendorModule {
         c.var.roleId === USER_ROLE.MANAGER ||
         c.var.roleId === USER_ROLE.ADMIN)
     ) {
+      // c.var.userEntity berasal dari selectAll ws_entities yang tidak lagi
+      // punya province_id dkk; ambil ulang dengan id lokasi turunan.
+      const userEntity = await this.entityVendorRepo.getEntityById(
+        c,
+        Number(c.var.userEntity?.id),
+        c.get("programId")
+      )
+
       const result = await this.entityVendorRepo.getListEntityVendorSameLevel(
         c,
         c.var.userEntity?.id,
         params,
         c.get("programId"),
         c.var.userEntity?.country ?? "ID",
-        Number(c.var.userEntity?.province_id),
-        Number(c.var.userEntity?.regency_id),
-        Number(c.var.userEntity?.sub_district_id)
+        Number(userEntity?.province_id),
+        Number(userEntity?.regency_id),
+        Number(userEntity?.sub_district_id)
       )
       listEntity = result.data
       total = result.total

@@ -1,6 +1,10 @@
 import env from "@/config/env.js"
 import { Context } from "hono"
 import { sql } from "kysely"
+import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
 import { BaseRepository } from "../base.repository.js"
 import {
   AnnualNeedIpvRequest,
@@ -1553,11 +1557,16 @@ export class AnnualNeedRepository extends BaseRepository<"ws_annual_needs"> {
 
     if (!existing) {
       const entity = await c.var.trx
-        .selectFrom("ws_entities")
-        .select(["id"])
-        .where("province_id", "=", provinceId.toString())
-        .where("entity_tag_id", "=", 5)
-        .where("program_id", "=", c.var.programId || 1)
+        .selectFrom("ws_entities as we")
+        .leftJoin("locations as loc", "loc.id", "we.location_id")
+        .select(["we.id"])
+        .where(
+          locationAncestorId("loc", LOCATION_LEVEL.PROVINCE),
+          "=",
+          provinceId.toString()
+        )
+        .where("we.entity_tag_id", "=", 5)
+        .where("we.program_id", "=", c.var.programId || 1)
         .executeTakeFirst()
 
       await c.var.trx

@@ -4,6 +4,10 @@ import { DB } from "@/common/infrastructure/database/types/db.js"
 import { Context } from "@smile-health/lib/types/context.js"
 import { Context as CtxHono } from "hono"
 import { CompiledQuery, sql } from "kysely"
+import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
 import { ListCustomerVendorActivityDTO } from "../app-mobile-data/app-mobile-data.schema.js"
 import { GetEntitiesVendorsQueries } from "./entity-vendor.schema.js"
 
@@ -160,13 +164,23 @@ export class EntityVendorRepository {
     return { data, total: data.length }
   }
 
+  // ws_entities beserta id provinsi/kabupaten/kecamatan turunan dari
+  // location_id (view ws_entities tidak lagi punya kolom province_id dkk).
   async getEntityById(c: Context<DB>, id: number, programId: number) {
     return await c.var.trx
-      .selectFrom("ws_entities")
-      .selectAll()
-      .where("id", "=", id)
-      .where("program_id", "=", programId)
-      .where("deleted_at", "is", null)
+      .selectFrom("ws_entities as we")
+      .leftJoin("locations as loc", "loc.id", "we.location_id")
+      .selectAll("we")
+      .select([
+        locationAncestorId("loc", LOCATION_LEVEL.PROVINCE).as("province_id"),
+        locationAncestorId("loc", LOCATION_LEVEL.REGENCY).as("regency_id"),
+        locationAncestorId("loc", LOCATION_LEVEL.SUB_DISTRICT).as(
+          "sub_district_id"
+        ),
+      ])
+      .where("we.id", "=", id)
+      .where("we.program_id", "=", programId)
+      .where("we.deleted_at", "is", null)
       .executeTakeFirst()
   }
 

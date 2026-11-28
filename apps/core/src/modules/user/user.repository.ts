@@ -5,6 +5,10 @@ import {
 } from "@/common/constants/users.js"
 import { Database } from "@/common/infrastructure/database/types/index.js"
 import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
+import {
   associate,
   associateField,
   getLabelByKey,
@@ -385,13 +389,18 @@ export class UserRepository extends BaseRepository<"users"> {
       .leftJoin("ws_entities as e", (join) =>
         join.onRef("e.id", "=", "u.entity_id")
       )
+      .leftJoin("locations as loc", "loc.id", sql`e.location_id`)
       .innerJoin("roles as r", "r.id", "u.role")
       .selectAll("u")
       .select([
         sql`NULL`.as("program_id"),
         "e.name as entity_name",
-        "e.regency_id as entity_regency_id",
-        "e.province_id as entity_province_id",
+        locationAncestorId("loc", LOCATION_LEVEL.REGENCY).as(
+          "entity_regency_id"
+        ),
+        locationAncestorId("loc", LOCATION_LEVEL.PROVINCE).as(
+          "entity_province_id"
+        ),
         "e.type as entity_type",
         "e.entity_tag_id as entity_tag_id",
       ])
@@ -414,12 +423,17 @@ export class UserRepository extends BaseRepository<"users"> {
       .leftJoin("ws_entities as e", (join) =>
         join.onRef("e.id", "=", "u.entity_id")
       )
+      .leftJoin("locations as loc", "loc.id", sql`e.location_id`)
       .selectAll("u")
       .select([
         sql`NULL`.as("program_id"),
         "e.name as entity_name",
-        "e.regency_id as entity_regency_id",
-        "e.province_id as entity_province_id",
+        locationAncestorId("loc", LOCATION_LEVEL.REGENCY).as(
+          "entity_regency_id"
+        ),
+        locationAncestorId("loc", LOCATION_LEVEL.PROVINCE).as(
+          "entity_province_id"
+        ),
         "e.type as entity_type",
         "e.entity_tag_id as entity_tag_id",
       ])
