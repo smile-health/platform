@@ -4,6 +4,10 @@ import {
   CONTACT_PERSON_SOURCE_TYPE,
 } from "@/common/constants/assets.js"
 import { FLAG, STATUS } from "@/common/constants/general.js"
+import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
 import { ValidationError } from "@smile-health/lib/error.js"
 import { collect } from "@smile-health/lib/utils.js"
 import { Context } from "hono"
@@ -102,7 +106,9 @@ export class AssetMonitoringDeviceRepository {
       .leftJoin("users as updater", "updater.id", "asset_rtmds.updated_by")
       .leftJoin("locations as e_loc", "e_loc.id", "e.location_id")
       .leftJoin("locations as province_locations", (join) =>
-        join.on(sql`province_locations.id = SUBSTRING_INDEX(e_loc.path, '#', 1)`)
+        join.on(
+          sql`province_locations.id = SUBSTRING_INDEX(e_loc.path, '#', 1)`
+        )
       )
       .leftJoin("locations as regency_locations", (join) =>
         join.on(
@@ -1525,7 +1531,11 @@ export class AssetMonitoringDeviceRepository {
       .leftJoin("entity_types", "entity_types.id", "entities.type")
       .leftJoin("users as creator", "creator.id", "asset_rtmds.created_by")
       .leftJoin("users as updater", "updater.id", "asset_rtmds.updated_by")
-      .leftJoin("locations as entities_loc", "entities_loc.id", "entities.location_id")
+      .leftJoin(
+        "locations as entities_loc",
+        "entities_loc.id",
+        "entities.location_id"
+      )
       .leftJoin("locations as province_locations", (join) =>
         join.on(
           sql`province_locations.id = SUBSTRING_INDEX(entities_loc.path, '#', 1)`
@@ -1801,12 +1811,24 @@ export class AssetMonitoringDeviceRepository {
       .execute()
   }
 
+  // province_id/regency_id diturunkan dari entities.location_id, bukan dari
+  // kolom lama entities.province_id/regency_id yang tidak lagi diisi.
   async getEntityById(c: Context, entityId: number) {
     return await c.var.trx
-      .selectFrom("entities")
-      .selectAll()
-      .where("id", "=", entityId)
-      .where("deleted_at", "is", null)
+      .selectFrom("entities as e")
+      .leftJoin("locations as loc", "loc.id", "e.location_id")
+      .select([
+        "e.id",
+        "e.name",
+        "e.type",
+        "e.is_puskesmas",
+        "e.entity_tag_id",
+        "e.location_id",
+        locationAncestorId("loc", LOCATION_LEVEL.PROVINCE).as("province_id"),
+        locationAncestorId("loc", LOCATION_LEVEL.REGENCY).as("regency_id"),
+      ])
+      .where("e.id", "=", entityId)
+      .where("e.deleted_at", "is", null)
       .executeTakeFirst()
   }
 

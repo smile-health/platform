@@ -503,16 +503,35 @@ export class UserRepository extends BaseRepository<"users"> {
       q = q.leftJoin("entities", "entities.id", "users.entity_id")
     }
 
-    if ((req.province_id?.length ?? 0) > 0) {
+    // Filter provinsi/kabupaten memakai lokasi turunan entities.location_id,
+    // bukan kolom lama entities.province_id/regency_id yang tidak lagi diisi.
+    const needJoinEntityLocation =
+      (req.province_id?.length ?? 0) > 0 || (req.regency_id?.length ?? 0) > 0
+
+    if (needJoinEntityLocation) {
       q = (
         q as SelectQueryBuilder<Database, "users" | "entities", object>
-      ).where("entities.province_id", "in", req.province_id ?? [])
+      ).leftJoin(
+        "locations as entities_loc",
+        "entities_loc.id",
+        "entities.location_id"
+      ) as unknown as SelectQueryBuilder<Database, "users", object>
+    }
+
+    if ((req.province_id?.length ?? 0) > 0) {
+      q = q.where(
+        locationAncestorId("entities_loc", LOCATION_LEVEL.PROVINCE),
+        "in",
+        (req.province_id ?? []).map(String)
+      )
     }
 
     if ((req.regency_id?.length ?? 0) > 0) {
-      q = (
-        q as SelectQueryBuilder<Database, "users" | "entities", object>
-      ).where("entities.regency_id", "in", req.regency_id ?? [])
+      q = q.where(
+        locationAncestorId("entities_loc", LOCATION_LEVEL.REGENCY),
+        "in",
+        (req.regency_id ?? []).map(String)
+      )
     }
 
     if (req.program_ids && req.program_ids.length > 0) {

@@ -69,9 +69,9 @@ export class CommonModule {
                 name: userDetails.sub_district_name || "",
               }
             : null,
-          village: userDetails.village_id
+          village: userDetails.village_location_id
             ? {
-                id: userDetails.village_id,
+                id: userDetails.village_location_id,
                 name: userDetails.village_name || "",
               }
             : null,
