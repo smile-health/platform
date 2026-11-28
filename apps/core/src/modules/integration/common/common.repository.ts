@@ -1,3 +1,7 @@
+import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
 import { Context } from "hono"
 
 export class CommonRepository {
@@ -8,14 +12,38 @@ export class CommonRepository {
       .selectFrom("users")
       .leftJoin("entities", "entities.id", "users.entity_id")
       .leftJoin("manufactures", "manufactures.id", "users.manufacture_id")
-      .leftJoin("locations as province", "province.id", "entities.province_id")
-      .leftJoin("locations as regency", "regency.id", "entities.regency_id")
-      .leftJoin(
-        "locations as sub_district",
-        "sub_district.id",
-        "entities.sub_district_id"
+      // Lokasi entitas diturunkan dari entities.location_id (locations.path),
+      // bukan dari kolom lama entities.province_id/regency_id/sub_district_id/
+      // village_id yang tidak lagi diisi saat create/update.
+      .leftJoin("locations as loc", "loc.id", "entities.location_id")
+      .leftJoin("locations as province", (join) =>
+        join.on(
+          "province.id",
+          "=",
+          locationAncestorId("loc", LOCATION_LEVEL.PROVINCE)
+        )
       )
-      .leftJoin("locations as village", "village.id", "entities.village_id")
+      .leftJoin("locations as regency", (join) =>
+        join.on(
+          "regency.id",
+          "=",
+          locationAncestorId("loc", LOCATION_LEVEL.REGENCY)
+        )
+      )
+      .leftJoin("locations as sub_district", (join) =>
+        join.on(
+          "sub_district.id",
+          "=",
+          locationAncestorId("loc", LOCATION_LEVEL.SUB_DISTRICT)
+        )
+      )
+      .leftJoin("locations as village", (join) =>
+        join.on(
+          "village.id",
+          "=",
+          locationAncestorId("loc", LOCATION_LEVEL.VILLAGE)
+        )
+      )
       .where("users.user_uuid", "=", appUserId)
       .select([
         "users.id",
@@ -39,17 +67,26 @@ export class CommonRepository {
         "entities.name as entity_name",
         "entities.address as entity_address",
         "entities.type as entity_type",
-        "entities.province_id as entity_province_id",
-        "entities.regency_id as entity_regency_id",
-        "entities.sub_district_id as entity_sub_district_id",
-        "entities.village_id as entity_village_id",
+        locationAncestorId("loc", LOCATION_LEVEL.PROVINCE).as(
+          "entity_province_id"
+        ),
+        locationAncestorId("loc", LOCATION_LEVEL.REGENCY).as(
+          "entity_regency_id"
+        ),
+        locationAncestorId("loc", LOCATION_LEVEL.SUB_DISTRICT).as(
+          "entity_sub_district_id"
+        ),
+        locationAncestorId("loc", LOCATION_LEVEL.VILLAGE).as(
+          "entity_village_id"
+        ),
         "province.id as province_id",
         "province.name as province_name",
         "regency.id as regency_id",
         "regency.name as regency_name",
         "sub_district.id as sub_district_id",
         "sub_district.name as sub_district_name",
-        "village.id as village_id",
+        // Alias beda supaya tidak menimpa users.village_id di atas.
+        "village.id as village_location_id",
         "village.name as village_name",
         "manufactures.id as manufacture_id",
         "manufactures.name as manufacture_name",

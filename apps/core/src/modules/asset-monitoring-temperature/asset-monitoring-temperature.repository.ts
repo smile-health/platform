@@ -1,5 +1,9 @@
 import { ASSET_CLASSIFICATION } from "@/common/constants/assets.js"
 import { FLAG } from "@/common/constants/general.js"
+import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
 import { Context } from "hono"
 import { sql } from "kysely"
 import { AssetInventoryRepository } from "../asset-inventory/asset-inventory.repository.js"
@@ -1238,7 +1242,11 @@ export class AssetMonitoringTemperatureRepository extends AssetInventoryReposito
 
     // Apply location filters
     if (province_id || regency_id) {
-      idQuery = idQuery.leftJoin("locations as we_loc", "we_loc.id", "we.location_id")
+      idQuery = idQuery.leftJoin(
+        "locations as we_loc",
+        "we_loc.id",
+        "we.location_id"
+      )
     }
     if (province_id) {
       idQuery = idQuery.where(
@@ -1757,7 +1765,11 @@ export class AssetMonitoringTemperatureRepository extends AssetInventoryReposito
     }
 
     if (province_id || regency_id) {
-      idQuery = idQuery.leftJoin("locations as we_loc", "we_loc.id", "we.location_id")
+      idQuery = idQuery.leftJoin(
+        "locations as we_loc",
+        "we_loc.id",
+        "we.location_id"
+      )
     }
     if (province_id) {
       idQuery = idQuery.where(
@@ -2349,61 +2361,62 @@ export class AssetMonitoringTemperatureRepository extends AssetInventoryReposito
       .executeTakeFirstOrThrow()
   }
 
+  // Lokasi entitas diturunkan dari entities.location_id; kolom lama
+  // province_id/regency_id/sub_district_id/village_id sudah tidak diisi.
   async getEntityByProvince(c: Context, provinceId: string) {
     return await c.var.trx
-      .selectFrom("entities")
-      .select(["id"])
+      .selectFrom("entities as e")
+      .innerJoin("locations as loc", "loc.id", "e.location_id")
+      .select(["e.id"])
+      .where(
+        locationAncestorId("loc", LOCATION_LEVEL.PROVINCE),
+        "=",
+        provinceId
+      )
       .where((eb) =>
         eb.or([
           eb.and([
-            eb("province_id", "=", provinceId),
-            eb("regency_id", "is", null),
-            eb("sub_district_id", "is", null),
-            eb("village_id", "is", null),
-            eb("type", "=", 1),
-            eb("is_puskesmas", "=", 0),
+            eb("loc.level", "=", LOCATION_LEVEL.PROVINCE),
+            eb("e.type", "=", 1),
+            eb("e.is_puskesmas", "=", 0),
           ]),
           eb.and([
-            eb("province_id", "=", provinceId),
-            eb("sub_district_id", "is", null),
-            eb("village_id", "is", null),
-            eb("type", "=", 2),
-            eb("is_puskesmas", "=", 0),
+            eb("loc.level", "<=", LOCATION_LEVEL.REGENCY),
+            eb("e.type", "=", 2),
+            eb("e.is_puskesmas", "=", 0),
           ]),
           eb.and([
-            eb("province_id", "=", provinceId),
-            eb("village_id", "is", null),
-            eb("type", "=", 3),
-            eb("is_puskesmas", "=", 1),
+            eb("loc.level", "<=", LOCATION_LEVEL.SUB_DISTRICT),
+            eb("e.type", "=", 3),
+            eb("e.is_puskesmas", "=", 1),
           ]),
         ])
       )
-      .where("deleted_at", "is", null)
+      .where("e.deleted_at", "is", null)
       .execute()
   }
 
   async getEntityByRegency(c: Context, regencyId: string) {
     return await c.var.trx
-      .selectFrom("entities")
-      .select(["id"])
+      .selectFrom("entities as e")
+      .innerJoin("locations as loc", "loc.id", "e.location_id")
+      .select(["e.id"])
+      .where(locationAncestorId("loc", LOCATION_LEVEL.REGENCY), "=", regencyId)
       .where((eb) =>
         eb.or([
           eb.and([
-            eb("regency_id", "=", regencyId),
-            eb("sub_district_id", "is", null),
-            eb("village_id", "is", null),
-            eb("type", "=", 2),
-            eb("is_puskesmas", "=", 0),
+            eb("loc.level", "=", LOCATION_LEVEL.REGENCY),
+            eb("e.type", "=", 2),
+            eb("e.is_puskesmas", "=", 0),
           ]),
           eb.and([
-            eb("regency_id", "=", regencyId),
-            eb("village_id", "is", null),
-            eb("type", "=", 3),
-            eb("is_puskesmas", "=", 1),
+            eb("loc.level", "<=", LOCATION_LEVEL.SUB_DISTRICT),
+            eb("e.type", "=", 3),
+            eb("e.is_puskesmas", "=", 1),
           ]),
         ])
       )
-      .where("deleted_at", "is", null)
+      .where("e.deleted_at", "is", null)
       .execute()
   }
 

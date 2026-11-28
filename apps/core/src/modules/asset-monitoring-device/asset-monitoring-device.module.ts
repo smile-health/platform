@@ -1060,7 +1060,7 @@ export class AssetMonitoringDeviceModule extends BaseModule {
     ) {
       const entities = await this.repository.getEntityByProvince(
         c,
-        userEntity.province_id
+        Number(userEntity.province_id)
       )
 
       entityId = entities.map((item) => item.id)
@@ -1074,7 +1074,7 @@ export class AssetMonitoringDeviceModule extends BaseModule {
     ) {
       const entities = await this.repository.getEntityByRegency(
         c,
-        userEntity.regency_id
+        Number(userEntity.regency_id)
       )
 
       entityId = entities.map((item) => item.id)

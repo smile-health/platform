@@ -2,6 +2,10 @@ import { DB } from "@/common/infrastructure/database/types/db.js"
 import { originalRedis as redis } from "@/common/infrastructure/redis.js"
 import { env } from "@/config/env.js"
 import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
+import {
   EntityDtos,
   GetEntitiesQueries,
   TEntityDto,
@@ -61,6 +65,47 @@ export class EntityRepository extends BaseRepository<"entities"> {
       .find((v) => v !== null)
 
     return deepest != null && !isNaN(Number(deepest)) ? Number(deepest) : null
+  }
+
+  // Id provinsi/kabupaten/kecamatan/desa turunan dari entities.location_id
+  // (alias locations "loc"). Diberi prefix loc_ supaya tidak bentrok dengan
+  // kolom fisik lama entities.province_id/... yang ikut terbawa selectAll.
+  #derivedLocationIdColumns() {
+    return [
+      locationAncestorId("loc", LOCATION_LEVEL.PROVINCE).as("loc_province_id"),
+      locationAncestorId("loc", LOCATION_LEVEL.REGENCY).as("loc_regency_id"),
+      locationAncestorId("loc", LOCATION_LEVEL.SUB_DISTRICT).as(
+        "loc_sub_district_id"
+      ),
+      locationAncestorId("loc", LOCATION_LEVEL.VILLAGE).as("loc_village_id"),
+    ]
+  }
+
+  // Menimpa kolom lama (tidak lagi diisi saat create/update) dengan nilai
+  // turunan dari #derivedLocationIdColumns.
+  #withDerivedLocationIds<
+    T extends {
+      loc_province_id: string | null
+      loc_regency_id: string | null
+      loc_sub_district_id: string | null
+      loc_village_id: string | null
+    },
+  >(row: T) {
+    const {
+      loc_province_id,
+      loc_regency_id,
+      loc_sub_district_id,
+      loc_village_id,
+      ...entity
+    } = row
+
+    return {
+      ...entity,
+      province_id: loc_province_id,
+      regency_id: loc_regency_id,
+      sub_district_id: loc_sub_district_id,
+      village_id: loc_village_id,
+    }
   }
 
   readonly #getTranslation = (
@@ -125,7 +170,11 @@ export class EntityRepository extends BaseRepository<"entities"> {
     return rows.map((r) => r.path).filter((p): p is string => !!p)
   }
 
-  async #generateQueryWhereClause(c: Context, query, params: GetEntitiesQueries) {
+  async #generateQueryWhereClause(
+    c: Context,
+    query,
+    params: GetEntitiesQueries
+  ) {
     const {
       keyword,
       id_satu_sehat,
@@ -344,10 +393,13 @@ export class EntityRepository extends BaseRepository<"entities"> {
       .leftJoin("integration_associations as a", (join) =>
         join.onRef("a.internal_id", "=", "e.id").on("a.type", "=", "entity")
       )
+      .leftJoin("locations as loc", "loc.id", "e.location_id")
       .select(["a.metadata", "a.client_id as integration_client_id"])
       .where("e.id", "=", entityID)
       .selectAll("e")
+      .select(this.#derivedLocationIdColumns())
       .executeTakeFirst()
+      .then((row) => (row ? this.#withDerivedLocationIds(row) : row))
 
     if (!withDetails) {
       return entity
@@ -409,15 +461,25 @@ export class EntityRepository extends BaseRepository<"entities"> {
     }
   }
 
+  // province_id/regency_id/sub_district_id/village_id di hasil diturunkan dari
+  // entities.location_id, menimpa kolom lama yang tidak lagi diisi saat
+  // create/update. Diberi alias loc_* dulu supaya tidak bentrok nama dengan
+  // kolom fisik lama di selectAll.
   async findByIds(c: Context, entityIDs: number[]): Promise<TEntityDto[]> {
+    if (entityIDs.length === 0) return []
+
     const trx = c.var.trx
-    const entity = await trx
-      .selectFrom("entities")
-      .where("id", "in", entityIDs)
-      .selectAll()
+    const rows = await trx
+      .selectFrom("entities as e")
+      .leftJoin("locations as loc", "loc.id", "e.location_id")
+      .where("e.id", "in", entityIDs)
+      .selectAll("e")
+      .select(this.#derivedLocationIdColumns())
       .execute()
 
-    return EntityDtos.parse(entity)
+    return EntityDtos.parse(
+      rows.map((row) => this.#withDerivedLocationIds(row))
+    )
   }
 
   async findByIdsMapped(c: Context, entityIDs: number[]) {
@@ -915,11 +977,15 @@ export class EntityRepository extends BaseRepository<"entities"> {
 
       query = query
         .where("e.country", "=", "ID")
-        .where(sql<boolean>`FIND_IN_SET(loc.id, REPLACE(${target.path}, '#', ','))`)
+        .where(
+          sql<boolean>`FIND_IN_SET(loc.id, REPLACE(${target.path}, '#', ','))`
+        )
 
       countQuery = countQuery
         .where("e.country", "=", "ID")
-        .where(sql<boolean>`FIND_IN_SET(loc.id, REPLACE(${target.path}, '#', ','))`)
+        .where(
+          sql<boolean>`FIND_IN_SET(loc.id, REPLACE(${target.path}, '#', ','))`
+        )
     }
 
     // Keyword search
