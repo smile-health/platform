@@ -1,4 +1,8 @@
 import { db } from "@/common/infrastructure/database/index.js"
+import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
 
 type Params = {
   provinceId: string
@@ -92,26 +96,23 @@ export const populateEntityMaterialsAndVendors = async ({
       // === 3. Ambil program entities dari ws_entities ===
       const programEntities = await trx
         .selectFrom("ws_entities as we")
+        // ws_entities tidak lagi punya province_id dkk; lokasi entitas
+        // diturunkan dari location_id. Entitas level kecamatan = lokasinya
+        // tepat di level kecamatan (punya kecamatan, tidak punya desa).
+        .innerJoin("locations as loc", "loc.id", "we.location_id")
         .select("we.id")
-        .leftJoin("locations as p", "p.id", "we.province_id")
-        .leftJoin("locations as r", "r.id", "we.regency_id")
-        .leftJoin("locations as sd", "sd.id", "we.sub_district_id")
-        .leftJoin("locations as v", "v.id", "we.village_id")
         .where("we.deleted_at", "is", null)
-        .where("we.province_id", "=", provinceId)
-        .where((eb) =>
-          eb.and([
-            eb("we.regency_id", "=", regencyId),
-            eb.and([
-              eb("we.sub_district_id", "is not", null),
-              eb("we.sub_district_id", "!=", ""),
-            ]),
-            eb.or([
-              eb("we.village_id", "is", null),
-              eb("we.village_id", "=", ""),
-            ]),
-          ])
+        .where(
+          locationAncestorId("loc", LOCATION_LEVEL.PROVINCE),
+          "=",
+          provinceId
         )
+        .where(
+          locationAncestorId("loc", LOCATION_LEVEL.REGENCY),
+          "=",
+          regencyId
+        )
+        .where("loc.level", "=", LOCATION_LEVEL.SUB_DISTRICT)
         .where("we.entity_tag_id", "=", entityTagId)
         .where("we.program_id", "=", programId)
         .execute()

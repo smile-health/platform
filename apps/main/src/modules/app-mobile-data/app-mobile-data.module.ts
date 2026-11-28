@@ -505,6 +505,14 @@ export class AppMobileDataModule {
   }
 
   async listCvRelocation(c: Context) {
+    // c.var.userEntity berasal dari selectAll ws_entities yang tidak lagi
+    // punya province_id dkk; ambil ulang dengan id lokasi turunan.
+    const userEntity = await this.entityVendorRepo.getEntityById(
+      c,
+      Number(c.var.userEntity?.id),
+      c.var.programId
+    )
+
     const { data: cVRelocation, total } =
       await this.entityVendorRepo.getListEntityVendorSameLevel(
         c,
@@ -512,9 +520,9 @@ export class AppMobileDataModule {
         { page: 1, paginate: 10, offset: 0, is_relocation: 1 },
         c.var.programId,
         c.var.userEntity?.country ?? "ID",
-        Number(c.var.userEntity?.province_id),
-        Number(c.var.userEntity?.regency_id),
-        Number(c.var.userEntity?.sub_district_id),
+        Number(userEntity?.province_id),
+        Number(userEntity?.regency_id),
+        Number(userEntity?.sub_district_id),
         false
       )
 

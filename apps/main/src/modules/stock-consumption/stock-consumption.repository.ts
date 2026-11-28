@@ -5,6 +5,10 @@ import {
   GetListStockConsumptionQueries,
 } from "./stock-consumption.schema.js"
 import { sql } from "kysely"
+import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
 
 export class StockConsumptionRepository {
   async getListStockMaterial(
@@ -45,17 +49,26 @@ export class StockConsumptionRepository {
           .onRef("et.id", "=", "wse.entity_tag_id")
           .on("et.deleted_at", "is", null)
       )
+      .leftJoin("locations as loc", "loc.id", "wse.location_id")
       .leftJoin("locations as p", (join) =>
-        join.onRef("p.id", "=", "wse.province_id")
+        join.on(
+          sql`p.id = ${locationAncestorId("loc", LOCATION_LEVEL.PROVINCE)}`
+        )
       )
       .leftJoin("locations as r", (join) =>
-        join.onRef("r.id", "=", "wse.regency_id")
+        join.on(
+          sql`r.id = ${locationAncestorId("loc", LOCATION_LEVEL.REGENCY)}`
+        )
       )
       .leftJoin("locations as sd", (join) =>
-        join.onRef("sd.id", "=", "wse.sub_district_id")
+        join.on(
+          sql`sd.id = ${locationAncestorId("loc", LOCATION_LEVEL.SUB_DISTRICT)}`
+        )
       )
       .leftJoin("locations as v", (join) =>
-        join.onRef("v.id", "=", "wse.village_id")
+        join.on(
+          sql`v.id = ${locationAncestorId("loc", LOCATION_LEVEL.VILLAGE)}`
+        )
       )
       .leftJoin("ws_batches as wsb", (join) =>
         join

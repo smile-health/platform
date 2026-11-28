@@ -10,6 +10,10 @@ import {
   InsertResult,
 } from "kysely"
 import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+} from "@/common/utils/location-path.utils.js"
+import {
   WsStockOpnames,
   WsMaterials,
   WsEntities,
@@ -65,13 +69,19 @@ export class IntegrationRepository {
     }
 
     if (province_id) {
-      query = query.where((eb) =>
-        eb("wse.province_id", "=", String(province_id))
+      query = query.where(
+        locationAncestorId("loc", LOCATION_LEVEL.PROVINCE),
+        "=",
+        String(province_id)
       )
     }
 
     if (regency_id) {
-      query = query.where((eb) => eb("wse.regency_id", "=", String(regency_id)))
+      query = query.where(
+        locationAncestorId("loc", LOCATION_LEVEL.REGENCY),
+        "=",
+        String(regency_id)
+      )
     }
 
     if (created_from) {
@@ -162,6 +172,7 @@ export class IntegrationRepository {
       )
       .innerJoin("materials as wsm", "wsm.id", "mw.material_id")
       .leftJoin("ws_entities as wse", "wse.id", "wsso.entity_id")
+      .leftJoin("locations as loc", "loc.id", "wse.location_id")
       .leftJoin("ws_stocks as wss", "wss.id", "wsso.stock_id")
       .leftJoin("ws_batches as wsb", "wsb.id", "wss.batch_id")
       .leftJoin("material_units as mu", "mu.id", "wsm.unit_of_consumption_id")
@@ -171,8 +182,16 @@ export class IntegrationRepository {
           .on("wssop.deleted_at", "is", null)
       )
       .leftJoin("entity_tags as tag", "tag.id", "wse.entity_tag_id")
-      .leftJoin("locations as prov", "prov.id", "wse.province_id")
-      .leftJoin("locations as reg", "reg.id", "wse.regency_id")
+      .leftJoin("locations as prov", (join) =>
+        join.on(
+          sql`prov.id = ${locationAncestorId("loc", LOCATION_LEVEL.PROVINCE)}`
+        )
+      )
+      .leftJoin("locations as reg", (join) =>
+        join.on(
+          sql`reg.id = ${locationAncestorId("loc", LOCATION_LEVEL.REGENCY)}`
+        )
+      )
 
       .leftJoin("materials as wsmp", "wsmp.id", "mwp.material_id")
       .leftJoin(

@@ -1,6 +1,20 @@
 import { db } from "@/common/infrastructure/database/index.js"
 import { DB } from "@/common/infrastructure/database/types/db.js"
+import {
+  LOCATION_LEVEL,
+  locationAncestorId,
+  type LocationLevel,
+} from "@/common/utils/location-path.utils.js"
 import { CompiledQuery, Transaction } from "kysely"
+
+// View ws_entities tidak lagi punya province_id/regency_id; id leluhur
+// diturunkan dari locations.path lewat location_id. Raw SQL di bawah butuh
+// teks SQL-nya, jadi ekspresi helper di-compile ke string.
+const ancestorIdSql = (
+  trx: Transaction<DB>,
+  locAlias: string,
+  level: LocationLevel
+) => locationAncestorId(locAlias, level).compile(trx).sql
 
 const updateProvince = async (
   trx: Transaction<DB>,
@@ -62,7 +76,7 @@ const updateProvince = async (
           /* WEMA list: active province entities, not deleted */
           SELECT
               wema.id          AS wema_id,
-              wep.province_id,                      -- can be NULL, keep it
+              ${ancestorIdSql(trx, "wep_loc", LOCATION_LEVEL.PROVINCE)} AS province_id, -- can be NULL, keep it
               wema.activity_id,
               wema.material_id AS parent_material_id,
               wema.entity_id   AS province_entity_id
@@ -71,6 +85,7 @@ const updateProvince = async (
           AND wep.\`type\`   = 1
           AND wep.\`status\` = 1
           AND wep.deleted_at IS NULL
+          LEFT JOIN locations wep_loc ON wep_loc.id = wep.location_id
           WHERE wema.deleted_at IS NULL
             ${programFilter}
             ${entityFilter}
@@ -79,7 +94,7 @@ const updateProvince = async (
         LEFT JOIN (
           /* Last 3 months consumption (WIB), all entities in the province, is_vendor=1 */
           SELECT
-              wet.province_id,
+              ${ancestorIdSql(trx, "wet_loc", LOCATION_LEVEL.PROVINCE)} AS province_id,
               ws.parent_material_id,
               wt.activity_id,
               SUM(wt.change_qty * -1) AS consumption_qty
@@ -88,6 +103,7 @@ const updateProvince = async (
             ON wet.id = wt.entity_id
           AND wet.deleted_at IS NULL
           AND wet.is_vendor = 1
+          LEFT JOIN locations wet_loc ON wet_loc.id = wet.location_id
           JOIN ws_stocks ws
             ON ws.id = wt.stock_id
           AND ws.deleted_at IS NULL
@@ -100,7 +116,7 @@ const updateProvince = async (
             AND DATE(wt.created_at + INTERVAL 7 HOUR)
                   BETWEEN LAST_DAY(CURRENT_DATE() - INTERVAL 4 MONTH) + INTERVAL 1 DAY
                       AND LAST_DAY(CURRENT_DATE() - INTERVAL 1 MONTH)
-          GROUP BY wet.province_id, ws.parent_material_id, wt.activity_id
+          GROUP BY ${ancestorIdSql(trx, "wet_loc", LOCATION_LEVEL.PROVINCE)}, ws.parent_material_id, wt.activity_id
         ) t3
           ON t3.province_id        = wp.province_id
         AND t3.parent_material_id = wp.parent_material_id
@@ -235,7 +251,7 @@ const updateRegency = async (
           /* WEMA list: active regency entities, not deleted */
           SELECT
               wema.id          AS wema_id,
-              wer.regency_id,                      -- can be NULL, keep it
+              ${ancestorIdSql(trx, "wer_loc", LOCATION_LEVEL.REGENCY)} AS regency_id, -- can be NULL, keep it
               wema.activity_id,
               wema.material_id AS parent_material_id,
               wema.entity_id   AS regency_entity_id
@@ -244,6 +260,7 @@ const updateRegency = async (
           AND wer.\`type\`   = 2
           AND wer.\`status\` = 1
           AND wer.deleted_at IS NULL
+          LEFT JOIN locations wer_loc ON wer_loc.id = wer.location_id
           WHERE wema.deleted_at IS NULL
             ${programFilter}
             ${entityFilter}
@@ -252,7 +269,7 @@ const updateRegency = async (
         LEFT JOIN (
           /* Last 3 months consumption (WIB), only entities type 2 & 3, is_vendor=1 */
           SELECT
-              wet.regency_id,
+              ${ancestorIdSql(trx, "wet_loc", LOCATION_LEVEL.REGENCY)} AS regency_id,
               ws.parent_material_id,
               wt.activity_id,
               SUM(wt.change_qty * -1) AS consumption_qty
@@ -262,6 +279,7 @@ const updateRegency = async (
           AND wet.deleted_at IS NULL
           AND wet.is_vendor = 1
           AND wet.\`type\` IN (2,3)   -- exclude provinsi
+          LEFT JOIN locations wet_loc ON wet_loc.id = wet.location_id
           JOIN ws_stocks ws
             ON ws.id = wt.stock_id
           AND ws.deleted_at IS NULL
@@ -274,7 +292,7 @@ const updateRegency = async (
             AND DATE(wt.created_at + INTERVAL 7 HOUR)
                   BETWEEN LAST_DAY(CURRENT_DATE() - INTERVAL 4 MONTH) + INTERVAL 1 DAY
                       AND LAST_DAY(CURRENT_DATE() - INTERVAL 1 MONTH)
-          GROUP BY wet.regency_id, ws.parent_material_id, wt.activity_id
+          GROUP BY ${ancestorIdSql(trx, "wet_loc", LOCATION_LEVEL.REGENCY)}, ws.parent_material_id, wt.activity_id
         ) t3
           ON t3.regency_id        = wr.regency_id
         AND t3.parent_material_id = wr.parent_material_id
