@@ -26,3 +26,34 @@ export function resolveCoreEndpoints(): { profileUrl: string; entityUrl: (id: nu
 export function coreEntityUrl(id: number | string): string {
   return resolveCoreEndpoints().entityUrl(id);
 }
+
+const trimSlash = (url: string) => url.replace(/\/+$/, '');
+
+// SMILE Health: build a URL for a SMILE gateway path ("/core/...", "/auth/...",
+// "/wms/...") without going through the public gateway. Each prefix maps to
+// the in-cluster service the gateway would route to, with the same rewrite
+// the gateway applies (/core/x -> core /x, /auth/x -> auth /x,
+// /wms/x -> this service /api/v1/x). When no internal URL is configured for a
+// prefix, fall back to SMILE_BE_URL + path (on-prem behaviour).
+export function smileApiUrl(path: string): string {
+  const internal: Array<[string, string | undefined]> = [
+    ['/core/', process.env.CORE_API_URL],
+    ['/auth/', process.env.AUTH_URL],
+    // Only default to calling ourselves in SMILE Health mode (CORE_API_URL set).
+    [
+      '/wms/',
+      process.env.WMS_SELF_URL ||
+        (process.env.CORE_API_URL ? `http://127.0.0.1:${process.env.PORT || 3000}/api/v1` : undefined),
+    ],
+  ];
+  for (const [prefix, base] of internal) {
+    if (path.startsWith(prefix) && base) {
+      return `${trimSlash(base)}/${path.slice(prefix.length)}`;
+    }
+  }
+  const smileBeUrl = process.env.SMILE_BE_URL;
+  if (!smileBeUrl) {
+    throw new Error('Environment variable for SMILE backend URL is not set');
+  }
+  return `${trimSlash(smileBeUrl)}${path}`;
+}

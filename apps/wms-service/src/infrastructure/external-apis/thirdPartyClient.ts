@@ -1,3 +1,4 @@
+import { smileApiUrl } from '../../shared/utils/coreApi';
 import axios from 'axios';
 import EntitiesModel from '../database/models/EntitiesModel';
 import { Op } from 'sequelize';
@@ -21,13 +22,8 @@ export async function getEntityDetail(entityId: number, token: string) {
     return result;
   }
 
-  const baseUrl = process.env.SMILE_BE_URL;
-  if (!baseUrl) {
-    throw new Error('Environment variable for SMILE backend URL is not set');
-  }
-
   try {
-    const response = await axios.get(`${baseUrl}/core/entities/${entityId}`, {
+    const response = await axios.get(smileApiUrl(`/core/entities/${entityId}`), {
       headers: {
         Authorization: `Bearer ${token}`,
       },
@@ -70,13 +66,8 @@ export async function getUsersDetail(userId: string | undefined, token: string) 
     return result;
   }
 
-  const baseUrl = process.env.SMILE_BE_URL;
-  if (!baseUrl) {
-    throw new Error('Environment variable for SMILE backend URL is not set');
-  }
-
   try {
-    const response = await axios.get(`${baseUrl}/core/users/${userId}`, {
+    const response = await axios.get(smileApiUrl(`/core/users/${userId}`), {
       headers: {
         Authorization: `Bearer ${token}`,
       },
@@ -92,13 +83,9 @@ export async function getUsersDetail(userId: string | undefined, token: string) 
 }
 
 export async function getListUsersByEntity(entityId: number, token: string) {
-  const baseUrl = process.env.SMILE_BE_URL;
-  if (!baseUrl) {
-    throw new Error('Environment variable for SMILE backend URL is not set');
-  }
 
   try {
-    const response = await axios.get(`${baseUrl}/core/users?entity_id=${entityId}`, {
+    const response = await axios.get(smileApiUrl(`/core/users?entity_id=${entityId}`), {
       headers: {
         Authorization: `Bearer ${token}`,
       },
@@ -113,14 +100,10 @@ export async function getListUsersByEntity(entityId: number, token: string) {
 }
 
 export async function rejectedDisposalBast(token: string, bastNo: string, comment: string) {
-  const baseUrl = process.env.SMILE_BE_URL;
-  if (!baseUrl) {
-    throw new Error('Environment variable for SMILE backend URL is not set');
-  }
 
   try {
     const response = await axios.put(
-      `${baseUrl}/wms/disposal/cancellation`,
+      smileApiUrl(`/wms/disposal/cancellation`),
       {
         bast_no: bastNo,
         comment: comment,
@@ -139,13 +122,9 @@ export async function rejectedDisposalBast(token: string, bastNo: string, commen
 }
 
 export async function getAssetInventoriesById(id: number, token: string, lang?: string) {
-  const baseUrl = process.env.SMILE_BE_URL;
-  if (!baseUrl) {
-    throw new Error('Environment variable for SMILE backend URL is not set');
-  }
 
   try {
-    const response = await axios.get(`${baseUrl}/core/asset-inventories/${id}`, {
+    const response = await axios.get(smileApiUrl(`/core/asset-inventories/${id}`), {
       headers: {
         Authorization: `Bearer ${token}`,
         'accept-language': lang || 'id',
@@ -170,14 +149,9 @@ export async function getAssetInventories(
   token: string,
   lang = 'id',
 ) {
-  const baseUrl = process.env.SMILE_BE_URL;
-
-  if (!baseUrl) {
-    throw new Error('Environment variable for SMILE backend URL is not set');
-  }
 
   try {
-    const response = await axios.get(`${baseUrl}/core/asset-inventories`, {
+    const response = await axios.get(smileApiUrl(`/core/asset-inventories`), {
       params,
       headers: {
         Authorization: `Bearer ${token}`,
@@ -248,12 +222,11 @@ export async function getBulkEntityDetails(
     await pipe.exec();
 
     if (stillMissingIds.length > 0) {
-      const baseUrl = process.env.SMILE_BE_URL;
-      if (baseUrl) {
+      if (process.env.CORE_API_URL || process.env.SMILE_BE_URL) {
         console.time('bulkEntity:httpFallback');
         const httpResults = await Promise.allSettled(
           stillMissingIds.map((id) =>
-            axios.get(`${baseUrl}/core/entities/${id}`, {
+            axios.get(smileApiUrl(`/core/entities/${id}`), {
               headers: { Authorization: `Bearer ${token}` },
             }),
           ),
@@ -357,12 +330,11 @@ export async function getBulkUsersDetails(
     await pipe.exec();
 
     if (stillMissingIds.length > 0) {
-      const baseUrl = process.env.SMILE_BE_URL;
-      if (baseUrl) {
+      if (process.env.CORE_API_URL || process.env.SMILE_BE_URL) {
         console.time('bulkUsers:httpFallback');
         const httpResults = await Promise.allSettled(
           stillMissingIds.map((id) =>
-            axios.get(`${baseUrl}/core/users/${id}`, {
+            axios.get(smileApiUrl(`/core/users/${id}`), {
               headers: { Authorization: `Bearer ${token}` },
             }),
           ),

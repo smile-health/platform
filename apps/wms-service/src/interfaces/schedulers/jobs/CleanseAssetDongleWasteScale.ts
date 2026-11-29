@@ -1,3 +1,4 @@
+import { smileApiUrl } from '../../../shared/utils/coreApi';
 import fs from 'fs';
 import axios from 'axios';
 import { authenticateDatabase, sequelize } from '../../../infrastructure/database/db.connection';
@@ -10,9 +11,7 @@ interface assetInfo {
   entity_id: number;
 }
 
-const smileApi = axios.create({
-  baseURL: process.env.SMILE_BE_URL,
-});
+const smileApi = axios.create();
 
 let token: string | null = null;
 let loginPromise: Promise<string> | null = null;
@@ -22,9 +21,9 @@ async function loginToSmile() {
 
   formData.append('username', process.env.SMILE_USERNAME || '');
 
-  formData.append('password', process.env.SMILE_PASSWORD || 'Smile12*');
+  formData.append('password', process.env.SMILE_PASSWORD || '');
 
-  const response = await axios.post(`${process.env.SMILE_BE_URL}/auth/login`, formData, {
+  const response = await axios.post(smileApiUrl('/auth/login'), formData, {
     headers: {
       'Content-Type': 'application/x-www-form-urlencoded',
     },
@@ -110,7 +109,7 @@ async function getSmileAssetInventoryIds(entityId: number): Promise<number[]> {
   const ids = [];
 
   do {
-    const { data } = await smileApi.get('/core/asset-inventories', {
+    const { data } = await smileApi.get(smileApiUrl('/core/asset-inventories'), {
       params: {
         page: 1,
         paginate,
