@@ -1,3 +1,7 @@
+import {
+  getProgramStorage,
+  getRoutineActivityStorage,
+} from '#utils/storage/program'
 import { TFunction } from 'i18next'
 
 export const DEFAULT_DOWNLOAD_EXTENSIONS = ['png', 'jpg', 'pdf']
@@ -40,13 +44,24 @@ export const yearList = (year?: number) => {
   })
 }
 
-enum IMMUNIZATION_ACTIVITIES {
-  ROUTINE = 26,
-}
+/**
+ * Default filter activity "Rutin" untuk program imunisasi. Id-nya diambil dari
+ * hasil lookup `code=rutin` per program (lihat AuthProvider), bukan konstanta:
+ * id 26 hanya benar di data seed, di SMILE Health dev "Rutin" ber-id 9026,
+ * sehingga filter lama mengirim activity_ids=26 dan semua datamart kosong.
+ * Kalau belum ketemu, kembalikan array kosong (tanpa filter activity).
+ */
+export const getDefaultImmunizationActivities = (
+  t: TFunction<'dashboard'>
+): Array<{ label: string; value: number }> => {
+  const program = getProgramStorage()
+  const routine = getRoutineActivityStorage(program?.id)
+  if (!routine) return []
 
-export const getDefaultImmunizationActivities = (t: TFunction<'dashboard'>) => [
-  {
-    label: t('data.activity.routine'),
-    value: IMMUNIZATION_ACTIVITIES.ROUTINE,
-  },
-]
+  return [
+    {
+      label: t('data.activity.routine'),
+      value: routine.id,
+    },
+  ]
+}
