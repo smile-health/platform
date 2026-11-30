@@ -16,6 +16,7 @@ import { CanvasRenderer } from 'echarts/renderers'
 import { useTranslation } from 'react-i18next'
 
 import { MapName, MapOptions } from './chart.type'
+import { fetchGeoMap } from './geomaps'
 
 echarts.use([
   EMapChart,
@@ -42,8 +43,7 @@ type Props<T> = Readonly<{
 }>
 
 async function getGeoMaps(map: string, geomapsUrl: string) {
-  const res = await fetch(`${geomapsUrl}/${map}`)
-  return await res.json()
+  return fetchGeoMap(`${geomapsUrl}/${map}`)
 }
 
 export default function MapChart<T>({
@@ -68,6 +68,7 @@ export default function MapChart<T>({
     queryKey: ['geomaps', location],
     queryFn: () => getGeoMaps(location, geomapsUrl),
     enabled: !!location,
+    retry: 1,
   })
 
   const emptyMessage = t('message.empty.title')
