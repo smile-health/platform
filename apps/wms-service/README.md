@@ -1,0 +1,92 @@
+# wms-service
+
+Waste Management System (WMS) backend: Express 5 + Sequelize on MySQL 8,
+Node 24. It serves the WMS web module behind `/wms/` (the gateway rewrites
+`/wms/x` to `/api/v1/x`).
+
+`apps/wms-encore` (the Encore/Postgres rewrite) stays in the repo as a
+rollback option; this service replaces it as the `/wms/` backend.
+
+## Provenance
+
+- Application code: copied without history from the upstream WMS backend,
+  branch `prod-pusdatin`, commit `a62f7666`.
+- Database migrations (`db/`): the upstream WMS database-migrations project,
+  branch `main`, commit `c27f6e52`, plus the SMILE Health additions listed
+  below.
+
+SMILE Health changes on top of upstream:
+
+- Token validation and entity lookups call apps/core directly through
+  `CORE_API_URL` (`/account/profile`, `/entities/:id`). Without
+  `CORE_API_URL` it falls back to the upstream behaviour
+  (`SMILE_BE_URL` + `ENDPOINT_VALIDATION_TOKEN`, `/core/entities/:id`).
+  See `src/shared/utils/coreApi.ts`.
+- On first login the entity is stored before the user, because
+  `users.entity_id` has a foreign key to `entities`. Out-of-range core
+  coordinates are dropped instead of failing the insert.
+- Notifications are triggered on Novu directly
+  (`src/infrastructure/queue/rabbitmq/publishers/`). There is no notification
+  database and no `/notification` API; the web app uses the Novu Inbox.
+- RabbitMQ URL is built from `RABBITMQ_HOST/PORT/USERNAME/PASSWORD`
+  (`AMQP_SERVER` or a full `amqp://` `RABBITMQ_HOST` still work).
+- S3 endpoint from `AWS_ENDPOINT`, else from `MINIO_ENDPOINT`/`MINIO_PORT`,
+  with path-style addressing. A failed bucket check at boot only logs a
+  warning.
+- `DB_PORT` is honoured; a missing `break` in the treatment notification
+  switch is fixed.
+- Migrations: `20260730120000-normalize_collation_utf8mb4_0900_ai_ci` and
+  `20261021120000-normalize_collation_waste_bag_cancellation` move all
+  tables to `utf8mb4_0900_ai_ci` (MySQL 8 default). Some early migrations
+  use `./db/migrations-sql/...` paths and the soft-delete migration avoids
+  MariaDB-only `ADD COLUMN IF NOT EXISTS`.
+
+## Environment
+
+All names are in `.env.example`. Required for a normal run:
+
+| Group | Variables |
+|-------|-----------|
+| HTTP | `PORT`, `NODE_ENV`, `ALLOWED_HOST`, `BASE_URL`, `TIME_ZONE`, `RATE_LIMIT_WINDOW`, `RATE_LIMIT_THRESHOLD` |
+| MySQL | `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` (optional `SQL_BENCHMARK`) |
+| Redis | `REDIS_HOST`, `REDIS_PORT`, `REDIS_PASSWORD`, `EXPIRED_TOKEN`, `REDIS_SCHEDULED_EVENTS_LOCK_*` |
+| RabbitMQ | `RABBITMQ_HOST`, `RABBITMQ_PORT`, `RABBITMQ_USERNAME`, `RABBITMQ_PASSWORD` (or `AMQP_SERVER`), `RABBITMQ_EXCHANGE`, `RABBITMQ_*_QUEUE`, `RABBITMQ_*_ROUTING_KEY` |
+| Roles | `ENABLE_SCHEDULERS`, `ENABLE_CONSUMERS` (default true) |
+| Storage | `S3_BUCKET`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AWS_REGION`, `AWS_ENDPOINT` or `MINIO_ENDPOINT` + `MINIO_PORT` (+ `MINIO_USE_SSL`), `MANIFEST_*` |
+| Core | `CORE_API_URL`; `SMILE_BE_URL` (fallback, and still used by `thirdPartyClient.ts` for `/core/*` lookups), `ENDPOINT_VALIDATION_TOKEN`, `SMILE_USERNAME`, `SMILE_PASSWORD` |
+| Notifications | `NOVU_SECRET_KEY`, `NOTIF_LANG`, `EMAIL_LANG` |
+| Misc | `IS_ASSET_NEW`, `LIMIT_CRON_INACTIVE_USER`, `LIMIT_CRON_INACTIVE_USER_WASTE_BAG`, `PERF_LOG` |
+
+## Development
+
+```bash
+pnpm install                         # from the repo root
+cd apps/wms-service
+cp .env.example .env                 # fill in
+pnpm dev                             # tsx + nodemon
+pnpm lint                            # tsc --noEmit
+pnpm test                            # node:test via tsx
+pnpm build && pnpm start             # dist/ + pm2-runtime
+```
+
+## Migrations
+
+Migrations use sequelize-cli with the same `DB_*` variables as the app
+(`db/config/config.js`, environment picked by `NODE_ENV`):
+
+```bash
+pnpm run db:migrate:status           # sequelize-cli db:migrate:status
+pnpm run db:migrate                  # sequelize-cli db:migrate
+pnpm run db:rollback                 # undo the last one
+```
+
+The Docker image contains the CLI, so a migration job can run
+`pnpm run db:migrate` from `/app/apps/wms-service`.
+
+## Docker
+
+```bash
+docker build -f apps/wms-service/Dockerfile .   # from the repo root
+```
+
+The image is built with `turbo prune @smile/smile-wms` and listens on 3000.

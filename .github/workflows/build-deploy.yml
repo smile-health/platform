@@ -22,6 +22,7 @@ jobs:
       auth: ${{ steps.filter.outputs.auth }}
       core: ${{ steps.filter.outputs.core }}
       main: ${{ steps.filter.outputs.main }}
+      wms: ${{ steps.filter.outputs.wms }}
       wms_encore: ${{ steps.filter.outputs.wms_encore }}
       web: ${{ steps.filter.outputs.web }}
       lib: ${{ steps.filter.outputs.lib }}
@@ -37,6 +38,8 @@ jobs:
               - 'apps/core/**'
             main:
               - 'apps/main/**'
+            wms:
+              - 'apps/wms-service/**'
             wms_encore:
               - 'apps/wms-encore/**'
             web:
@@ -130,6 +133,37 @@ jobs:
           tags: |
             ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/main:${{ github.sha }}
             ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/main:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  # wms-service (Express + Sequelize on MySQL) is the backend behind /wms/.
+  # It does not import packages/lib, so a lib change does not rebuild it.
+  # "wms" in the dispatch input also matches "wms-encore" (substring), same
+  # as before the encore cutover.
+  build-wms:
+    name: Build wms-service
+    needs: changes
+    runs-on: ubuntu-latest
+    permissions:
+      packages: write
+      contents: read
+    if: needs.changes.outputs.wms == 'true' || (github.event_name == 'workflow_dispatch' && (github.event.inputs.services == 'all' || contains(github.event.inputs.services, 'wms')))
+    steps:
+      - uses: actions/checkout@v5
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: apps/wms-service/Dockerfile
+          push: true
+          tags: |
+            ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/wms-service:${{ github.sha }}
+            ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/wms-service:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
@@ -340,6 +374,29 @@ jobs:
           echo "Response: $BODY"
           if [ "$HTTP_CODE" -ne 200 ]; then echo "❌ Webhook deployment failed"; exit 1; fi
           echo "✅ main deployed"
+
+  deploy-wms:
+    name: Deploy wms-service
+    needs: [changes, build-wms]
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && needs.build-wms.result == 'success'
+    steps:
+      - uses: actions/checkout@v5
+      - name: Trigger deploy webhook
+        env:
+          WEBHOOK_URL: ${{ secrets.DEPLOY_WEBHOOK_URL }}
+          WEBHOOK_SECRET: ${{ secrets.DEPLOY_WEBHOOK_SECRET }}
+        run: |
+          SHA="${{ github.sha }}"
+          SERVICES='["wms-service"]'
+          PAYLOAD=$(jq -n --arg sha "$SHA" --argjson services "$SERVICES" --arg secret "$WEBHOOK_SECRET" '{sha: $sha, services: $services, webhook_secret: $secret}')
+          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST "$WEBHOOK_URL" -H "Content-Type: application/json" -d "$PAYLOAD")
+          HTTP_CODE=$(echo "$RESPONSE" | tail -1)
+          BODY=$(echo "$RESPONSE" | head -n -1)
+          echo "HTTP Status: $HTTP_CODE"
+          echo "Response: $BODY"
+          if [ "$HTTP_CODE" -ne 200 ]; then echo "❌ Webhook deployment failed"; exit 1; fi
+          echo "✅ wms-service deployed"
 
   deploy-wms-encore:
     name: Deploy wms-encore

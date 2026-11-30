@@ -1,0 +1,10 @@
+// .sequelizerc — sequelize-cli reads migrations/seeders from db/ and the
+// connection from db/config/config.js (same DB_* vars as the app).
+const path = require('path');
+
+module.exports = {
+  config: path.resolve('db', 'config', 'config.js'),
+  'models-path': path.resolve('db', 'models'),
+  'seeders-path': path.resolve('db', 'seeders'),
+  'migrations-path': path.resolve('db', 'migrations'),
+};

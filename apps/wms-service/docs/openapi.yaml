@@ -1,0 +1,1513 @@
+openapi: 3.0.0
+
+info:
+    version: "1"
+    title: WMS API
+    description: Allows creation and management of Regions in WMS
+
+servers:
+    - url: 'api/v1'
+
+security:
+  - bearerAuth: []
+
+paths:
+    /health:
+        get:
+            summary: Health Check API endpoint
+            security: []
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                type: object
+                                properties:
+                                    version:
+                                        type: integer
+                                    status:
+                                        type: string
+                            example:
+                                version: 1
+                                status: OK
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+    /regions:
+        get:
+            summary: Get All Regions in WMS
+            security: []
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+              - name: offset
+                in: query
+                required: false
+                description: Offset for pagination
+                schema:
+                    type: integer
+                    default: 0
+              - name: limit
+                in: query
+                required: false
+                description: Max number of records to return per page
+                schema:
+                    type: integer
+                    default: 20
+                    minimum: 1
+                    maximum: 100
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                type: object
+                                properties:
+                                    total_count:
+                                        type: integer
+                                        example: 3
+                                    has_more:
+                                        type: boolean
+                                        example: false
+                                    regions:
+                                        $ref: "#/components/schemas/AllRegions"
+
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+        post:
+            summary: Add a new Region
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/RegionPostSchema"
+                        examples:
+                            City With Parent:
+                                value:
+                                    region_type: city
+                                    parent_id: 2
+                                    code: MLY-KLM
+                                    name: Kuala Lumpur
+                            City With Invalid ParentId:
+                                value:
+                                    region_type: city
+                                    parent_id: 999
+                                    code: 'CITY_X'
+                                    name: City X
+                            Country:
+                                value:
+                                    region_type: country
+                                    code: MLY
+                                    name: Malaysia
+            responses:
+                201:
+                    description: Region Added successfully
+                    content:
+                        application/json:
+                            examples:
+                                City With Parent:
+                                    value:
+                                        id: 4
+                                        region_type: city
+                                        parent_id: 2
+                                        code: MLY-KLM
+                                        name: Kuala Lumpur
+                                        created_at: "2023-01-15T09:30:00Z"
+                                        created_by: User1
+                                        updated_at: "2023-01-20T14:45:30Z"
+                                        updated_by: User2
+                400:
+                    description: Invalid input (e.g., missing required fields or non existing parent)
+                    content:
+                        application/json:
+                            schema:
+                                $ref: '#/components/schemas/ErrorResponse'
+                            examples:
+                                Input With Missing Values:
+                                    value:
+                                        error: "ValidationError"
+                                        message: "Required fields: [code, name, region_type]"
+                                Input With Invalid Parent:
+                                    value:
+                                        error: "ValidationError"
+                                        message: "No parent region found with id 999"
+                409:
+                    description: Conflict (e.g., duplicate region code)
+                    content:
+                        application/json:
+                            examples:
+                                Country:
+                                    value:
+                                        error: "DuplicateCodeError"
+                                        message: "Region code 'MLY' already exists"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+    /regions/{region_id}:
+        get:
+            summary: Get a Region in WMS
+            parameters:
+              - name: region_id
+                in: path
+                required: true
+                description: ID of the region to fetch
+                schema:
+                    type: integer
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/Region"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+        patch:
+            summary: Update Region Name
+            parameters:
+              - name: region_id
+                in: path
+                required: true
+                description: ID of the region to update
+                schema:
+                    type: integer
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            type: object
+                            properties:
+                                name:
+                                    type: string
+                            required:
+                                - name
+                        example:
+                            name: New Region Name
+            responses:
+                200:
+                    description: Region name updated successfully
+                    content:
+                        application/json:
+                            example:
+                                id: 1
+                                region_type: country
+                                parent_id: null
+                                code: INDO
+                                name: New Region Name
+                                created_at: "2023-01-15T09:30:00Z"
+                                created_by: User1
+                                updated_at: "2023-01-20T14:45:30Z"
+                                updated_by: User2
+                400:
+                    description: Invalid input (e.g., missing required fields)
+                    content:
+                        application/json:
+                            schema:
+                                $ref: '#/components/schemas/ErrorResponse'
+                            example:
+                                error: "ValidationError"
+                                message: "Required field: [name]"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                404:
+                    $ref: "#/components/responses/404NotFoundError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+    /assetManufacturers:
+        get:
+            summary: Get All Asset Manufacturers in WMS
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+              - name: offset
+                in: query
+                required: false
+                description: Offset for pagination
+                schema:
+                    type: integer
+                    default: 0
+              - name: limit
+                in: query
+                required: false
+                description: Max number of records to return per page
+                schema:
+                    type: integer
+                    default: 20
+                    minimum: 1
+                    maximum: 100
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                type: object
+                                properties:
+                                    total_count:
+                                        type: integer
+                                        example: 3
+                                    has_more:
+                                        type: boolean
+                                        example: false
+                                    asset_manufacturers:
+                                        $ref: "#/components/schemas/AllAssetManufacturers"
+
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+        post:
+            summary: Add a new Asset Manufacturer
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/AssetManufacturerPostSchema"
+                        examples:
+                            Manufacturer With description:
+                                value:
+                                    name: Manufacturer A
+                                    description: This is a description of Manufacturer A
+
+                            Manufacturer With Invalid Name:
+                                value:
+                                    name: Manufacturer B
+
+                            Manufacturer Without description:
+                                value:
+                                    name: Manufacturer C
+
+            responses:
+                201:
+                    description: Asset Manufacturer Added successfully
+                    content:
+                        application/json:
+                            examples:
+                                Manufacturer With description:
+                                    value:
+                                        id: 4
+                                        name: Manufacturer A
+                                        description: This is a description of Manufacturer A
+                                        created_at: "2023-01-15T09:30:00Z"
+                                        created_by: User1
+                                        updated_at: "2023-01-20T14:45:30Z"
+
+    /assetManufacturers/{asset_manufacturer_id}:
+        get:
+            summary: Get a Asset Manufacturer in WMS
+            parameters:
+              - name: asset_manufacturer_id
+                in: path
+                required: true
+                description: ID of the asset manufacturer to fetch
+                schema:
+                    type: integer
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/AssetManufacturer"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+        patch:
+            summary: Update Asset Manufacturer Name
+            parameters:
+              - name: asset_manufacturer_id
+                in: path
+                required: true
+                description: ID of the asset manufacturer to update
+                schema:
+                    type: integer
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/AssetManufacturerPostSchema"
+                        examples:
+                            Manufacturer With description:
+                                value:
+                                    name: New Asset Manufacturer Name
+                                    description: This is a description of Manufacturer A
+                            Manufacturer Without description:
+                                value:
+                                    name: New Asset Manufacturer Name
+                                    description: null
+
+            responses:
+                200:
+                    description: Asset manufacturer name updated successfully
+                    content:
+                        application/json:
+                            example:
+                                id: 1
+                                name: New Asset Manufacturer Name
+                                description: This is a description of Manufacturer A
+                                created_at: "2023-01-15T09:30:00Z"
+                                created_by: User1
+                                updated_at: "2023-01-20T14:45:30Z"
+                                updated_by: User2
+                400:
+                    description: Invalid input (e.g., missing required fields)
+                    content:
+                        application/json:
+                            schema:
+                                $ref: '#/components/schemas/ErrorResponse'
+                            example:
+                                error: "ValidationError"
+                                message: "Required field: [name]"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                404:
+                    $ref: "#/components/responses/404NotFoundError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+    /assetModels:
+        get:
+            summary: Get All Asset Models in WMS
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+              - name: offset
+                in: query
+                required: false
+                description: Offset for pagination
+                schema:
+                    type: integer
+                    default: 0
+              - name: limit
+                in: query
+                required: false
+                description: Max number of records to return per page
+                schema:
+                    type: integer
+                    default: 20
+                    minimum: 1
+                    maximum: 100
+              - name: manufacturerId
+                in: query
+                required: false
+                description: Filter by manufacturer ID
+                schema:
+                    type: integer
+                    minimum: 1
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                type: object
+                                properties:
+                                    total_count:
+                                        type: integer
+                                        example: 3
+                                    has_more:
+                                        type: boolean
+                                        example: false
+                                    asset_models:
+                                        $ref: "#/components/schemas/AllAssetModels"
+
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+        post:
+            summary: Add a new Asset Model
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/AssetModelPostSchema"
+                        examples:
+                            Asset With description:
+                                value:
+                                    name: Model A
+                                    description: This is a description of Model A
+                                    manufacturerId: 1
+                            Asset With Invalid ManufacturerId:
+                                value:
+                                    name: Model B
+                                    description: This is a description of Model B
+                                    manufacturerId: 999
+                            Asset Without description:
+                                value:
+                                    name: Model C
+                                    manufacturerId: 2
+            responses:
+                201:
+                    description: Asset Model Added successfully
+                    content:
+                        application/json:
+                            examples:
+                                Asset With description:
+                                    value:
+                                        id: 4
+                                        name: Model A
+                                        description: This is a description of Model A
+                                        manufacturerId: 1
+                                        created_at: "2023-01-15T09:30:00Z"
+                                        created_by: User1
+                                        updated_at: "2023-01-20T14:45:30Z"
+                                        updated_by: User2
+                                Asset Without description:
+                                    value:
+                                        id: 5
+                                        name: Model C
+                                        manufacturerId: 2
+                                        description: null
+                                        created_at: "2023-01-15T09:30:00Z"
+                                        created_by: User1
+                                        updated_at: "2023-01-20T14:45:30Z"
+                                        updated_by: User2
+                400:
+                    description: Invalid input (e.g., missing required fields or non existing manufacturer)
+                    content:
+                        application/json:
+                            schema:
+                                $ref: '#/components/schemas/ErrorResponse'
+                            examples:
+                                Input With Missing Values:
+                                    value:
+                                        error: "ValidationError"
+                                        message: "Required fields: [name, manufacturerId]"
+                                Input With Invalid Manufacturer:
+                                    value:
+                                        error: "ValidationError"
+                                        message: "No manufacturer found with id 999"
+                409:
+                    description: Conflict (e.g., duplicate name with same manufacturer)
+                    content:
+                        application/json:
+                            examples:
+                                Asset With description:
+                                    value:
+                                        error: "DuplicateNameError"
+                                        message: "Asset model name 'Model A' already exists for manufacturer ID 1"
+                                Asset Without description:
+                                    value:
+                                        error: "DuplicateNameError"
+                                        message: "Asset model name 'Model C' already exists for manufacturer ID 2"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+    /assetModels/{asset_model_id}:
+        get:
+            summary: Get a Asset Model in WMS
+            parameters:
+              - name: asset_model_id
+                in: path
+                required: true
+                description: ID of the asset model to fetch
+                schema:
+                    type: integer
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                $ref: "#/components/schemas/AssetModel"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+        patch:
+            summary: Update Asset Model Name
+            parameters:
+              - name: asset_model_id
+                in: path
+                required: true
+                description: ID of the asset model to update
+                schema:
+                    type: integer
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            type: object
+                            properties:
+                                name:
+                                    type: string
+                            required:
+                                - name
+                        example:
+                            name: New Asset Model Name
+            responses:
+                200:
+                    description: Asset model name updated successfully
+                    content:
+                        application/json:
+                            example:
+                                id: 1
+                                name: New Asset Model Name
+                                manufacturerId: 1
+                                description: This is a description of Model A
+                                created_at: "2023-01-15T09:30:00Z"
+                                created_by: User1
+                                updated_at: "2023-01-20T14:45:30Z"
+                                updated_by: User2
+                400:
+                    description: Invalid input (e.g., missing required fields)
+                    content:
+                        application/json:
+                            schema:
+                                $ref: '#/components/schemas/ErrorResponse'
+                            example:
+                                error: "ValidationError"
+                                message: "Required field: [name]"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                404:
+                    $ref: "#/components/responses/404NotFoundError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+    /healthcare_facility/{healthcare_facility_id}/assets:
+        get:
+            summary: Get All Healthcare Facility Assets of that Healthcare Facility
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+              - name: offset
+                in: query
+                required: false
+                description: Offset for pagination
+                schema:
+                    type: integer
+                    default: 0
+              - name: limit
+                in: query
+                required: false
+                description: Max number of records to return per page
+                schema:
+                    type: integer
+                    default: 20
+                    minimum: 1
+                    maximum: 100
+              - name: healthcare_facility_id
+                in: path
+                required: true
+                description: Filter by healthcare facility ID
+                schema:
+                    type: integer
+                    minimum: 1
+                examples:
+                    Healthcare facility Asset With asset id:
+                            value:
+                                1
+
+                    Healthcare facility Asset with invalid Healthcare Facility Id:
+                            value:
+                                999
+
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                type: object
+                                properties:
+                                    total_count:
+                                        type: integer
+                                        example: 3
+                                    has_more:
+                                        type: boolean
+                                        example: false
+                                    healthcare_facility_assets:
+                                        $ref: "#/components/schemas/AllHealthcareFacilityAssets"
+                400:
+                    description: Invalid input (e.g., non existing healthcare facility)
+                    content:
+                        application/json:
+                            schema:
+                                $ref: '#/components/schemas/ErrorResponse'
+                            example:
+                                error: "ValidationError"
+                                message: "No healthcare facility found with id 999"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+        post:
+            summary: Add a new Healthcare Facility Asset
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+              - name: healthcare_facility_id
+                in: path
+                required: true
+                description: Filter by healthcare facility ID
+                schema:
+                    type: integer
+                    minimum: 1
+                examples:
+                    Healthcare facility Asset With asset id:
+                            value:
+                                1
+
+                    Healthcare facility Asset with invalid Healthcare Facility Id:
+                            value:
+                                999
+            requestBody:
+                required: true
+                content:
+                    application/json:
+                        schema:
+                            $ref: "#/components/schemas/HealthcareFacilityAsset"
+                        examples:
+                            Healthcare facility Asset With asset id:
+                                value:
+                                    asset_model_id: 1
+                                    asset_id: 'ASSET123'
+                                    asset_status: ACTIVE
+                                    is_iot_enabled: true
+
+                            Healthcare facility Asset with invalid Asset Model Id:
+                                value:
+                                    asset_model_id: 999
+                                    asset_id: 'ASSET123'
+                                    asset_status: ACTIVE
+                                    is_iot_enabled: true
+
+                            Healthcare facility Asset Without Asset Id:
+                                value:
+                                    asset_model_id: 1
+                                    asset_id: null
+                                    asset_status: null
+                                    is_iot_enabled: null
+
+            responses:
+                201:
+                    description: Healthcare Facility Asset Added successfully
+                    content:
+                        application/json:
+                            examples:
+                                Healthcare facility Asset With asset id:
+                                    value:
+                                        healthcare_facility_id: 1
+                                        asset_model_id: 1
+                                        asset_id: 'ASSET123'
+                                        asset_status: ACTIVE
+                                        is_iot_enabled: true
+                                        created_at: "2023-01-15T09:30:00Z"
+                                        created_by: User1
+                                        updated_at: "2023-01-20T14:45:30Z"
+                                        updated_by: User2
+                                Healthcare Facility Asset Without Asset Id:
+                                    value:
+                                        healthcare_facility_id: 1
+                                        asset_model_id: 1
+                                        asset_id: null
+                                        asset_status: null
+                                        is_iot_enabled: false
+                                        created_at: "2023-01-15T09:30:00Z"
+                                        created_by: User1
+                                        updated_at: "2023-01-20T14:45:30Z"
+                                        updated_by: User2
+                400:
+                    description: Invalid input (e.g., missing required fields or non existing healthcare facility or asset model)
+                    content:
+                        application/json:
+                            examples:
+                                Input With Missing Values:
+                                    value:
+                                        error: "ValidationError"
+                                        message: "Required fields: [asset_model_id]"
+                                Healthcare Facility Asset with invalid Healthcare Facility Id:
+                                    value:
+                                        error: "ValidationError"
+                                        message: "No healthcare facility found with id 999"
+                                Healthcare Facility Asset with invalid Asset Model Id:
+                                    value:
+                                        error: "ValidationError"
+                                        message: "No asset model found with id 999"
+                409:
+                    description: Conflict (e.g., duplicate asset id with same healthcare facility)
+                    content:
+                        application/json:
+                            examples:
+                                Healthcare facility Asset With asset id:
+                                    value:
+                                        error: "DuplicateAssetIdError"
+                                        message: "Asset ID 'ASSET123' already exists for healthcare facility ID 1"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+
+    /healthcare_facility/{healthcare_facility_id}/users:
+        get:
+            summary: Get All Healthcare Facility Users of that Healthcare Facility
+            parameters:
+              - name: Authorization
+                in: header
+                required: true
+                description: Bearer token for authentication
+                schema:
+                    type: string
+              - name: offset
+                in: query
+                required: false
+                description: Offset for pagination
+                schema:
+                    type: integer
+                    default: 0
+              - name: limit
+                in: query
+                required: false
+                description: Max number of records to return per page
+                schema:
+                    type: integer
+                    default: 20
+                    minimum: 1
+                    maximum: 100
+              - name: healthcare_facility_id
+                in: path
+                required: true
+                description: Filter by healthcare facility ID
+                schema:
+                    type: integer
+                    minimum: 1
+                examples:
+                    Healthcare facility Asset With asset id:
+                            value:
+                                1
+
+                    Healthcare facility Asset with invalid Healthcare Facility Id:
+                            value:
+                                999
+            responses:
+                200:
+                    description: OK
+                    content:
+                        application/json:
+                            schema:
+                                type: object
+                                properties:
+                                    total_count:
+                                        type: integer
+                                        example: 3
+                                    has_more:
+                                        type: boolean
+                                        example: false
+                                    users:
+                                        $ref: "#/components/schemas/AllHealthcareFacilityUsers"
+                400:
+                    description: Invalid input (e.g., non existing healthcare facility)
+                    content:
+                        application/json:
+                            schema:
+                                $ref: '#/components/schemas/ErrorResponse'
+                            example:
+                                error: "ValidationError"
+                                message: "No healthcare facility found with id 999"
+                401:
+                    $ref: "#/components/responses/401UnauthorizedError"
+                403:
+                    $ref: "#/components/responses/403ForbiddenError"
+                500:
+                    $ref: "#/components/responses/500InternalServerError"
+
+
+components:
+    schemas:
+        EnumGender:
+            type: string
+            enum: [MALE, FEMALE, OTHER]
+            description: Gender of the person
+        EnumOrgType:
+            type: string
+            enum: [HEALTHCARE_FACILITY, PARTNER]
+            description: Type of organization
+        EnumAccessType:
+            type: string
+            enum: [READ, WRITE, DELETE]
+            description: Access level for the user role
+        EnumRegionType:
+            type: string
+            enum: [CONTINENT, COUNTRY, STATE, CITY, DISTRICT, VILLAGE]
+            description: Administrative region classification
+        EnumAssetStatus:
+            type: string
+            enum: [ACTIVE, INACTIVE, MAINTENANCE]
+            description: Status of the asset
+        ErrorResponse:
+            type: object
+            properties:
+                error:
+                    type: string
+                message:
+                    type: string
+                data:
+                    type: object
+                    nullable: true
+        CreatedColumns:
+            type: object
+            properties:
+                created_at:
+                    type: string
+                    format: date-time
+                    description: When the record was created
+                created_by:
+                    type: string
+                    description: Which user created the record
+            example:
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+        UpdatedColumns:
+            type: object
+            properties:
+                updated_at:
+                    type: string
+                    format: date-time
+                    description: When the record was last updated
+                updated_by:
+                    type: string
+                    description: Which user last updated the record
+            example:
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+        RegionPostSchema:
+            type: object
+            properties:
+                region_type:
+                    $ref: "#/components/schemas/EnumRegionType"
+                parent_id:
+                    type: number
+                    nullable: true
+                code:
+                    type: string
+                    minimum: 1
+                    maximum: 16
+                name:
+                    type: string
+                    description: Name of the region
+                    minimum: 1
+                    maximum: 64
+            required:
+                - region_type
+                - code
+                - name
+        Region:
+            allOf:
+              - type: object
+                properties:
+                    id:
+                        type: number
+              - $ref: "#/components/schemas/RegionPostSchema"
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+            example:
+                id: 1
+                region_type: country
+                parent_id: null
+                code: INDO
+                name: Indonesia
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+        AllRegions:
+            type: array
+            items:
+                $ref: "#/components/schemas/Region"
+            example:
+              - id: 1
+                region_type: country
+                parent_id: null
+                code: INDO
+                name: Indonesia
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 2
+                region_type: country
+                parent_id: null
+                code: MLY
+                name: Malayasia
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 3
+                region_type: city
+                parent_id: 1
+                code: INDO-JKR
+                name: Jakarta
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+        AssetModelPostSchema:
+            type: object
+            properties:
+                name:
+                    type: string
+                    description: Name of the asset model
+                    minimum: 1
+                    maximum: 64
+                description:
+                    type: number
+                    nullable: true
+                    minimum: 1
+                    maximum: 255
+                manufacturerId:
+                    type: number
+                    description: ID of the asset manufacturer
+                    minimum: 1
+            required:
+              - name
+              - manufacturerId
+        AssetModel:
+            allOf:
+              - type: object
+                properties:
+                    id:
+                        type: number
+              - $ref: "#/components/schemas/AssetModelPostSchema"
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+            example:
+                id: 1
+                name: Model A
+                manufacturerId: 1
+                description: This is a description of Model A
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+        AllAssetModels:
+            type: array
+            items:
+                $ref: "#/components/schemas/AssetModel"
+            example:
+              - id: 1
+                name: Model A
+                description: This is a description of Model A
+                manufacturerId: 1
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 2
+                name: Model B
+                description: null
+                manufacturerId: 2
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 3
+                name: Model C
+                manufacturerId: 3
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+        AssetManufacturerPostSchema:
+            type: object
+            properties:
+                name:
+                    type: string
+                    description: Name of the asset model
+                    minimum: 1
+                    maximum: 64
+                description:
+                    type: number
+                    nullable: true
+                    minimum: 1
+                    maximum: 255
+            required:
+              - name
+        AssetManufacturer:
+            allOf:
+              - type: object
+                properties:
+                    id:
+                        type: number
+              - $ref: "#/components/schemas/AssetManufacturerPostSchema"
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+            example:
+                id: 1
+                name: Manufacturer A
+                description: This is a description of Manufacturer A
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+        AllAssetManufacturers:
+            type: array
+            items:
+                $ref: "#/components/schemas/AssetManufacturer"
+            example:
+              - id: 1
+                name: Manufacturer A
+                description: This is a description of Manufacturer A
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 2
+                name: Manufacturer B
+                description: null
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 3
+                name: Manufacturer C
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+        UserEntity:
+            allOf:
+              - type: object
+                properties:
+                    entity_id:
+                        type: number
+                    entity_tags:
+                        type: array
+                        items:
+                            type: string
+                    entity_name:
+                        type: string
+                    region_id:
+                        type: number
+                        minimum: 1
+                    first_name:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    last_name:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    gender:
+                        $ref: "#/components/schemas/EnumGender"
+                    email:
+                        type: string
+                        format: email
+                    phone:
+                        type: string
+                        pattern: "^[0-9]{10}$"
+                    is_active:
+                        type: boolean
+                    healthcare_facility_id:
+                        type: number
+                        minimum: 1
+                    partner_id:
+                        type: number
+                        minimum: 1
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+        UserRolePostSchema:
+            properties:
+                region_id:
+                    type: number
+                    minimum: 1
+                name:
+                    type: string
+                    minimum: 1
+                    maximum: 255
+                description:
+                    type: string
+                    minimum: 1
+                    maximum: 255
+                    nullable: true
+                access_type:
+                    $ref: "#/components/schemas/EnumAccessType"
+            required:
+              - name
+              - region_id
+        UserRole:
+            allOf:
+              - type: object
+                properties:
+                    id:
+                        type: number
+              - $ref: "#/components/schemas/UserRolePostSchema"
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+        SystemFeaturesPostSchema:
+            properties:
+                region_id:
+                    type: number
+                    minimum: 1
+                name:
+                    type: string
+                    minimum: 1
+                    maximum: 255
+                description:
+                    type: string
+                    minimum: 1
+                    maximum: 255
+                    nullable: true
+            required:
+              - name
+              - region_id
+        SystemFeatures:
+            allOf:
+              - type: object
+                properties:
+                    id:
+                        type: number
+              - $ref: "#/components/schemas/SystemFeaturesPostSchema"
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+        OrganizationEntity:
+            allOf:
+              - type: object
+                properties:
+                    entity_id:
+                        type: number
+                    entity_tags:
+                        type: array
+                        items:
+                            type: string
+                    entity_name:
+                        type: string
+                    registration_code:
+                        type: string
+                    region_id:
+                        type: number
+                        minimum: 1
+                    head_name:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    gender:
+                        $ref: "#/components/schemas/EnumGender"
+                    email:
+                        type: string
+                        format: email
+                    phone:
+                        type: string
+                        pattern: "^[0-9]{10}$"
+                    address:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    lattitude:
+                        type: number
+                        format: float
+                    longitude:
+                        type: number
+                        format: float
+                    is_active:
+                        type: boolean
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+        HealthcareFacility:
+            $ref: "#/components/schemas/OrganizationEntity"
+        Partner:
+            $ref: "#/components/schemas/OrganizationEntity"
+        User:
+            allOf:
+              - type: object
+                properties:
+                    entity_id:
+                        type: number
+                    entity_name:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    username:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    first_name:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    last_name:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    gender:
+                        $ref: "#/components/schemas/EnumGender"
+                    email:
+                        type: string
+                        format: email
+                    phone:
+                        type: string
+                        pattern: "^[0-9]{10}$"
+                    region_id:
+                        type: number
+                        minimum: 1
+                    organization_type:
+                        $ref: "#/components/schemas/EnumOrgType"
+                    organization_id:
+                        type: number
+                        minimum: 1
+                    organization_name:
+                        type: string
+                        minimum: 1
+                        maximum: 255
+                    roles:
+                        type: array
+                        items:
+                            type: string
+                    is_active:
+                        type: boolean
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+        HealthcareFacilityAsset:
+            allOf:
+              - type: object
+                properties:
+                    id:
+                        type: number
+                    healthcare_facility_id:
+                        type: number
+                        minimum: 1
+                    asset_model_id:
+                        type: number
+                        minimum: 1
+                    asset_id:
+                        type: string
+                        minimum: 1
+                        maximum: 64
+                        nullable: true
+                    asset_status:
+                        $ref: "#/components/schemas/EnumAssetStatus"
+                        nullable: true
+                    is_iot_enabled:
+                        type: boolean
+                        nullable: true
+              - $ref: "#/components/schemas/CreatedColumns"
+              - $ref: "#/components/schemas/UpdatedColumns"
+            required:
+              - healthcare_facility_id
+              - asset_model_id
+        AllHealthcareFacilityAssets:
+            type: array
+            items:
+                $ref: "#/components/schemas/HealthcareFacilityAsset"
+            example:
+              - id: 1
+                healthcare_facility_id: 1
+                asset_model_id: 1
+                asset_id: 'ASSET123'
+                asset_status: ACTIVE
+                is_iot_enabled: true
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 2
+                healthcare_facility_id: 1
+                asset_model_id: 2
+                asset_id: 'ASSET456'
+                asset_status: INACTIVE
+                is_iot_enabled: false
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 3
+                healthcare_facility_id: 1
+                asset_model_id: 3
+                is_iot_enabled: false
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+        AllHealthcareFacilityUsers:
+            type: array
+            items:
+                $ref: "#/components/schemas/User"
+            example:
+              - id: 1
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 2
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+              - id: 3
+                created_at: "2023-01-15T09:30:00Z"
+                created_by: User1
+                updated_at: "2023-01-20T14:45:30Z"
+                updated_by: User2
+
+      securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    responses:
+        404NotFoundError:
+            description: The resouce is not available
+        401UnauthorizedError:
+            description: Unauthorized access to the resource
+            content:
+                application/json:
+                    schema:
+                        $ref: "#/components/schemas/ErrorResponse"
+                    example:
+                            error: UnauthorizedError
+                            message: Unauthorized access to the resource.
+                            data:
+                                stack: "Some Stack message"
+                                timestamp: 04-04-2025 10:09:45 PM
+        403ForbiddenError:
+            description: Forbidden access to the resource
+            content:
+                application/json:
+                    schema:
+                        $ref: "#/components/schemas/ErrorResponse"
+                    example:
+                            error: ForbiddenError
+                            message: Forbidden access to the resource.
+                            data:
+                                stack: "Some Stack message"
+                                timestamp: 04-04-2025 10:09:45 PM
+        500InternalServerError:
+            description: An internal server error occurred.
+            content:
+                application/json:
+                    schema:
+                        $ref: "#/components/schemas/ErrorResponse"
+                    example:
+                            error: InternalServerError
+                            message: An internal error occured.
+                            data:
+                                stack: "Some Stack message"
+                                timestamp: 04-04-2025 10:09:45 PM
+        502BadGatewayError:
+            description: Gateway Error.
