@@ -9,6 +9,9 @@ import { sql, type Kysely } from "kysely"
  * Di SMILE Health workspace WMS ber-id 1 (seeder), sedangkan kode memakai WMS_PROGRAM_ID = 999,
  * sehingga asosiasi tidak pernah dibuat saat entitas di-assign lewat UI. Migration ini mencari
  * workspace WMS lewat app_type, jadi aman untuk kedua id. Idempotent (unique type/internal_id/client_id).
+ *
+ * Catatan: update entitas lewat API core men-soft-delete asosiasi ini; migration hanya memulihkan
+ * kondisi saat deploy, jadi perbaikan permanennya ada di updateEntity (lihat deskripsi PR).
  */
 const WMS_CLIENT_ID = 4
 
@@ -29,6 +32,17 @@ export async function up(db: Kysely<any>): Promise<void> {
     .execute()
   const ids = [...new Set(rows.map((r: any) => Number(r.entity_id)))]
   if (ids.length === 0) return
+
+  // Asosiasi yang ter-soft-delete (updateEntity core memanggil upsertAssociation tanpa client,
+  // yang men-soft-delete semua asosiasi entitas) dihidupkan lagi.
+  await db
+    .updateTable("integration_associations")
+    .set({ deleted_at: null, updated_at: sql`NOW()` } as any)
+    .where("type", "=", "entity")
+    .where("client_id", "=", WMS_CLIENT_ID)
+    .where("internal_id", "in", ids)
+    .where("deleted_at", "is not", null)
+    .execute()
 
   const existing = await db
     .selectFrom("integration_associations")
