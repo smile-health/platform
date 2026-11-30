@@ -1,8 +1,11 @@
 import amqp from "amqplib";
 import { logger } from "../logger.js";
-import { getNovuClient } from "../novu/client.js";
 import { GetConnection } from "./type.js";
-import { NotificationPublishPayload } from "./notification.js";
+import {
+  IN_APP_NOTIFICATION_QUEUE,
+  isInAppNotificationPayload,
+  NotificationPublishPayload,
+} from "./notification.js";
 import { Context } from "hono";
 
 export class Publisher {
@@ -86,55 +89,61 @@ export class Publisher {
     this.assertedExchanges.clear();
   }
 
+  /**
+   * Queue a notification for the built-in in-app inbox (bell + notification
+   * page). Every payload that targets a user (`user.user_id` + `type`) goes to
+   * the in-app queue `firebase_notifications`; core's NotificationInAppWorker
+   * stores it as a `notifications` row with media `fcm`, which is what the
+   * core notification endpoints read.
+   *
+   * Push (FCM), WhatsApp, email and SMS delivery are not implemented in SMILE
+   * Health: when the caller picked one of those channels we only log it and
+   * still store the in-app row. Payloads without a target user (for example
+   * the HTTP-worker callback) have no consumer, so they are logged and skipped
+   * instead of piling up in a queue nobody reads.
+   */
   public async publishNotification<T>(
-    c: Context | undefined,
-    _worker: string,
+    _c: Context | undefined,
+    worker: string,
     payload: T
-  ) {
+  ): Promise<void> {
     const notification = payload as unknown as NotificationPublishPayload;
-    const novu = getNovuClient();
 
-    if (!novu) {
-      logger.error(
-        "publishNotification: Novu client not configured, skipping trigger"
+    if (!isInAppNotificationPayload(notification)) {
+      logger.info(
+        `publishNotification: no in-app target for worker "${worker}", skipped (channel not implemented)`
       );
       return;
     }
 
-    const subscriberId =
-      notification.user?.user_id != null
-        ? String(notification.user.user_id)
-        : undefined;
-
-    if (!subscriberId || !notification.type) {
-      logger.error(
-        "publishNotification: missing subscriberId or type, skipping Novu trigger"
+    if (worker !== IN_APP_NOTIFICATION_QUEUE) {
+      logger.info(
+        `publishNotification: channel "${worker}" not implemented, storing in-app notification only (type ${notification.type})`
       );
-      return;
     }
 
-    const transactionId = notification.event_code
-      ? `${notification.type}-${notification.event_code}-${subscriberId}`
-      : undefined;
+    const message = Buffer.from(
+      JSON.stringify({ ...notification, worker: IN_APP_NOTIFICATION_QUEUE })
+    );
+
+    const maxMessageSize = 4194304 - 8192; // frame limit minus header overhead
+    if (message.length > maxMessageSize) {
+      throw new Error(
+        `Notification size (${message.length} bytes) exceeds maximum frame size (${maxMessageSize} bytes).`
+      );
+    }
 
     try {
-      await novu.trigger({
-        workflowId: notification.type,
-        to: { subscriberId },
-        payload: {
-          title: notification.titleTranslation ?? notification.title ?? "",
-          message:
-            notification.messageTranslation ?? notification.message ?? "",
-          eventCode: notification.event_code ?? null,
-          ...(notification.data ? JSON.parse(notification.data) : {}),
-        },
-        ...(transactionId ? { transactionId } : {}),
+      const channel = await this.getChannel();
+      await channel.assertQueue(IN_APP_NOTIFICATION_QUEUE, { durable: true });
+      channel.sendToQueue(IN_APP_NOTIFICATION_QUEUE, message, {
+        persistent: true,
       });
       logger.info(
-        `Novu notification triggered: ${notification.type} -> ${subscriberId}`
+        `In-app notification queued: ${notification.type} -> user ${notification.user.user_id}`
       );
     } catch (error) {
-      logger.error(`Failed to trigger Novu notification: ${error}`);
+      logger.error(`Failed to queue in-app notification: ${error}`);
       throw error;
     }
   }

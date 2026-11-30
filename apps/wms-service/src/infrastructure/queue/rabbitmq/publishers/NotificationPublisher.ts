@@ -1,4 +1,3 @@
-import { Publisher, GetConnection } from './novuPublisher';
 import {
     NotificationPayload,
     NOTIFICATION_WORKER,
@@ -6,32 +5,97 @@ import {
 } from '../../../../shared/types/notificationTypes';
 import NotificationServiceRepository from '../../../../domain/services/NotificationService';
 import { perfScope } from '../../../../shared/utils/perf';
-import { WMS_NOTIFICATION_WORKFLOW_MAP } from './notificationWorkflowMap';
 
-// SMILE Health: notifications are triggered on Novu directly (the web app shows
-// them through the Novu Inbox), instead of being queued for the on-prem
-// notification service + notification database. No RabbitMQ connection is
-// needed for this, so getConnection is never invoked.
-const getConnection: GetConnection = async () => {
-    throw new Error('RabbitMQ connection not needed for Novu-based notifications');
+// SMILE Health in-app notifications: wms-service puts the payload on the same
+// RabbitMQ queue the SMILE backends use (`firebase_notifications`). Core's
+// in-app notification worker stores it in the notification database and the
+// web bell/notification page read it back from core's /notifications API.
+//
+// Core cannot translate WMS event keys, so title/message are stored as
+// readable text: `titleTranslation` / `messageTranslation` when the use case
+// resolved them, otherwise the raw title/message (already plain text).
+//
+// Only the in-app channel exists. Email/WhatsApp/push are not implemented and
+// are logged and skipped, so no queue fills up without a consumer.
+export const IN_APP_NOTIFICATION_QUEUE: string = NOTIFICATION_WORKER.FIREBASE;
+
+export type QueueSender = (queue: string, body: Buffer) => Promise<void>;
+
+// The API process connects at boot (bootstrap) and every scheduler calls
+// connectRabbitMQ() before publishing, so the channel is already open here.
+// Loaded lazily so importing this publisher does not pull in the consumers.
+const sendToQueue: QueueSender = async (queue, body) => {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const { getChannel } = require('../rabbitmq') as typeof import('../rabbitmq');
+    const channel = getChannel();
+    await channel.assertQueue(queue, { durable: true });
+    channel.sendToQueue(queue, body, { persistent: true });
+    await channel.waitForConfirms();
 };
 
-const sharedPublisher = new Publisher(getConnection);
+type InAppPayload = Partial<NotificationPayload> & {
+    user?: Partial<NotificationPayload['user']>;
+    event_code?: string;
+};
+
+/** Shapes a WMS payload like core's NotificationPublishPayload. */
+export const toInAppMessage = (payload: InAppPayload) => {
+    const user: Partial<NotificationPayload['user']> = payload.user ?? {};
+    return {
+        user: {
+            user_id: user.user_id,
+            email: user.email,
+            mobile_phone: user.mobile_phone,
+            entity_id: user.entity_id,
+            province_id: user.province_id ?? null,
+            regency_id: user.regency_id ?? null,
+        },
+        program_id: payload.program_id ?? null,
+        patient_id: payload.patient_id ?? null,
+        event_code: payload.event_code,
+        type: payload.type,
+        title: payload.titleTranslation || payload.title || '',
+        message: payload.messageTranslation || payload.message || '',
+        action_url: payload.action_url ?? null,
+        download_url: payload.download_url ?? null,
+        media: NOTIFICATION_MEDIA.FCM,
+        worker: IN_APP_NOTIFICATION_QUEUE,
+        workerMedia: NOTIFICATION_MEDIA.FCM,
+    };
+};
 
 export class NotificationPublisher implements NotificationServiceRepository {
+    constructor(private readonly send: QueueSender = sendToQueue) {}
+
     async processNotification(payload: NotificationPayload): Promise<void> {
         await this.publishNotification(payload.worker, payload);
     }
 
     async publishNotification<T>(worker: string, payload: T): Promise<void> {
         const perf = perfScope('notif');
-        const type = (payload as { type?: string }).type;
-        const workflowId = type ? (WMS_NOTIFICATION_WORKFLOW_MAP[type] ?? type) : type;
+        const data = payload as unknown as InAppPayload;
 
-        await sharedPublisher.publishNotification(undefined, worker, {
-            ...payload,
-            type: workflowId,
-        });
+        if (worker !== IN_APP_NOTIFICATION_QUEUE) {
+            console.info(
+                `[notification] channel "${worker}" not implemented, skipped (type ${data?.type})`,
+            );
+            return;
+        }
+
+        if (data?.user?.user_id == null || !data.user.entity_id || !data.type) {
+            console.warn('[notification] payload without user_id/entity_id/type, skipped');
+            return;
+        }
+
+        try {
+            await this.send(
+                IN_APP_NOTIFICATION_QUEUE,
+                Buffer.from(JSON.stringify(toInAppMessage(data))),
+            );
+        } catch (error) {
+            // A notification must never fail the business action that raised it.
+            console.error('[notification] failed to queue in-app notification:', error);
+        }
         perf.mark('publish');
     }
 

@@ -14,7 +14,9 @@ import Image from 'next/image'
 import LanguageChanger from '../LanguageChanger'
 import WeightChanger from '../WeightChanger'
 import DropdownProgram from './DropdownProgram'
-import NotificationInbox from './NotificationInbox'
+// Built-in SMILE notification bell: reads core's /notifications API with the
+// shared SMILE session, so WMS notifications (stored by core) show up here too.
+import DropdownNotification from '@repo/ui/components/layouts/AppLayout/DropdownNotification'
 
 const Header: React.FC = () => {
   const {
@@ -71,7 +73,7 @@ const Header: React.FC = () => {
       </div>
       <div className="ui:flex ui:items-center ui:*:not-first:ms-4 ui:*:not-first:border-s-2 ui:*:not-first:border-[#D9D9D9]">
         <div className="ui:flex ui:items-center ui:gap-4">
-          <NotificationInbox />
+          <DropdownNotification />
           <LanguageChanger />
           <WeightChanger />
         </div>

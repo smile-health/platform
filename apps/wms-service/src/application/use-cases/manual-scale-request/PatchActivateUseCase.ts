@@ -8,8 +8,9 @@ export default class PatchManualScaleRequestUseCase {
   constructor(
     private readonly repo: ManualScaleRequestRepository,
     private readonly notificationService: NotificationServiceRepository,
-    // SMILE Health: there is no notification database (notifications live in
-    // Novu), so marking the "request created" notification as read is optional.
+    // SMILE Health: wms-service has no notification database (in-app
+    // notifications are stored by core), so marking the "request created"
+    // notification as read is optional.
     private readonly notificationRepo?: {
       markAsReadByActionUrl(type: string, actionUrls: string[]): Promise<number>;
     },

@@ -7,6 +7,7 @@ import {
   coldstorageConsumer,
   assetConsumer,
   cleansingConsumer,
+  notificationInAppWorker,
 } from "@/wire.js"
 import { SpanStatusCode, trace } from "@opentelemetry/api"
 import { ExcelError } from "@smile-health/lib/error-excel.js"
@@ -405,6 +406,22 @@ export const runWorker = async () => {
               await cleansingConsumer.start()
               consumerSpan.setStatus({ code: SpanStatusCode.OK })
               console.log("Cleansing consumer started successfully")
+            } catch (err) {
+              consumerSpan.recordException(err as Error)
+              consumerSpan.setStatus({ code: SpanStatusCode.ERROR })
+              throw err
+            } finally {
+              consumerSpan.end()
+            }
+          }
+        ),
+        tracer.startActiveSpan(
+          "notificationInAppWorker.start",
+          async (consumerSpan) => {
+            try {
+              await notificationInAppWorker.start()
+              consumerSpan.setStatus({ code: SpanStatusCode.OK })
+              console.log("In-app notification worker started successfully")
             } catch (err) {
               consumerSpan.recordException(err as Error)
               consumerSpan.setStatus({ code: SpanStatusCode.ERROR })

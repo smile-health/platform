@@ -24,7 +24,7 @@ import {
   createRefreshHandler,
   createWebhookHandler,
 } from "@smile-health/lib/feature-flags/webhook.js"
-import { reloadTranslations } from "@smile-health/lib/i18n.js"
+import i18n, { reloadTranslations } from "@smile-health/lib/i18n.js"
 import {
   ExcelMiddleware,
   RequestMiddleware,
@@ -178,6 +178,8 @@ import { NotificationController } from "./modules/notification/notification.cont
 import { NotificationMiddleware } from "./modules/notification/notification.middleware.js"
 import { NotificationModule } from "./modules/notification/notification.module.js"
 import { NotificationRepository } from "./modules/notification/notification.repository.js"
+import { NotificationInAppRepository } from "./modules/notification/notification.inapp.repository.js"
+import { NotificationInAppWorker } from "./modules/notification/notification.worker.js"
 import { OccupationController } from "./modules/occupation/occupation.controller.js"
 import { OccupationModule } from "./modules/occupation/occupation.module.js"
 import { OccupationRepository } from "./modules/occupation/occupation.repository.js"
@@ -706,6 +708,12 @@ const notificationModule = new NotificationModule(notificationRepo)
 const notificationController = new NotificationController(
   notificationModule,
   notificationMiddleware
+)
+// Consumes the in-app notification queue and stores rows for the bell/inbox.
+const notificationInAppWorker = new NotificationInAppWorker(
+  getConnection,
+  new NotificationInAppRepository(),
+  (key) => i18n.exists(key)
 )
 
 const assetVendorTypeModule = new AssetVendorTypeModule(assetVendorTypeRepo)
@@ -1273,6 +1281,7 @@ export {
   cleansingConsumer,
   entityConsumer,
   mainApp,
+  notificationInAppWorker,
   requestMiddleware,
   tolgeeConsumer,
   trxMiddleware,

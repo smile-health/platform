@@ -27,7 +27,7 @@ import { useTranslation } from "react-i18next";
 
 import LanguageChanger from "../LanguageChanger";
 import DropdownProgram from "./DropdownProgram";
-import NotificationInbox from "./NotificationInbox";
+import DropdownNotification from "./DropdownNotification";
 import {
   getLocalizedProgramName,
   getLocalizedRoleName,
@@ -126,7 +126,7 @@ const Header: React.FC = () => {
               <ExportHistory />
             </Link>
           </div>
-          <NotificationInbox />
+          <DropdownNotification />
           <LanguageChanger />
         </div>
 
