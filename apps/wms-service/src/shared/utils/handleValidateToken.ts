@@ -193,6 +193,10 @@ export default async function handleValidateToken(token: string): Promise<UserIn
             ? { ...dataInput.external_properties }
             : {},
           external_roles: dataInput.external_roles.toString() ?? '',
+          role: dataInput.role,
+          role_id: dataInput.role_id,
+          role_label: dataInput.role_label,
+          last_login: dataInput.last_login,
         },
         {
           where: {

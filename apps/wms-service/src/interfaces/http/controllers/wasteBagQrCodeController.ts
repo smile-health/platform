@@ -9,6 +9,7 @@ import WasteClassificationRepositoryImpl from '../../../infrastructure/database/
 import CreateWasteBagQrCodeUseCase from '../../../application/use-cases/waste-bag-qr-code/CreateWasteBagQrCode';
 import { publishAuditLog } from '../../../infrastructure/queue/rabbitmq/auditLogPublisher';
 import { getAuditActor } from '../../../shared/utils/auditLogActor';
+import { failWasteBagCancellation } from './wasteBagCancellationController';
 
 const AUDIT_MODULE = 'wms_waste_bag_qr_code';
 
@@ -71,6 +72,8 @@ export async function getWasteBagQrCodeById(req: Request, res: Response): Promis
     if (data === null) {
       res.fail(req.t('waste-bag-qrcode.error.NOT_FOUND'));
       return;
+    } else if (data === 'FORBIDDEN_ENTITY_MISMATCH') {
+      failWasteBagCancellation(req, res, data); // 403, QR faskes lain (PIC1060-16827)
     } else if (typeof data === 'string') {
       res.fail(req.t(`waste-bag-qrcode.error.${data}`), { isValidationError: true });
     } else {

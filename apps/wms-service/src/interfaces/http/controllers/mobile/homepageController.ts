@@ -292,6 +292,9 @@ export async function getDetailDataHomePage(req: Request, res: Response): Promis
             const wasteGroup = firstSource.wasteClassification?.wasteGroup;
             const wasteCharacteristic = firstSource.wasteClassification?.wasteCharacteristics;
             const disposalMethod = firstSource.wasteClassification?.disposalMethod;
+            const previousWasteBag = firstSource.previousWasteBag;
+            const acceptLang = req.headers['accept-language'];
+            const isID = acceptLang?.toLowerCase() === 'id';
 
             let weight = 0;
             if (firstSource.weightInKgs) {
@@ -348,7 +351,17 @@ export async function getDetailDataHomePage(req: Request, res: Response): Promis
                 storageEndDate: getBFFWasteBagStorageDate(
                     firstSource.scheduledStorageEndDatetime?.toString(),
                 ),
-                processWastebagEnd: firstSource.processWastebagEnd
+                processWastebagEnd: firstSource.processWastebagEnd,
+                previousWasteBag: previousWasteBag
+                    ? {
+                          wasteBagQrCodeId: previousWasteBag.wasteBagQrCodeId,
+                          cancellationReason: previousWasteBag.cancellationReason,
+                          wasteCharacteristicName: isID
+                              ? previousWasteBag.wasteCharacteristicName
+                              : previousWasteBag.wasteCharacteristicNameEn,
+                          weightInKgs: previousWasteBag.weightInKgs,
+                      }
+                    : null,
             };
         } else {
             res.fail(req.t('waste.error.NOT_FOUND'));

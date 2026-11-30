@@ -28,6 +28,9 @@ export default interface DisposalRepository {
         };
     }>;
 
+    /** BAST with its disposal items, or null when it does not exist (or is outside entityId). */
+    getDisposalById(id: number, entityId?: number): Promise<any | null>;
+
     getDisposal(
         bastNo: string,
         token: string,

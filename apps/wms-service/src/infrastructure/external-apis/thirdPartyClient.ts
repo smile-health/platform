@@ -1,5 +1,5 @@
 import { smileApiUrl } from '../../shared/utils/coreApi';
-import axios from 'axios';
+import smileBeHttp from './smileBeHttp';
 import EntitiesModel from '../database/models/EntitiesModel';
 import { Op } from 'sequelize';
 import UsersModel from '../database/models/UsersModel';
@@ -23,7 +23,7 @@ export async function getEntityDetail(entityId: number, token: string) {
   }
 
   try {
-    const response = await axios.get(smileApiUrl(`/core/entities/${entityId}`), {
+    const response = await smileBeHttp.get(smileApiUrl(`/core/entities/${entityId}`), {
       headers: {
         Authorization: `Bearer ${token}`,
       },
@@ -67,7 +67,7 @@ export async function getUsersDetail(userId: string | undefined, token: string) 
   }
 
   try {
-    const response = await axios.get(smileApiUrl(`/core/users/${userId}`), {
+    const response = await smileBeHttp.get(smileApiUrl(`/core/users/${userId}`), {
       headers: {
         Authorization: `Bearer ${token}`,
       },
@@ -85,7 +85,7 @@ export async function getUsersDetail(userId: string | undefined, token: string) 
 export async function getListUsersByEntity(entityId: number, token: string) {
 
   try {
-    const response = await axios.get(smileApiUrl(`/core/users?entity_id=${entityId}`), {
+    const response = await smileBeHttp.get(smileApiUrl(`/core/users?entity_id=${entityId}`), {
       headers: {
         Authorization: `Bearer ${token}`,
       },
@@ -102,7 +102,7 @@ export async function getListUsersByEntity(entityId: number, token: string) {
 export async function rejectedDisposalBast(token: string, bastNo: string, comment: string) {
 
   try {
-    const response = await axios.put(
+    const response = await smileBeHttp.put(
       smileApiUrl(`/wms/disposal/cancellation`),
       {
         bast_no: bastNo,
@@ -124,7 +124,7 @@ export async function rejectedDisposalBast(token: string, bastNo: string, commen
 export async function getAssetInventoriesById(id: number, token: string, lang?: string) {
 
   try {
-    const response = await axios.get(smileApiUrl(`/core/asset-inventories/${id}`), {
+    const response = await smileBeHttp.get(smileApiUrl(`/core/asset-inventories/${id}`), {
       headers: {
         Authorization: `Bearer ${token}`,
         'accept-language': lang || 'id',
@@ -151,7 +151,7 @@ export async function getAssetInventories(
 ) {
 
   try {
-    const response = await axios.get(smileApiUrl(`/core/asset-inventories`), {
+    const response = await smileBeHttp.get(smileApiUrl(`/core/asset-inventories`), {
       params,
       headers: {
         Authorization: `Bearer ${token}`,
@@ -226,7 +226,7 @@ export async function getBulkEntityDetails(
         console.time('bulkEntity:httpFallback');
         const httpResults = await Promise.allSettled(
           stillMissingIds.map((id) =>
-            axios.get(smileApiUrl(`/core/entities/${id}`), {
+            smileBeHttp.get(smileApiUrl(`/core/entities/${id}`), {
               headers: { Authorization: `Bearer ${token}` },
             }),
           ),
@@ -334,7 +334,7 @@ export async function getBulkUsersDetails(
         console.time('bulkUsers:httpFallback');
         const httpResults = await Promise.allSettled(
           stillMissingIds.map((id) =>
-            axios.get(smileApiUrl(`/core/users/${id}`), {
+            smileBeHttp.get(smileApiUrl(`/core/users/${id}`), {
               headers: { Authorization: `Bearer ${token}` },
             }),
           ),

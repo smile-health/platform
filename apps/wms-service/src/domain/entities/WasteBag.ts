@@ -4,6 +4,17 @@ import { WasteClassificationAttributes } from '../../infrastructure/database/mod
 import { WasteSourceAttributes } from '../../infrastructure/database/models/WasteSourceModel';
 import { WasteTreatmentExternalGroupModelAttributes } from '../../infrastructure/database/models/WasteTreatmentExternalGroupModel';
 import { WasteTransportationExternalGroupAttributes } from '../../infrastructure/database/models/WasteTransportationExternalGroupModel';
+import type { WasteBagCancellationReason } from './WasteBagCancellation';
+
+export type PreviousWasteBag = {
+    wasteBagQrCodeId: string;
+    /** WRONG_CHARACTERISTIC = hasil /re-input (QR beda); WRONG_WEIGHT = input ulang QR yang sama. */
+    cancellationReason: WasteBagCancellationReason;
+    wasteCharacteristicName: string | null;
+    wasteCharacteristicNameEn: string | null;
+    weightInKgs: number | null;
+};
+
 export default class WasteBag {
     public id?: number;
     public createdAt: Date;
@@ -78,6 +89,8 @@ export default class WasteBag {
     public readonly wasteClassification?: WasteClassificationAttributes;
     public readonly logHistory?: any;
     public readonly processWastebagEnd?: string[];
+    /** Kantong lama yang digantikan lewat input ulang; null kalau bukan hasil input ulang. */
+    public readonly previousWasteBag?: PreviousWasteBag | null;
 
     constructor(wasteBag: {
         id?: number;
@@ -153,6 +166,7 @@ export default class WasteBag {
         wasteClassification?: WasteClassificationAttributes;
         logHistory?: any;
         processWastebagEnd?: string[];
+        previousWasteBag?: PreviousWasteBag | null;
     }) {
         this.id = wasteBag.id;
         this.createdAt = wasteBag.createdAt;
@@ -208,6 +222,7 @@ export default class WasteBag {
         this.wasteClassification = wasteBag.wasteClassification;
         this.logHistory = wasteBag.logHistory;
         this.processWastebagEnd = wasteBag.processWastebagEnd;
+        this.previousWasteBag = wasteBag.previousWasteBag;
     }
 }
 

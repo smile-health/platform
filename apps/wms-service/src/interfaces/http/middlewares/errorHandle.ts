@@ -1,4 +1,5 @@
 import { Request, Response, NextFunction, ErrorRequestHandler } from 'express';
+import { getBearerToken, isTokenRejectedUpstream } from '../../../shared/utils/rejectedTokens';
 
 // Define custom error interface
 interface AppError extends Error {
@@ -15,6 +16,14 @@ export const errorHandler: ErrorRequestHandler = (
     next: NextFunction,
 ): void => {
     console.error('Global error handler:', error);
+
+    if (
+        (error.statusCode || 500) >= 500 &&
+        isTokenRejectedUpstream(getBearerToken(req.headers?.authorization))
+    ) {
+        res.status(401).json({ status: 'fail', data: 'Invalid or expired token' });
+        return;
+    }
 
     const isDevelopment = process.env.NODE_ENV === 'development';
 

@@ -189,6 +189,21 @@ export default class DisposalRepositoryImpl implements DisposalRepository {
         }
     }
 
+    async getDisposalById(id: number, entityId?: number) {
+        const disposal = await DisposalModel.findOne({
+            where: { id, ...(entityId ? { entityId } : {}) },
+        });
+        if (!disposal) return null;
+
+        const result = createObjectData(disposal);
+        const disposalItems: any[] = await DisposalItemsModel.findAll({
+            where: { bastNo: result.bastNo },
+            attributes: ['id', 'materialId', 'bastNo', 'materialName', 'qty'],
+            raw: true,
+        });
+        return { ...result, disposalItems };
+    }
+
     async getDisposal(bastNo: string, token: string) {
         try {
             const disposal = await DisposalModel.findOne({

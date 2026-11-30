@@ -8,7 +8,7 @@ import { PartnershipModel, PartnershipAttributes } from '../models/PartnershipMo
 import PartnershipRepository from '../../../domain/repositories/PartnershipRepository';
 import { checkExistingData } from '../../../shared/utils/checkExistingData';
 import { paginationUtils } from '../../../shared/utils/pagination';
-import axios from 'axios';
+import smileBeHttp from '../../external-apis/smileBeHttp';
 import { Op, QueryTypes, WhereOptions } from 'sequelize';
 import { getEntityDetail, getUsersDetail, getBulkEntityDetails, getBulkUsersDetails } from '../../external-apis/thirdPartyClient';
 import WasteClassificationModel from '../models/WasteClassificationModel';
@@ -450,7 +450,7 @@ export default class PartnershipRepositoryImpl implements PartnershipRepository 
 
             try {
               if (consumerId) {
-                const consumerRes = await axios.get(
+                const consumerRes = await smileBeHttp.get(
                   coreEntityUrl(consumerId),
                   {
                     headers: {
@@ -462,7 +462,7 @@ export default class PartnershipRepositoryImpl implements PartnershipRepository 
               }
 
               if (providerId) {
-                const providerRes = await axios.get(
+                const providerRes = await smileBeHttp.get(
                   coreEntityUrl(providerId),
                   {
                     headers: {

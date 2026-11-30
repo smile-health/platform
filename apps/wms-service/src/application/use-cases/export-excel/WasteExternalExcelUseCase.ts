@@ -9,6 +9,7 @@ export default class WasteExternalExportExcelUseCase {
         provinceId?: number,
         regencyId?: number,
         healthcareFacilityId?: number,
+        search?: string,
     ): Promise<Buffer> {
         try {
             const logBook = await this.repo.getWasteExternalForExport(
@@ -17,6 +18,7 @@ export default class WasteExternalExportExcelUseCase {
                 provinceId,
                 regencyId,
                 healthcareFacilityId,
+                search,
             );
 
             console.log(

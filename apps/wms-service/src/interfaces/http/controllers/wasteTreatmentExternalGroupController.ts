@@ -1,6 +1,7 @@
 import { Request, Response } from 'express';
 import WasteTreatmentExternalGroupImpl from '../../../infrastructure/database/repositories/WasteTreatmentExternalGroupImpl';
 import GetAllWasteTreatmentExternalGroupUseCase from '../../../application/use-cases/waste-treatment-external-group/GetAllUseCase';
+import { parseStringList } from '../../../shared/utils/parseStringList';
 import GetWasteTreatmentExternalGroupUseCase from '../../../application/use-cases/waste-treatment-external-group/GetById';
 
 export async function getAllWasteTreatmentExternalGroup(
@@ -63,10 +64,12 @@ export async function getAllWasteTreatmentExternalGroup(
         ];
 
         const statusParam = req.query.status;
-        const wasteStatusParam = req.query.wasteStatus;
         let status: string | undefined;
         let roles: Roles | undefined;
-        let wasteStatus: string | undefined;
+        // Filter status bag, dipisah koma. Grup ikut tampil kalau salah satu bag-nya cocok
+        // (wasteStatus), dan dibuang kalau salah satu bag-nya berstatus excludeWasteStatus.
+        const wasteStatus = parseStringList(req.query.wasteStatus);
+        const excludeWasteStatus = parseStringList(req.query.excludeWasteStatus);
 
         if (
             typeof statusParam === 'string' &&
@@ -84,10 +87,6 @@ export async function getAllWasteTreatmentExternalGroup(
             roles = req.user?.external_properties.role.type as Roles;
         }
 
-        if (typeof wasteStatusParam === 'string' && wasteStatusParam.length > 0) {
-            wasteStatus = wasteStatusParam;
-        }
-
         return await useCase
             .execute(
                 Number(limit?.toString()),
@@ -100,6 +99,7 @@ export async function getAllWasteTreatmentExternalGroup(
                 roles,
                 healthcareFacilityId ? Number(healthcareFacilityId?.toString()) : undefined,
                 wasteStatus,
+                excludeWasteStatus,
             )
             .then((data) => {
                 res.success(data);

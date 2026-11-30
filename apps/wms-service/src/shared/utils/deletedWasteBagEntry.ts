@@ -4,6 +4,11 @@
 const DELETED_QR_SUFFIX = '_deleted';
 // Soft-deleted bags store their QR as `<qrCode>_deleted_<id>` to free the unique QR code.
 const STORED_DELETED_QR_SUFFIX = /_deleted(_\d+)?$/;
+// Format QR kantong terhapus yang membebaskan QR aslinya; sepasang dengan STORED_DELETED_QR_SUFFIX.
+export function toStoredDeletedQrCode(qrCode: string, wasteBagId: number): string {
+  return `${qrCode}${DELETED_QR_SUFFIX}_${wasteBagId}`;
+}
+
 const AMOUNT_FIELDS = ['weightInKgs', 'weightOutKgs'];
 
 // DECIMAL columns come back from mysql2 as strings ("100.00"), so flip the sign on the

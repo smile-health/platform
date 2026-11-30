@@ -6,6 +6,7 @@ import ConfirmDisposalUseCase from '../../../application/use-cases/bast-disposal
 import GetAllDisposalUseCase from '../../../application/use-cases/bast-disposal/GetAllDisposalUseCase';
 import { parseBoolean } from '../../../shared/utils/parseBoolean';
 import GetDisposalUseCase from '../../../application/use-cases/bast-disposal/GetDisposal';
+import GetDisposalByIdUseCase from '../../../application/use-cases/bast-disposal/GetDisposalById';
 
 export async function confirmationBastNumber(req: Request, res: Response): Promise<void> {
     try {
@@ -159,6 +160,35 @@ export async function getAllDisposalController(req: Request, res: Response): Pro
 
     } catch (error) {
         console.error('Unexpected error:', error);
+        res.error(error instanceof Error ? error.message : req.t('common.server-error'));
+    }
+}
+
+// Same facility scoping as the list: facility/regency/province/central users
+// only see BAST of their own entity, super admin sees all.
+function disposalEntityScope(req: Request): number | undefined {
+    const roles = Array.isArray(req.user?.external_roles) ? req.user.external_roles : [];
+    if (roles.includes('super_admin')) return undefined;
+    const entityId = req.user?.entity?.id;
+    const entityType = req.user?.entity?.entity_type?.name;
+    const allowedTypes = ['healthcare_facility', 'regency', 'province', 'central'];
+    return entityId && allowedTypes.includes(entityType) ? Number(entityId) : undefined;
+}
+
+export async function getDisposalById(req: Request, res: Response): Promise<void> {
+    try {
+        const id = Number(req.params.id);
+        const data = await new GetDisposalByIdUseCase(new DisposalRepositoryImpl()).execute(
+            id,
+            disposalEntityScope(req),
+        );
+        if (!data) {
+            res.fail('Disposal not found', { isNotFoundError: true });
+            return;
+        }
+        res.success(data);
+    } catch (error) {
+        console.error(error);
         res.error(error instanceof Error ? error.message : req.t('common.server-error'));
     }
 }

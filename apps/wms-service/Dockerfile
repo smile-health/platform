@@ -10,6 +10,10 @@ RUN turbo prune @smile/smile-wms --docker
 # Stage 2: install deps + build using the pruned workspace
 FROM node:24-alpine
 
+# Upstream WMS: Node 20+ tries each IP (Happy Eyeballs) for only 250ms; raise it
+# to 2s so outbound calls on slow/IPv4-only paths do not fail with ETIMEDOUT.
+ENV NODE_OPTIONS="--network-family-autoselection-attempt-timeout=2000"
+
 RUN apk add --no-cache jq && \
     npm install -g pm2@5.4.2 pnpm@12.20.0
 

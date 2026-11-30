@@ -421,6 +421,22 @@ export default class LogBookExportExcelRepositoryImpl implements LogBookExcelRep
     });
 
     // ---------------------------------------------------------
+    // TOTAL ROW (sama dengan baris "Jumlah" di export Excel: I, L, P)
+    // ---------------------------------------------------------
+    const sumBy = (fn: (row: Record<string, any>) => number) =>
+      data.reduce((acc, row) => acc + fn(row), 0).toFixed(3);
+    const totalCells = new Array(16).fill('');
+    totalCells[0] = { text: 'Jumlah', colSpan: 8, bold: true, alignment: 'right' };
+    totalCells[8] = { text: sumBy((r) => Number(r.weightInKgs ?? 0)), bold: true, alignment: 'right' };
+    totalCells[11] = { text: sumBy((r) => Number(r.weightOutKgs ?? 0)), bold: true, alignment: 'right' };
+    totalCells[15] = {
+      text: sumBy((r) => Number((r.weightInKgs ?? 0) - (r.weightOutKgs ?? 0))),
+      bold: true,
+      alignment: 'right',
+    };
+    body.push(totalCells);
+
+    // ---------------------------------------------------------
     // NOTES
     // ---------------------------------------------------------
     const notes = [

@@ -2,8 +2,7 @@ import { mask } from "../masking.js";
 
 // Masking happens before the message leaves the process, so the raw value never
 // touches the queue, the audit_logs table, or the log viewer. Err on the side
-// of masking too much. apps/wms-encore/shared/audit/audit-log-mask.ts mirrors
-// this file — KEEP IN SYNC.
+// of masking too much.
 // Keys are normalised before matching: camelCase -> snake_case, lower-cased,
 // "-" -> "_". So `pinCode`, `pin_code` and `PIN-CODE` all become `pin_code`,
 // and `_` / `-` count as segment separators for the segment-anchored patterns.

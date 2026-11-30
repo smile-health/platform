@@ -9,6 +9,8 @@ import { wasteGenerationBelowMonthlyProjectionScheduler } from './interfaces/sch
 import { updateStatusManualWeighingApprovalScheduler } from './interfaces/schedulers/jobs/updateStatusManualWeighingApprovalScheduler';
 import { cleanseAssetDongleWasteScale } from './interfaces/schedulers/jobs/CleanseAssetDongleWasteScale';
 import { backfillPartnershipOperatorMap } from './interfaces/schedulers/jobs/BackfillPartnershipOperatorMap';
+import { autoAcknowledgeWasteBagCancellationScheduler } from './interfaces/schedulers/jobs/autoAcknowledgeWasteBagCancellationScheduler';
+import { AUTO_ACKNOWLEDGE_AGE_HOURS } from './domain/entities/WasteBagCancellation';
 
 const program = new Command();
 
@@ -118,6 +120,29 @@ program
     await backfillPartnershipOperatorMap(Boolean(options.dryRun));
 
     console.log('Backfill completed');
+    process.exit(0);
+  });
+
+program
+  .command('auto-acknowledge-waste-bag-cancellation')
+  .description('Auto acknowledge waste bag cancellations aged ageHours hours or more')
+  .option('--ageHours <ageHours>', 'Minimum cancellation age in hours', String(AUTO_ACKNOWLEDGE_AGE_HOURS))
+  .action(async (options) => {
+    console.log('Auto acknowledge waste bag cancellation start...');
+
+    const ageHours = Number(options.ageHours);
+    if (!Number.isFinite(ageHours) || ageHours <= 0) {
+      console.error('--ageHours must be a positive number');
+      process.exit(1);
+    }
+
+    try {
+      await autoAcknowledgeWasteBagCancellationScheduler(ageHours);
+    } catch {
+      process.exit(1);
+    }
+
+    console.log('Auto acknowledge waste bag cancellation completed successfully');
     process.exit(0);
   });
 

@@ -54,6 +54,7 @@ export default interface WasteTrackingExportExcelRepository {
     provinceId?: number,
     regencyId?: number,
     healthcareFacilityId?: number,
+    search?: string,
   ): Promise<Buffer>;
 
   // Writes the workbook into `output` as it is built instead of returning a buffer: this export

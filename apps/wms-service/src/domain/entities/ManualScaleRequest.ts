@@ -3,7 +3,7 @@ export default class ManualScaleRequest {
     public requestedBy: string;
     public processedBy?: string;
     public isActive: boolean;
-    public status: 'PENDING' | 'APPROVED' | 'REJECTED' | 'WAITING_FOR_APPROVAL';
+    public status: 'PENDING' | 'APPROVED' | 'REJECTED' | 'WAITING_FOR_APPROVAL' | 'EXPIRED';
     public approvalType: 'TIME_BOUND' | 'COUNT_BASED';
     public validUntil?: Date;
     public countLimit?: number;
@@ -19,7 +19,7 @@ export default class ManualScaleRequest {
         requestedBy: string;
         processedBy?: string;
         isActive: boolean;
-        status: 'PENDING' | 'APPROVED' | 'REJECTED' | 'WAITING_FOR_APPROVAL';
+        status: 'PENDING' | 'APPROVED' | 'REJECTED' | 'WAITING_FOR_APPROVAL' | 'EXPIRED';
         approvalType: 'TIME_BOUND' | 'COUNT_BASED';
         validUntil?: Date;
         countLimit?: number;

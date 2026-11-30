@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       services:
-        description: 'Services to build & deploy (comma-separated: auth,core,main,wms,wms-encore,web). Use "all" for every service.'
+        description: 'Services to build & deploy (comma-separated: auth,core,main,wms,web). Use "all" for every service.'
         required: false
         default: 'all'
 
@@ -23,7 +23,6 @@ jobs:
       core: ${{ steps.filter.outputs.core }}
       main: ${{ steps.filter.outputs.main }}
       wms: ${{ steps.filter.outputs.wms }}
-      wms_encore: ${{ steps.filter.outputs.wms_encore }}
       web: ${{ steps.filter.outputs.web }}
       lib: ${{ steps.filter.outputs.lib }}
     steps:
@@ -40,8 +39,6 @@ jobs:
               - 'apps/main/**'
             wms:
               - 'apps/wms-service/**'
-            wms_encore:
-              - 'apps/wms-encore/**'
             web:
               - 'apps/web/**'
               - 'packages/ui/**'
@@ -138,8 +135,6 @@ jobs:
 
   # wms-service (Express + Sequelize on MySQL) is the backend behind /wms/.
   # It does not import packages/lib, so a lib change does not rebuild it.
-  # "wms" in the dispatch input also matches "wms-encore" (substring), same
-  # as before the encore cutover.
   build-wms:
     name: Build wms-service
     needs: changes
@@ -166,97 +161,6 @@ jobs:
             ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/wms-service:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
-
-  build-wms-encore:
-    name: Build wms-encore
-    needs: changes
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      packages: write
-      contents: read
-    if: needs.changes.outputs.wms_encore == 'true' || (github.event_name == 'workflow_dispatch' && (github.event.inputs.services == 'all' || contains(github.event.inputs.services, 'wms-encore')))
-    steps:
-      - uses: actions/checkout@v5
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-
-      # No `cache: pnpm` here: dependencies are installed in /tmp/wms-iso, so
-      # the repo-level pnpm store never exists and the cache post-step failed
-      # the whole job after a successful build.
-      - name: Setup Node.js
-        uses: actions/setup-node@v6
-        with:
-          node-version: 26
-
-      - name: Install Encore CLI
-        run: |
-          # Keep in step with the encore.dev version in apps/wms-encore/package.json.
-          curl -L https://encore.dev/install.sh | bash -s -- 1.58.9
-          echo "$HOME/.encore/bin" >> "$GITHUB_PATH"
-
-      # IMPORTANT: build wms-encore from an ISOLATED dir, not the monorepo root.
-      # `encore build docker` determines the workspace root by walking up to the
-      # nearest .git. In the monorepo that is the repo root, so it bundles the
-      # whole hoisted root node_modules (multi-GB). Copying the app source to a
-      # dir WITHOUT .git makes encore treat it as a standalone app and bundle
-      # only wms-encore's own node_modules (~150MB) -> ~600MB image that boots.
-      # (turbo prune does NOT work here: encore.dev becomes a broken symlink.)
-      - name: Isolate wms-encore source
-        run: |
-          rm -rf /tmp/wms-iso && mkdir -p /tmp/wms-iso
-          cp -r apps/wms-encore/. /tmp/wms-iso/
-          rm -rf /tmp/wms-iso/node_modules /tmp/wms-iso/encore.gen /tmp/wms-iso/.encore
-          cp apps/wms-encore/pnpm-lock.yaml /tmp/wms-iso/pnpm-lock.yaml
-          # The isolated install does not see the root pnpm-workspace.yaml, so
-          # carry over its minimumReleaseAgeExclude (pnpm 12 supply-chain policy).
-          awk '/^minimumReleaseAgeExclude:/{f=1;print;next} f&&/^  - /{print;next} {f=0}' \
-            pnpm-workspace.yaml > /tmp/wms-iso/pnpm-workspace.yaml
-          cat /tmp/wms-iso/pnpm-workspace.yaml
-
-      - name: Install isolated dependencies
-        working-directory: /tmp/wms-iso
-        env:
-          # apps/wms-encore/.npmrc is gitignored (global *.npmrc pattern), so
-          # the allow-all-builds flag must come from env for esbuild/sharp.
-          PNPM_DANGEROUSLY_ALLOW_ALL_BUILDS: "true"
-        run: pnpm install --frozen-lockfile
-
-      - name: Verify config exists
-        working-directory: /tmp/wms-iso
-        run: |
-          ls -la encore.config.json
-          cat encore.config.json
-
-      - name: Build encore docker image
-        working-directory: /tmp/wms-iso
-        env:
-          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
-          REDIS_PASSWORD: ${{ secrets.REDIS_PASSWORD }}
-        run: |
-          encore build docker --config encore.config.json wms-encore:latest
-
-      - name: Inspect embedded config
-        run: |
-          docker run --rm --entrypoint sh wms-encore:latest -c 'env | grep -i encore; find / -iname "*runtime-config*" -o -iname "*infra*" 2>/dev/null'
-
-      - uses: docker/login-action@v3
-        with:
-          registry: ${{ env.REGISTRY }}
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Tag and push image (sha)
-        run: |
-          docker tag wms-encore:latest ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/wms-encore:${{ github.sha }}
-          docker push ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/wms-encore:${{ github.sha }}
-
-      - name: Tag and push image (latest)
-        if: github.ref == 'refs/heads/main'
-        run: |
-          docker tag wms-encore:latest ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/wms-encore:latest
-          docker push ${{ env.REGISTRY }}/${{ env.REGISTRY_NAMESPACE }}/wms-encore:latest
 
   build-web:
     name: Build web
@@ -397,29 +301,6 @@ jobs:
           echo "Response: $BODY"
           if [ "$HTTP_CODE" -ne 200 ]; then echo "❌ Webhook deployment failed"; exit 1; fi
           echo "✅ wms-service deployed"
-
-  deploy-wms-encore:
-    name: Deploy wms-encore
-    needs: [changes, build-wms-encore]
-    runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main' && needs.build-wms-encore.result == 'success'
-    steps:
-      - uses: actions/checkout@v5
-      - name: Trigger deploy webhook
-        env:
-          WEBHOOK_URL: ${{ secrets.DEPLOY_WEBHOOK_URL }}
-          WEBHOOK_SECRET: ${{ secrets.DEPLOY_WEBHOOK_SECRET }}
-        run: |
-          SHA="${{ github.sha }}"
-          SERVICES='["wms-encore"]'
-          PAYLOAD=$(jq -n --arg sha "$SHA" --argjson services "$SERVICES" --arg secret "$WEBHOOK_SECRET" '{sha: $sha, services: $services, webhook_secret: $secret}')
-          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST "$WEBHOOK_URL" -H "Content-Type: application/json" -d "$PAYLOAD")
-          HTTP_CODE=$(echo "$RESPONSE" | tail -1)
-          BODY=$(echo "$RESPONSE" | head -n -1)
-          echo "HTTP Status: $HTTP_CODE"
-          echo "Response: $BODY"
-          if [ "$HTTP_CODE" -ne 200 ]; then echo "❌ Webhook deployment failed"; exit 1; fi
-          echo "✅ wms-encore deployed"
 
   deploy-web:
     name: Deploy web

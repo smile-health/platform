@@ -8,6 +8,9 @@ export const WMS_NOTIFICATION_WORKFLOW_MAP: Record<string, string> = {
   "partnership.partnership_updated": "partnership-updated",
   "partnership.partnership_compliance_alert": "partnership-compliance-alert",
 
+  "waste_bag.waste_bag_cancelled": "waste-bag-cancelled",
+  "notification.waste_bag_cancellation_acknowledged.message":
+    "waste-bag-cancellation-acknowledged",
   "waste_bag.waste_bag_residue_created": "waste-bag-residue-created",
   "waste_bag.waste_bag_domestic_created": "waste-bag-domestic-created",
   "waste_bag.waste_bag_in_external_temporary_storage":

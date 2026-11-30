@@ -81,7 +81,7 @@ export default class CreateManualScaleRequestUseCase {
                     forOperator: false,
                 },
                 {
-                    actionUrl: `/manual-scale/activate?id=${result.id}&status=`,
+                    actionUrl: NOTIFICATION_EVENT_TYPE.MANUAL_REQUEST_CREATED.actionUrl(result.id!),
                 },
             );
 
