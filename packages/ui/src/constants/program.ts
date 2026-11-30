@@ -23,7 +23,6 @@ export enum ProgramEnum {
   Kusta = 'kusta',
   WasteManagement = 'waste-management',
   Kesling = 'kesling',
-  Cancer = 'cancer',
 }
 
 export type TProgramPoc = {
@@ -77,14 +76,6 @@ export const WORKSPACE: Record<ProgramEnum, TProgramPoc> = {
     label: 'HIV',
     activity_id: 5,
     bg: 'ui:bg-[#DB2777]',
-    color: 'ui:text-white',
-  },
-  'cancer': {
-    id: 2,
-    key: ProgramEnum.Cancer,
-    name: 'Kanker',
-    label: 'KA',
-    bg: 'ui:bg-[#7C5CB0]',
     color: 'ui:text-white',
   },
   'tb': {
@@ -216,7 +207,6 @@ export const IconPrograms: Record<string, string> = {
   'malaria': '/images/icon-programs/SMILE_MALARIA.png',
   'tb': '/images/icon-programs/SMILE_TUBERKOLOSIS.png',
   'hiv': '/images/icon-programs/SMILE_HIV.png',
-  'cancer': '/images/icon-programs/SMILE_KANKER.png',
   'diare': '/images/icon-programs/SMILE_DIARE.png',
   'kusta': '/images/icon-programs/SMILE_KUSTA.png',
   'frambusia': '/images/icon-programs/SMILE_FRAMBUSIA.png',
