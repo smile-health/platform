@@ -12,6 +12,7 @@ import {
     getWasteCharacteristicsSummaryChart,
     getWasteGroupSummaryChart,
     getEntityWasteBagSummaryByCharacteristicsExport,
+    getDashboardMonitoringExport,
 } from '../controllers/wasteBagMonitoringDashboardController';
 
 const routes = Router();
@@ -87,4 +88,6 @@ routes.get(
     authorizeRoles(allRead),
     getEntityWasteBagSummaryByCharacteristicsExport,
 );
+routes.get('/export', authenticate, rateLimitter, authorizeRoles(allRead), getDashboardMonitoringExport);
+
 export default routes;

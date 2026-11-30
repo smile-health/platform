@@ -9,6 +9,7 @@ import GetEntityWasteBagSummaryByGroupUseCase from '../../../application/use-cas
 import GetEntityWasteBagSummaryByCharacteristicsUseCase from '../../../application/use-cases/wastebag-monitoring-dashboard/GetEntityWasteBagSummaryByCharacteristics';
 import GetWasteGroupSummaryChartUseCase from '../../../application/use-cases/wastebag-monitoring-dashboard/GetWasteGroupSummaryChart';
 import { parseBoolean } from '../../../shared/utils/parseBoolean';
+import ExportDashboardMonitoringUseCase from '../../../application/use-cases/wastebag-monitoring-dashboard/ExportDashboardMonitoring';
 import GetEntityWasteBagSummaryByCharacteristicsExportUseCase from '../../../application/use-cases/wastebag-monitoring-dashboard/GetEntityWasteBagSummaryByCharacteristicsExport';
 
 function tsForFilename(tz = 'Asia/Jakarta') {
@@ -509,6 +510,72 @@ export async function getEntityWasteBagSummaryByCharacteristicsExport(req: Reque
         res.set({
             'Content-Type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
             'Content-Disposition': buildContentDisposition(filename),
+            'Cache-Control': 'no-store',
+            'Content-Length': buffer.length.toString(),
+        });
+
+        res.status(200).send(buffer);
+    } catch (error) {
+        console.error(error);
+        if (error instanceof Error || typeof error === 'string') {
+            res.error(error);
+        } else {
+            res.error(req.t('common.server-error'));
+        }
+    }
+}
+
+const optionalNumber = (value: unknown): number | undefined => {
+    if (value === undefined || value === null || value === '') return undefined;
+    const n = Number(value);
+    return Number.isNaN(n) ? undefined : n;
+};
+
+// GET /dashboard-monitoring/export: the whole dashboard (every chart, same
+// filters as the charts) as one xlsx, one sheet per chart.
+export async function getDashboardMonitoringExport(req: Request, res: Response) {
+    try {
+        const {
+            startDate,
+            endDate,
+            provinceId,
+            regencyId,
+            healthcareFacilityId,
+            entityTag,
+            wasteTypeId,
+            wasteGroupId,
+            wasteCharacteristicsId,
+            isBags,
+        } = req.query;
+
+        const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
+        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const isBagsBool = isBags ? parseBoolean(isBags.toString()) : undefined;
+
+        const useCase = new ExportDashboardMonitoringUseCase(new WasteBagMonitoringDashboardRepositoryImpl());
+        const buffer = await useCase.execute(
+            {
+                startDate: startDate?.toString(),
+                endDate: endDate?.toString(),
+                provinceId: optionalNumber(provinceId),
+                regencyId: optionalNumber(regencyId),
+                healthcareFacilityId: optionalNumber(healthcareFacilityId),
+                tag: entityTag?.toString(),
+                wasteTypeId: optionalNumber(wasteTypeId),
+                wasteGroupId: optionalNumber(wasteGroupId),
+                wasteCharacteristicsId: optionalNumber(wasteCharacteristicsId),
+                isBags: isBagsBool,
+            },
+            lang,
+        );
+
+        const filename = `dashboard_monitoring_${safe(startDate)}_${safe(endDate)}_${tsForFilename('Asia/Jakarta')}.xlsx`;
+
+        res.set({
+            'Content-Type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+            'Content-Disposition': buildContentDisposition(filename),
+            // The web module reads the download name from this header (parseDownload).
+            filename,
             'Cache-Control': 'no-store',
             'Content-Length': buffer.length.toString(),
         });

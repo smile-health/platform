@@ -55,6 +55,21 @@ SMILE Health changes on top of upstream:
   `20261130020000-add_waste_bag_cancellation_hf_qr_reason_index` (the index
   ones skip when the index already exists).
 
+## Routes added for the WMS web module
+
+The web module (`apps/web/wms-module`) calls a few endpoints that the
+upstream backend never had. SMILE Health serves them here:
+
+| Route | How |
+|-------|-----|
+| `GET/POST /asset-type`, `GET/PUT /asset-type/:id` | Proxy to SMILE core `/asset-types` with the caller's token (core owns asset types). Mapped to `{ id, name, description, minTemperature, maxTemperature, updatedAt, updatedBy }`; `limit` is rounded up to a core page size (10/25/50/100). Writes send name/description only (core links temperatures by threshold id); an update resends core's current classification and thresholds so they are kept. |
+| `GET/POST /budget-source`, `GET/PUT /budget-source/:id` | Proxy to SMILE core `/budget-sources`. New ones are not restricted to a program; updates leave program links as they are. |
+| `GET /bast/:id` | BAST detail with its disposal items from the WMS `disposal` tables, limited to the caller's entity like the list (super admin sees all). 404 when missing. |
+| `GET /dashboard-monitoring/export` | xlsx of the transaction monitoring dashboard, one sheet per chart, same filters as the charts. |
+
+`GET /users/:id`, `GET /entities/:id` and `GET /asset-inventories` are called
+by the web module on SMILE core directly (`API_CORE_URL`), not on WMS.
+
 ## Environment
 
 All names are in `.env.example`. Required for a normal run:

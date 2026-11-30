@@ -8,7 +8,7 @@ import {
     confirmationBastNumber,
     createDispose,
     getAllDisposalController,
-    getDisposal,
+    getDisposalById,
 } from '../controllers/disposalController';
 import { updateDisposedBastSchema } from '../request-schemas/updateDisposedBast.schema';
 
@@ -32,5 +32,8 @@ router.put(
     validateRequest(updateDisposedBastSchema),
     confirmationBastNumber,
 );
+
+// GET /bast/:id (detail page of the WMS web module).
+router.get('/:id', authenticate, rateLimitter, authorizeRoles(allRead), getDisposalById);
 
 export default router;
