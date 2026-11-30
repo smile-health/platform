@@ -1,4 +1,4 @@
-import { smileApiUrl } from '../../shared/utils/coreApi';
+import { smileApiUrl, smileDisposalCancellationUrl } from '../../shared/utils/coreApi';
 import smileBeHttp from './smileBeHttp';
 import EntitiesModel from '../database/models/EntitiesModel';
 import { Op } from 'sequelize';
@@ -103,7 +103,7 @@ export async function rejectedDisposalBast(token: string, bastNo: string, commen
 
   try {
     const response = await smileBeHttp.put(
-      smileApiUrl(`/wms/disposal/cancellation`),
+      smileDisposalCancellationUrl(),
       {
         bast_no: bastNo,
         comment: comment,

@@ -1,0 +1,213 @@
+{
+  "meta": "SMILE | شحنة التخلص",
+  "title": "شحنة التخلص",
+  "sectionTitle": "قائمة شحنات التخلص",
+  "create": "إنشاء جديد",
+  "tab": {
+    "all": "الكل",
+    "vendor": "المرسل",
+    "customer": "المستلم"
+  },
+  "filter": {
+    "label": {
+      "activity": "النشاط",
+      "shipment_date": "تاريخ الشحن",
+      "primary_vendor": "المورد الرئيسي",
+      "primary_health_care": "مركز الرعاية الصحية الأولية",
+      "entity_tag": "وسم الكيان",
+      "province": "المحافظة",
+      "city": "المدينة/المنطقة",
+      "search": "رقم شحنة التخلص"
+    },
+    "placeholder": {
+      "activity": "اختر النشاط",
+      "shipment_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "primary_vendor": "اختر المورد الرئيسي",
+      "primary_health_care": "اختر مركز الرعاية الصحية الأولية",
+      "entity_tag": "اختر وسم الكيان",
+      "province": "اختر المحافظة",
+      "city": "اختر المدينة/المنطقة",
+      "search": "البحث برقم شحنة التخلص",
+      "status": "الكل"
+    },
+    "value": {
+      "status": [
+        "تم الشحن",
+        "مكتمل",
+        "ملغى"
+      ]
+    },
+    "status": {
+      "shipped": "تم الشحن",
+      "fulfilled": "مكتمل",
+      "cancelled": "ملغى"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "رقم شحنة التخلص",
+      "activity": "النشاط",
+      "total": "الصنف",
+      "sender": "المرسل",
+      "created_by": "أُنشئ بواسطة",
+      "receiver": "المستلم",
+      "device_user": "مستخدم الجهاز",
+      "device_type": "نوع الجهاز",
+      "expired_date": "تاريخ انتهاء الصلاحية",
+      "production_date": "تاريخ الإنتاج",
+      "distribution_discard": "التوزيع من المتلف",
+      "distribution_received": "التوزيع من المستلَم",
+      "shipped": "المشحون",
+      "received": "المستلَم",
+      "quantity": "الكمية",
+      "material": "اسم المادة",
+      "stock_disposal": "إجمالي المتلف",
+      "selection": "الاختيار",
+      "material_info": "معلومات المادة",
+      "batch_info": "معلومات الدفعة",
+      "batch": {
+        "batch_code": "رمز الدفعة: {{value}}",
+        "stock_from_activity": "المخزون من النشاط: {{value}}",
+        "production_date": "تاريخ الإنتاج: {{value}}",
+        "manufacturer": "الشركة المصنعة: {{value}}",
+        "expired_date": "تاريخ انتهاء الصلاحية: {{value}}",
+        "qty": "الكمية: {{value}}"
+      },
+      "stock_discard": "المتلف الداخلي",
+      "stock_received": "المتلف الخارجي",
+      "quantity_from_discard": "المتلف الداخلي",
+      "quantity_from_received": "المتلف الخارجي",
+      "total_discard": "إجمالي المتلف"
+    }
+  },
+  "detail": {
+    "title": "تفاصيل شحنة التخلص",
+    "meta": "SMILE | تفاصيل شحنة التخلص",
+    "disposal_shipment_status": "حالة شحنة التخلص",
+    "action": {
+      "download_memorandum": "تنزيل المحضر",
+      "received": "قبول",
+      "cancel": "إلغاء الطلب",
+      "receive_shipment": "استلام الشحنة",
+      "cancel_shipment": "إلغاء الشحنة",
+      "proceed_shipment": "متابعة الشحنة",
+      "submit_comment": "إرسال التعليق",
+      "back_to_detail": "العودة إلى التفاصيل",
+      "batch_quantity": "كمية الدفعة",
+      "quantity": "الكمية",
+      "update_batch_quantity": "تحديث كمية الدفعة",
+      "update_quantity": "تحديث الكمية"
+    },
+    "info": {
+      "no": "رقم شحنة التخلص {{no}}",
+      "created": "أُنشئت في {{date}} بواسطة {{name}}",
+      "created_at": "تاريخ الإنشاء",
+      "no_memorandum": "رقم المحضر"
+    },
+    "status_confirmation": {
+      "title": "إلغاء شحنة التخلص؟",
+      "subtitle": "هل تريد وضع علامة \"ملغاة\" على شحنة التخلص هذه؟ لن يمكن متابعة معالجة الشحنة بعد ذلك.",
+      "submit": "إرسال",
+      "success_cancel": "تم إلغاء شحنة التخلص بنجاح"
+    },
+    "status_confirmation_receive": {
+      "title": "استلام شحنة التخلص؟",
+      "subtitle": "بوضع علامة \"مستلمة\" على شحنة التخلص هذه، فإنك تقر بأن الأصناف وأرقام الدفعات مطابقة فعليًا للسجلات في التطبيق.",
+      "submit": "إرسال",
+      "success_receive": "تم استلام شحنة التخلص بنجاح"
+    },
+    "customer_vendor": {
+      "customer": {
+        "title": "المستلم",
+        "name": "اسم المستلم"
+      },
+      "vendor": {
+        "title": "المرسل",
+        "name": "اسم المرسل"
+      }
+    },
+    "material": {
+      "title_detail": "تفاصيل المادة",
+      "view_detail": "عرض التفاصيل"
+    },
+    "comment": {
+      "title": "التعليق",
+      "placeholder": "يرجى إدخال تعليق...",
+      "success_submit": "تم إرسال التعليق بنجاح",
+      "status_at_posting": "الحالة عند النشر"
+    },
+    "receive_placeholder": "يرجى إدخال الكمية المستلمة",
+    "address": "العنوان",
+    "process_warning": "إذا لم يتطابق عدد الأصناف ورقم الدفعة، فلا تنقر على \"استلام الشحنة\" ويرجى إبلاغ مكتب الدعم",
+    "proceed_shipment": "متابعة الشحنة",
+    "cancel_shipment": "إلغاء الشحنة",
+    "receive_shipment": "استلام الشحنة",
+    "back_to_detail": "العودة إلى التفاصيل"
+  },
+  "receive": {
+    "title": "تأكيد الاستلام",
+    "meta": "SMILE | تأكيد الاستلام",
+    "description": "إذا لم يتطابق عدد الأصناف ورقم الدفعة، فلا تنقر على \"استلام\" ويرجى إبلاغ مكتب الدعم",
+    "validation": {
+      "not_same": "يجب أن تساوي الكمية الكمية المرسلة"
+    },
+    "success": "تم استلام شحنة التخلص بنجاح"
+  },
+  "form": {
+    "meta": "SMILE | إنشاء شحنة تخلص",
+    "title": {
+      "detail": "تفاصيل الشحنة",
+      "create": "إنشاء شحنة تخلص",
+      "batch_from": "الدفعة من {{activity}}",
+      "detail_from": "التفاصيل من {{activity}}"
+    },
+    "label": {
+      "entity_receiver": "المستلم",
+      "entity_sender": "المرسل",
+      "activity": "اختر النشاط",
+      "no_document": "رقم محضر الإتلاف"
+    },
+    "placeholder": {
+      "entity_receiver": "اختر المستلم",
+      "entity_sender": "اختر المرسل",
+      "activity": "اختر النشاط",
+      "no_document": "أدخل رقم محضر الإتلاف"
+    },
+    "material": {
+      "title": "المواد لدى {{sender}}",
+      "description": "انقر على مربع الاختيار لتحديد المادة. ستظهر المواد المحددة في جدول الشحنة أدناه",
+      "table_title": "جدول الشحنة",
+      "empty_detail": "أكمل تفاصيل الشحنة أولًا",
+      "search": "البحث عن مادة"
+    },
+    "validation": {
+      "qty": {
+        "unit": "يجب أن تكون الكمية من مضاعفات {{amount}}",
+        "amount": "يجب أن تكون الكمية أكبر من 0",
+        "max": "لا يمكن أن تتجاوز الكمية الحد الأقصى للإرجاع",
+        "cannot_more_than": "لا يمكن أن تتجاوز الكمية {{amount}}",
+        "has_to_be_equal": "يجب أن تساوي الكمية {{amount}}"
+      }
+    },
+    "add_other_activities": "إضافة من نشاط آخر:",
+    "modal": {
+      "warning_item": "لم يتم تحديد أي صنف. يرجى مراجعة المواد المضافة والضغط على زر الحفظ في الدفعة لحفظ التغييرات."
+    },
+    "success": "تم إنشاء شحنة التخلص بنجاح",
+    "table": {
+      "column": {
+        "stock_discard": "المتلف الداخلي",
+        "quantity_from_discard": "كمية شحنة التخلص من الداخلي",
+        "stock_received": "المتلف الخارجي",
+        "quantity_from_received": "كمية شحنة التخلص من الخارجي"
+      }
+    }
+  },
+  "table_material": {
+    "column": {
+      "material": "اسم المادة",
+      "stock_disposal": "المخزون في {{activity}}",
+      "selection": "الاختيار"
+    }
+  }
+}

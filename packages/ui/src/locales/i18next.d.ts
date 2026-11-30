@@ -73,6 +73,13 @@ import orderDetail from '../pages/order/OrderDetail/locales/en.json'
 import orderList from '../pages/order/OrderList/locales/en.json'
 import periodOfStockTaking from '../pages/period-of-stock-taking/locales/en.json'
 import programPlanMaterialRatio from '../pages/program-plan-material-ratio/locales/en.json'
+import disposalList from '../pages/disposal/list-disposal/locales/en.json'
+import distributionDisposal from '../pages/disposal/distribution-disposal/locales/en.json'
+import selfDisposal from '../pages/self-disposal/locales/en.json'
+import disposalInstruction from '../pages/disposal-instruction/locales/en.json'
+import disposalInstructionList from '../pages/disposal-instruction/DisposalInstructionList/locales/en.json'
+import disposalInstructionCreate from '../pages/disposal-instruction/DisposalInstructionCreate/locales/en.json'
+import disposalInstructionDetail from '../pages/disposal-instruction/DisposalInstructionDetail/locales/en.json'
 import programPlan from '../pages/program-plan/locales/en.json'
 import program from '../pages/program/locales/en.json'
 import protocol from '../pages/protocol/locales/en.json'
@@ -145,6 +152,13 @@ declare module 'i18next' {
       programPlanMaterialRatio: typeof programPlanMaterialRatio
       programPlan: typeof programPlan
       notification: typeof notification
+      disposalList: typeof disposalList
+      distributionDisposal: typeof distributionDisposal
+      selfDisposal: typeof selfDisposal
+      disposalInstruction: typeof disposalInstruction
+      disposalInstructionList: typeof disposalInstructionList
+      disposalInstructionCreate: typeof disposalInstructionCreate
+      disposalInstructionDetail: typeof disposalInstructionDetail
       dashboard: typeof dashboard
       dashboardDownload: typeof dashboardDownload
       dashboardMicroplanning: typeof dashboardMicroplanning

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "bast_no": "رقم محضر الإتلاف",
+    "item": "الصنف",
+    "activity": "النشاط",
+    "type": "النوع",
+    "created_by": "أُنشئ بواسطة",
+    "device_type": "نوع الجهاز"
+  },
+  "field": {
+    "disposal_report_number": {
+      "label": "رقم محضر الإتلاف",
+      "placeholder": "البحث برقم محضر التسليم (BAST)"
+    },
+    "disposal_instruction_type": {
+      "label": "نوع تعليمات التخلص",
+      "placeholder": "اختر نوع التعليمات"
+    },
+    "created_date": {
+      "label": "تاريخ الإنشاء"
+    },
+    "activity": {
+      "label": "النشاط",
+      "placeholder": "البحث عن النشاط"
+    },
+    "search_material": {
+      "label": "البحث عن مادة",
+      "placeholder": "البحث عن مادة"
+    }
+  }
+}

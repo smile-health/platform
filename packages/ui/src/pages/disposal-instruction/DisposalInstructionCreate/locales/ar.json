@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "إنشاء تعليمات التخلص"
+  },
+  "section": {
+    "detail_form": {
+      "title": "تفاصيل التخلص"
+    },
+    "select_material": {
+      "title": "المادة",
+      "title_in_entity": "المواد لدى {{entity}}",
+      "instruction": "أكمل تفاصيل التخلص أولًا",
+      "description": "انقر على مربع الاختيار لتحديد المادة. ستظهر المواد المحددة في جدول التخلص أدناه"
+    },
+    "disposal_table": {
+      "title": "جدول التخلص"
+    },
+    "batch_qty_drawer": {
+      "title": "كمية الدفعة"
+    },
+    "add_batch_qty": {
+      "title": "إضافة كمية الدفعة"
+    }
+  },
+  "table": {
+    "column": {
+      "activity": "النشاط",
+      "si_no": "الرقم",
+      "material_name": "اسم المادة",
+      "material_info": "معلومات المادة",
+      "stock_qty_on": "المخزون في {{activity}}",
+      "selection": "الاختيار",
+      "total_discard": "إجمالي المتلف",
+      "quantity": "الكمية",
+      "action": "الإجراء",
+      "batch_info": "معلومات الدفعة",
+      "production_date": "تاريخ الإنتاج",
+      "manufacturer": "الشركة المصنعة",
+      "expired_date": "تاريخ انتهاء الصلاحية",
+      "discard_from_internal": "المتلف الداخلي",
+      "disposal_instruction_qty_from_internal": "كمية تعليمات التخلص من الداخلي",
+      "discard_from_external": "المتلف الخارجي",
+      "disposal_instruction_qty_from_external": "كمية تعليمات التخلص من الخارجي"
+    }
+  },
+  "field": {
+    "discard_qty": {
+      "validation": {
+        "max_qty": "لا يمكن أن تتجاوز الكمية الحد الأقصى للإرجاع"
+      }
+    },
+    "received_qty": {
+      "validation": {
+        "max_qty": "لا يمكن أن تتجاوز الكمية الحد الأقصى للإرجاع"
+      }
+    },
+    "bast_no": {
+      "label": "رقم محضر التسليم (BAST)",
+      "placeholder": "أدخل رقم محضر التسليم (BAST)"
+    },
+    "comment": {
+      "label": "التعليق",
+      "placeholder": "يرجى إدخال تعليق..."
+    }
+  },
+  "form": {
+    "activity": {
+      "info": "الأنشطة المعروضة هي فقط الأنشطة التي لا تزال نشطة في هذا الكيان"
+    },
+    "validation": {
+      "stock_at_least_one_qty": "لم يتم تحديد أي صنف. يرجى مراجعة المواد المضافة والضغط على زر الحفظ في الدفعة لحفظ التغييرات.",
+      "qty_unit": "يجب أن تكون الكمية من مضاعفات {{amount}}"
+    }
+  },
+  "button": {
+    "add_batch_quantity": "كمية الدفعة",
+    "add_quantity": "الكمية",
+    "update_batch_quantity": "تحديث كمية الدفعة",
+    "update_quantity": "تحديث الكمية",
+    "submit_confirmation": "إرسال"
+  },
+  "api": {
+    "create_success": "تم إنشاء تعليمات التخلص بنجاح"
+  }
+}
