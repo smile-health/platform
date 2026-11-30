@@ -197,9 +197,6 @@ jobs:
             NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID=${{ secrets.NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID }}
             NEXT_PUBLIC_FIREBASE_VAPID_KEY=${{ secrets.NEXT_PUBLIC_FIREBASE_VAPID_KEY }}
             NEXT_PUBLIC_URL_FE_SMILE=${{ secrets.NEXT_PUBLIC_URL_FE_SMILE }}
-            NEXT_PUBLIC_NOVU_APPLICATION_IDENTIFIER=${{ secrets.NEXT_PUBLIC_NOVU_APPLICATION_IDENTIFIER }}
-            NEXT_PUBLIC_NOVU_BACKEND_URL=${{ secrets.NEXT_PUBLIC_NOVU_BACKEND_URL }}
-            NEXT_PUBLIC_NOVU_SOCKET_URL=${{ secrets.NEXT_PUBLIC_NOVU_SOCKET_URL }}
             API_BASE_URL=${{ vars.API_BASE_URL || 'https://smile-health-api.badr.co.id' }}
             WMS_API_URL=${{ vars.WMS_API_URL || 'https://smile-health-api.badr.co.id/wms' }}
             WMS_STORAGE_PREFIX=${{ vars.WMS_STORAGE_PREFIX || 'WMSWEB_' }}

@@ -27,13 +27,15 @@ SMILE Health changes on top of upstream:
 - On first login the entity is stored before the user, because
   `users.entity_id` has a foreign key to `entities`. Out-of-range core
   coordinates are dropped instead of failing the insert.
-- Notifications are triggered on Novu directly
-  (`src/infrastructure/queue/rabbitmq/publishers/`). There is no notification
-  database and no `/notification` API; the web app uses the Novu Inbox.
-  Event types map to Novu workflows in `notificationWorkflowMap.ts`; the
-  workflows live in `packages/lib/novu/workflows.json` (import them with
-  `packages/lib/novu/import-workflows.ts` after adding one). Upstream's
-  "mark the manual-request notification as read" step is skipped.
+- In-app notifications are published to the RabbitMQ queue
+  `firebase_notifications` (`src/infrastructure/queue/rabbitmq/publishers/NotificationPublisher.ts`).
+  Core's in-app notification worker stores them in the notification
+  database, and the web bell/notification page read them from core's
+  `/notifications` API. wms-service has no notification database and no
+  `/notification` API of its own. Title and message are stored as readable
+  text (the resolved translation when the use case has one). Email, WhatsApp
+  and push are not implemented and are only logged. Upstream's "mark the
+  manual-request notification as read" step is skipped.
 - Every call to SMILE (`/core/*`, `/auth/*`, `/wms/*`) goes through
   `smileApiUrl()`, also on the upstream `smileBeHttp` client (which turns an
   upstream 401 into a 401 for the caller).
@@ -83,7 +85,7 @@ All names are in `.env.example`. Required for a normal run:
 | Roles | `ENABLE_SCHEDULERS`, `ENABLE_CONSUMERS` (default true) |
 | Storage | `S3_BUCKET`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AWS_REGION`, `AWS_ENDPOINT` or `MINIO_ENDPOINT` + `MINIO_PORT` (+ `MINIO_USE_SSL`), `MANIFEST_*` |
 | Core | `CORE_API_URL`; `SMILE_BE_URL` (fallback, and still used by `thirdPartyClient.ts` for `/core/*` lookups), `ENDPOINT_VALIDATION_TOKEN`, `SMILE_USERNAME`, `SMILE_PASSWORD` |
-| Notifications | `NOVU_SECRET_KEY`, `NOTIF_LANG`, `EMAIL_LANG` |
+| Notifications | `NOTIF_LANG`, `EMAIL_LANG` (in-app notifications use the RabbitMQ settings above) |
 | Misc | `IS_ASSET_NEW`, `LIMIT_CRON_INACTIVE_USER`, `LIMIT_CRON_INACTIVE_USER_WASTE_BAG`, `LIMIT_CRON_AUTO_ACK_WASTE_BAG_CANCELLATION`, `SCALE_ASSET_CACHE_TTL`, `PERF_LOG` |
 
 ## Development

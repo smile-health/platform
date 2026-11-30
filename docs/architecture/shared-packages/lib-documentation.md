@@ -2,7 +2,7 @@
 
 
 > **Cakupan parsial.** Sembilan modul yang didokumentasikan di sini semuanya masih ada.
-> Yang belum tercakup: `cache.ts`, `clamav.ts`, `masking.ts`, `feature-flags/`, `novu/`,
+> Yang belum tercakup: `cache.ts`, `clamav.ts`, `masking.ts`, `feature-flags/`,
 > `rabbitmq/`, `mail/`, dan `cron/` — lihat [`packages/lib/`](https://github.com/smile-health/platform/blob/main/packages/lib).
 
 This document provides an overview and usage guidelines for the `@smile-health/lib` shared package, which centralizes common functionalities across the SMILE platform.

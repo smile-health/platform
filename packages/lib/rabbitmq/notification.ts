@@ -79,4 +79,29 @@ export interface NotificationPublishPayload {
   titleTranslation?: string;
   messageTranslation?: string;
   data?: string;
+  action_url?: string | null;
+  download_url?: string | null;
+  patient_id?: number | null;
+}
+
+/**
+ * Queue consumed by core's NotificationInAppWorker. The name is kept from the
+ * old notification service so existing producers stay compatible.
+ */
+export const IN_APP_NOTIFICATION_QUEUE = NOTIFICATION_WORKER.FIREBASE;
+
+/** A payload can become an in-app row only when it names a user and a type. */
+export function isInAppNotificationPayload(
+  payload: NotificationPublishPayload | null | undefined
+): payload is NotificationPublishPayload & {
+  user: { user_id: number | string };
+  type: string;
+} {
+  return (
+    !!payload &&
+    payload.user?.user_id != null &&
+    payload.user.user_id !== "" &&
+    typeof payload.type === "string" &&
+    payload.type !== ""
+  );
 }

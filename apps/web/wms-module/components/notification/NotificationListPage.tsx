@@ -1,26 +1,24 @@
 'use client';
 
-import Meta from '@/components/layouts/Meta';
-import Container from '@/components/layouts/PageContainer';
-import { NotificationInboxContent } from '@/components/layouts/AppLayout/NotificationInbox';
-import { useTranslation } from 'react-i18next';
+import { useEffect } from 'react';
+import { useRouter } from 'next/router';
+import { Spinner } from '@repo/ui/components/spinner';
 
-// Notifications come from Novu (triggered by wms-service). The old list backed
-// by the backend /notification API was removed together with that API.
+// WMS notifications are stored by core together with every other SMILE
+// notification, so the WMS notification page is the built-in SMILE
+// notification list (/[lang]/v5/notification, same app and session).
 export default function NotificationListPage() {
-  const { t } = useTranslation(['common', 'notification']);
+  const router = useRouter();
+  const lang = (router.query?.lang as string) || 'id';
+
+  useEffect(() => {
+    if (!router.isReady) return;
+    router.replace(`/${lang}/v5/notification`);
+  }, [router, lang]);
 
   return (
-    <Container
-      title={t('notification:title.notification')}
-      hideTabs={false}
-      withLayout
-    >
-      <Meta title="WMS | Notification" />
-
-      <div className="ui:mt-6">
-        <NotificationInboxContent />
-      </div>
-    </Container>
+    <div className="ui:flex ui:justify-center ui:py-16">
+      <Spinner className="ui:w-6" />
+    </div>
   );
 }
