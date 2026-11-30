@@ -83,6 +83,24 @@ import { ColdstoragePublisher } from "./modules/coldstorage/coldstorage.publishe
 import { ContractController } from "./modules/contracts/contract.controller.js"
 import { ContractModule } from "./modules/contracts/contract.module.js"
 import { ContractRepository } from "./modules/contracts/contract.repository.js"
+import { featureGuardMiddleware } from "./common/middlewares/feature-guard.middleware.js"
+import { DisposalInstructionModule } from "./modules/disposal/disposal-instruction/disposal-instruction.module.js"
+import { DisposalMethodsController } from "./modules/disposal/methods/disposal-methods.controller.js"
+import { DisposalMethodsModule } from "./modules/disposal/methods/disposal-methods.module.js"
+import { DisposalMethodsRepository } from "./modules/disposal/methods/disposal-methods.repository.js"
+import { SelfDisposalController } from "./modules/disposal/self-disposal/self-disposal.controller.js"
+import { SelfDisposalMiddleware } from "./modules/disposal/self-disposal/self-disposal.middleware.js"
+import { SelfDisposalModule } from "./modules/disposal/self-disposal/self-disposal.module.js"
+import { SelfDisposalPublisher } from "./modules/disposal/self-disposal/self-disposal.publisher.js"
+import { SelfDisposalRepository } from "./modules/disposal/self-disposal/self-disposal.repository.js"
+import { DisposalShipmentController } from "./modules/disposal/shipment/shipment.controller.js"
+import { DisposalShipmentMiddleware } from "./modules/disposal/shipment/shipment.middleware.js"
+import { DisposalShipmentModule } from "./modules/disposal/shipment/shipment.module.js"
+import { DisposalShipmentRepository } from "./modules/disposal/shipment/shipment.repository.js"
+import { DisposalStockController } from "./modules/disposal/stocks/disposal-stock.controller.js"
+import { DisposalStockMiddleware } from "./modules/disposal/stocks/disposal-stock.middleware.js"
+import { DisposalStockModule } from "./modules/disposal/stocks/disposal-stock.module.js"
+import { DisposalStockRepository } from "./modules/disposal/stocks/disposal-stock.repository.js"
 import { EducationRepository } from "./modules/education/education.repository.js"
 import { EntityActivityController } from "./modules/entity-activity/entity-activity.controller.js"
 import { EntityActivityMiddleware } from "./modules/entity-activity/entity-activity.middleware.js"
@@ -1235,6 +1253,64 @@ const transactionTransferStockController =
     roleMiddleware
   )
 
+// Pemusnahan (disposal): stok pemusnahan, metode, pemusnahan mandiri,
+// pengiriman pemusnahan, dan instruksi pemusnahan (BAST ke WMS).
+// Dipulihkan di balik feature flag GrowthBook `feature.disposal`.
+const disposalMethodsRepo = new DisposalMethodsRepository()
+const disposalMethodsModule = new DisposalMethodsModule(disposalMethodsRepo)
+const disposalMethodsController = new DisposalMethodsController(
+  disposalMethodsModule
+)
+
+const selfDisposalRepo = new SelfDisposalRepository()
+const selfDisposalPublisher = new SelfDisposalPublisher(
+  publisher,
+  selfDisposalRepo
+)
+const selfDisposalModule = new SelfDisposalModule(
+  selfDisposalRepo,
+  selfDisposalPublisher,
+  entityRepo,
+  materialRepo,
+  userRepo,
+  activityRepo
+)
+const selfDisposalMiddleware = new SelfDisposalMiddleware(selfDisposalRepo)
+const selfDisposalController = new SelfDisposalController(
+  selfDisposalModule,
+  selfDisposalMiddleware,
+  roleMiddleware,
+  excelMiddleware
+)
+
+const disposalStockRepo = new DisposalStockRepository()
+const disposalStockModule = new DisposalStockModule(
+  disposalStockRepo,
+  entityRepo,
+  materialRepo
+)
+const disposalStockController = new DisposalStockController(
+  disposalStockModule,
+  new DisposalStockMiddleware(),
+  roleMiddleware,
+  excelMiddleware
+)
+
+const disposalShipmentRepo = new DisposalShipmentRepository(
+  entityMaterialRepo,
+  stockRepo
+)
+const disposalShipmentModule = new DisposalShipmentModule(disposalShipmentRepo)
+const disposalShipmentController = new DisposalShipmentController(
+  disposalShipmentModule,
+  new DisposalShipmentMiddleware(),
+  roleMiddleware,
+  excelMiddleware
+)
+
+const disposalInstructionModule = new DisposalInstructionModule()
+const disposalInstructionController = disposalInstructionModule.getController()
+
 const protocolRepository = new ProtocolRepository()
 const protocolModule = new ProtocolModule(protocolRepository)
 const protocolController = new ProtocolController(protocolModule)
@@ -1898,6 +1974,51 @@ mainApp.get("/tolgee/:key", async (c) => {
 
   return c.json({ value }, 200)
 })
+
+// Pemusnahan (disposal) routes, di balik feature flag `feature.disposal`.
+// Urutan mount sama dengan sebelum dihapus: /disposal/instructions dulu,
+// lalu /disposal (stok), /disposal/shipment, /disposal/methods, dan
+// /disposal (pemusnahan mandiri).
+const DISPOSAL_FEATURE_FLAG = "feature.disposal"
+const disposalFeatureGuard = featureGuardMiddleware(DISPOSAL_FEATURE_FLAG, {
+  defaultEnabled: true,
+})
+
+const disposalInstructionRoutes = new Hono()
+disposalInstructionRoutes.use("*", disposalFeatureGuard)
+disposalInstructionRoutes.use(
+  "*",
+  routeTracer.traceRoute("disposal-instructions")
+)
+disposalInstructionRoutes.route(
+  "/disposal/instructions",
+  disposalInstructionController.getRoutes()
+)
+mainApp.route("/", disposalInstructionRoutes)
+
+const disposalStockRoutes = new Hono()
+disposalStockRoutes.use("*", disposalFeatureGuard)
+disposalStockRoutes.use("*", routeTracer.traceRoute("disposal"))
+disposalStockRoutes.route("/", disposalStockController.getRoutes())
+mainApp.route("/disposal", disposalStockRoutes)
+
+const disposalShipmentRoutes = new Hono()
+disposalShipmentRoutes.use("*", disposalFeatureGuard)
+disposalShipmentRoutes.use("*", routeTracer.traceRoute("disposal-shipment"))
+disposalShipmentRoutes.route("/", disposalShipmentController.getRoutes())
+mainApp.route("/disposal/shipment", disposalShipmentRoutes)
+
+const disposalMethodsRoutes = new Hono()
+disposalMethodsRoutes.use("*", disposalFeatureGuard)
+disposalMethodsRoutes.use("*", routeTracer.traceRoute("disposal-methods"))
+disposalMethodsRoutes.route("/", disposalMethodsController.getRoutes())
+mainApp.route("/disposal/methods", disposalMethodsRoutes)
+
+const selfDisposalRoutes = new Hono()
+selfDisposalRoutes.use("*", disposalFeatureGuard)
+selfDisposalRoutes.use("*", routeTracer.traceRoute("self-disposal"))
+selfDisposalRoutes.route("/", selfDisposalController.getRoutes())
+mainApp.route("/disposal", selfDisposalRoutes)
 
 // Feature flags webhook routes (public - bypasses auth for external webhooks)
 const featureFlagsWebhookRoutes = new Hono()

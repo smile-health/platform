@@ -1,6 +1,7 @@
 import NavbarSetting from '../bundles-component/NavbarSetting'
 import NavbarAnalysis from './components/NavbarAnalysis'
 import NavbarAnnual from './components/NavbarAnnual'
+import NavbarDisposal from './components/NavbarDisposal'
 import NavbarInventory from './components/NavbarInventory'
 import NavbarOrder from './components/NavbarOrder'
 import NavbarTransactions from './components/NavbarTransactions'
@@ -13,6 +14,7 @@ const NavbarV2 = () => {
         <NavbarOrder />
         <NavbarTransactions />
         <NavbarInventory />
+        <NavbarDisposal />
         <NavbarAnalysis />
         <NavbarSetting />
       </div>

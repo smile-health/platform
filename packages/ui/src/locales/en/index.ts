@@ -70,6 +70,13 @@ import exportHistory from '../../pages/export-history/locales/en.json'
 import programGlobalSettings from '../../pages/global-settings/program/locales/en.json'
 import modelAsset from '../../pages/model-asset-management/locales/en.json'
 import notification from '../../pages/notification/locales/en.json'
+import disposalList from '../../pages/disposal/list-disposal/locales/en.json'
+import distributionDisposal from '../../pages/disposal/distribution-disposal/locales/en.json'
+import selfDisposal from '../../pages/self-disposal/locales/en.json'
+import disposalInstruction from '../../pages/disposal-instruction/locales/en.json'
+import disposalInstructionList from '../../pages/disposal-instruction/DisposalInstructionList/locales/en.json'
+import disposalInstructionCreate from '../../pages/disposal-instruction/DisposalInstructionCreate/locales/en.json'
+import disposalInstructionDetail from '../../pages/disposal-instruction/DisposalInstructionDetail/locales/en.json'
 import pqs from '../../pages/pqs/locales/en.json'
 import programPlanMaterialRatio from '../../pages/program-plan-material-ratio/locales/en.json'
 import protocol from '../../pages/protocol/locales/en.json'
@@ -132,6 +139,13 @@ export default {
   transactionCreateConsumption,
   programGlobalSettings,
   notification,
+  disposalList,
+  distributionDisposal,
+  selfDisposal,
+  disposalInstruction,
+  disposalInstructionList,
+  disposalInstructionCreate,
+  disposalInstructionDetail,
   dashboard,
   dashboardDownload,
   dashboardMicroplanning,

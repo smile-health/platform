@@ -1,0 +1,161 @@
+{
+  "title": "التخلص الذاتي",
+  "create_title": "إنشاء تخلص ذاتي",
+  "tab": {
+    "list": "قائمة التخلص الذاتي",
+    "create": "إنشاء جديد"
+  },
+  "filter": {
+    "all_placeholder": "الكل",
+    "activity": "النشاط",
+    "material_type": "نوع المادة",
+    "material_hirearchy": "قالب المنتج",
+    "transaction_type": "نوع المعاملة",
+    "transaction_reason": "السبب",
+    "created_from": "تاريخ الإنشاء من",
+    "created_to": "تاريخ الإنشاء إلى",
+    "created_at": "تاريخ الإنشاء",
+    "entity_tag": "وسم الكيان",
+    "primary_vendor": "المورد الرئيسي",
+    "province": "المحافظة",
+    "city": "المدينة/المنطقة",
+    "primary_health_care": "مركز الرعاية الصحية الأولية",
+    "flow": "طريقة التخلص",
+    "search": "بحث",
+    "reason": "السبب"
+  },
+  "placeholder": {
+    "activity": "البحث عن النشاط",
+    "material_type": "البحث عن نوع المادة",
+    "material": "البحث عن اسم المادة",
+    "entity": "البحث عن اسم الكيان",
+    "entity_tag": "اختر وسم الكيان",
+    "province": "اختر المحافظة",
+    "city": "اختر المدينة/المنطقة",
+    "primary_health_care": "اختر مركز الرعاية الصحية الأولية",
+    "primary_vendor": "اختر المورد الرئيسي",
+    "reason": "اختر السبب",
+    "flow": "اختر طريقة التخلص"
+  },
+  "table": {
+    "entity": "الكيان",
+    "activity": "النشاط",
+    "material_info": "معلومات المادة",
+    "transaction_reason": "السبب",
+    "opening_stock": "المخزون الافتتاحي (جرعة/قطعة)",
+    "operation": "العملية",
+    "self_disposal_info": "معلومات التخلص الذاتي",
+    "disposal_number": "رقم التخلص",
+    "quantity": "الكمية (جرعة/قطعة)",
+    "self_disposal_qty": "كمية التخلص الذاتي (جرعة/قطعة)",
+    "disposal_method": "طريقة التخلص",
+    "closing_stock": "المخزون الختامي (جرعة/قطعة)",
+    "created_at": "تاريخ الإنشاء",
+    "created_by": "أُنشئ بواسطة",
+    "device_type": "نوع الجهاز",
+    "batch_of": "الدفعة من",
+    "detail_of": "التفاصيل من",
+    "take_activity_from": "مأخوذ من النشاط",
+    "batch_id": "معرّف الدفعة",
+    "production_date": "تاريخ التصنيع (dd/mm/yyyy)",
+    "manufacturer": "الشركة المصنعة",
+    "expired_date": "تاريخ انتهاء الصلاحية (dd/mm/yyyy)",
+    "description": "ملاحظات",
+    "disposal_report_number": "رقم محضر الإتلاف",
+    "comment": "التعليق",
+    "see_batch": "عرض الدفعة",
+    "close": "إغلاق"
+  },
+  "material_type": {
+    "vaccine": "لقاح",
+    "logistic_bhp": "لوجستيات المواد الاستهلاكية (BHP)"
+  },
+  "order_status": {
+    "shipped": "تم الشحن",
+    "fulfilled": "مكتمل",
+    "cancelled": "ملغى",
+    "not_yet_received": "لم يُستلم بعد"
+  },
+  "to": "إلى",
+  "from": "من",
+  "mobile_phone": "الهاتف المحمول",
+  "web": "الويب",
+  "create": {
+    "disposal_detail": "تفاصيل التخلص",
+    "entity": {
+      "label": "الكيان",
+      "placeholder": "اختر الكيان"
+    },
+    "activity": {
+      "label": "اختر النشاط",
+      "placeholder": "اختر النشاط",
+      "note": "الأنشطة المعروضة هي فقط الأنشطة التي لا تزال نشطة في هذا الكيان"
+    },
+    "flow": {
+      "label": "طريقة التخلص",
+      "placeholder": "اختر طريقة التخلص"
+    },
+    "title_material_select": "المواد لدى {{entity_name}}",
+    "caption_choose_material": "انقر على عمود الجدول لتحديد المادة",
+    "search_material": "البحث عن مادة",
+    "material_table": {
+      "material_name": "اسم المادة",
+      "stock_of_disposal": "المخزون في {{value}}"
+    },
+    "disposal_table": {
+      "material_info": "معلومات المادة",
+      "title": "جدول التخلص",
+      "activity": "النشاط",
+      "stock_of_disposal": "إجمالي المتلف",
+      "quantity": "الكمية",
+      "action": "الإجراء"
+    },
+    "disposal_batch_table": {
+      "title": "الكمية",
+      "title_batch": "كمية الدفعة",
+      "batch_info": "معلومات الدفعة",
+      "batch_id": "معرّف الدفعة",
+      "production_date": "تاريخ التصنيع",
+      "manufacturer": "الشركة المصنعة",
+      "expired_date": "تاريخ انتهاء الصلاحية",
+      "stock_from_discard": "المتلف الداخلي",
+      "qty_stock_from_discard": "كمية التخلص الذاتي من الداخلي",
+      "quantity": "الكمية",
+      "stock_from_received": "المتلف الخارجي",
+      "qty_stock_from_received": "كمية التخلص الذاتي من الخارجي",
+      "take_from_another_activity": "أخذ من نشاط آخر",
+      "enter_qty": "أدخل الكمية"
+    },
+    "validation": {
+      "material_items": "لم يتم تحديد أي صنف. يرجى مراجعة المواد المضافة والضغط على زر الحفظ في الدفعة لحفظ التغييرات.",
+      "quantity_must_multiply": "يجب أن تكون الكمية من مضاعفات {{number}}",
+      "required_materials": "لم تتم إضافة أي مواد بعد",
+      "max_qty": "لا يمكن أن تتجاوز الكمية المخزون المتاح",
+      "min_qty": "يجب أن تكون الكمية أكبر من 0"
+    },
+    "warning_changes": [
+      "هل أنت متأكد أنك تريد إزالة هذا؟",
+      "ستُفقد جميع المعلومات التي أدخلتها لهذه المادة."
+    ],
+    "comment": "التعليق",
+    "placeholder_comment": "يرجى إدخال تعليق...",
+    "disposal_report_number": "رقم محضر الإتلاف",
+    "placeholder_disposal_report_number": "أدخل رقم محضر الإتلاف",
+    "send": "إرسال",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "add": "إضافة",
+    "action": {
+      "add_batch_quantity": "كمية الدفعة",
+      "update_batch_quantity": "تحديث كمية الدفعة",
+      "add_detail_quantity": "التفاصيل",
+      "update_detail_quantity": "تحديث التفاصيل"
+    }
+  },
+  "reset": {
+    "description": "هل أنت متأكد أنك تريد حذف جميع البيانات المدخلة؟"
+  },
+  "toast": {
+    "create_success": "تم إنشاء التخلص الذاتي بنجاح"
+  }
+}

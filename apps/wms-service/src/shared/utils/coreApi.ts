@@ -57,3 +57,15 @@ export function smileApiUrl(path: string): string {
   }
   return `${trimSlash(smileBeUrl)}${path}`;
 }
+
+// Callback "BAST ditolak" ke SMILE (apps/main, route /api/wms/disposal/cancellation).
+// Di SMILE Health prefix /wms/ milik service ini sendiri, jadi smileApiUrl tidak
+// bisa dipakai; MAIN_API_URL menunjuk ke service main di dalam cluster
+// (mis. http://smile-health-main). Tanpa MAIN_API_URL tetap perilaku on-prem.
+export function smileDisposalCancellationUrl(): string {
+  const mainApiUrl = process.env.MAIN_API_URL;
+  if (mainApiUrl) {
+    return `${trimSlash(mainApiUrl)}/api/wms/disposal/cancellation`;
+  }
+  return smileApiUrl('/wms/disposal/cancellation');
+}

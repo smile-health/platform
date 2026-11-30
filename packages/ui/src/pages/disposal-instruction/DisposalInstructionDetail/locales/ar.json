@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "تفاصيل تعليمات التخلص"
+  },
+  "section": {
+    "handover_info": {
+      "title": "معلومات التسليم"
+    },
+    "sender": {
+      "title": "المرسل"
+    },
+    "receiver": {
+      "title": "المستلم"
+    },
+    "details": {
+      "title": "التفاصيل"
+    },
+    "comment": {
+      "title": "التعليق"
+    },
+    "view_qty_detail": {
+      "title": "عرض تفاصيل الكمية"
+    },
+    "view_wms_detail": {
+      "title": "عرض تفاصيل WMS"
+    },
+    "opening_and_closing_of_total_discard": {
+      "title": "الرصيد الافتتاحي والختامي لإجمالي المتلف"
+    },
+    "view_wms_status_history": {
+      "title": "عرض سجل حالات WMS"
+    }
+  },
+  "data": {
+    "name": "الاسم",
+    "unit": "الوحدة",
+    "entity": "الكيان",
+    "address": "العنوان",
+    "bast_no": "رقم محضر التسليم (BAST)",
+    "instruction_type": "نوع تعليمات التخلص",
+    "activity": "النشاط",
+    "created_at": "تاريخ الإنشاء",
+    "created_by": "أُنشئ بواسطة",
+    "batch_info": "معلومات الدفعة",
+    "disposal_instruction_from_internal": "تعليمات التخلص من الداخلي",
+    "disposal_instruction_from_external": "تعليمات التخلص من الخارجي",
+    "opening_of_total_discard": "الرصيد الافتتاحي لإجمالي المتلف",
+    "closing_of_total_discard": "الرصيد الختامي لإجمالي المتلف",
+    "total_weight": "الوزن الإجمالي (كغ)",
+    "waste_bag_code": "رمز كيس النفايات",
+    "waste_type": "نوع النفايات",
+    "weight_per_bag": "الوزن لكل كيس (كغ)",
+    "landfilled": "مدفونة في المكب",
+    "ready_for_treatment": "جاهزة للمعالجة",
+    "in_transit": "قيد النقل",
+    "incinerated": "تم الحرق",
+    "in_temporary_storage": "في التخزين المؤقت",
+    "wms_status_history": "سجل حالات WMS"
+  },
+  "form": {
+    "field": {
+      "comment": {
+        "label": "التعليق",
+        "placeholder": "يرجى إدخال تعليق...",
+        "validation": {
+          "required": "لا يمكن أن يكون التعليق فارغًا"
+        }
+      }
+    }
+  },
+  "info": {
+    "wms_not_available": "بيانات WMS غير متوفرة بعد"
+  },
+  "button": {
+    "submit_comment": "إرسال التعليق",
+    "view_qty_detail": "عرض تفاصيل الكمية",
+    "view_wms_detail": "عرض تفاصيل WMS",
+    "download_handover_report_letter": "خطاب محضر التسليم",
+    "view_history": "عرض السجل"
+  },
+  "api_response": {
+    "comment_success": "تم إرسال التعليق بنجاح",
+    "comment_failed": "حدث خطأ أثناء إرسال التعليق"
+  }
+}

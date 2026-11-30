@@ -1,0 +1,104 @@
+{
+  "meta": "SMILE | إجمالي المتلف",
+  "title": "إجمالي المتلف",
+  "filter": {
+    "label": {
+      "activity": "النشاط",
+      "material_type": "نوع المادة",
+      "material_hirearchy": "قالب المنتج",
+      "expired_date": "تاريخ انتهاء الصلاحية",
+      "expired_from": "انتهاء الصلاحية من",
+      "expired_to": "انتهاء الصلاحية إلى",
+      "entity": "الكيان",
+      "entity_tag": "وسم الكيان",
+      "province": "المحافظة",
+      "city": "المدينة/المنطقة",
+      "primary_health_care": "مركز الرعاية الصحية الأولية",
+      "primary_vendor": "المورد الرئيسي"
+    },
+    "placeholder": {
+      "activity": "البحث عن النشاط",
+      "material_type": "اختر نوع المادة",
+      "material": "اختر المادة",
+      "expired_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "expired_from": "dd/mm/yyyy",
+      "expired_to": "dd/mm/yyyy",
+      "entity": "البحث عن اسم الكيان",
+      "entity_tag": "اختر وسم الكيان",
+      "province": "اختر المحافظة",
+      "city": "اختر المنطقة",
+      "primary_health_care": "اختر مركز الرعاية الصحية الأولية",
+      "primary_vendor": "اختر المورد الرئيسي",
+      "batch": "اختر الدفعة"
+    },
+    "button": {
+      "close_all_filters": "إغلاق جميع عوامل التصفية"
+    },
+    "value": {
+      "material_type": [
+        "لقاح",
+        "لوجستيات المواد الاستهلاكية (BHP)"
+      ]
+    }
+  },
+  "table": {
+    "column": {
+      "si_no": "الرقم",
+      "enitity_name": "اسم الكيان",
+      "stock_from_discard": "المتلف الداخلي",
+      "stock_from_received": "المتلف الخارجي",
+      "action": "الإجراء",
+      "updated_at": "آخر تحديث",
+      "activity_name": "النشاط",
+      "production_date": "تاريخ الإنتاج",
+      "expired_date": "تاريخ انتهاء الصلاحية",
+      "manufacture_name": "اسم الشركة المصنعة"
+    },
+    "action": {
+      "detail": "التفاصيل",
+      "reason": "عرض السبب"
+    }
+  },
+  "modal": {
+    "batch_detail_title": "عرض تفاصيل الدفعة",
+    "batch_disposal_history": "سجل الإتلاف",
+    "batch_total_shipment": "إجمالي شحنة التخلص",
+    "batch_total_self_disposal": "إجمالي التخلص الذاتي"
+  },
+  "detail": {
+    "title": "تفاصيل المتلف",
+    "meta": "SMILE | تفاصيل المتلف",
+    "entity": {
+      "title": "الكيان",
+      "name": "اسم الكيان",
+      "address": "العنوان",
+      "updated_at": "تاريخ التحديث"
+    },
+    "material": {
+      "title": "المادة",
+      "active_ingredient": "مادة قالب المنتج",
+      "total_stock_disposal": "إجمالي المتلف",
+      "stock_from_discard_transaction": "المتلف الداخلي",
+      "stock_from_received_disposal": "المتلف الخارجي",
+      "stock_from_discard": "المتلف الداخلي",
+      "stock_from_received": "المتلف الخارجي"
+    },
+    "trademark": {
+      "title": "مادة متغير المنتج",
+      "table": {
+        "column": {
+          "sl_no": "الرقم",
+          "material": "المادة",
+          "stock_from_discard": "المتلف الداخلي",
+          "stock_from_received": "المتلف الخارجي",
+          "updated_at": "تاريخ التحديث",
+          "action": "الإجراء",
+          "batch_info": "معلومات الدفعة"
+        },
+        "action": {
+          "view_detail": "عرض التفاصيل"
+        }
+      }
+    }
+  }
+}
