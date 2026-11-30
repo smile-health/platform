@@ -33,6 +33,13 @@ ARG WMS_API_URL
 # `undefined` into that key at write time, silently breaking every WMS
 # permission check and the header profile name with no visible error.
 ARG WMS_STORAGE_PREFIX
+# GROWTHBOOK_API_HOST / GROWTHBOOK_CLIENT_KEY are read by packages/ui/src/lib/growthbook.ts
+# and apps/web/wms-module/lib/growthbook.ts through the next.config.js `env:`
+# block, so they are inlined at build time. Without them every
+# useFeatureIsOn() is false and all flag-gated menus stay hidden. Values come
+# from GitHub repo variables (not secrets: the client key is public by design).
+ARG GROWTHBOOK_API_HOST
+ARG GROWTHBOOK_CLIENT_KEY
 
 ENV NEXT_PUBLIC_FIREBASE_DATABASE_URL=$NEXT_PUBLIC_FIREBASE_DATABASE_URL \
     NEXT_PUBLIC_FIREBASE_API_KEY=$NEXT_PUBLIC_FIREBASE_API_KEY \
@@ -46,7 +53,9 @@ ENV NEXT_PUBLIC_FIREBASE_DATABASE_URL=$NEXT_PUBLIC_FIREBASE_DATABASE_URL \
     NEXT_PUBLIC_URL_FE_SMILE=$NEXT_PUBLIC_URL_FE_SMILE \
     API_BASE_URL=$API_BASE_URL \
     WMS_API_URL=$WMS_API_URL \
-    WMS_STORAGE_PREFIX=$WMS_STORAGE_PREFIX
+    WMS_STORAGE_PREFIX=$WMS_STORAGE_PREFIX \
+    GROWTHBOOK_API_HOST=$GROWTHBOOK_API_HOST \
+    GROWTHBOOK_CLIENT_KEY=$GROWTHBOOK_CLIENT_KEY
 
 WORKDIR /app
 COPY . .

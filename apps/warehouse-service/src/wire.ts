@@ -47,6 +47,11 @@ import ExportHistoryRepository from "./modules/export-history/export-history.rep
 import { LocationModule } from "./modules/location/location.module.js"
 import { MaterialQuery } from "./modules/material/material.query.js"
 import { MaterialRepository } from "./modules/material/material.repository.js"
+import { CommitmentMonitoringController } from "./modules/monitoring/commitment/commitment.controller.js"
+import { CommitmentMonitoringExcel } from "./modules/monitoring/commitment/commitment.excel.js"
+import { CommitmentMonitoringModule } from "./modules/monitoring/commitment/commitment.module.js"
+import { CommitmentQuery } from "./modules/monitoring/commitment/commitment.query.js"
+import { CommitmentRepository } from "./modules/monitoring/commitment/commitment.repository.js"
 import { MonitoringTransactionController } from "./modules/monitoring/transaction/transaction.controller.js"
 import { MonitoringTransactionMiddleware } from "./modules/monitoring/transaction/transaction.middleware.js"
 import { MonitoringTransactionModule } from "./modules/monitoring/transaction/transaction.module.js"
@@ -291,6 +296,19 @@ const monitoringTransactionMiddleware = new MonitoringTransactionMiddleware(
 const monitoringTransactionController = new MonitoringTransactionController(
   monitoringTransactionModule,
   monitoringTransactionMiddleware,
+  roleMiddleware
+)
+
+// Commitment Monitoring (Dashboard Komitmen Tahunan vs Realisasi)
+const commitmentQuery = new CommitmentQuery()
+const commitmentRepo = new CommitmentRepository(commitmentQuery)
+const commitmentExcel = new CommitmentMonitoringExcel()
+const commitmentMonitoringModule = new CommitmentMonitoringModule(
+  commitmentRepo,
+  commitmentExcel
+)
+const commitmentMonitoringController = new CommitmentMonitoringController(
+  commitmentMonitoringModule,
   roleMiddleware
 )
 
@@ -810,6 +828,20 @@ monitoringTransactionRoutes.route(
   monitoringTransactionController.getRoutes()
 )
 warehouseApp.route("/monitoring/transaction", monitoringTransactionRoutes)
+
+const commitmentMonitoringRoutes = new Hono()
+commitmentMonitoringRoutes.use(
+  "*",
+  routeTracer.traceRoute("dashboard-commitment-monitoring")
+)
+commitmentMonitoringRoutes.route(
+  "/",
+  commitmentMonitoringController.getRoutes()
+)
+warehouseApp.route(
+  "/dashboard-commitment-monitoring",
+  commitmentMonitoringRoutes
+)
 
 const stockOpnameRoutes = new Hono()
 stockOpnameRoutes.use("*", routeTracer.traceRoute("stock-opname"))

@@ -1,4 +1,5 @@
 import React, { ReactNode } from 'react'
+import { useFeatureIsOn } from '@growthbook/growthbook-react'
 import { Button } from '#components/button'
 import Plus from '#components/icons/Plus'
 import AppLayout from '#components/layouts/AppLayout/AppLayout'
@@ -65,6 +66,16 @@ const tabs = (t: TFunction, lang: string): Tabs => [
     childTab: ['type', 'model', 'vendor', 'pqs'],
   },
   {
+    label: t('tab.annual_planning_target_group'),
+    url: `/${lang}/v5/global-settings/annual-planning-target-group`,
+    featureName: 'annual-planning-target-group-view',
+  },
+  {
+    label: t('tab.population'),
+    url: `/${lang}/v5/global-settings/population`,
+    featureName: 'population-view',
+  },
+  {
     label: t('tab.audit_trail'),
     url: `/${lang}/v5/global-settings/audit-trail`,
     featureName: 'audit-trail-view',
@@ -103,7 +114,15 @@ const GlobalSettings: React.FC<TProps> = ({
   const router = useSmileRouter()
   const isOnline = useOnlineStatus()
   const pathname = router.pathname
-  const featureFlags: Record<string, boolean> = {}
+  const isShowAnnualPlanningTargetGroup = useFeatureIsOn(
+    'annual_planning.global_target_group'
+  )
+  const isShowPopulation = useFeatureIsOn('annual_planning.global_population')
+
+  const featureFlags: Record<string, boolean> = {
+    'annual-planning-target-group-view': isShowAnnualPlanningTargetGroup,
+    'population-view': isShowPopulation,
+  }
 
   return isOnline ? (
     <AppLayout

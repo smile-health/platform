@@ -224,6 +224,8 @@
   "show_report": "Show Report",
   "tab": {
     "audit_trail": "Audit Trail",
+    "annual_planning_target_group": "Target Group",
+    "population": "Population",
     "assets": {
       "label": "Assets",
       "tabs": {

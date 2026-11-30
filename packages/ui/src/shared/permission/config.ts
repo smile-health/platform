@@ -40,6 +40,8 @@ const smileRolePermission: {
     /* Settings (global)    */
     'global-settings-menu': 'query',
     'global-asset-managements-menu': 'query',
+    'population-global-view': 'query',
+    'population-global-mutate': 'mutation',
     'population-view': 'query',
     'population-mutate': 'mutation',
     'task-view': 'query',
