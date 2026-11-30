@@ -16,13 +16,8 @@ import { sql, type Kysely } from "kysely"
 const WMS_CLIENT_ID = 4
 
 export async function up(db: Kysely<any>): Promise<void> {
-  const client = await db
-    .selectFrom("integration_clients")
-    .select("id")
-    .where("id", "=", WMS_CLIENT_ID)
-    .executeTakeFirst()
-  if (!client) return
-
+  // Client WMS (id 4) dibuat migration main 1795996800002; tabel asosiasi tidak ber-FK, jadi urutan
+  // migration antar-service tidak masalah.
   const rows = await db
     .selectFrom("entity_workspaces as ew")
     .innerJoin("workspaces as w", "w.id", "ew.workspace_id")
