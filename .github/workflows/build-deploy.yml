@@ -202,6 +202,7 @@ jobs:
             WMS_STORAGE_PREFIX=${{ vars.WMS_STORAGE_PREFIX || 'WMSWEB_' }}
             GROWTHBOOK_API_HOST=${{ vars.GROWTHBOOK_API_HOST }}
             GROWTHBOOK_CLIENT_KEY=${{ vars.GROWTHBOOK_CLIENT_KEY }}
+            GEOJSON_MAPS_URL=${{ vars.GEOJSON_MAPS_URL || 'https://doh6usb6cfs43.cloudfront.net' }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
 

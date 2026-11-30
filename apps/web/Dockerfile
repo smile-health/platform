@@ -40,6 +40,11 @@ ARG WMS_STORAGE_PREFIX
 # from GitHub repo variables (not secrets: the client key is public by design).
 ARG GROWTHBOOK_API_HOST
 ARG GROWTHBOOK_CLIENT_KEY
+# GEOJSON_MAPS_URL is read by pages/api/geomaps/[map].js through the
+# next.config.js `env:` block, so Next.js inlines it at build time (runtime
+# env does not reach the API route). Without it every map request returns 500
+# and the map-based dashboards (inventory overview, stock, ...) crash.
+ARG GEOJSON_MAPS_URL
 
 ENV NEXT_PUBLIC_FIREBASE_DATABASE_URL=$NEXT_PUBLIC_FIREBASE_DATABASE_URL \
     NEXT_PUBLIC_FIREBASE_API_KEY=$NEXT_PUBLIC_FIREBASE_API_KEY \
@@ -55,7 +60,8 @@ ENV NEXT_PUBLIC_FIREBASE_DATABASE_URL=$NEXT_PUBLIC_FIREBASE_DATABASE_URL \
     WMS_API_URL=$WMS_API_URL \
     WMS_STORAGE_PREFIX=$WMS_STORAGE_PREFIX \
     GROWTHBOOK_API_HOST=$GROWTHBOOK_API_HOST \
-    GROWTHBOOK_CLIENT_KEY=$GROWTHBOOK_CLIENT_KEY
+    GROWTHBOOK_CLIENT_KEY=$GROWTHBOOK_CLIENT_KEY \
+    GEOJSON_MAPS_URL=$GEOJSON_MAPS_URL
 
 WORKDIR /app
 COPY . .

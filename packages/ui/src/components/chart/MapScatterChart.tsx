@@ -19,6 +19,7 @@ import { CanvasRenderer } from 'echarts/renderers'
 
 import { isColorDark } from './chart.helper'
 import { MapName, MapScatterOptions } from './chart.type'
+import { fetchGeoMap } from './geomaps'
 
 echarts.use([
   EMapChart,
@@ -42,8 +43,7 @@ type Props<T> = Readonly<{
 }>
 
 async function getGeoMaps(map: string) {
-  const res = await fetch(`/api/geomaps/${map}`)
-  return await res.json()
+  return fetchGeoMap(`/api/geomaps/${map}`)
 }
 
 export default function MapScatterChart<T>({
@@ -63,6 +63,7 @@ export default function MapScatterChart<T>({
     queryKey: ['geomaps', location],
     queryFn: () => getGeoMaps(location),
     enabled: !!location,
+    retry: 1,
   })
 
   // 🔧 Chart option generator
