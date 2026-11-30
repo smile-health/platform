@@ -183,6 +183,13 @@ import { NotificationInAppWorker } from "./modules/notification/notification.wor
 import { OccupationController } from "./modules/occupation/occupation.controller.js"
 import { OccupationModule } from "./modules/occupation/occupation.module.js"
 import { OccupationRepository } from "./modules/occupation/occupation.repository.js"
+import { PopulationController } from "./modules/population/population.controller.js"
+import { PopulationExcelController } from "./modules/population/population.excel.controller.js"
+import { PopulationExcelMiddleware } from "./modules/population/population.excel.middleware.js"
+import { PopulationExcelModule } from "./modules/population/population.excel.module.js"
+import { PopulationExcelRepository } from "./modules/population/population.excel.repository.js"
+import { PopulationModule } from "./modules/population/population.module.js"
+import { PopulationRepository } from "./modules/population/population.repository.js"
 import { ProgramController } from "./modules/program/program.controller.js"
 import { ProgramMiddleware } from "./modules/program/program.middleware.js"
 import { ProgramModule } from "./modules/program/program.module.js"
@@ -918,6 +925,30 @@ const materialSubtypeController = new MaterialSubtypeController(
   materialSubtypeModule
 )
 
+// Population (global, dipakai Perencanaan Tahunan)
+const populationRepo = new PopulationRepository()
+const populationModule = new PopulationModule(populationRepo, userRepo)
+const populationController = new PopulationController(populationModule)
+
+// Population Excel
+const populationExcelRepo = new PopulationExcelRepository()
+const populationExcelModule = new PopulationExcelModule(
+  entityRepo,
+  annualPlanningGrooupTargetRepo,
+  populationExcelRepo,
+  userRepo,
+  locationRepo
+)
+const populationExcelMiddleware = new PopulationExcelMiddleware(
+  entityRepo,
+  annualPlanningGrooupTargetRepo
+)
+const populationExcelController = new PopulationExcelController(
+  populationExcelModule,
+  excelMiddleware,
+  populationExcelMiddleware
+)
+
 // Coldstorage
 const coldstorageConsumer = new Consumer(mq, trxManager)
 const coldstorageModule = new ColdstorageModule(
@@ -1204,6 +1235,16 @@ const routeConfigs = [
     path: "/annual-planning",
     controller: annualPlanningGroupTargetController,
     name: "annual-planning",
+  },
+  {
+    path: "/annual-planning",
+    controller: populationController,
+    name: "population",
+  },
+  {
+    path: "/annual-planning",
+    controller: populationExcelController,
+    name: "population-excel",
   },
   {
     path: "/annual-planning",

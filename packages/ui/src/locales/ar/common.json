@@ -224,6 +224,8 @@
   "show_report": "عرض التقرير",
   "tab": {
     "audit_trail": "سجل التدقيق",
+    "annual_planning_target_group": "الفئة المستهدفة",
+    "population": "السكان",
     "assets": {
       "label": "الأصول",
       "tabs": {

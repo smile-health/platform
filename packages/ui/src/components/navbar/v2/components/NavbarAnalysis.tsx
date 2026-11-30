@@ -4,6 +4,7 @@ import { useFeatureIsOn } from '@growthbook/growthbook-react'
 import { HoverCardRoot } from '#components/hover-card'
 import useSmileRouter from '#hooks/useSmileRouter'
 import { hasPermission } from '#shared/permission/index'
+import { getProgramStorage } from '#utils/storage/program'
 import { useTranslation } from 'react-i18next'
 
 import NavbarList from '../../components/NavbarList'
@@ -29,8 +30,14 @@ const NavbarAnalysis = () => {
   const isShowStockAvailability = useFeatureIsOn('dashboard.stock_availability')
   const isShowAbnormalStock = useFeatureIsOn('dashboard.abnormal_stock')
   const isShowDiscard = useFeatureIsOn('dashboard.discard')
+  const isShowAnnualCommitmentVsRealization = useFeatureIsOn(
+    'dashboard.annual_commitment_vs_realization'
+  )
 
   const rawMenus: TLeftMenu[] = useMemo(() => {
+    const program = getProgramStorage()
+    const isEnabledAnnualPlanning = program?.config?.is_annual_planning
+
     return [
       {
         title: t('navbar:nav_order'),
@@ -119,6 +126,28 @@ const NavbarAnalysis = () => {
           },
         ],
       },
+      {
+        title: t('navbar:nav_planning'),
+        chosenTitle: t('navbar:navbar_planning_management'),
+        sub: [
+          {
+            subChild: [
+              {
+                title: t(
+                  'navbar:nav_dashboard_annual_commitment_vs_realization'
+                ),
+                url: `/v5/dashboard/annual-commitment-vs-realization`,
+                isHidden:
+                  !isEnabledAnnualPlanning ||
+                  !isShowAnnualCommitmentVsRealization ||
+                  !hasPermission(
+                    'dashboard-annual-commitment-vs-realization-view'
+                  ),
+              },
+            ],
+          },
+        ],
+      },
     ]
   }, [
     t,
@@ -127,6 +156,7 @@ const NavbarAnalysis = () => {
     isShowStockAvailability,
     isShowAbnormalStock,
     isShowDiscard,
+    isShowAnnualCommitmentVsRealization,
   ])
 
   const leftSideMenus = useMemo(() => {

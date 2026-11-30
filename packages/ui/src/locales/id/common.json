@@ -224,6 +224,8 @@
   "show_report": "Tampilkan Laporan",
   "tab": {
     "audit_trail": "Audit Trail",
+    "annual_planning_target_group": "Kelompok Sasaran",
+    "population": "Populasi",
     "assets": {
       "label": "Aset",
       "tabs": {
