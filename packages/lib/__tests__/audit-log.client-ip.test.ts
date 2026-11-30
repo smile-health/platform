@@ -49,10 +49,9 @@ describe("isTrustedProxy", () => {
 });
 
 describe("client-ip copies", () => {
-  test("interop and wms copies match this file", async () => {
+  test("interop copy matches this file", async () => {
     const read = (path: string) => Bun.file(new URL(path, import.meta.url)).text();
     const source = await read("../audit-log/client-ip.ts");
     expect(await read("../../../apps/interop-service/src/common/infrastructure/rabbitmq/client-ip.ts")).toBe(source);
-    expect(await read("../../../apps/wms-encore/shared/audit/client-ip.ts")).toBe(source);
   });
 });

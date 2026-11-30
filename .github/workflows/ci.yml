@@ -28,10 +28,8 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      # wms-encore's lint is `tsc --noEmit` against types the Encore CLI
-      # generates; it is checked by `encore build` in Build & Deploy instead.
       - name: Run linter
-        run: pnpm turbo lint --filter='!@smile/wms-encore'
+        run: pnpm turbo lint
 
   test:
     name: Test
@@ -79,9 +77,6 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build project
-        # wms-encore is an Encore app built via `encore build docker` in its own
-        # Build & Deploy workflow (build-deploy.yml) which installs the Encore CLI.
-        # Skipping it here avoids `encore: not found` when `turbo build` reaches it.
         # core/main/warehouse `build` only regenerates Kysely types from a live
         # database; the generated db.d.ts files are committed. Build the
         # deployable web bundle (pulls in @repo/ui and docs through turbo).

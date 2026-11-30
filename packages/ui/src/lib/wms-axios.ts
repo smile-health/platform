@@ -2,7 +2,7 @@ import { getAuthTokenCookies } from '#utils/storage/auth'
 import axios from 'axios'
 
 /**
- * WMS backend (apps/wms-encore) is a separate service, not part of the
+ * WMS backend (apps/wms-service) is a separate service, not part of the
  * `apps/core`/`apps/main` gateway behind API_BASE_URL. `WMS_API_URL` is the
  * same env var apps/web/wms-module/lib/axios.ts uses and already ends in
  * `/api/v1`, so request paths here are relative to that (e.g. `/audit-trail`).

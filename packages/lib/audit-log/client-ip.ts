@@ -1,6 +1,6 @@
 // Client IP for audit rows. Self-contained on purpose: copied verbatim to
 // apps/interop-service/src/common/infrastructure/rabbitmq/client-ip.ts and
-// apps/wms-encore/shared/audit/client-ip.ts — KEEP IN SYNC.
+// (salinan di apps/wms-encore sudah dihapus bersama aplikasinya)
 //
 // Requests reach the services as client -> Cloudflare -> cluster ingress ->
 // nginx proxy -> app, each hop appending to X-Forwarded-For. The rightmost
