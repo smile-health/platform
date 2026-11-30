@@ -3,7 +3,9 @@ import { useParams } from 'next/navigation'
 import { useRouter } from 'next/router'
 import { useQuery } from '@tanstack/react-query'
 import { Spinner } from '#components/spinner'
+import { ProgramEnum } from '#constants/program'
 import { useTheme } from '#hooks/useTheme'
+import { getRoutineActivity } from '#services/activity'
 import { getProfileV2 } from '#services/profile'
 import { useAuth } from '#store/auth.store'
 import { sortObjectsByKey } from '#utils/array'
@@ -12,7 +14,12 @@ import {
   getAuthRedirectPathCookies,
   removeAuthRedirectPathCookies,
 } from '#utils/storage/auth'
-import { removeProgramStorage, setProgramStorage } from '#utils/storage/program'
+import {
+  getRoutineActivityStorage,
+  removeProgramStorage,
+  setProgramStorage,
+  setRoutineActivityStorage,
+} from '#utils/storage/program'
 import { getUserStorage, setUserStorage } from '#utils/storage/user'
 import { useTranslation } from 'react-i18next'
 
@@ -95,6 +102,40 @@ function AuthProvider({ children }: { readonly children: React.ReactNode }) {
     handleChangeProgram()
   }, [programPath])
 
+  // Default filter activity "Rutin" di dashboard dan list dipakai secara
+  // sinkron oleh schema filter, jadi id-nya di-resolve dulu (per program)
+  // sebelum halaman dirender. Gagal lookup tidak memblokir: filter default
+  // cukup kosong.
+  const routineActivityQuery = useQuery({
+    queryKey: ['routine-activity', programPath],
+    queryFn: async () => {
+      const program = getUserStorage()?.programs?.find(
+        (p) => p.key === programPath
+      )
+      if (program?.key !== ProgramEnum.Immunization) return null
+
+      const cached = getRoutineActivityStorage(program.id)
+      if (cached) return cached
+
+      try {
+        const activity = await getRoutineActivity(program.id)
+        if (!activity) return null
+        const value = {
+          program_id: program.id,
+          id: activity.id,
+          name: activity.name,
+        }
+        setRoutineActivityStorage(value)
+        return value
+      } catch {
+        return null
+      }
+    },
+    enabled:
+      isAuthenticated && router.isReady && query.isSuccess && !!programPath,
+    staleTime: Infinity,
+  })
+
   useEffect(() => {
     if (!isAuthenticated) {
       if (['/[lang]/v5/forgot-password'].includes(router.pathname)) {
@@ -153,7 +194,7 @@ function AuthProvider({ children }: { readonly children: React.ReactNode }) {
     return null
   }
 
-  if (query.isLoading) {
+  if (query.isLoading || routineActivityQuery.isLoading) {
     return (
       <div className="ui:flex ui:h-screen ui:w-screen ui:items-center ui:justify-center">
         <Spinner className="ui:text-primary-600 ui:h-10 ui:w-10" />

@@ -43,6 +43,30 @@ export async function listActivities(
   return handleAxiosResponse<GetActivitiesResponse>(response)
 }
 
+export const ROUTINE_ACTIVITY_CODE = 'rutin'
+
+/**
+ * Cari activity "Rutin" di program aktif (header x-program-id) lewat kode
+ * seed-nya. Mengembalikan null kalau program tidak punya activity itu.
+ */
+export async function getRoutineActivity(
+  programId: number
+): Promise<ActivityData | null> {
+  const result = await listActivities({
+    page: 1,
+    paginate: 10,
+    code: ROUTINE_ACTIVITY_CODE,
+    program_id: programId,
+  })
+  const items = result?.data ?? []
+  // API sudah memfilter per code; kalau hasilnya lebih dari satu, pilih yang
+  // namanya "Rutin" agar tidak salah ambil.
+  if (items.length === 1) return items[0]
+  return (
+    items.find((item) => item?.name?.trim().toLowerCase() === 'rutin') ?? null
+  )
+}
+
 export async function getFullActivities(): Promise<GetActivitiesResponse> {
   const response = await axios.get('/main/activities', {
     params: {
