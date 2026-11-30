@@ -28,6 +28,9 @@ import CreateWasteDTO from '../../../application/dtos/CreateWasteDTO';
 import TransportRequestDTO from '../../../application/dtos/TransportRequestDTO';
 import { publishAuditLog } from '../../../infrastructure/queue/rabbitmq/auditLogPublisher';
 import { getAuditActor } from '../../../shared/utils/auditLogActor';
+import WasteBagCancellationRepositoryImpl from '../../../infrastructure/database/repositories/WasteBagCancellationRepositoryImpl';
+import WasteBagQrCodeRepositoryImpl from '../../../infrastructure/database/repositories/WasteBagQrCodeRepoitoryImpl';
+import { isUnchangedCorrectionCode } from '../../../shared/utils/wasteCorrection';
 
 // Only the initial create is audited here — every status transition
 // (temporary store, cold store, autoclave, incinerate, transport, etc.)
@@ -128,7 +131,13 @@ export async function createWasteController(req: Request, res: Response) {
     const repo = new WasteBagRepositoryImpl();
     const wasteStatusUpdateRepo = new WasteStatusUpdatePublisher();
     const wasteClassification = new WasteClassificationRepositoryImpl();
-    const useCase = new CreateWasteUseCase(repo, wasteStatusUpdateRepo, wasteClassification);
+    const useCase = new CreateWasteUseCase(
+      repo,
+      wasteStatusUpdateRepo,
+      wasteClassification,
+      new WasteBagCancellationRepositoryImpl(),
+      new WasteBagQrCodeRepositoryImpl(),
+    );
 
     const authHeader = req.headers.authorization;
 
@@ -168,6 +177,7 @@ export async function createWasteController(req: Request, res: Response) {
     if (typeof outcome === 'string') {
       res.fail(req.t(`waste.error.${outcome}`), {
         message: req.t(`waste.error.${outcome}`),
+        ...(isUnchangedCorrectionCode(outcome) && { isValidationError: true }),
       });
       return;
     }

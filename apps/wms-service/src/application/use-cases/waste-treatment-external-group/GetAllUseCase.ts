@@ -14,7 +14,8 @@ export default class GetAllWasteTreatmentExternalGroupUseCase {
         status?: string,
         roles?: 'operator_landfill' | 'operator_treatment' | 'operator_recycler' | 'operator_waste_bank',
         healthcareFacilityId?: number,
-        wasteStatus?: string,
+        wasteStatus?: string[],
+        excludeWasteStatus?: string[],
     ): Promise<{
         data: WasteTreatmentExternalGroup[];
         pagination: {
@@ -36,6 +37,7 @@ export default class GetAllWasteTreatmentExternalGroupUseCase {
                 roles,
                 healthcareFacilityId,
                 wasteStatus,
+                excludeWasteStatus,
             );
 
             return wasteSources;

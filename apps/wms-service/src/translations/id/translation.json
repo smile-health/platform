@@ -23,6 +23,11 @@
     },
     "waste": {
         "error": {
+            "QR_CODE_CANCELLED": "Kode QR ini telah dibatalkan. Silakan gunakan kode QR baru",
+            "QR_CODE_NOT_FOUND": "Kode QR Kantong Limbah tidak ditemukan",
+            "ALREADY_REGISTERED": "Kode QR sudah terdaftar di kantong limbah",
+            "WASTE_WEIGHT_UNCHANGED": "Berat limbah masih sama dengan sebelumnya. Periksa kembali berat yang ingin diubah.",
+            "WASTE_CHARACTERISTIC_UNCHANGED": "Karakteristik limbah masih sama dengan sebelumnya. Periksa kembali karakteristik yang ingin diubah.",
             "WASTE_TRANSPORTATION_GROUP_NOT_FOUND": "ID grup eksternal dan ID kode QR untuk transportasi limbah tidak boleh kosong",
             "TRANSPORTATION_GROUP_NOT_FOUND": "Grup eksternal transportasi limbah tidak ditemukan",
             "GROUP_ID_NOT_FOUND": "ID grup tidak ditemukan",
@@ -179,6 +184,10 @@
     },
     "waste-bag-qrcode": {
         "error": {
+            "CANCELLED": "Kode QR ini telah dibatalkan. Silakan gunakan kode QR baru",
+            "NOT_IN_REWEIGH_LIST": "Kode QR ini tidak ada di daftar Timbang Ulang.",
+            "CANCELLED_WRONG_CHARACTERISTIC": "Kantong ini dibatalkan karena salah karakteristik. Timbang ulang dengan memindai label baru.",
+            "CANCELLED_REPLACED": "Kode QR ini telah dibatalkan.",
             "RADIOACTIVE_STILL_IN_STORAGE": "Limbah radioaktif masih dalam masa penyimpanan dan belum dapat diproses.",
             "ALREADY_REGISTERED": "Kode QR sudah terdaftar di kantong limbah",
             "NOT_FOUND_WS": "Sumber limbah tidak ditemukan",
@@ -291,6 +300,14 @@
             "title": "Produksi Limbah di Bawah Proyeksi Bulanan",
             "message": "Timbulan limbah {{waste_characteristic}} di entitas {{entity_name}} hingga tanggal 15 bulan ini sebesar {{total_weight}} kg, di bawah proyeksi {{projection_weight}} kg (rata-rata 3 bulan terakhir: {{avg_weight}} kg/bulan)."
         },
+        "waste_bag_cancelled": {
+            "title": "Pembatalan Kantong Limbah",
+            "message": "Pembatalan kantong limbah {{waste_bag_id}} diajukan oleh {{cancelled_by_name}}"
+        },
+        "waste_bag_cancellation_acknowledged": {
+            "title": "Pembatalan Kantong Limbah Diketahui",
+            "message": "Pembatalan kantong limbah {{waste_bag_id}} telah diketahui oleh {{acknowledged_by_name}}."
+        },
         "update_status_manual_weighing_approval": {
             "title": "Permintaan Penimbangan Manual Kedaluwarsa",
             "message": "Permintaan Penimbangan Manual Kedaluwarsa Karena Persetujuan tidak Ditindaklanjuti dalam 24 jam."
@@ -305,7 +322,8 @@
         "manual_request_rejected": "Permintaan Penimbangan Manual Ditolak"
     },
     "waste_bag": {
-        "waste_bag_in_external_temporary_storage": "Limbah Telah Dipindahkan ke Penyimpanan Sementara Eksternal"
+        "waste_bag_in_external_temporary_storage": "Limbah Telah Dipindahkan ke Penyimpanan Sementara Eksternal",
+        "waste_bag_cancelled": "Pembatalan Kantong Limbah"
     },
     "waste_bag_group": {
         "waste_bag_group_in_cold_storage": "Kelompok Limbah Telah Masuk ke Cold Storage"
@@ -360,6 +378,20 @@
     "COLLECTED": "Diterima Pengangkutan Khusus",
     "DISPOSED": "Diolah Bank Sampah"
 },
+    "waste-bag-cancellation": {
+        "error": {
+            "WASTE_BAG_NOT_FOUND": "Kantong limbah tidak ditemukan",
+            "FORBIDDEN_ENTITY_MISMATCH": "Kantong limbah bukan milik fasyankes Anda",
+            "FORBIDDEN_ROLE": "Role Anda tidak diizinkan melakukan aksi ini",
+            "INVALID_WASTE_BAG_STATUS": "Hanya kantong limbah berstatus Tersimpan yang dapat dibatalkan",
+            "WASTE_BAG_ALREADY_GROUPED": "Kantong limbah sudah masuk grup dan tidak dapat dibatalkan",
+            "CANCELLATION_NOT_FOUND": "Data pembatalan kantong limbah tidak ditemukan",
+            "ACKNOWLEDGE_EXPIRED": "Batas waktu acknowledge sudah lewat, pembatalan sudah di-acknowledge oleh sistem",
+            "PREVIOUS_WASTE_BAG_NOT_CANCELLED": "Kantong limbah lama tidak dibatalkan karena kesalahan karakteristik",
+            "PREVIOUS_WASTE_BAG_ALREADY_CORRECTED": "Kantong limbah lama sudah pernah diinput ulang",
+            "PREVIOUS_WASTE_BAG_REPLACED": "Kode QR ini telah dibatalkan."
+        }
+    },
     "entity_tag": {
         "label": {
             "central_health_crisis_center": "Pusat - Krisis Kesehatan",

@@ -25,6 +25,7 @@ import WasteTransportationExternalGroupModel from '../../../infrastructure/datab
 import { WasteTreatmentExternalGroupModelAttributes } from '../../../infrastructure/database/models/WasteTreatmentExternalGroupModel';
 import { WasteTransportationExternalGroupAttributes } from '../../../infrastructure/database/models/WasteTransportationExternalGroupModel';
 import { getEntityDetail } from '../../external-apis/thirdPartyClient';
+import { isWasteBagQrCodeUniqueViolation } from '../../../shared/utils/wasteBagQrCodeUnique';
 import { handleAnalisisProcessCount } from '../../../shared/utils/countProsessEvent';
 import { getLogHistories } from '../../../shared/utils/logHistories';
 import { formatTitleCase } from '../../../shared/utils/formating';
@@ -465,7 +466,12 @@ export default class WasteBagRepositoryImpl implements WasteBagRepository {
           taeg.handover_longitude AS taeg__handover_longitude,
           taeg.transportation_status AS taeg__transportation_status,
           taeg.handover_timestamp AS taeg__handover_timestamp,
-          taeg.is_read_only AS taeg__is_read_only, taeg.group_id AS taeg__group_id
+          taeg.is_read_only AS taeg__is_read_only, taeg.group_id AS taeg__group_id,
+          wbc.waste_bag_qr_code_id AS previous_waste_bag_qr_code_id,
+          wbc.cancellation_reason AS previous_cancellation_reason,
+          wbc.weight_in_kgs_snapshot AS previous_weight_in_kgs,
+          pwch.name AS previous_waste_characteristic_name,
+          pwch.name_en AS previous_waste_characteristic_name_en
         FROM waste_bag wb
         INNER JOIN waste_source ws ON ws.id = wb.waste_source_id AND ws.deleted_at IS NULL
         INNER JOIN waste_classification wc ON wc.id = wb.waste_classification_id AND wc.deleted_at IS NULL
@@ -476,6 +482,18 @@ export default class WasteBagRepositoryImpl implements WasteBagRepository {
         LEFT JOIN waste_transportation_group tag ON tag.id = wb.waste_transportation_group_id AND tag.deleted_at IS NULL
         LEFT JOIN waste_treatment_external_group teg ON teg.id = wb.waste_treatment_external_group_id AND teg.deleted_at IS NULL
         LEFT JOIN waste_transportation_external_group taeg ON taeg.id = wb.waste_transportation_external_group_id AND taeg.deleted_at IS NULL
+        -- Kantong lama yang digantikan kantong ini:
+        -- 1) WRONG_CHARACTERISTIC: lewat /re-input, ditandai corrected_waste_bag_id;
+        -- 2) WRONG_WEIGHT: input biasa dengan QR yang sama, tidak ada penanda -> pembatalan
+        --    WRONG_WEIGHT terakhir dengan faskes + QR sama (index idx_wbc_hf_qr_reason).
+        LEFT JOIN waste_bag_cancellation wbc ON wbc.id = COALESCE(
+          (SELECT cc.id FROM waste_bag_cancellation cc WHERE cc.corrected_waste_bag_id = wb.id),
+          (SELECT MAX(cw.id) FROM waste_bag_cancellation cw
+            WHERE cw.healthcare_facility_id = wb.healthcare_facility_id
+              AND cw.waste_bag_qr_code_id = wb.waste_bag_qr_code_id
+              AND cw.cancellation_reason = 'WRONG_WEIGHT')
+        )
+        LEFT JOIN waste_hierarchy pwch ON pwch.id = wbc.waste_characteristic_id_snapshot
         WHERE wb.id IN (:paginatedIds) AND wb.deleted_at IS NULL
         ORDER BY wb.updated_at DESC`,
         { replacements: { paginatedIds }, type: QueryTypes.SELECT },
@@ -760,6 +778,7 @@ export default class WasteBagRepositoryImpl implements WasteBagRepository {
     wasteBag: WasteBag,
     token: string,
     isRadioActive: boolean,
+    transaction?: Transaction,
   ): Promise<WasteBag | string> {
     try {
       if (
@@ -876,7 +895,7 @@ export default class WasteBagRepositoryImpl implements WasteBagRepository {
         districtName: dataEntity?.district_name ?? dataEntity?.locations?.[2]?.name,
         bastNo: wasteBag.bastNo,
         materialIds: wasteBag.materialIds,
-      });
+      }, { transaction });
 
       const createdWasteBag = getWasteBagFromModel(createModelObj, false);
 
@@ -889,6 +908,7 @@ export default class WasteBagRepositoryImpl implements WasteBagRepository {
 
       return createdWasteBag;
     } catch (error) {
+      if (isWasteBagQrCodeUniqueViolation(error)) return 'ALREADY_REGISTERED';
       if (error instanceof UniqueConstraintError) {
         const message = error.errors.map((err) => err.message).join(', ');
         throw new Error(`Data creation failed: ${message}`);
@@ -2815,7 +2835,7 @@ function getWasteBagFromModel(
   });
 }
 
-function mapRawRowToWasteBag(row: any, logHistory: any[]): WasteBag {
+export function mapRawRowToWasteBag(row: any, logHistory: any[]): WasteBag {
   const wasteClassification = row.wc__id
     ? {
         id: row.wc__id,
@@ -2983,5 +3003,15 @@ function mapRawRowToWasteBag(row: any, logHistory: any[]): WasteBag {
     wasteClassification,
     logHistory,
     processWastebagEnd,
+    previousWasteBag: row.previous_waste_bag_qr_code_id
+      ? {
+          wasteBagQrCodeId: row.previous_waste_bag_qr_code_id,
+          cancellationReason: row.previous_cancellation_reason,
+          wasteCharacteristicName: row.previous_waste_characteristic_name ?? null,
+          wasteCharacteristicNameEn: row.previous_waste_characteristic_name_en ?? null,
+          weightInKgs:
+            row.previous_weight_in_kgs != null ? Number(row.previous_weight_in_kgs) : null,
+        }
+      : null,
   });
 }

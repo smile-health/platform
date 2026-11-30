@@ -8,7 +8,7 @@ export interface ManualScaleRequestAttributes {
     requestedBy: string;
     processedBy?: string;
     isActive: boolean;
-    status: 'PENDING' | 'APPROVED' | 'REJECTED' | 'WAITING_FOR_APPROVAL';
+    status: 'PENDING' | 'APPROVED' | 'REJECTED' | 'WAITING_FOR_APPROVAL' | 'EXPIRED';
     approvalType: 'TIME_BOUND' | 'COUNT_BASED';
     validUntil?: Date;
     countLimit?: number;
@@ -30,7 +30,7 @@ class ManualScaleRequestModel
     requestedBy!: string;
     processedBy?: string;
     isActive!: boolean;
-    status!: 'PENDING' | 'APPROVED' | 'REJECTED' | 'WAITING_FOR_APPROVAL';
+    status!: 'PENDING' | 'APPROVED' | 'REJECTED' | 'WAITING_FOR_APPROVAL' | 'EXPIRED';
     approvalType!: 'TIME_BOUND' | 'COUNT_BASED';
     validUntil?: Date;
     countLimit?: number;
@@ -65,7 +65,7 @@ ManualScaleRequestModel.init(
             field: 'is_active',
         },
         status: {
-            type: DataTypes.ENUM('PENDING', 'APPROVED', 'REJECTED', 'WAITING_FOR_APPROVAL'),
+            type: DataTypes.ENUM('PENDING', 'APPROVED', 'REJECTED', 'WAITING_FOR_APPROVAL', 'EXPIRED'),
             allowNull: false,
             defaultValue: 'PENDING',
             field: 'status',

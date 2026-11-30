@@ -4,6 +4,7 @@ import NotificationServiceRepository from '../../../domain/services/Notification
 import { authenticateDatabase, sequelize } from '../../../infrastructure/database/db.connection';
 import { NotificationPublisher } from '../../../infrastructure/queue/rabbitmq/publishers/NotificationPublisher';
 import { connectRabbitMQ } from '../../../infrastructure/queue/rabbitmq/rabbitmq';
+import { NOTIFICATION_EVENT_TYPE } from '../../../shared/types/notificationHelper';
 import {
   NOTIFICATION_MEDIA,
   NOTIFICATION_WORKER,

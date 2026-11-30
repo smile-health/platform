@@ -172,7 +172,9 @@ export default class HealthcareFacilityAssetImpl implements HealthcareModelRepos
                     ...(search
                         ? {
                               [Op.or]: [
-                                  literal(`\`assetModel\`.\`name\` LIKE '%${search}%'`),
+                                  literal(
+                                      `\`assetModel\`.\`name\` LIKE ${HealthcareFacilityAssetModel.sequelize!.escape(`%${search}%`)}`,
+                                  ),
                                   {
                                       '$assetModel.assetManufacturer.name$': {
                                           [Op.like]: `%${search}%`,
@@ -379,7 +381,9 @@ export default class HealthcareFacilityAssetImpl implements HealthcareModelRepos
                     ...(search
                         ? {
                               [Op.or]: [
-                                  literal(`\`assetModel\`.\`name\` LIKE '%${search}%'`),
+                                  literal(
+                                      `\`assetModel\`.\`name\` LIKE ${HealthcareFacilityAssetModel.sequelize!.escape(`%${search}%`)}`,
+                                  ),
                                   {
                                       '$assetModel.assetManufacturer.name$': {
                                           [Op.like]: `%${search}%`,

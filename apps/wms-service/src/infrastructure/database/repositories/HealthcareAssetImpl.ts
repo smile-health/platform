@@ -7,6 +7,28 @@ import HealthcareAssetRepository from '../../../domain/repositories/HealthcareAs
 import HealthcareAsset from '../../../domain/entities/HealthcareAsset';
 import HealthcareAssetModel, { HealthcareAssetAttributes } from '../models/HealthcareAssetModel';
 import { getAssetInventories, getAssetInventoriesById } from '../../external-apis/thirdPartyClient';
+import redis from '../../cache/redis.client';
+
+/**
+ * Daftar timbangan aktif per faskes di-cache supaya scan QR tidak memanggil
+ * GET /core/asset-inventories setiap kali (bottleneck loadtest BA-994). Hasil core hanya
+ * bergantung faskes, bukan user. Cache dibuang saat aset diubah lewat WMS; perubahan langsung
+ * di core baru terlihat setelah TTL habis.
+ */
+const scaleAssetsCacheKey = (entityId: number) => `wms:scale_assets:${entityId}`;
+const scaleAssetsCacheTtl = () => Number(process.env.SCALE_ASSET_CACHE_TTL) || 300;
+
+async function invalidateScaleAssetsCache(...entityIds: unknown[]) {
+  const keys = [...new Set(entityIds.filter((id) => id != null).map(Number))].map(
+    scaleAssetsCacheKey,
+  );
+  if (keys.length === 0) return;
+  try {
+    await redis.del(...keys);
+  } catch (error) {
+    console.error('Failed to invalidate scale asset cache:', error);
+  }
+}
 
 export default class HealthcareAssetImpl implements HealthcareAssetRepository {
   async createHealthcareAsset(data: HealthcareAsset): Promise<void> {
@@ -34,6 +56,7 @@ export default class HealthcareAssetImpl implements HealthcareAssetRepository {
       };
       console.log('createModelObj:', createModelObj);
       await HealthcareAssetModel.create(createModelObj);
+      await invalidateScaleAssetsCache(data.healthcareFacilityId);
       console.log('HealthcareFacilityAsset created successfully');
     } catch (error) {
       if (error instanceof UniqueConstraintError) {
@@ -147,6 +170,11 @@ export default class HealthcareAssetImpl implements HealthcareAssetRepository {
       await HealthcareAssetModel.update(updateModelObj, {
         where: { id: data.id },
       });
+      // Faskes lama dan baru: aset bisa pindah faskes.
+      await invalidateScaleAssetsCache(
+        existingData?.healthcareFacilityId,
+        data.healthcareFacilityId,
+      );
       console.log('HealthcareAsset updated successfully');
     } catch (error) {
       if (error instanceof UniqueConstraintError) {
@@ -161,6 +189,31 @@ export default class HealthcareAssetImpl implements HealthcareAssetRepository {
   }
 
   async getActiveHealthcareWasteScaleAssets(entityId: number, token: string): Promise<any[]> {
+    const cacheKey = scaleAssetsCacheKey(entityId);
+    try {
+      const cached = await redis.get(cacheKey);
+      if (cached) return JSON.parse(cached);
+    } catch (error) {
+      console.error('Failed to read scale asset cache:', error);
+    }
+
+    const result = await this.fetchActiveHealthcareWasteScaleAssets(entityId, token);
+
+    // Hanya respons sukses yang di-cache; respons tanpa daftar dibiarkan dicoba ulang.
+    if (Array.isArray(result)) {
+      try {
+        await redis.set(cacheKey, JSON.stringify(result), 'EX', scaleAssetsCacheTtl());
+      } catch (error) {
+        console.error('Failed to write scale asset cache:', error);
+      }
+    }
+    return result;
+  }
+
+  private async fetchActiveHealthcareWasteScaleAssets(
+    entityId: number,
+    token: string,
+  ): Promise<any[]> {
     const [assetInventories, healthcareScaleAssets] = await Promise.all([
       getAssetInventories(
         {

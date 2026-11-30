@@ -719,7 +719,8 @@ export default class WasteTreatmentExternalGroupImpl
       | 'operator_recycler'
       | 'operator_waste_bank',
     healthcareFacilityId?: number,
-    wasteStatus?: string,
+    wasteStatus: string[] = [],
+    excludeWasteStatus: string[] = [],
   ): Promise<{
     data: WasteTreatmentExternalGroup[];
     pagination: {
@@ -805,12 +806,32 @@ export default class WasteTreatmentExternalGroupImpl
       // const startUtc = fromZonedTime(`${startDate} 00:00:00`, tz);
       // const endUtc = fromZonedTime(`${endDate} 23:59:59`, tz);
 
+      // excludeWasteStatus: buang grup yang punya bag (mana pun di grup itu) berstatus salah
+      // satu nilai ini. Dipasang di WHERE grup supaya ikut terhitung sebelum LIMIT/OFFSET.
+      // Didukung index idx_waste_bag_treatment_ext_group_status.
+      const excludeWasteStatusCondition =
+        excludeWasteStatus.length > 0
+          ? sequelize.literal(
+              `NOT EXISTS (SELECT 1 FROM \`waste_bag\` AS \`excluded_bag\`` +
+                ` WHERE \`excluded_bag\`.\`waste_treatment_external_group_id\` = \`${WasteTreatmentExternalGroupModel.name}\`.\`id\`` +
+                ` AND \`excluded_bag\`.\`deleted_at\` IS NULL` +
+                ` AND \`excluded_bag\`.\`waste_status\` IN (${excludeWasteStatus
+                  .map((s) => sequelize.escape(s))
+                  .join(', ')}))`,
+            )
+          : undefined;
+
       const { count, rows } = await WasteTreatmentExternalGroupModel.findAndCountAll({
         limit: safeLimit,
         offset: (safePage - 1) * safeLimit,
-        order: [['created_at', 'DESC']],
+        // id sebagai tie-breaker supaya urutan antar page stabil (tidak dobel/terlewat).
+        order: [
+          ['created_at', 'DESC'],
+          ['id', 'DESC'],
+        ],
         distinct: true,
         where: {
+          ...(excludeWasteStatusCondition && { [Op.and]: [excludeWasteStatusCondition] }),
           ...(startDate &&
             endDate && {
               created_at: {
@@ -852,12 +873,12 @@ export default class WasteTreatmentExternalGroupImpl
                 ],
               }),
               ...(healthcareFacilityId && { healthcareFacilityId }),
+              // wasteStatus: hanya bag dengan salah satu status ini, sehingga grup ikut tampil
+              // kalau minimal satu bag-nya cocok (include required: true).
               ...(listStatus && {
-                wasteStatus: wasteStatus
-                  ? wasteStatus
-                  : {
-                      [Op.in]: listStatus,
-                    },
+                wasteStatus: {
+                  [Op.in]: wasteStatus.length > 0 ? wasteStatus : listStatus,
+                },
               }),
               ...(wasteClassificationIds.length > 0 && {
                 wasteClassificationId: {

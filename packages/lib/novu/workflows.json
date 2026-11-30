@@ -1110,6 +1110,110 @@
     ]
   },
   {
+    "name": "Waste Bag Cancelled",
+    "workflowId": "waste-bag-cancelled",
+    "description": "WMS event: waste_bag.waste_bag_cancelled",
+    "tags": [
+      "wms",
+      "waste-bag"
+    ],
+    "active": true,
+    "validatePayload": true,
+    "payloadSchema": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "eventCode": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "title",
+        "message"
+      ]
+    },
+    "steps": [
+      {
+        "type": "in_app",
+        "name": "In-App Notification",
+        "stepId": "in-app",
+        "controlValues": {
+          "subject": "{{payload.title}}",
+          "body": "{{payload.message}}"
+        }
+      },
+      {
+        "type": "push",
+        "name": "Push Notification",
+        "stepId": "push",
+        "controlValues": {
+          "subject": "{{payload.title}}",
+          "body": "{{payload.message}}"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Waste Bag Cancellation Acknowledged",
+    "workflowId": "waste-bag-cancellation-acknowledged",
+    "description": "WMS event: notification.waste_bag_cancellation_acknowledged.message",
+    "tags": [
+      "wms",
+      "waste-bag"
+    ],
+    "active": true,
+    "validatePayload": true,
+    "payloadSchema": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "eventCode": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "title",
+        "message"
+      ]
+    },
+    "steps": [
+      {
+        "type": "in_app",
+        "name": "In-App Notification",
+        "stepId": "in-app",
+        "controlValues": {
+          "subject": "{{payload.title}}",
+          "body": "{{payload.message}}"
+        }
+      },
+      {
+        "type": "push",
+        "name": "Push Notification",
+        "stepId": "push",
+        "controlValues": {
+          "subject": "{{payload.title}}",
+          "body": "{{payload.message}}"
+        }
+      }
+    ]
+  },
+  {
     "name": "Residue Waste Bag Created",
     "workflowId": "waste-bag-residue-created",
     "description": "WMS event: waste_bag.waste_bag_residue_created",

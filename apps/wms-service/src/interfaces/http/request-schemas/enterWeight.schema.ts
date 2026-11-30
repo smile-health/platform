@@ -43,3 +43,12 @@ export const enterWeightSchema = z.object({
     params: z.object({}).optional(),
 });
 
+export const reInputWasteSchema = z.object({
+    body: enterWeightSchemaBody.extend({
+        previousWasteBagQrCodeId: z
+            .string({ error: (iss) => (iss.code === 'invalid_type' && iss.input === undefined ? 'previousWasteBagQrCodeId is required' : undefined) })
+            .min(1, { message: 'previousWasteBagQrCodeId is required' }),
+    }),
+    query: z.object({}).optional(),
+    params: z.object({}).optional(),
+});

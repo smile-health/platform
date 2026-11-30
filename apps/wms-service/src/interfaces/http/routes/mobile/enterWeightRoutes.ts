@@ -4,7 +4,10 @@ import rateLimitter from '../../middlewares/rateLimitter';
 import { authorizeRoles, allRead, onlyAdmin } from '../../middlewares/authorizeRoles';
 import { validateRequest } from '../../middlewares/validateRequest';
 import { enterWeightSchema } from '../../request-schemas/enterWeight.schema';
-import { createWasteController } from '../../controllers/mobile/enterWeightController';
+import {
+    createWasteController,
+    reInputWasteController,
+} from '../../controllers/mobile/enterWeightController';
 
 const router = express.Router();
 
@@ -16,5 +19,8 @@ router.post(
     validateRequest(enterWeightSchema),
     createWasteController,
 );
+
+// Body divalidasi di controller supaya previousWasteBagQrCodeId kosong -> 400.
+router.post('/re-input', authenticate, rateLimitter, authorizeRoles(allRead), reInputWasteController);
 
 export default router;

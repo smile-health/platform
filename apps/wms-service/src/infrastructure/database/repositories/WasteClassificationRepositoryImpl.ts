@@ -305,15 +305,16 @@ export default class WasteClassificationRepositoryImpl implements WasteClassific
 
             // --- Search literal condition (with correct alias) ---
             if (search) {
+                const likeSearch = WasteClassificationModel.sequelize!.escape(`%${search}%`);
                 where[Op.and] = literal(`
                 (
-                    WasteClassificationModel.waste_code LIKE '%${search}%'
-                    OR wasteType.name LIKE '%${search}%'
-                    OR wasteType.description LIKE '%${search}%'
-                    OR wasteGroup.name LIKE '%${search}%'
-                    OR wasteGroup.description LIKE '%${search}%'
-                    OR wasteCharacteristics.name LIKE '%${search}%'
-                    OR wasteCharacteristics.description LIKE '%${search}%'
+                    WasteClassificationModel.waste_code LIKE ${likeSearch}
+                    OR wasteType.name LIKE ${likeSearch}
+                    OR wasteType.description LIKE ${likeSearch}
+                    OR wasteGroup.name LIKE ${likeSearch}
+                    OR wasteGroup.description LIKE ${likeSearch}
+                    OR wasteCharacteristics.name LIKE ${likeSearch}
+                    OR wasteCharacteristics.description LIKE ${likeSearch}
                 )
             `);
             }

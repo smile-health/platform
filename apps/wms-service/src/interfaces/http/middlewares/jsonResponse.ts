@@ -4,6 +4,7 @@ import {
     FailedResponseOptions,
     SuccessOptions,
 } from '../../../shared/types/express';
+import { getBearerToken, isTokenRejectedUpstream } from '../../../shared/utils/rejectedTokens';
 const enum Status {
     success = 'success',
     fail = 'fail',
@@ -60,6 +61,14 @@ export default (req: Request, res: Response, next: NextFunction) => {
             message: error instanceof Error ? error.message : error,
         };
         console.error(error);
+        // SMILE BE sudah menolak token request ini (lihat smileBeHttp), jadi error
+        // server di sini sebenarnya akibat token tidak valid, bukan bug WMS.
+        if (
+            (option?.statusCode ?? 500) >= 500 &&
+            isTokenRejectedUpstream(getBearerToken(req.headers.authorization))
+        ) {
+            return res.fail('Invalid or expired token', { isUnauthorizedError: true });
+        }
         if (option?.statusCode) {
             return res.status(option.statusCode).json(resObj);
         }

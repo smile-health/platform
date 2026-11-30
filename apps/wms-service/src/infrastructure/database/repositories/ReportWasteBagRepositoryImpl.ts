@@ -10,6 +10,7 @@ import {
 } from '../../../domain/entities/WasteBagTrackingHistory';
 import { WasteBagLogBook, WasteGroupDetails } from '../../../domain/entities/WasteBagLogBook';
 import { getLogHistories } from '../../../shared/utils/logHistories';
+import { parseDateOnly } from '../../../shared/utils/dateOnly';
 
 const WIB_OFFSET_HOURS = 7;
 
@@ -85,10 +86,12 @@ export default class ReportWasteBagRepositoryImpl implements ReportWasteBagRepos
         whereClauses.push(`wb.transporter_id = :transporterId`);
         replacements.transporterId = transporterId;
       }
-      if (startDate && endDate) {
+      const validStartDate = parseDateOnly(startDate);
+      const validEndDate = parseDateOnly(endDate);
+      if (validStartDate && validEndDate) {
         whereClauses.push(`wb.created_at BETWEEN :startDate AND :endDate`);
-        replacements.startDate = shiftWibBoundaryToUtc(`${startDate} 00:00:00`);
-        replacements.endDate = shiftWibBoundaryToUtc(`${endDate} 23:59:59`);
+        replacements.startDate = shiftWibBoundaryToUtc(`${validStartDate} 00:00:00`);
+        replacements.endDate = shiftWibBoundaryToUtc(`${validEndDate} 23:59:59`);
       }
       if (treatmentStatus) {
         whereClauses.push(

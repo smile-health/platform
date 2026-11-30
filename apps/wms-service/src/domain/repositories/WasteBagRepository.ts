@@ -1,3 +1,4 @@
+import type { Transaction } from 'sequelize';
 import { UserInfo } from '../../shared/types/userInfo';
 import WasteBag from '../entities/WasteBag';
 
@@ -19,6 +20,7 @@ export default interface WasteBagRepository {
     wasteBag: WasteBag,
     token: string,
     isRadioActive: boolean,
+    transaction?: Transaction,
   ): Promise<WasteBag | string>;
   getListTreatment(
     wasteBagQrCodeIds: string[],

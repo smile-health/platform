@@ -29,7 +29,9 @@ export async function getWasteBagLogHistory(
     JOIN waste_bag_audit_trail bat
       ON bat.waste_bag_id = wb.waste_bag_qr_code_id
       AND bat.is_group = 1
+      AND bat.deleted_at IS NULL
     WHERE wb.id = :wasteBagId
+      AND wb.deleted_at IS NULL
     ORDER BY bat.created_at ASC`,
     { replacements: { wasteBagId }, type: QueryTypes.SELECT },
   );

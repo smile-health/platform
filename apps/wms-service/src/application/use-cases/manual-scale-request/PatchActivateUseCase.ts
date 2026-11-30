@@ -8,6 +8,11 @@ export default class PatchManualScaleRequestUseCase {
   constructor(
     private readonly repo: ManualScaleRequestRepository,
     private readonly notificationService: NotificationServiceRepository,
+    // SMILE Health: there is no notification database (notifications live in
+    // Novu), so marking the "request created" notification as read is optional.
+    private readonly notificationRepo?: {
+      markAsReadByActionUrl(type: string, actionUrls: string[]): Promise<number>;
+    },
   ) {}
 
   async execute(
@@ -38,6 +43,18 @@ export default class PatchManualScaleRequestUseCase {
       }
 
       if (typeof data === 'string') return data;
+
+      // Request sudah diproses, notifikasi "request dibuat" tidak perlu ditindaklanjuti lagi
+      if (this.notificationRepo) {
+        try {
+          await this.notificationRepo.markAsReadByActionUrl(
+            NOTIFICATION_EVENT_TYPE.MANUAL_REQUEST_CREATED.type,
+            [NOTIFICATION_EVENT_TYPE.MANUAL_REQUEST_CREATED.actionUrl(data.id!)],
+          );
+        } catch (error) {
+          console.error('Error marking manual request notification as read:', error);
+        }
+      }
 
       const dataUser = await getUsersDetail(processedBy, token);
 

@@ -1,0 +1,336 @@
+import { test, mock, afterEach, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { silenceConsole } from '../../helpers/stubs';
+import redis from '../../../src/infrastructure/cache/redis.client';
+import { makeRes } from '../../helpers/controllerHarness';
+import { spyExecute, plainReq } from '../../helpers/useCaseSpy';
+import CreateQrCodeConfig from '../../../src/application/use-cases/qr-code-config/CreateQrCodeConfig';
+import GetQrCodeConfig from '../../../src/application/use-cases/qr-code-config/GetQrCodeConfig';
+import UpdateQrCodeConfig from '../../../src/application/use-cases/qr-code-config/UpdateQrCodeConfig';
+import DeleteQrCodeConfig from '../../../src/application/use-cases/qr-code-config/DeleteQrCodeConfig';
+import GetAllQrCodeConfigUseCase from '../../../src/application/use-cases/qr-code-config/GetAllQrCodeConfig';
+import CreateHfAsset from '../../../src/application/use-cases/healthcare-facility-asset/CreateHealthcareFacilityAsset';
+import GetHfAsset from '../../../src/application/use-cases/healthcare-facility-asset/GetHealthcareFacilityAsset';
+import UpdateHfAsset from '../../../src/application/use-cases/healthcare-facility-asset/UpdateHealthcareFacilityAsset';
+import DeleteHfAsset from '../../../src/application/use-cases/healthcare-facility-asset/DeleteHealthcareFacilityAsset';
+import UpdateIotHfAsset from '../../../src/application/use-cases/healthcare-facility-asset/UpdateIOTHealthcareFacilityAsset';
+import GetRegion from '../../../src/application/use-cases/region/GetRegion';
+import GetValidationDistanceLimit from '../../../src/application/use-cases/region/GetDistanceLimit';
+import ValidateDistanceEntityLocationUseCase from '../../../src/application/use-cases/entity-location/ValidateDistanceEntityLocation';
+
+silenceConsole();
+afterEach(() => mock.restoreAll());
+after(() => redis.disconnect());
+
+const qr = () => import('../../../src/interfaces/http/controllers/qrCodeConfigController');
+const hf = () => import('../../../src/interfaces/http/controllers/healthcareFacilityAssetController');
+const region = () => import('../../../src/interfaces/http/controllers/regionController');
+const distance = () => import('../../../src/interfaces/http/controllers/mobile/distanceLimitController');
+
+const throwing = (cls: any, method: string, v: unknown) =>
+  mock.method(cls.prototype, method, async () => { throw v; });
+
+test('qrCodeConfig.create: faskes dan pembuat diambil dari user, bukan dari body', async () => {
+  const { createQrCodeConfig } = await qr();
+  const calls = spyExecute(CreateQrCodeConfig, () => ({ id: 1 }));
+  const res = makeRes();
+  await createQrCodeConfig(plainReq({ body: { name: 'a', healthcareFacilityId: 999 } }), res);
+  assert.deepEqual(calls[0][0], { name: 'a', healthcareFacilityId: 7, createdBy: 'uuid-1', updatedBy: 'uuid-1' });
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ id: 1 }] }]);
+  mock.restoreAll();
+  throwing(CreateQrCodeConfig, 'execute', 1);
+  const r2 = makeRes();
+  await createQrCodeConfig(plainReq(), r2);
+  assert.equal(r2.events[0].args[0], 't:common.server-error');
+});
+
+test('qrCodeConfig.getById / update / delete: ID wajib, 404, string validasi, sukses', async () => {
+  const { getQrCodeConfigById, updateQrCodeConfig, deleteQrCodeConfig } = await qr();
+  for (const fn of [getQrCodeConfigById, updateQrCodeConfig, deleteQrCodeConfig]) {
+    const res = makeRes();
+    await fn(plainReq(), res);
+    assert.deepEqual(res.events, [{ k: 'fail', args: ['ID parameter is required'] }]);
+  }
+  let calls = spyExecute(GetQrCodeConfig, () => null);
+  let res = makeRes();
+  await getQrCodeConfigById(plainReq({ params: { id: '4' } }), res);
+  assert.deepEqual(calls[0], ['4']);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['Qr Code Config not found'] }]);
+  mock.restoreAll();
+  spyExecute(GetQrCodeConfig, () => ({ id: 4 }));
+  res = makeRes();
+  await getQrCodeConfigById(plainReq({ params: { id: '4' } }), res);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ id: 4 }] }]);
+  mock.restoreAll();
+  throwing(GetQrCodeConfig, 'execute', new Error('e'));
+  res = makeRes();
+  await getQrCodeConfigById(plainReq({ params: { id: '4' } }), res);
+  assert.equal(res.events[0].k, 'error');
+  mock.restoreAll();
+
+  let ans: unknown = null;
+  calls = spyExecute(UpdateQrCodeConfig, () => ans);
+  res = makeRes();
+  await updateQrCodeConfig(plainReq({ params: { id: '4' }, body: { x: 1 } }), res);
+  assert.deepEqual(calls[0][0], { x: 1, id: 4, healthcareFacilityId: 7, updatedBy: 'uuid-1' });
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['Qr Code Config not found'] }]);
+  ans = 'duplikat';
+  res = makeRes();
+  await updateQrCodeConfig(plainReq({ params: { id: '4' } }), res);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['duplikat', { isValidationError: true }] }]);
+  ans = { ok: 1 };
+  res = makeRes();
+  await updateQrCodeConfig(plainReq({ params: { id: '4' } }), res);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ ok: 1 }] }]);
+  mock.restoreAll();
+  throwing(UpdateQrCodeConfig, 'execute', 'bad');
+  res = makeRes();
+  await updateQrCodeConfig(plainReq({ params: { id: '4' } }), res);
+  assert.equal(res.events[0].args[0], 'bad');
+  mock.restoreAll();
+
+  ans = 0;
+  calls = spyExecute(DeleteQrCodeConfig, () => ans);
+  res = makeRes();
+  await deleteQrCodeConfig(plainReq({ params: { id: '9' } }), res);
+  assert.deepEqual(calls[0][0], { id: 9, deletedBy: 1 });
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['Qr Code Config not found'] }]);
+  ans = { deleted: true };
+  res = makeRes();
+  await deleteQrCodeConfig(plainReq({ params: { id: '9' } }), res);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ deleted: true }] }]);
+  mock.restoreAll();
+  throwing(DeleteQrCodeConfig, 'execute', 5);
+  res = makeRes();
+  await deleteQrCodeConfig(plainReq({ params: { id: '9' } }), res);
+  assert.equal(res.events[0].args[0], 't:common.server-error');
+});
+
+test('qrCodeConfig.getAll: token wajib, bahasa, sort whitelist, entity_id fallback ke user', async () => {
+  const { getAllQrCodeConfigs } = await qr();
+  const calls = spyExecute(GetAllQrCodeConfigUseCase, () => ({ rows: [] }));
+  let res = makeRes();
+  await getAllQrCodeConfigs(plainReq({ headers: {} }), res);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['t:common.missing-token', { isValidationError: true }] }]);
+  res = makeRes();
+  await getAllQrCodeConfigs(plainReq({ headers: { authorization: 'Basic x' } }), res);
+  assert.equal(res.events[0].k, 'fail');
+  assert.equal(calls.length, 0);
+
+  res = makeRes();
+  await getAllQrCodeConfigs(plainReq({ query: { limit: '5', page: '2', search: 's', sourceType: 'INTERNAL', sortBy: 'wasteSourceName', sortOrder: 'DESC', entity_id: '3' }, headers: { authorization: 'Bearer abc', 'accept-language': 'EN-US' } }), res);
+  assert.deepEqual(calls[0], [5, 2, 'abc', 'en', '3', 's', 'INTERNAL', 'wasteSourceName', 'DESC']);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ rows: [] }] }]);
+  await getAllQrCodeConfigs(plainReq({ query: { sortBy: 'drop table', sortOrder: 'asc' }, headers: { authorization: 'Bearer abc', 'accept-language': 'id' } }), makeRes());
+  assert.deepEqual(calls[1].slice(3, 5), ['id', 7]);
+  assert.deepEqual(calls[1].slice(7), ['updated_at', 'ASC']);
+  await getAllQrCodeConfigs(plainReq({ query: { sortBy: 'updatedAt' }, headers: { authorization: 'Bearer abc' } }), makeRes());
+  assert.equal(calls[2][3], 'id');
+  assert.equal(calls[2][7], 'updatedAt');
+  mock.restoreAll();
+  throwing(GetAllQrCodeConfigUseCase, 'execute', new Error('e'));
+  res = makeRes();
+  await getAllQrCodeConfigs(plainReq(), res);
+  assert.equal(res.events[0].k, 'error');
+  mock.restoreAll();
+  throwing(GetAllQrCodeConfigUseCase, 'execute', 8);
+  res = makeRes();
+  await getAllQrCodeConfigs(plainReq(), res);
+  assert.equal(res.events[0].args[0], 't:common.server-error');
+});
+
+test('healthcareFacilityAsset.create/update: faskes default dari user, string -> validasi, null -> 404', async () => {
+  const { createHealthcareFacilityAsset, updateHealthcareFacilityAsset } = await hf();
+  let ans: unknown = 'kode sudah ada';
+  let calls = spyExecute(CreateHfAsset, () => ans);
+  let res = makeRes();
+  await createHealthcareFacilityAsset(plainReq({ user: { user_uuid: 'u', entity_id: 12 }, body: { a: 1 } }), res);
+  assert.deepEqual(calls[0][0], { a: 1, healthcareFacilityId: 12, createdBy: 'u', updatedBy: 'u' });
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['kode sudah ada', { isValidationError: true }] }]);
+  ans = { id: 2 };
+  res = makeRes();
+  await createHealthcareFacilityAsset(plainReq({ user: { user_uuid: 'u', entity_id: 12 }, body: { healthcareFacilityId: 3 } }), res);
+  assert.equal(calls[1][0].healthcareFacilityId, 3);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ id: 2 }] }]);
+  mock.restoreAll();
+  throwing(CreateHfAsset, 'execute', 2);
+  res = makeRes();
+  await createHealthcareFacilityAsset(plainReq(), res);
+  assert.equal(res.events[0].args[0], 't:common.server-error');
+  mock.restoreAll();
+
+  ans = null;
+  calls = spyExecute(UpdateHfAsset, () => ans);
+  res = makeRes();
+  await updateHealthcareFacilityAsset(plainReq({ params: { id: '6' }, user: { user_uuid: 'u', entity_id: 12 }, body: {} }), res);
+  assert.equal(calls[0][0].id, 6);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['HealthcareFacilityAsset not found'] }]);
+  ans = 'invalid';
+  res = makeRes();
+  await updateHealthcareFacilityAsset(plainReq({ params: { id: '6' } }), res);
+  assert.deepEqual(res.events[0].args, ['invalid', { isValidationError: true }]);
+  ans = { id: 6 };
+  res = makeRes();
+  await updateHealthcareFacilityAsset(plainReq({ params: { id: '6' } }), res);
+  assert.equal(res.events[0].k, 'success');
+  mock.restoreAll();
+  throwing(UpdateHfAsset, 'execute', new Error('z'));
+  res = makeRes();
+  await updateHealthcareFacilityAsset(plainReq({ params: { id: '6' } }), res);
+  assert.equal(res.events[0].k, 'error');
+});
+
+test('healthcareFacilityAsset.getById / delete / patch IoT', async () => {
+  const { getHealthcareFacilityAssetById, deleteHealthcareFacilityAsset, patchHealthcareFacilityAsset } = await hf();
+  let calls = spyExecute(GetHfAsset, () => null);
+  let res = makeRes();
+  await getHealthcareFacilityAssetById(plainReq({ params: { id: '15abc' } }), res);
+  assert.deepEqual(calls[0], [15]);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['HealthcareFacilityAsset not found'] }]);
+  mock.restoreAll();
+  spyExecute(GetHfAsset, () => ({ id: 15 }));
+  res = makeRes();
+  await getHealthcareFacilityAssetById(plainReq({ params: { id: '15' } }), res);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ id: 15 }] }]);
+  mock.restoreAll();
+  throwing(GetHfAsset, 'execute', 'x');
+  res = makeRes();
+  await getHealthcareFacilityAssetById(plainReq({ params: { id: '15' } }), res);
+  assert.equal(res.events[0].args[0], 'x');
+  mock.restoreAll();
+
+  let ans: unknown = null;
+  calls = spyExecute(DeleteHfAsset, () => ans);
+  res = makeRes();
+  await deleteHealthcareFacilityAsset(plainReq({ params: { id: '2' } }), res);
+  assert.deepEqual(calls[0][0], { id: 2, deletedBy: 1 });
+  assert.equal(res.events[0].k, 'fail');
+  ans = { ok: 1 };
+  res = makeRes();
+  await deleteHealthcareFacilityAsset(plainReq({ params: { id: '2' } }), res);
+  assert.equal(res.events[0].k, 'success');
+  mock.restoreAll();
+  throwing(DeleteHfAsset, 'execute', 3);
+  res = makeRes();
+  await deleteHealthcareFacilityAsset(plainReq({ params: { id: '2' } }), res);
+  assert.equal(res.events[0].args[0], 't:common.server-error');
+  mock.restoreAll();
+
+  res = makeRes();
+  await patchHealthcareFacilityAsset(plainReq({ params: { id: '2' } }), res);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['is_iot_enable is required', { isValidationError: true }] }]);
+  const iot = spyExecute(UpdateIotHfAsset, () => ({ id: 2 }));
+  for (const v of ['true', '1', 'false', '0', 'x']) await patchHealthcareFacilityAsset(plainReq({ params: { id: '2' }, query: { is_iot_enable: v } }), makeRes());
+  assert.deepEqual(iot.map((c) => c[1]), [true, true, false, false, false]);
+  await patchHealthcareFacilityAsset(plainReq({ params: { id: '2' }, query: { is_iot_enable: ['a'] } }), makeRes());
+  assert.equal(iot[5][1], true);
+  mock.restoreAll();
+  spyExecute(UpdateIotHfAsset, () => null);
+  res = makeRes();
+  await patchHealthcareFacilityAsset(plainReq({ params: { id: '2' }, query: { is_iot_enable: 'true' } }), res);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['HealthcareFacilityAsset not found'] }]);
+  mock.restoreAll();
+  throwing(UpdateIotHfAsset, 'execute', new Error('q'));
+  res = makeRes();
+  await patchHealthcareFacilityAsset(plainReq({ params: { id: '2' }, query: { is_iot_enable: 'true' } }), res);
+  assert.equal(res.events[0].k, 'error');
+});
+
+test('healthcareFacilityAsset.getAll: butuh bearer token, argumen dikonversi; ByEntityId; error promise', async () => {
+  const { getAllHealthcareFacilityAssets, getAllHealthcareFacilityAssetsByEntityId } = await hf();
+  const calls: any[][] = [];
+  mock.method(GetHfAsset.prototype, 'executeAll', async (...a: any[]) => { calls.push(a); return { data: [] }; });
+  let res = makeRes();
+  await getAllHealthcareFacilityAssets(plainReq({ headers: {} }), res);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['t:common.missing-token', { isValidationError: true }] }]);
+  res = makeRes();
+  await getAllHealthcareFacilityAssets(plainReq({ query: { limit: '5', page: '2', search: 'q', healthcareFacilityId: '4', assetType: 'SCALE', manufacturerId: '8', isIotEnable: '1', assetStatus: 'ACTIVE' } }), res);
+  assert.deepEqual(calls[0], [5, 2, 'tok', 'q', 4, 'SCALE', 8, 1, 'ACTIVE']);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ data: [] }] }]);
+  mock.restoreAll();
+  mock.method(GetHfAsset.prototype, 'executeAll', async () => { throw new Error('d'); });
+  res = makeRes();
+  await getAllHealthcareFacilityAssets(plainReq(), res);
+  assert.equal(res.events[0].k, 'error');
+  mock.restoreAll();
+  mock.method(GetHfAsset.prototype, 'executeAll', async () => { throw 4; });
+  res = makeRes();
+  await getAllHealthcareFacilityAssets(plainReq(), res);
+  assert.equal(res.events[0].args[0], 't:common.server-error');
+  mock.restoreAll();
+
+  const by: any[][] = [];
+  mock.method(GetHfAsset.prototype, 'executeAllByEntityId', async (...a: any[]) => { by.push(a); return [1]; });
+  const req = plainReq({ query: { limit: '3', page: '1', search: 's', assetType: 'T', manufacturerId: '2' } });
+  res = makeRes();
+  await getAllHealthcareFacilityAssetsByEntityId(req, res);
+  assert.deepEqual(by[0], [3, 1, req.user, 's', 'T', 2]);
+  assert.deepEqual(res.events, [{ k: 'success', args: [[1]] }]);
+  mock.restoreAll();
+  mock.method(GetHfAsset.prototype, 'executeAllByEntityId', async () => { throw 'oops'; });
+  res = makeRes();
+  await getAllHealthcareFacilityAssetsByEntityId(plainReq(), res);
+  assert.equal(res.events[0].args[0], 'oops');
+});
+
+test('regionController.getRegionById dan distantLimit', async () => {
+  const { getRegionById, distantLimit } = await region();
+  let res = makeRes();
+  await getRegionById(plainReq(), res);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['ID parameter is required'] }]);
+  spyExecute(GetRegion, () => null);
+  res = makeRes();
+  await getRegionById(plainReq({ params: { id: '1' } }), res);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['Region not found'] }]);
+  mock.restoreAll();
+  spyExecute(GetRegion, () => ({ id: 1 }));
+  res = makeRes();
+  await getRegionById(plainReq({ params: { id: '1' } }), res);
+  assert.equal(res.events[0].k, 'success');
+  mock.restoreAll();
+  throwing(GetRegion, 'execute', 6);
+  res = makeRes();
+  await getRegionById(plainReq({ params: { id: '1' } }), res);
+  assert.equal(res.events[0].args[0], 't:common.server-error');
+  mock.restoreAll();
+
+  const calls = spyExecute(GetValidationDistanceLimit, () => ({ valid: true }));
+  res = makeRes();
+  await distantLimit(plainReq({ query: { lat1: '1.5', lon1: '2', lat2: '3', lon2: '4', type: 'TP' } }), res);
+  assert.deepEqual(calls[0], [1.5, 2, 3, 4, 'TP', 7]);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ valid: true }] }]);
+  // type tidak valid: fail dikirim lalu use case tetap dipanggil (perilaku saat ini)
+  res = makeRes();
+  await distantLimit(plainReq({ query: { type: 'ZZ' } }), res);
+  assert.deepEqual(res.events[0], { k: 'fail', args: ['Type is not correct HF / TP / TRM '] });
+  assert.ok(Number.isNaN(calls[1][0]));
+  mock.restoreAll();
+  throwing(GetValidationDistanceLimit, 'execute', new Error('n'));
+  res = makeRes();
+  await distantLimit(plainReq(), res);
+  assert.equal(res.events[0].k, 'error');
+  mock.restoreAll();
+  throwing(GetValidationDistanceLimit, 'execute', null);
+  res = makeRes();
+  await distantLimit(plainReq(), res);
+  assert.equal(res.events[0].args[0], 't:common.server-error');
+});
+
+test('mobile validateDistanceLimit: null -> fail, error memakai pesan Error atau generik', async () => {
+  const { validateDistanceLimit } = await distance();
+  const calls = spyExecute(ValidateDistanceEntityLocationUseCase, () => null);
+  let res = makeRes();
+  await validateDistanceLimit(plainReq({ body: { id: 1, longitude: 2, latitude: 3 } }), res);
+  assert.deepEqual(calls[0], [1, 2, 3]);
+  assert.deepEqual(res.events, [{ k: 'fail', args: ['Data location not found'] }]);
+  mock.restoreAll();
+  spyExecute(ValidateDistanceEntityLocationUseCase, () => ({ withinLimit: true }));
+  res = makeRes();
+  await validateDistanceLimit(plainReq({ body: { id: 1 } }), res);
+  assert.deepEqual(res.events, [{ k: 'success', args: [{ withinLimit: true }] }]);
+  // sinkron: throw sebelum promise (body undefined) ditangkap catch
+  res = makeRes();
+  await validateDistanceLimit(plainReq({ body: undefined }), res);
+  assert.deepEqual(res.events, [{ k: 'error', args: [res.events[0].args[0]] }]);
+  assert.equal(typeof res.events[0].args[0], 'string');
+});

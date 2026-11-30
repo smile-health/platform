@@ -35,6 +35,17 @@ export const NOTIFICATION_EVENT_TYPE = {
             `Contract ${data.contract_id} has compliance issues that require review.`,
     },
 
+    WASTE_BAG_CANCELLED: {
+        type: 'waste_bag.waste_bag_cancelled',
+        title: 'Waste Bag Cancelled',
+        message: (data: any) =>
+            `Pembatalan kantong limbah ${data.waste_bag_id} dari ${data.cancelled_by_name} pada ${data.healthcare_facility_name}.`,
+    },
+    WASTE_BAG_CANCELLATION_ACKNOWLEDGED: {
+        // Key i18n: message disimpan sebagai JSON, diterjemahkan saat list notifikasi.
+        type: 'notification.waste_bag_cancellation_acknowledged.message',
+        title: 'notification.waste_bag_cancellation_acknowledged.title',
+    },
     WASTE_BAG_RESIDUE_CREATED: {
         type: 'waste_bag.waste_bag_residue_created',
         title: 'Residue Waste Bag Created',
@@ -242,6 +253,7 @@ export const NOTIFICATION_EVENT_TYPE = {
         type: 'manual_request.manual_request_created',
         title: 'Manual Weighing Request Submitted',
         message: (data: any) => `A manual weighing request has been submitted by ${data.name}`,
+        actionUrl: (id: number | string) => `/manual-scale/activate?id=${id}&status=`,
     }, // ✅
     MANUAL_REQUEST_APPROVED: {
         type: 'manual_request.manual_request_approved',
@@ -291,6 +303,12 @@ export const NOTIFICATION_EVENT_TYPE = {
         message: (data: any) => `Bast number ${data.bastNo} is ready to review`,
     }, // ✅
 } as const;
+
+/** Notifikasi pembatalan kantong limbah; disembunyikan untuk admin dinkes provinsi/kabko. */
+export const WASTE_BAG_CANCELLATION_NOTIFICATION_TYPES: string[] = [
+    NOTIFICATION_EVENT_TYPE.WASTE_BAG_CANCELLED.type,
+    NOTIFICATION_EVENT_TYPE.WASTE_BAG_CANCELLATION_ACKNOWLEDGED.type,
+];
 
 // Type definitions
 export type NotificationEventType = keyof typeof NOTIFICATION_EVENT_TYPE;

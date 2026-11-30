@@ -10,9 +10,11 @@ rollback option; this service replaces it as the `/wms/` backend.
 ## Provenance
 
 - Application code: copied without history from the upstream WMS backend,
-  branch `prod-pusdatin`, commit `a62f7666`.
+  branch `prod-pusdatin`, commit `a62f7666`, then synced to branch `dev`,
+  commit `bf733ad1` (waste bag cancellation, re-weigh/re-input, SIMRS daily
+  aggregate, scan-qr-code hardening, unit tests).
 - Database migrations (`db/`): the upstream WMS database-migrations project,
-  branch `main`, commit `c27f6e52`, plus the SMILE Health additions listed
+  branch `dev`, commit `2be8fdcf`, plus the SMILE Health additions listed
   below.
 
 SMILE Health changes on top of upstream:
@@ -28,6 +30,13 @@ SMILE Health changes on top of upstream:
 - Notifications are triggered on Novu directly
   (`src/infrastructure/queue/rabbitmq/publishers/`). There is no notification
   database and no `/notification` API; the web app uses the Novu Inbox.
+  Event types map to Novu workflows in `notificationWorkflowMap.ts`; the
+  workflows live in `packages/lib/novu/workflows.json` (import them with
+  `packages/lib/novu/import-workflows.ts` after adding one). Upstream's
+  "mark the manual-request notification as read" step is skipped.
+- Every call to SMILE (`/core/*`, `/auth/*`, `/wms/*`) goes through
+  `smileApiUrl()`, also on the upstream `smileBeHttp` client (which turns an
+  upstream 401 into a 401 for the caller).
 - RabbitMQ URL is built from `RABBITMQ_HOST/PORT/USERNAME/PASSWORD`
   (`AMQP_SERVER` or a full `amqp://` `RABBITMQ_HOST` still work).
 - S3 endpoint from `AWS_ENDPOINT`, else from `MINIO_ENDPOINT`/`MINIO_PORT`,
@@ -40,6 +49,11 @@ SMILE Health changes on top of upstream:
   tables to `utf8mb4_0900_ai_ci` (MySQL 8 default). Some early migrations
   use `./db/migrations-sql/...` paths and the soft-delete migration avoids
   MariaDB-only `ADD COLUMN IF NOT EXISTS`.
+- Upstream ships three schema changes as manual SQL (`docs/db/*.sql`); here
+  they are migrations: `20261130000000-manual_scale_request_add_expired_status`,
+  `20261130010000-add_entities_code_index`,
+  `20261130020000-add_waste_bag_cancellation_hf_qr_reason_index` (the index
+  ones skip when the index already exists).
 
 ## Environment
 
@@ -55,7 +69,7 @@ All names are in `.env.example`. Required for a normal run:
 | Storage | `S3_BUCKET`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AWS_REGION`, `AWS_ENDPOINT` or `MINIO_ENDPOINT` + `MINIO_PORT` (+ `MINIO_USE_SSL`), `MANIFEST_*` |
 | Core | `CORE_API_URL`; `SMILE_BE_URL` (fallback, and still used by `thirdPartyClient.ts` for `/core/*` lookups), `ENDPOINT_VALIDATION_TOKEN`, `SMILE_USERNAME`, `SMILE_PASSWORD` |
 | Notifications | `NOVU_SECRET_KEY`, `NOTIF_LANG`, `EMAIL_LANG` |
-| Misc | `IS_ASSET_NEW`, `LIMIT_CRON_INACTIVE_USER`, `LIMIT_CRON_INACTIVE_USER_WASTE_BAG`, `PERF_LOG` |
+| Misc | `IS_ASSET_NEW`, `LIMIT_CRON_INACTIVE_USER`, `LIMIT_CRON_INACTIVE_USER_WASTE_BAG`, `LIMIT_CRON_AUTO_ACK_WASTE_BAG_CANCELLATION`, `SCALE_ASSET_CACHE_TTL`, `PERF_LOG` |
 
 ## Development
 

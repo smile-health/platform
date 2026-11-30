@@ -318,6 +318,16 @@ export const NOTIFICATION_TYPE: { id: number; title: string; type: string }[] = 
     title: 'Sterilization Completed',
     type: 'waste_bag_treatment_group.waste_bag_treatment_group_sterilised',
   },
+  {
+    id: 24,
+    title: 'Waste Bag Cancelled',
+    type: 'waste_bag.waste_bag_cancelled',
+  },
+  {
+    id: 25,
+    title: 'Waste Bag Cancellation Acknowledged',
+    type: 'notification.waste_bag_cancellation_acknowledged.message',
+  },
 ];
 
 export const WASTE_STATUS: Record<string, string> = {

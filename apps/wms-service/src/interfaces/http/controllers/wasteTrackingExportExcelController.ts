@@ -297,7 +297,7 @@ export async function getWasteGroupExportExcel(req: Request, res: Response): Pro
 
 export async function getWasteExternalExportExcel(req: Request, res: Response): Promise<void> {
   try {
-    const { startDate, endDate, provinceId, regencyId, healthcareFacilityId } = req.query;
+    const { startDate, endDate, provinceId, regencyId, healthcareFacilityId, search } = req.query;
 
     if (!startDate || !endDate) {
       throw new Error('startDate and endDate are required.');
@@ -330,6 +330,7 @@ export async function getWasteExternalExportExcel(req: Request, res: Response): 
       Number(provinceId?.toString()),
       Number(regencyId?.toString()),
       Number(resolvedHealthcareId?.toString()),
+      search?.toString(),
     );
 
     const buffer: Buffer = Buffer.isBuffer(result) ? result : Buffer.from(result as ArrayBuffer);

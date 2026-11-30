@@ -23,6 +23,11 @@
     },
     "waste": {
         "error": {
+            "QR_CODE_CANCELLED": "This QR code has been cancelled. Please use a new QR code.",
+            "QR_CODE_NOT_FOUND": "QR Code Waste Bag not found",
+            "ALREADY_REGISTERED": "QR Code is already registered on wastebag",
+            "WASTE_WEIGHT_UNCHANGED": "The waste weight is unchanged. Please check the new weight.",
+            "WASTE_CHARACTERISTIC_UNCHANGED": "The waste characteristic is unchanged. Please check the new characteristic.",
             "WASTE_TRANSPORTATION_GROUP_NOT_FOUND": "Waste Transportation External Group Ids and QR CodeIds cannot be empty",
             "TRANSPORTATION_GROUP_NOT_FOUND": "Waste Transportation External Group not found",
             "GROUP_ID_NOT_FOUND": "Group id not found",
@@ -179,6 +184,10 @@
     },
     "waste-bag-qrcode": {
         "error": {
+            "CANCELLED": "This QR code has been cancelled. Please use a new QR code.",
+            "NOT_IN_REWEIGH_LIST": "This QR code is not in the Re-weigh list.",
+            "CANCELLED_WRONG_CHARACTERISTIC": "This bag was cancelled for an incorrect characteristic. Re-weigh it by scanning a new label.",
+            "CANCELLED_REPLACED": "This QR code has been cancelled.",
             "RADIOACTIVE_STILL_IN_STORAGE": "The radioactive waste is still in the storage period and cannot be processed yet",
             "ALREADY_REGISTERED": "QR Code is already registered on wastebag",
             "NOT_FOUND_WS": "Waste Source with not found",
@@ -290,6 +299,14 @@
             "title": "Waste Generation Below Monthly Projection",
             "message": "Waste generation for {{waste_characteristic}} at entity {{entity_name}} as of the 15th of this month is {{total_weight}} kg, below the projected {{projection_weight}} kg (last 3 months average: {{avg_weight}} kg/month)."
         },
+        "waste_bag_cancelled": {
+            "title": "Waste Bag Cancelled",
+            "message": "Cancellation of waste bag {{waste_bag_id}} was submitted by {{cancelled_by_name}}"
+        },
+        "waste_bag_cancellation_acknowledged": {
+            "title": "Waste Bag Cancellation Acknowledged",
+            "message": "Cancellation of waste bag {{waste_bag_id}} has been acknowledged by {{acknowledged_by_name}}."
+        },
         "update_status_manual_weighing_approval": {
             "title": "Manual Weighing Request Expired",
             "message": "Manual weighing request expired due to no approval follow-up within 24 hours."
@@ -304,7 +321,8 @@
         "manual_request_rejected": "Manual Weighing Request Rejected"
     },
     "waste_bag": {
-        "waste_bag_in_external_temporary_storage": "Waste Moved to External Temporary Storage"
+        "waste_bag_in_external_temporary_storage": "Waste Moved to External Temporary Storage",
+        "waste_bag_cancelled": "Waste Bag Cancelled"
     },
     "waste_bag_group": {
         "waste_bag_group_in_cold_storage": "Waste Group In Cold Storage"
@@ -357,6 +375,20 @@
         "LANDFILLED": "Landfilled",
         "COLLECTED": "Collected",
         "DISPOSED": "Disposed"
+    },
+    "waste-bag-cancellation": {
+        "error": {
+            "WASTE_BAG_NOT_FOUND": "Waste bag not found",
+            "FORBIDDEN_ENTITY_MISMATCH": "Waste bag does not belong to your healthcare facility",
+            "FORBIDDEN_ROLE": "Your role is not allowed to perform this action",
+            "INVALID_WASTE_BAG_STATUS": "Only stored waste bags can be cancelled",
+            "WASTE_BAG_ALREADY_GROUPED": "Waste bag is already grouped and cannot be cancelled",
+            "CANCELLATION_NOT_FOUND": "Waste bag cancellation not found",
+            "ACKNOWLEDGE_EXPIRED": "Acknowledge period has expired, the cancellation was acknowledged by the system",
+            "PREVIOUS_WASTE_BAG_NOT_CANCELLED": "Previous waste bag was not cancelled due to wrong characteristic",
+            "PREVIOUS_WASTE_BAG_ALREADY_CORRECTED": "Previous waste bag has already been re-input",
+            "PREVIOUS_WASTE_BAG_REPLACED": "This QR code has been cancelled."
+        }
     },
     "entity_tag": {
         "label": {

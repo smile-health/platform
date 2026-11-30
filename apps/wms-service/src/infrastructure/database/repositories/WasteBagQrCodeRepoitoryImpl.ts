@@ -1,3 +1,4 @@
+import { Op } from 'sequelize';
 import WasteBagQrCode from '../../../domain/entities/WasteBagQrCode';
 import { WasteBagQrCodeModel, WasteBagQrCodeAttributes } from '../models/WasteBagQrCodeModel';
 import WasteBagQrCodeRepository from '../../../domain/repositories/WasteBagQrCodeRepository';
@@ -125,6 +126,12 @@ export default class WasteBagQrCodeRepositoryImpl implements WasteBagQrCodeRepos
     entityId: number,
   ): Promise<WasteBagQrCode | null | string> {
     try {
+      // Kepemilikan dicek dulu supaya status kantong faskes lain tidak bocor (PIC1060-16827).
+      const label = await this.getWasteBagQrCodeLabel(id, entityId);
+      if (!label && (await this.isQrCodeOfOtherFacility(id, entityId))) {
+        return 'FORBIDDEN_ENTITY_MISMATCH';
+      }
+
       const checkWastebag = await WasteBagModel.findOne({
         where: {
           wasteBagQrCodeId: id,
@@ -158,6 +165,47 @@ export default class WasteBagQrCodeRepositoryImpl implements WasteBagQrCodeRepos
         }
       }
 
+      // QR kantong yang sudah di-soft delete (mis. batal salah karakteristik) tidak boleh dipakai lagi.
+      const deletedWastebag = await WasteBagModel.findOne({
+        where: { wasteBagQrCodeId: id, deletedAt: { [Op.ne]: null } },
+        attributes: ['id'],
+        paranoid: false,
+      });
+      if (deletedWastebag) return 'CANCELLED';
+
+      if (!label) return 'NOT_FOUND';
+
+      label.scheduledStorageEndDatetime = checkWastebag?.dataValues?.scheduledStorageEndDatetime;
+      return label;
+    } catch (error) {
+      console.error('Error retrieving waste bag qr code:', error);
+      throw new Error('Error retrieving waste bag qr code');
+    }
+  }
+
+  async hasActiveWasteBag(qrCode: string): Promise<boolean> {
+    const count = await WasteBagModel.count({ where: { wasteBagQrCodeId: qrCode } });
+    return count > 0;
+  }
+
+  async isQrCodeOfOtherFacility(qrCode: string, entityId: number): Promise<boolean> {
+    const count = await WasteBagQrCodeModel.count({
+      where: { qrCode, healthcareFacilityId: { [Op.ne]: entityId } },
+    });
+    return count > 0;
+  }
+
+  async getQrCodeOwnerFacilityId(qrCode: string): Promise<number | null> {
+    const row = await WasteBagQrCodeModel.findOne({
+      where: { qrCode },
+      attributes: ['healthcareFacilityId'],
+    });
+    const owner = row?.get('healthcareFacilityId');
+    return owner == null ? null : Number(owner);
+  }
+
+  async getWasteBagQrCodeLabel(qrCode: string, entityId: number): Promise<WasteBagQrCode | null> {
+    try {
       let existingDatas = await WasteBagQrCodeModel.findOne({
         attributes: [
           'id',
@@ -169,7 +217,7 @@ export default class WasteBagQrCodeRepositoryImpl implements WasteBagQrCodeRepos
           'createdBy',
         ],
         where: {
-          qrCode: id,
+          qrCode,
           healthcareFacilityId: entityId,
         },
         include: [
@@ -241,7 +289,7 @@ export default class WasteBagQrCodeRepositoryImpl implements WasteBagQrCodeRepos
       });
 
       if (!existingDatas) {
-        return 'NOT_FOUND';
+        return null;
       }
 
       const existingData = existingDatas.get({ plain: true });
@@ -322,10 +370,9 @@ export default class WasteBagQrCodeRepositoryImpl implements WasteBagQrCodeRepos
               },
             }
           : undefined,
-        scheduledStorageEndDatetime: checkWastebag?.dataValues?.scheduledStorageEndDatetime,
       });
     } catch (error) {
-      console.error('Error retrieving waste bag qr code:', error);
+      console.error('Error retrieving waste bag qr code label:', error);
       throw new Error('Error retrieving waste bag qr code');
     }
   }

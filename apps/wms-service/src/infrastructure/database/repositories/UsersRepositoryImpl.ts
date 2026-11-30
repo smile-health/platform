@@ -86,7 +86,6 @@ export default class UsersRepositoryImpl implements UsersRepository {
             const entityWhere: WhereOptions<any> = {};
 
             // ----------------- FILTER USERS -----------------
-            if (entityTypeId) whereClause['entity_type_id'] = entityTypeId;
             if (userId) whereClause['id'] = userId;
             if (entityId) whereClause['entity_id'] = entityId;
             if (role) {
@@ -108,6 +107,8 @@ export default class UsersRepositoryImpl implements UsersRepository {
             }
 
             // ----------------- FILTER ENTITIES -----------------
+            // Tipe entitas ada di tabel entities, bukan users (PIC1060-16851).
+            if (entityTypeId) entityWhere['entity_type_id'] = entityTypeId;
             if (provinceId) entityWhere['province_id'] = provinceId;
             if (regencyId) entityWhere['regency_id'] = regencyId;
 
@@ -180,8 +181,9 @@ export default class UsersRepositoryImpl implements UsersRepository {
                 },
             };
         } catch (error) {
+            // Jangan teruskan pesan SQL/ORM mentah ke client.
             console.error('Error fetching Users:', error);
-            throw new Error(error instanceof Error ? error.message : 'Failed to fetch Users');
+            throw new Error('Failed to fetch Users');
         }
     }
 }

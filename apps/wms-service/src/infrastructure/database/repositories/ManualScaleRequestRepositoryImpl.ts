@@ -225,7 +225,16 @@ export default class ManualScaleRequestRepositoryImpl implements ManualScaleRequ
 
       const plainData = existingData.get({ plain: true });
       if (plainData.status !== 'WAITING_FOR_APPROVAL') {
-        return 'Only requests with status WAITING_FOR_APPROVAL can be processed';
+        switch (plainData.status) {
+          case 'APPROVED':
+            return 'Manual weighing request has already been approved';
+          case 'REJECTED':
+            return 'Manual weighing request has already been rejected';
+          case 'EXPIRED':
+            return 'Manual weighing request has expired';
+          default:
+            return 'Only requests with status WAITING_FOR_APPROVAL can be processed';
+        }
       }
 
       const updatedData = await existingData.update({

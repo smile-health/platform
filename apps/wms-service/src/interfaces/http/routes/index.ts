@@ -38,6 +38,8 @@ import usersRoutes from './usersRoutes';
 import assetDongle from './assetDongleRoutes';
 import speedRoutes from './speedRoutes';
 import wasteStatusRoutes from './wasteStatusRoutes';
+import wasteBagCancellationRoutes from './wasteBagCancellationRoutes';
+import simrsRoutes from './simrsRoutes';
 
 export const v1Router = Router();
 
@@ -82,3 +84,5 @@ v1Router.use('/healthcare-asset', healthcareAssetRoutes);
 v1Router.use('/users', usersRoutes);
 v1Router.use('/asset-dongle', assetDongle);
 v1Router.use('/speed', speedRoutes);
+v1Router.use('/waste-bag-cancellation', wasteBagCancellationRoutes);
+v1Router.use('/simrs', simrsRoutes);

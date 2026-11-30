@@ -154,6 +154,7 @@ export async function activateManualScaleRequest(req: Request, res: Response): P
 
     const repo = new ManualScaleRequestRepositoryImpl();
     const notif = new NotificationPublisher();
+    // SMILE Health: no notification DB, so no notification repository.
     const useCase = new PatchManualScaleRequestUseCase(repo, notif);
 
     if (!req.user?.user_uuid) {

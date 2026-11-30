@@ -29,6 +29,7 @@ export async function getLogHistories(
                     (a.data_source = 'EX' AND wb.waste_transportation_external_group_id = a.id)
                 )
             WHERE a.group_id = :wasteGroupNumber
+                AND wb.deleted_at IS NULL
             LIMIT 1;
         `;
         const bag = await sequelize.query<{ id: number }>(findBagSql, {
@@ -71,7 +72,7 @@ export async function getLogHistories(
             JOIN waste_classification wc ON wc.id = wb.waste_classification_id
             LEFT JOIN waste_transportation_external_group wteg ON wteg.id = wb.waste_transportation_external_group_id
             LEFT JOIN waste_treatment_group wtg ON wtg.id = wb.waste_treatment_group_id
-            WHERE wb.id = :wasteBagId
+            WHERE wb.id = :wasteBagId AND wb.deleted_at IS NULL
             UNION ALL
             SELECT
                 wb.waste_bag_qr_code_id,
@@ -100,6 +101,7 @@ export async function getLogHistories(
                         ON FIND_IN_SET(wtg.id, wb.waste_group_ids) > 0
                     WHERE wb.id = :wasteBagId
                         AND wb.waste_group_ids IS NOT NULL
+                        AND wb.deleted_at IS NULL
                 ) a
                 LEFT JOIN (
                     SELECT
@@ -109,12 +111,14 @@ export async function getLogHistories(
                         count(a.id) totalBags
                     FROM waste_bag a
                     WHERE waste_treatment_group_id = a.id
+                        AND a.deleted_at IS NULL
                 ) sub ON sub.waste_treatment_group_id = a.id
             ) z
             WHERE z.id = wb.waste_treatment_group_id
+                AND wb.deleted_at IS NULL
         ) a
         JOIN waste_bag_audit_trail b
-            ON b.waste_bag_id = a.waste_bag_qr_code_id AND b.is_group = 1
+            ON b.waste_bag_id = a.waste_bag_qr_code_id AND b.is_group = 1 AND b.deleted_at IS NULL
         GROUP BY b.waste_bag_status
         ORDER BY b.created_at asc
     `;
