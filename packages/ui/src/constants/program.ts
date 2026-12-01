@@ -207,6 +207,7 @@ export const IconPrograms: Record<string, string> = {
   'malaria': '/images/icon-programs/SMILE_MALARIA.png',
   'tb': '/images/icon-programs/SMILE_TUBERKOLOSIS.png',
   'hiv': '/images/icon-programs/SMILE_HIV.png',
+  'bmhp-skrining': '/images/icon-programs/SMILE_CKG.png',
   'diare': '/images/icon-programs/SMILE_DIARE.png',
   'kusta': '/images/icon-programs/SMILE_KUSTA.png',
   'frambusia': '/images/icon-programs/SMILE_FRAMBUSIA.png',
