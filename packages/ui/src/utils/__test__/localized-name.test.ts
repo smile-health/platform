@@ -37,6 +37,17 @@ describe('getLocalizedProgramName', () => {
     )
   })
 
+  it('translates every program seeded from the prod master', () => {
+    const ar = (key: string, name: string) =>
+      getLocalizedProgramName({ key, name }, 'ar')
+    expect(ar('dengue', 'DENGUE')).toBe('حمى الضنك')
+    expect(ar('Haji', 'HAJI')).toBe('الحج')
+    expect(ar('Antivenom', 'ANTIVENOM')).toBe('مضاد السموم')
+    expect(ar('kesling', 'KESEHATAN LINGKUNGAN')).toBe('الصحة البيئية')
+    expect(getLocalizedProgramName('KESEHATAN JIWA', 'ar')).toBe('الصحة النفسية')
+    expect(getLocalizedProgramName('KANKER', 'ar')).toBe('السرطان')
+  })
+
   it('accepts regional language codes', () => {
     expect(getLocalizedProgramName({ key: 'tb', name: 'TB' }, 'ar-SA')).toBe(
       'السل'
@@ -121,6 +132,11 @@ describe('getLocalizedActivityName', () => {
     )
     expect(getLocalizedActivityName('Lanjutan & Khusus', 'ar')).toBe('المتابعة والخاص')
     expect(getLocalizedActivityName('COVID-19', 'ar')).toBe('كوفيد-19')
+    expect(getLocalizedActivityName('Haji - Program', 'ar')).toBe('الحج - البرنامج')
+    expect(getLocalizedActivityName('Pemeriksaan Air', 'ar')).toBe('فحص المياه')
+    expect(getLocalizedActivityName('Pencegahan/PrEP', 'ar')).toBe(
+      'الوقاية - العلاج الوقائي قبل التعرض (PrEP)'
+    )
   })
 
   it('keeps unknown names, non-strings and other languages', () => {
