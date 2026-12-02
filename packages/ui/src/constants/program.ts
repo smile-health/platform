@@ -216,6 +216,9 @@ export const IconPrograms: Record<string, string> = {
   'keswa': '/images/icon-programs/SMILE_KESWA.png',
   'hepatitis': '/images/icon-programs/SMILE_HEPATITIS.png',
   'waste-management': '/images/icon-programs/SMILE_WMS.png',
+  // Key program di DB SMILE Health memakai garis bawah.
+  'waste_management': '/images/icon-programs/SMILE_WMS.png',
+  'immunization_beneficiaries': '/images/icon-programs/SMILE_IMUNISASI.png',
   'kesling': '/images/icon-programs/SMILE_KESLING.png',
   'kesga': '/images/icon-programs/SMILE_KIA.png',
   'rabies': '/images/icon-programs/SMILE_RABIES.png',
