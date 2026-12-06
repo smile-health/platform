@@ -65,6 +65,10 @@
     },
     "information_type": {
       "label": "Jenis Informasi"
+    },
+    "batch": {
+      "label": "Batch",
+      "placeholder": "Batch"
     }
   },
   "column": {
@@ -89,7 +93,8 @@
       "real": "Riil"
     },
     "opname_recap": "Progres Material Wajib",
-    "display_in_dashboard": "Tampilan di Dasbor"
+    "display_in_dashboard": "Tampilan di Dasbor",
+    "no": "No."
   },
   "last_updated_at": "Terakhir diperbarui pada"
 }

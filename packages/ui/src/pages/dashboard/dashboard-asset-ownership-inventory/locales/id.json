@@ -24,6 +24,14 @@
       "regency": "Dinkes Kab/Kota",
       "entity": "Puskesmas",
       "hospital": "RS/KKP/TNI/Polri"
+    },
+    "summary": {
+      "vaccine_refrigerator": "Total Vaccine Refrigerator",
+      "freezer": "Total Freezer",
+      "cold_room": "Total Cold Room",
+      "freezer_room": "Total Freezer Room",
+      "ultra_low_temperature": "Total Ultra-Low Temperature",
+      "total_asset": "Total Aset"
     }
   },
   "description": {
@@ -153,6 +161,8 @@
       "in_transit": "Jumlah Stok Belum Diterima",
       "min": "Min Stok",
       "max": "Max Stok"
-    }
+    },
+    "no": "No",
+    "total": "Total"
   }
 }

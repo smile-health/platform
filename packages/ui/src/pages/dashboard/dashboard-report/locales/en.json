@@ -43,6 +43,7 @@
     "disposal": "Disposal",
     "closing": "Rest of Logistics",
     "total": "Total Coverage",
-    "vaccine_ip": "IP Vaccines"
+    "vaccine_ip": "IP Vaccines",
+    "no": "No."
   }
 }

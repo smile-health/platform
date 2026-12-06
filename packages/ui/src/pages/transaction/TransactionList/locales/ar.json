@@ -112,7 +112,7 @@
     "patient_from": "المريض من رمز الدفعة",
     "identity_type": "نوع الهوية",
     "patient_id": "ID المريض",
-    "nik": "NIK",
+    "nik": "رقم الهوية الوطنية (NIK)",
     "passport": "جواز السفر",
     "vaccination_method": "طريقة التطعيم",
     "vaccination_sequence": "تسلسل التطعيم"
@@ -168,7 +168,7 @@
     "patient_identity": {
       "title": "هوية المريض",
       "number": "رقم الهوية",
-      "nik": "NIK",
+      "nik": "رقم الهوية الوطنية (NIK)",
       "passport": "جواز السفر",
       "fullname": "الاسم الكامل",
       "gender": "الجنس",

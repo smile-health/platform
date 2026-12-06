@@ -22,7 +22,7 @@ export function getDashboardTabs(t: TFunction<'dashboardOrder'>) {
     },
     {
       id: DashboardOrderTabType.Material,
-      label: 'Material',
+      label: t('title.tabs.material'),
     },
     {
       id: DashboardOrderTabType.Entity,

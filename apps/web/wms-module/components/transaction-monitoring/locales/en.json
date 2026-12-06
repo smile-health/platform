@@ -56,7 +56,8 @@
     "batch": {
       "code": "Batch Code",
       "expired": "Batch Expired Date"
-    }
+    },
+    "no": "No."
   },
   "filter": {
     "date_range": {

@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useTranslation } from "react-i18next"
 import { Dialog, DialogCloseButton, DialogContent, DialogFooter, DialogHeader } from "#components/dialog"
 import { StockExtermination } from "../types/disposal"
@@ -56,7 +57,7 @@ const DisposalDetailModalReason: React.FC<Props> = ({ data, handleClose }) => {
                     return (
                       <tr key={`${item.id}-pembuangan`}>
                         <td style={{ minWidth: 120, maxWidth: '85%' }} className="ui:text-left">
-                          {language === 'en' ? item.transaction_reason?.title_en || '-' : item.transaction_reason?.title || '-'}
+                          {language === 'en' ? item.transaction_reason?.title_en || '-' : getLocalizedMasterName(item.transaction_reason?.title, language) || '-'}
                         </td>
                         <td className="ui:px-2">:</td>
                         <td className="ui:text-left">{item.extermination_discard_qty}</td>
@@ -79,7 +80,7 @@ const DisposalDetailModalReason: React.FC<Props> = ({ data, handleClose }) => {
                     return (
                       <tr key={`${item.id}-penerimaan`}>
                         <td style={{ minWidth: 120, maxWidth: '85%' }} className="ui:text-left">
-                          {language === 'en' ? item.transaction_reason?.title_en || '-' : item.transaction_reason?.title || '-'}
+                          {language === 'en' ? item.transaction_reason?.title_en || '-' : getLocalizedMasterName(item.transaction_reason?.title, language) || '-'}
                         </td>
                         <td className="ui:px-2">:</td>
                         <td className="ui:text-left">{item.extermination_received_qty}</td>

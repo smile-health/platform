@@ -36,7 +36,7 @@ export default function ExcursionByColdStorageTypeChart({
   const chartData = {
     labels: items.map((item) => [
       item.asset_type ?? '-',
-      `(${item.min_temp}°C to ${item.max_temp}°C)`,
+      `(${t('charts.temp_range', { min: item.min_temp, max: item.max_temp })})`,
     ]),
     datasets: [
       {
@@ -115,7 +115,10 @@ export default function ExcursionByColdStorageTypeChart({
                       title: (context) => {
                         const index = context[0]?.dataIndex
                         const item = items[index]
-                        const tempRange = `${item.min_temp}°C to ${item.max_temp}°C`
+                        const tempRange = t('charts.temp_range', {
+                        min: item.min_temp,
+                        max: item.max_temp,
+                      })
                         return `${item.asset_type} (${tempRange})`
                       },
                       label: (context) => {

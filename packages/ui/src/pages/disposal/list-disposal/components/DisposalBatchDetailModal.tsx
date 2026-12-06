@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { useMemo } from 'react'
 import { Drawer, DrawerContent, DrawerHeader } from '#components/drawer'
 import { parseDateTime } from '#utils/date'
@@ -144,7 +146,7 @@ const DisposalBatchDetailModal: React.FC<Props> = ({
                         key={d.transaction_reason_id + '-discard'}
                         className="ui:text-sm"
                       >
-                        {d.transaction_reason.title || "-"}: {numberFormatter(d.disposal_discard_qty, locale)}
+                        {getLocalizedMasterName(d.transaction_reason.title, i18next.language) || "-"}: {numberFormatter(d.disposal_discard_qty, locale)}
                       </div>
                     ))}
                   </td>
@@ -155,7 +157,7 @@ const DisposalBatchDetailModal: React.FC<Props> = ({
                         key={d.transaction_reason_id + '-received'}
                         className="ui:text-sm"
                       >
-                        {d.transaction_reason.title || "-"}: {numberFormatter(d.disposal_received_qty, locale)}
+                        {getLocalizedMasterName(d.transaction_reason.title, i18next.language) || "-"}: {numberFormatter(d.disposal_received_qty, locale)}
                       </div>
                     ))}
                   </td>

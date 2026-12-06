@@ -135,5 +135,9 @@
         "offline": "Offline"
       }
     }
+  },
+  "charts": {
+    "week": "Week {{week}}",
+    "temp_range": "{{min}}°C to {{max}}°C"
   }
 }

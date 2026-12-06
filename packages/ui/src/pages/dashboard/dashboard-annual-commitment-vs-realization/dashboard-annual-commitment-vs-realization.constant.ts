@@ -67,7 +67,7 @@ type CreateColumnsProps = {
 }
 export const createColumns = ({ t, language }: CreateColumnsProps): ColumnDef<AnnualCommitmentVsRealizationProvinceData>[] => [
   {
-    header: 'No',
+    header: t('columns.no'),
     accessorKey: 'no',
     cell: ({ row: { index } }) => index + 1
   },

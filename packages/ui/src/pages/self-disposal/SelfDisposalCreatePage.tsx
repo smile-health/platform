@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { useState } from 'react'
 import { PlusIcon } from '@heroicons/react/24/solid'
 import { yupResolver } from '@hookform/resolvers/yup'
@@ -268,7 +270,7 @@ const SelfDisposalCreatePage = () => {
                       }
                       return (
                         <div className="ui:flex ui:space-x-1">
-                          <div>{disposal.transaction_reason.title}</div>
+                          <div>{getLocalizedMasterName(disposal.transaction_reason.title, i18next.language)}</div>
                           <div>:</div>
                           <div>{total}</div>
                         </div>
@@ -714,7 +716,7 @@ function DetailMaterial({
                             return (
                               <FormControl>
                                 <FormLabel>
-                                  {i.transaction_reason?.title}
+                                  {getLocalizedMasterName(i.transaction_reason?.title, i18next.language)}
                                   {` (${numberFormatter(i.max_disposal_discard_qty, language)})`}
                                 </FormLabel>
                                 <InputNumberV2
@@ -758,7 +760,7 @@ function DetailMaterial({
                               return (
                                 <FormControl>
                                   <FormLabel>
-                                    {itemDisposal.transaction_reason?.title}
+                                    {getLocalizedMasterName(itemDisposal.transaction_reason?.title, i18next.language)}
                                     {` (${numberFormatter(itemDisposal.max_disposal_received_qty, language)})`}
                                   </FormLabel>
                                   <InputNumberV2

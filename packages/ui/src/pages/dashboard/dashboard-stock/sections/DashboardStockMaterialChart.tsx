@@ -32,11 +32,11 @@ export default function DashboardStockMaterialChart({
     <DashboardBox.Root id="dashboard-stock-material">
       <DashboardBox.Header>
         <h4>
-          <strong>{t('title.stock.by', { title: 'Material' })}</strong>
+          <strong>{t('title.stock.by', { title: t('title.material') })}</strong>
         </h4>
         {materialLevelLabel && (
           <p className="ui:text-base">
-            Level KFA Material: {materialLevelLabel}
+            {t('title.kfa_material_level', { level: materialLevelLabel })}
           </p>
         )}
       </DashboardBox.Header>

@@ -16,7 +16,9 @@
       "tag": "Tag Entitas",
       "material": "Entitas Material",
       "stock": "Entitas Stok"
-    }
+    },
+    "material": "Material",
+    "kfa_material_level": "Level KFA Material: {{level}}"
   },
   "description": {
     "stock": {
@@ -109,6 +111,8 @@
       "in_transit": "Jumlah Stok Belum Diterima",
       "min": "Min Stok",
       "max": "Max Stok"
-    }
+    },
+    "no": "No.",
+    "kfa_level": "Level KFA"
   }
 }

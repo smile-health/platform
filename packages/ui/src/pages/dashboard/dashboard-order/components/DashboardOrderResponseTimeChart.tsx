@@ -45,7 +45,7 @@ export default function DashboardOrderResponseTimeChart({
             y: {
               title: {
                 display: true,
-                text: 'Day',
+                text: t('title.response_time_axis'),
                 color: '#9CA3AF',
                 font: {
                   size: 14,

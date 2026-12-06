@@ -327,7 +327,7 @@ export function DashboardBoxInfoModal({
         type="button"
         onClick={() => setIsOpen(true)}
         className="ui:ms-2"
-        aria-label="Info"
+        aria-label={t('info')}
       >
         <InformationCircleIcon className="ui:size-5 ui:text-neutral-500 ui:fill-dark-blue" />
       </button>

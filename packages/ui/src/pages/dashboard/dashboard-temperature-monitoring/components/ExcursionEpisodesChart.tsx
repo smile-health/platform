@@ -107,7 +107,9 @@ export default function ExcursionEpisodesChart({
                   // eslint-disable-next-line @typescript-eslint/no-explicit-any
                   formatter: (params: any) => {
                     const list = Array.isArray(params) ? params : [params]
-                    const weekLabel = `Week ${list[0]?.axisValue}`
+                    const weekLabel = t('charts.week', {
+                      week: list[0]?.axisValue,
+                    })
                     const seriesLines = list
                       .map(
                         (item: {
@@ -123,7 +125,8 @@ export default function ExcursionEpisodesChart({
                 },
                 xAxis: {
                   axisLabel: {
-                    formatter: (value: string) => `Week ${value}`,
+                    formatter: (value: string) =>
+                      t('charts.week', { week: value }),
                   },
                 },
                 yAxis: {

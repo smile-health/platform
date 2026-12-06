@@ -80,11 +80,15 @@ export default function DashboardTransactionMonitoringMonthChart({
           >
             <div className="ui:flex ui:items-center ui:gap-1">
               <span>{'\u2015'}</span>
-              <span className="ui:text-sm">End-Point Transactions</span>
+              <span className="ui:text-sm">
+                {t('title.endpoint_transactions')}
+              </span>
             </div>
             <div className="ui:flex ui:items-center ui:gap-1">
               <span>- - -</span>
-              <span className="ui:text-sm">Order Related Transactions</span>
+              <span className="ui:text-sm">
+                {t('title.order_transactions')}
+              </span>
             </div>
           </div>
         </DashboardBox.Content>

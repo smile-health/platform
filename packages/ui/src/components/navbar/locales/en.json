@@ -128,5 +128,8 @@
   "navbar_activeness_management": "Activeness Management",
   "navbar_report_management": "Report Management",
   "nav_transaction": "Transaction",
-  "nav_screening": "Screening"
+  "nav_screening": "Screening",
+  "nav_overview": "Overview",
+  "nav_master_who_pqs": "Master WHO PQS",
+  "nav_report_lplpo": "LPLPO"
 }

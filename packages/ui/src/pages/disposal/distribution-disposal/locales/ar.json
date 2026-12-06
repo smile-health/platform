@@ -21,7 +21,7 @@
     },
     "placeholder": {
       "activity": "اختر النشاط",
-      "shipment_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "shipment_date": "يوم/شهر/سنة - يوم/شهر/سنة",
       "primary_vendor": "اختر المورد الرئيسي",
       "primary_health_care": "اختر مركز الرعاية الصحية الأولية",
       "entity_tag": "اختر وسم الكيان",

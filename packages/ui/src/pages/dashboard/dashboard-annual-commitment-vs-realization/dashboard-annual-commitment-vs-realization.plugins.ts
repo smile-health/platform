@@ -65,7 +65,7 @@ export const createMilestonePlugin = ({
       // Draw date
       ctx.fillStyle = '#787878';
       ctx.font = '12px sans-serif';
-      const date = parseDateTime(milestone.date, 'DD MMMM')
+      const date = parseDateTime(milestone.date, 'DD MMMM', language)
       ctx.fillText(date, xPos, chartArea.top + 10);
 
       // Draw value at bottom

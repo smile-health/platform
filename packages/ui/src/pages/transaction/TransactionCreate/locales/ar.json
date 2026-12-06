@@ -99,7 +99,7 @@
       "vaccination_sequence": "تسلسل التطعيم",
       "identity_type": "نوع الهوية",
       "phone_number": "رقم الهاتف",
-      "nik": "NIK",
+      "nik": "رقم الهوية الوطنية (NIK)",
       "passport": "جواز السفر",
       "vaccination_info": "معلومات التطعيم",
       "type": "النوع",

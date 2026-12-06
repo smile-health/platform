@@ -56,7 +56,8 @@
     "batch": {
       "code": "Kode Batch",
       "expired": "Tanggal Batch Kedaluwarsa"
-    }
+    },
+    "no": "No."
   },
   "filter": {
     "date_range": {

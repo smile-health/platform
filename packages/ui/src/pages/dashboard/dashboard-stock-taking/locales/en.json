@@ -38,6 +38,10 @@
       "name": {
         "label": "Material Name",
         "placeholder": "Select material name"
+      },
+      "level": {
+        "label": "Material KFA Level",
+        "placeholder": "Select material KFA level"
       }
     },
     "expired": {
@@ -61,6 +65,10 @@
     },
     "information_type": {
       "label": "Kind of Information"
+    },
+    "batch": {
+      "label": "Batch",
+      "placeholder": "Batch"
     }
   },
   "column": {
@@ -85,7 +93,8 @@
       "real": "Real"
     },
     "opname_recap": "Mandatory Material Progress",
-    "display_in_dashboard": "Display in Dashboard"
+    "display_in_dashboard": "Display in Dashboard",
+    "no": "No."
   },
   "last_updated_at": "Last updated at"
 }

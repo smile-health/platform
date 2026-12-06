@@ -16,7 +16,9 @@
       "tag": "Entity Tag",
       "material": "Material Entity",
       "stock": "Stock Entity"
-    }
+    },
+    "material": "Material",
+    "kfa_material_level": "Level KFA Material: {{level}}"
   },
   "description": {
     "stock": {
@@ -109,6 +111,8 @@
       "in_transit": "Total of In Transit",
       "min": "Min Stock",
       "max": "Max Stock"
-    }
+    },
+    "no": "No.",
+    "kfa_level": "KFA Level"
   }
 }

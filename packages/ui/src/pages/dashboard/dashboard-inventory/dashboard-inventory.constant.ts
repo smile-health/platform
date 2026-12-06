@@ -31,7 +31,7 @@ export function getDashboardTabs(
     },
     {
       id: DashboardInventoryTabType.Material,
-      label: 'Material',
+      label: t('title.tabs.material'),
     },
     {
       id: DashboardInventoryTabType.Entity,

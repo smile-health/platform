@@ -135,5 +135,9 @@
         "offline": "Offline"
       }
     }
+  },
+  "charts": {
+    "week": "Minggu {{week}}",
+    "temp_range": "{{min}}°C sampai {{max}}°C"
   }
 }

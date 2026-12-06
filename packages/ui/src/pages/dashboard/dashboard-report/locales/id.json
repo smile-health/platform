@@ -42,7 +42,8 @@
     "disposal": "Pembuangan",
     "closing": "Sisa Logistik",
     "total": "Jumlah Cakupan",
-    "vaccine_ip": "IP Vaksin"
+    "vaccine_ip": "IP Vaksin",
+    "no": "No."
   },
   "export_all_entities": "Ekspor Semua Entitas"
 }

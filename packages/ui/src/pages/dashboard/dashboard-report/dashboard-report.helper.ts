@@ -23,7 +23,7 @@ export function handleTableColumns(
 ) {
   const schema: Array<ColumnDef<TItem>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'number',
       size: 20,
       maxSize: 20,

@@ -8,8 +8,11 @@
       "all": "Overall",
       "entity": "Entity",
       "entity-material": "Entity Material",
-      "location": "Region"
-    }
+      "location": "Region",
+      "material": "Material"
+    },
+    "all_reason": "All",
+    "availability_duration": "% Availability Duration"
   },
   "description": {
     "abnormal": "The Abnormal Stock report is a report that shows abnormal stock conditions. The condition Abnormal conditions or Abnormal Types consist of three, namely:<br/>\"<lt/> min\" a condition where the amount of stock available is below the minimum stock limit for that entity.<br/>\"<gt/> max\" a condition where the amount of stock available is above the maximum stock limit for that entity.<br/>\"out of stock\" condition of 0 or out of stock for that entity.",
@@ -85,7 +88,9 @@
     "type": "Type",
     "period": "Period",
     "entity": "Entity",
-    "location": "Location"
+    "location": "Location",
+    "no": "SI.NO",
+    "material": "Material"
   },
   "data": {
     "dayly": "Daily",

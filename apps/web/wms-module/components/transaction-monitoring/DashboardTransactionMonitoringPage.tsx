@@ -147,7 +147,7 @@ export default function DashboardTransactionMonitoringPage() {
       showInformation
       onClickInformation={() => setOpenInformation(true)}
     >
-      <Meta title={`WMS | Dashboard Transaction Monitoring`} />
+      <Meta title={`WMS | ${t('title.page')}`} />
       <TooltipModal
         open={openInformation}
         setOpen={setOpenInformation}

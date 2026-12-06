@@ -1,5 +1,6 @@
 import { StackedLineChart } from '#components/chart'
 import { numberFormatter } from '#utils/formatter'
+import { toIntlLocale } from '#utils/locale'
 import { useTranslation } from 'react-i18next'
 
 import { AvgOfflineDurationDaily } from '../dashboard-temperature-monitoring.types'
@@ -28,11 +29,19 @@ export default function AverageOfflineDurationSection({
     i18n: { language },
   } = useTranslation('dashboardAssetTemperatureMonitoring')
 
+  // Arab ikut bahasa aktif dengan angka Latin; selain itu perilaku lama.
+  const intlLocale =
+    language === 'id'
+      ? 'id-ID'
+      : language?.startsWith('ar')
+        ? toIntlLocale(language)
+        : 'en-US'
+
   const items = data?.items ?? []
 
   const labels = items.map((item) => {
     const date = new Date(item.logger_date)
-    return date.toLocaleDateString(language === 'id' ? 'id-ID' : 'en-US', {
+    return date.toLocaleDateString(intlLocale, {
       day: 'numeric',
       month: 'long',
     })
@@ -73,7 +82,7 @@ export default function AverageOfflineDurationSection({
 
   const formatFullDate = (dateStr: string) => {
     const date = new Date(dateStr)
-    return date.toLocaleDateString(language === 'id' ? 'id-ID' : 'en-US', {
+    return date.toLocaleDateString(intlLocale, {
       day: 'numeric',
       month: 'long',
       year: 'numeric',

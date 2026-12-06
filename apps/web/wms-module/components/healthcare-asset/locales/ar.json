@@ -40,7 +40,7 @@
   },
   "form": {
     "dongle_id": {
-      "label": "IoT Dongle ID",
+      "label": "معرّف جهاز إنترنت الأشياء (IoT)",
       "placeholder": "أدخل IoT Dongle ID"
     },
     "error_dongle_id": "لم تتم مصادقة IoT ID. يُرجى طلب الموافقة من وزارة الصحة."

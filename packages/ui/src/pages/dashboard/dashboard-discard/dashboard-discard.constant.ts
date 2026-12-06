@@ -20,7 +20,7 @@ export function getDashboardTabs(t: TFunction<'dashboardDiscard'>) {
     },
     {
       id: DashboardDiscardTabType.Material,
-      label: 'Material',
+      label: t('tabs.material'),
     },
     {
       id: DashboardDiscardTabType.Entity,

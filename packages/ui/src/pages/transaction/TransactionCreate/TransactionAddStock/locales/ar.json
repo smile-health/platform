@@ -64,7 +64,7 @@
     "required_materials": "لم تتم إضافة أي مواد بعد"
   },
   "currency": {
-    "IDR": "IDR"
+    "IDR": "روبية إندونيسية (IDR)"
   },
   "add_new_batch": "إضافة دفعة جديدة",
   "error_production_date": "لا يمكن أن يكون تاريخ الإنتاج بعد اليوم",
