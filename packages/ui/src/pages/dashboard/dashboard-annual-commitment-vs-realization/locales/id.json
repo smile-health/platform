@@ -48,6 +48,7 @@
     "central_buffer_receipt": "Penerimaan Buffer Pusat",
     "allocation_shipped": "Alokasi Terkirim",
     "allocation_not_shipped_yet": "Alokasi Belum Terkirim",
-    "total_needs": "Total Kebutuhan"
+    "total_needs": "Total Kebutuhan",
+    "no": "No"
   }
 }

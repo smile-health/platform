@@ -19,8 +19,9 @@ type Props = {
 const DashboardDiscardMaterial = forwardRef<TDashboardIOTHandler, Props>(
   ({ filter, enabled = false }, ref) => {
     const {
+      t,
       i18n: { language },
-    } = useTranslation()
+    } = useTranslation('dashboardDiscard')
 
     const {
       page,
@@ -47,13 +48,13 @@ const DashboardDiscardMaterial = forwardRef<TDashboardIOTHandler, Props>(
     const headers = [
       [
         {
-          label: 'SI.NO',
+          label: t('columns.no'),
           class: periodLabels?.length
             ? 'ui:sticky ui:start-0 ui:min-w-14 ui:w-14'
             : '',
         },
         {
-          label: 'Material',
+          label: t('columns.material'),
           class: periodLabels?.length
             ? 'ui:sticky ui:start-14 ui:min-w-60 ui:w-60 ui:border-e ui:border-gray-300'
             : '',

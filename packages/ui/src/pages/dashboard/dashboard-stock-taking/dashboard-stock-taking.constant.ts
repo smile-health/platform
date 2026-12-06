@@ -88,7 +88,7 @@ export function getComplianceColumns(
 ) {
   const schema: Array<ColumnDef<TCompliance>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 20,
@@ -133,7 +133,7 @@ export function getResultColumns(
 ) {
   const schema: Array<ColumnDef<TResult>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 20,

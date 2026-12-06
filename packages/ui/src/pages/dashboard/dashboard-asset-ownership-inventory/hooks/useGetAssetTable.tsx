@@ -4,6 +4,7 @@ import { ColumnDef } from '#utils/table'
 import { Values } from 'nuqs'
 import { useTranslation } from 'react-i18next'
 
+import { getAssetSummaryTitle } from '../dashboard-asset-ownership-inventory.constant'
 import { handleFilter } from '../dashboard-asset-ownership-inventory.helper'
 import {
   exportAsset,
@@ -60,7 +61,7 @@ export default function useGetAssetTable(
     const titles = baseTitles.length ? baseTitles : fallbackTitles
     return titles.map((title) => ({
       id: String(title),
-      header: String(title),
+      header: String(getAssetSummaryTitle(t, String(title))),
       minSize: 150,
       size: 150,
       cell: ({ row }) => {
@@ -71,13 +72,13 @@ export default function useGetAssetTable(
         return typeof found?.total === 'number' ? found.total : 0
       },
     })) as ColumnDef<AssetInventoryTableData>[]
-  }, [data, isLoading, isLoadingAssetTypes])
+  }, [data, isLoading, isLoadingAssetTypes, t])
 
   const columns: ColumnDef<AssetInventoryTableData>[] = useMemo(
     () => [
       {
         accessorKey: 'No',
-        header: 'No',
+        header: t('dashboardAssetOwnershipInventory:column.no'),
         minSize: 100,
         size: 100,
         cell: ({ row }) => {
@@ -100,12 +101,12 @@ export default function useGetAssetTable(
       ...assetInventoryColumns,
       {
         accessorKey: 'total',
-        header: 'Total',
+        header: t('dashboardAssetOwnershipInventory:column.total'),
         minSize: 120,
         size: 120,
       },
     ],
-    [data, isLoading, isLoadingAssetTypes]
+    [data, isLoading, isLoadingAssetTypes, t]
   )
 
   const exportQuery = useQuery({

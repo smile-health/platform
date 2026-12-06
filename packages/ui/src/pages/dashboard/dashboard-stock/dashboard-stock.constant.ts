@@ -73,7 +73,7 @@ export const tableEntityColumns = (
 ) => {
   const schema: Array<ColumnDef<TEntity>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 20,
@@ -124,7 +124,7 @@ export const tableMaterialEntityColumns = (
 ) => {
   const schema: Array<ColumnDef<TMaterialEntity>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 100,
@@ -207,7 +207,7 @@ export const tableStockEntityColumns = (
 ) => {
   const schema: Array<ColumnDef<TStockEntity>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 100,
@@ -244,7 +244,7 @@ export const tableStockEntityColumns = (
       minSize: 100,
     },
     {
-      header: 'KFA Level',
+      header: t('column.kfa_level'),
       accessorKey: 'kfaLevel.label',
       size: 100,
       minSize: 100,
@@ -298,7 +298,7 @@ export const stockDataElementTab = (
     : 'description.stock.remaining'
 
   const materialLevelLabel = materialLevel
-    ? ` | Level KFA Material: ${materialLevel}`
+    ? ` | ${t('title.kfa_material_level', { level: materialLevel })}`
     : ''
   const titleProvince = t('title.province')
   const titleRegency = t('title.regency')

@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next'
 import {
   AssetOwnershipInventoryChartType,
   AssetOwnershipInventorySummaryType,
+  getAssetSummaryTitle,
 } from '../dashboard-asset-ownership-inventory.constant'
 import {
   DashboardSummaryDetail,
@@ -81,7 +82,7 @@ export default function DashboardCardSummary({
             style={{ backgroundColor: c.color }}
           >
             <p className="ui:font-medium ui:text-neutral-700 ui:text-base ui:line-clamp-3">
-              {c.title}
+              {getAssetSummaryTitle(t, c.title)}
             </p>
             <p className="ui:text-[18px] ui:font-bold ui:text-neutral-900">
               {numberFormatter(c.total ?? 0, language)}

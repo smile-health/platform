@@ -102,8 +102,8 @@ export default function dashboardStockTakingFilterSchema(
       id: 'select-batch',
       type: 'select-async-paginate',
       name: 'batch',
-      label: 'Batch',
-      placeholder: 'Batch',
+      label: t('form.batch.label'),
+      placeholder: t('form.batch.placeholder'),
       disabled: ({ getValue }) => Boolean(getValue('expired')),
       loadOptions: loadBatch,
       additional: ({ getReactSelectValue }) => ({

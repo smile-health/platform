@@ -63,7 +63,7 @@ const NavbarReport = () => {
                 isHidden: !hasPermission('dashboard-download-view'),
               },
               {
-                title: 'LPLPO',
+                title: t('navbar:nav_report_lplpo'),
                 url: '/v5/report/lplpo',
                 isHidden: !hasPermission('lplpo-view'),
               },

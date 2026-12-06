@@ -28,7 +28,9 @@
       "main": "Entitas",
       "tag": "Tag Entitas",
       "complete": "Entitas Lengkap"
-    }
+    },
+    "total": "Total",
+    "material": "Material"
   },
   "description": {
     "page": [
@@ -154,6 +156,8 @@
     "batch": {
       "code": "Kode Batch",
       "expired": "Tanggal Batch Kedaluwarsa"
-    }
+    },
+    "no": "No.",
+    "material_level": "Material {{level}}"
   }
 }

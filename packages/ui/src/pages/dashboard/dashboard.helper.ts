@@ -13,6 +13,7 @@ import {
 } from './dashboard.type'
 import { RequestloginResponse } from '#types/auth'
 import { hasPermission } from '#shared/permission/index'
+import { toIntlLocale } from '#utils/locale'
 
 export function handleFilter(
   filter: Values<Record<string, any>>,
@@ -95,6 +96,32 @@ export function dataMapping(
   })
 
   return res
+}
+
+const ENGLISH_MONTHS = [
+  'january',
+  'february',
+  'march',
+  'april',
+  'may',
+  'june',
+  'july',
+  'august',
+  'september',
+  'october',
+  'november',
+  'december',
+]
+
+// Backend mengirim nama bulan dalam bahasa Inggris (moment `MMMM`). Hanya untuk
+// label chart: nama bulan diterjemahkan ke bahasa aktif, nilai lain apa adanya.
+export function localizeMonthName(month?: string | number, language?: string) {
+  if (typeof month !== 'string') return month
+  const index = ENGLISH_MONTHS.indexOf(month.trim().toLowerCase())
+  if (index < 0 || !language || language.startsWith('en')) return month
+  return new Date(2000, index, 1).toLocaleString(toIntlLocale(language), {
+    month: 'long',
+  })
 }
 
 export function handleFilterDashboardIOT(filter: TDashboardIOTFilter) {

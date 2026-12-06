@@ -8,8 +8,11 @@
       "all": "Tinjauan",
       "entity": "Entitas",
       "entity-material": "Entitas Material",
-      "location": "Wilayah"
-    }
+      "location": "Wilayah",
+      "material": "Material"
+    },
+    "all_reason": "Semua",
+    "availability_duration": "% Durasi Ketersediaan"
   },
   "description": {
     "abnormal": "Laporan Abnormal Stok merupakan laporan yang menunjukkan kondisi stok material yang tidak normal. Kondisi yang tidak normal atau Jenis Abnormal terdiri dari tiga yaitu:<br/>\"<lt/> min\" kondisi jumlah stok yang tersedia dibawah dari batas minimal stok pada entitas tersebut.<br/>\"<gt/> max\" kondisi jumlah stok yang tersedia diatas dari batas maksimal stok pada entitas tersebut.<br/>\"habis stok\" kondisi jumlah stok 0 atau habis pada entitas tersebut.",
@@ -85,7 +88,9 @@
     "type": "Jenis",
     "period": "Periode",
     "entity": "Entitas",
-    "location": "Lokasi"
+    "location": "Lokasi",
+    "no": "No.",
+    "material": "Material"
   },
   "data": {
     "dayly": "Harian",

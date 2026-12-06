@@ -18,7 +18,7 @@
       "activity": "البحث عن نشاط",
       "material_type": "البحث عن نوع المادة",
       "material": "البحث عن اسم المادة",
-      "expired_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "expired_date": "يوم/شهر/سنة - يوم/شهر/سنة",
       "entity": "البحث عن اسم الكيان",
       "entity_tag": "اختر وسم الكيان",
       "province": "اختر المحافظة",

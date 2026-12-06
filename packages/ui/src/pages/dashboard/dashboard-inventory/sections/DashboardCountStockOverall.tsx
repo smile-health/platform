@@ -73,7 +73,7 @@ const DashboardCountStockOverall = forwardRef<TDashboardIOTHandler, Props>(
                 data={chartData}
                 isLoading={isLoading}
                 range={filter?.range}
-                title={`${filter?.transaction_type?.label}  - ${filter?.reason?.label ?? 'Semua'}`}
+                title={`${filter?.transaction_type?.label}  - ${filter?.reason?.label ?? t('title.all_reason')}`}
               />
             )
           }

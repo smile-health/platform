@@ -7,7 +7,8 @@
   "tabs": {
     "all": "نظرة عامة",
     "entity": "الكيان",
-    "location": "المنطقة"
+    "location": "المنطقة",
+    "material": "المادة"
   },
   "form": {
     "period": {
@@ -58,7 +59,9 @@
   "columns": {
     "type": "النوع",
     "entity": "الكيان",
-    "location": "الموقع"
+    "location": "الموقع",
+    "no": "الرقم",
+    "material": "المادة"
   },
   "data": {
     "dayly": "يومي",

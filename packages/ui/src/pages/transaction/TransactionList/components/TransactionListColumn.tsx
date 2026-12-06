@@ -23,6 +23,7 @@ import 'dayjs/locale/en'
 import { BOOLEAN } from '#constants/common'
 import {
   getLocalizedActivityName,
+  getLocalizedMasterName,
   getLocalizedProgramName,
 } from '#utils/localized-name'
 
@@ -149,7 +150,10 @@ export const MainColumn = ({ t, locale, program }: TMainColumn) => {
           <TitleBlock
             arrText={[
               {
-                firstLabel: row.original?.transaction_type?.title ?? '',
+                firstLabel: getLocalizedMasterName(
+                  row.original?.transaction_type?.title ?? '',
+                  locale
+                ),
                 firstClassName: 'ui:text-dark-blue ui:text-sm ui:font-bold',
               },
               {
@@ -170,7 +174,10 @@ export const MainColumn = ({ t, locale, program }: TMainColumn) => {
                 firstLabel: otherTransactionType
                   ? `${
                       row.original?.other_reason ??
-                      row.original?.transaction_reason?.title ??
+                      getLocalizedMasterName(
+                        row.original?.transaction_reason?.title,
+                        locale
+                      ) ??
                       ''
                     } (${getLocalizedActivityName(row.original?.activity?.name, locale)})`
                   : '',

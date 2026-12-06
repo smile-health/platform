@@ -6,8 +6,10 @@
     "tabs": {
       "all": "Tinjauan",
       "entity": "Entitas",
-      "location": "Wilayah"
-    }
+      "location": "Wilayah",
+      "material": "Material"
+    },
+    "response_time_axis": "Hari"
   },
   "description": {
     "response_time": "Laporan Waktu Respon Pesanan menunjukkan waktu yang dibutuhkan [durasi] sejak pesanan diterima hingga pesanan tersebut selesai diproses, dikirim hingga diterima. Waktu yang dibutuhkan dalam bentuk rata-rata <b>dari satu tahap ke tahap berikutnya dalam satu pesanan</b>.",
@@ -86,7 +88,9 @@
     "type": "Jenis",
     "period": "Periode",
     "entity": "Entitas",
-    "location": "Lokasi"
+    "location": "Lokasi",
+    "no": "No.",
+    "material": "Material"
   },
   "data": {
     "dayly": "Harian",

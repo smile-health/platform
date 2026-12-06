@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { ColumnDef } from '@tanstack/react-table'
@@ -67,7 +69,7 @@ export const useSelfDisposalList = (query: Values<Record<string, any>>) => {
           <div className="ui:text-gray-800 ui:space-x-1">
             <span>{t('table.transaction_reason')}:</span>
             <span>
-              {row.original?.transaction_reason?.title || '-'}
+              {getLocalizedMasterName(row.original?.transaction_reason?.title, i18next.language) || '-'}
             </span>
           </div>
           <div className="ui:text-gray-500 ui:space-x-1">

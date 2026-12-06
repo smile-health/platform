@@ -76,7 +76,9 @@ export default function DashboardStockPage() {
             value={chart?.number}
             isLoading={isLoading}
             title={t('title.stock.number')}
-            subtitle={`Level KFA Material: ${materialLevelLabel}`}
+            subtitle={t('title.kfa_material_level', {
+              level: materialLevelLabel,
+            })}
             exportFileName="Dashboard Stock - By Number"
           />
           <DashboardEntityTagChart
@@ -85,7 +87,9 @@ export default function DashboardStockPage() {
             isLoading={isLoading}
             color={colorChart}
             title={t('title.stock.by', { title: t('title.entity.tag') })}
-            subtitle={`Level KFA Material: ${materialLevelLabel}`}
+            subtitle={t('title.kfa_material_level', {
+              level: materialLevelLabel,
+            })}
             exportFileName="Dashboard Stock - By Entity Tag"
           />
         </div>
@@ -102,7 +106,9 @@ export default function DashboardStockPage() {
             isLoading={isLoading}
             color={colorChart}
             title={t('title.stock.by', { title: t('title.expired_date') })}
-            subtitle={`Level KFA Material: ${materialLevelLabel}`}
+            subtitle={t('title.kfa_material_level', {
+              level: materialLevelLabel,
+            })}
             exportFileName="Dashboard Stock - By Expired Date"
           />
         )}
@@ -112,7 +118,9 @@ export default function DashboardStockPage() {
           isLoading={isLoading}
           color={colorChart}
           title={t('title.stock.month')}
-          subtitle={`Level KFA Material: ${materialLevelLabel}`}
+          subtitle={t('title.kfa_material_level', {
+              level: materialLevelLabel,
+            })}
           exportFileName="Dashboard Stock - Closing Stock per Batch"
           information={{
             show: !isInTransitStock,

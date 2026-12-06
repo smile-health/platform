@@ -21,7 +21,7 @@
       "province": "المحافظة",
       "regency": "المنطقة",
       "amount_of_dongle": "عدد دونجل IoT",
-      "dongle_id": "IoT Dongle ID",
+      "dongle_id": "معرّف جهاز إنترنت الأشياء (IoT)",
       "created_at": "تاريخ الإنشاء",
       "action": "إجراء"
     }
@@ -29,11 +29,11 @@
   "title": {
     "list": "إعداد ID دونجل IoT",
     "create": "إنشاء إعداد ID دونجل IoT",
-    "dongle_id": "IoT Dongle ID"
+    "dongle_id": "معرّف جهاز إنترنت الأشياء (IoT)"
   },
   "form": {
     "dongle_id": {
-      "label": "IoT Dongle ID",
+      "label": "معرّف جهاز إنترنت الأشياء (IoT)",
       "placeholder": "أدخل IoT Dongle ID"
     }
   }

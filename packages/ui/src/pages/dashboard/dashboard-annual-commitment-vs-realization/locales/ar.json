@@ -48,6 +48,7 @@
     "central_buffer_receipt": "استلام الاحتياطي المركزي",
     "allocation_shipped": "التخصيص المشحون",
     "allocation_not_shipped_yet": "التخصيص لم يُشحَن بعد",
-    "total_needs": "إجمالي الاحتياجات"
+    "total_needs": "إجمالي الاحتياجات",
+    "no": "الرقم"
   }
 }

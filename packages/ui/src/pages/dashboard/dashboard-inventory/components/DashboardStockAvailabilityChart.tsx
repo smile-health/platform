@@ -53,7 +53,7 @@ export default function DashboardStockAvailabilityChart({
         series={data?.series}
         options={{
           title: {
-            subtext: '% Durasi Ketersediaan',
+            subtext: t('title.availability_duration'),
             bottom: isUseSlider ? 50 : 25,
             subtextStyle: {
               fontSize: 13,

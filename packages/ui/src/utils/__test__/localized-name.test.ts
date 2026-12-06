@@ -1,8 +1,10 @@
 import {
   getLocalizedActivityName,
+  getLocalizedMasterName,
   getLocalizedProgramName,
   getLocalizedRoleName,
   getLocalizedStaticLabel,
+  localizeOptionLabel,
   normalizeLabel,
 } from '#utils/localized-name'
 
@@ -42,7 +44,7 @@ describe('getLocalizedProgramName', () => {
       getLocalizedProgramName({ key, name }, 'ar')
     expect(ar('dengue', 'DENGUE')).toBe('حمى الضنك')
     expect(ar('Haji', 'HAJI')).toBe('الحج')
-    expect(ar('Antivenom', 'ANTIVENOM')).toBe('مضاد السموم')
+    expect(ar('Antivenom', 'ANTIVENOM')).toBe('مضادات السموم')
     expect(ar('kesling', 'KESEHATAN LINGKUNGAN')).toBe('الصحة البيئية')
     expect(getLocalizedProgramName('KESEHATAN JIWA', 'ar')).toBe('الصحة النفسية')
     expect(getLocalizedProgramName('KANKER', 'ar')).toBe('السرطان')
@@ -128,11 +130,13 @@ describe('getLocalizedActivityName', () => {
   it('translates demo activity names by label', () => {
     expect(getLocalizedActivityName('Malaria - Rutin', 'ar')).toBe('الملاريا - روتيني')
     expect(getLocalizedActivityName('ORI/Crash Program', 'ar')).toBe(
-      'الاستجابة لتفشي المرض / برنامج مكثف'
+      'التحصين للاستجابة للفاشيات / برنامج مكثف (ORI)'
     )
-    expect(getLocalizedActivityName('Lanjutan & Khusus', 'ar')).toBe('المتابعة والخاص')
+    expect(getLocalizedActivityName('Lanjutan & Khusus', 'ar')).toBe(
+      'الجرعات المعزِّزة والتحصين الخاص'
+    )
     expect(getLocalizedActivityName('COVID-19', 'ar')).toBe('كوفيد-19')
-    expect(getLocalizedActivityName('Haji - Program', 'ar')).toBe('الحج - البرنامج')
+    expect(getLocalizedActivityName('Haji - Program', 'ar')).toBe('صحة الحجاج - البرنامج')
     expect(getLocalizedActivityName('Pemeriksaan Air', 'ar')).toBe('فحص المياه')
     expect(getLocalizedActivityName('Pencegahan/PrEP', 'ar')).toBe(
       'الوقاية - العلاج الوقائي قبل التعرض (PrEP)'
@@ -151,5 +155,67 @@ describe('min/max labels', () => {
     expect(getLocalizedStaticLabel('min', 'ar')).toBe('الحد الأدنى')
     expect(getLocalizedStaticLabel('max', 'ar')).toBe('الحد الأقصى')
     expect(getLocalizedStaticLabel('min', 'en')).toBe('min')
+  })
+})
+
+describe('WHO terminology', () => {
+  it('uses WHO EMRO terms for programs and EPI activities', () => {
+    expect(getLocalizedProgramName({ key: 'hiv', name: 'HIV' }, 'ar')).toBe(
+      'فيروس العوز المناعي البشري (HIV)'
+    )
+    expect(getLocalizedActivityName('Rutin', 'ar')).toBe('التحصين الروتيني')
+    expect(getLocalizedActivityName('BIAS', 'ar')).toBe(
+      'شهر التحصين المدرسي (BIAS)'
+    )
+    expect(getLocalizedActivityName('PD3I', 'ar')).toBe(
+      'الأمراض التي يمكن الوقاية منها باللقاحات (PD3I)'
+    )
+    expect(getLocalizedActivityName('Malaria - MBS', 'ar')).toBe(
+      'الملاريا - المسح الدموي الجماعي (MBS)'
+    )
+  })
+})
+
+describe('getLocalizedMasterName', () => {
+  it('translates transaction types from Indonesian or English titles', () => {
+    expect(getLocalizedMasterName('Pengeluaran', 'ar')).toBe('صرف')
+    expect(getLocalizedMasterName('Receive', 'ar')).toBe('استلام')
+    expect(getLocalizedMasterName('Pembatalan Pembuangan', 'ar')).toBe(
+      'إلغاء الإتلاف'
+    )
+    expect(getLocalizedMasterName('Transfer Stok', 'ar')).toBe('نقل المخزون')
+  })
+
+  it('translates transaction reasons and budget sources', () => {
+    expect(getLocalizedMasterName('Kedaluwarsa/ED', 'ar')).toBe(
+      'منتهي الصلاحية'
+    )
+    expect(getLocalizedMasterName('Beku', 'ar')).toBe('تعرّض للتجميد')
+    expect(getLocalizedMasterName('Uji BPOM (Siapkan Berita Acara)', 'ar')).toBe(
+      'اختبار هيئة الرقابة على الأدوية BPOM (إعداد محضر)'
+    )
+    expect(getLocalizedMasterName('APBD-II', 'ar')).toBe(
+      'ميزانية المنطقة أو المدينة (APBD-II)'
+    )
+    expect(getLocalizedMasterName('Lainnya', 'ar')).toBe('أخرى')
+  })
+
+  it('prefers activity names and falls back to the original', () => {
+    expect(getLocalizedMasterName('Kampanye', 'ar')).toBe('حملة التحصين')
+    expect(getLocalizedMasterName('Alasan Baru', 'ar')).toBe('Alasan Baru')
+    expect(getLocalizedMasterName('Pengeluaran', 'id')).toBe('Pengeluaran')
+    expect(getLocalizedMasterName(undefined, 'ar')).toBeUndefined()
+  })
+})
+
+describe('localizeOptionLabel', () => {
+  it('localizes string labels of select options', () => {
+    expect(localizeOptionLabel({ label: 'Rusak' }, 'ar')).toBe('تالف')
+    expect(localizeOptionLabel({ label: 'Rutin' }, 'ar')).toBe(
+      'التحصين الروتيني'
+    )
+    const node = { type: 'span' }
+    expect(localizeOptionLabel({ label: node }, 'ar')).toBe(node)
+    expect(localizeOptionLabel(null, 'ar')).toBeUndefined()
   })
 })

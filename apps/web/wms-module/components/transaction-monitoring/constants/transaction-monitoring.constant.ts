@@ -86,7 +86,7 @@ export const tableEntityColumns = (
 ) => {
   const schema: Array<ColumnDef<any>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 20,
@@ -140,7 +140,7 @@ export const tableEntityGroupColumns = (
 ) => {
   const schema: Array<ColumnDef<any>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 20,
@@ -200,7 +200,7 @@ export const tableEntityCompleteColumns = (
 ) => {
   const schema: Array<ColumnDef<TEntity>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 100,

@@ -43,7 +43,10 @@ export default function DashboardColdStorageCapacityBox({
   downloadExtensions,
   onDownloadCSV,
 }: Props) {
-  const { t } = useTranslation(['common', 'dashboardColdStorageCapacity'])
+  const {
+    t,
+    i18n: { language },
+  } = useTranslation(['common', 'dashboardColdStorageCapacity'])
 
   return (
     <DashboardBox.Root
@@ -100,7 +103,7 @@ export default function DashboardColdStorageCapacityBox({
             <p className="ui:text-sm ui:text-gray-500 ui:text-center ui:pt-4 ui:pb-2.5">
               {t('dashboardColdStorageCapacity:section.last_updated_at')}{' '}
               <span className="ui:uppercase">
-                {dayjs(lastUpdated).format('DD MMM YYYY HH:mm')}
+                {dayjs(lastUpdated).locale(language).format('DD MMM YYYY HH:mm')}
               </span>
             </p>
           )}

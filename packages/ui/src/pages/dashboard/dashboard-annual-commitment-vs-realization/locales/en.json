@@ -48,6 +48,7 @@
     "central_buffer_receipt": "Central Buffer Receipt",
     "allocation_shipped": "Allocation Shipped",
     "allocation_not_shipped_yet": "Allocation Not Shipped Yet",
-    "total_needs": "Total Needs"
+    "total_needs": "Total Needs",
+    "no": "No"
   }
 }

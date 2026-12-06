@@ -33,7 +33,7 @@ export default function RtmdStatusSection({
   const chartData: ChartData<'bar', number[]> = {
     labels: items.map((item) => [
       item.asset_type,
-      `(${item.min_temp}°C to ${item.max_temp}°C)`,
+      `(${t('charts.temp_range', { min: item.min_temp, max: item.max_temp })})`,
     ]),
     datasets: [
       {
@@ -97,8 +97,11 @@ export default function RtmdStatusSection({
                       const count = isOnline
                         ? item.total_online
                         : item.total_offline
-                      const tempRange = `${item.min_temp}°C to ${item.max_temp}°C`
-                      return `${item.asset_type} (${tempRange}): ${value}% (${numberFormatter(count, language)} ${isOnline ? 'Online' : 'Offline'})`
+                      const tempRange = t('charts.temp_range', {
+                        min: item.min_temp,
+                        max: item.max_temp,
+                      })
+                      return `${item.asset_type} (${tempRange}): ${value}% (${numberFormatter(count, language)} ${isOnline ? t('rtmd_status.online') : t('rtmd_status.offline')})`
                     },
                   },
                 },
@@ -113,14 +116,18 @@ export default function RtmdStatusSection({
             className="ui:w-4 ui:h-4 ui:rounded-full"
             style={{ backgroundColor: COLORS.online }}
           />
-          <p className="ui:text-sm ui:text-gray-500">Online</p>
+          <p className="ui:text-sm ui:text-gray-500">
+            {t('rtmd_status.online')}
+          </p>
         </div>
         <div className="ui:flex ui:items-center ui:gap-2">
           <div
             className="ui:w-4 ui:h-4 ui:rounded-full"
             style={{ backgroundColor: COLORS.offline }}
           />
-          <p className="ui:text-sm ui:text-gray-500">Offline</p>
+          <p className="ui:text-sm ui:text-gray-500">
+            {t('rtmd_status.offline')}
+          </p>
         </div>
       </div>
       {data?.lastUpdated && (

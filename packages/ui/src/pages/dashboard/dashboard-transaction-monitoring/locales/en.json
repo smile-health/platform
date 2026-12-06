@@ -28,7 +28,9 @@
       "main": "Entity",
       "tag": "Entity Tag",
       "complete": "Entity Complete"
-    }
+    },
+    "total": "Total",
+    "material": "Material"
   },
   "description": {
     "page": [
@@ -154,6 +156,8 @@
     "batch": {
       "code": "Batch Code",
       "expired": "Batch Expired Date"
-    }
+    },
+    "no": "No.",
+    "material_level": "Material {{level}}"
   }
 }

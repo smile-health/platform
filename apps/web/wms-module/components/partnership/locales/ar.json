@@ -42,7 +42,7 @@
       "waste_characteristic": "خاصية النفايات",
       "last_updated": "آخر تحديث",
       "waste_code": "رمز KLHK",
-      "nib": "NIB",
+      "nib": "رقم تعريف المنشأة (NIB)",
       "action": "إجراء"
     },
     "column_third_party": {
@@ -121,8 +121,8 @@
       "placeholder": "أدخل اسم المسؤول"
     },
     "nib": {
-      "label": "NIB",
-      "placeholder": "NIB"
+      "label": "رقم تعريف المنشأة (NIB)",
+      "placeholder": "رقم تعريف المنشأة (NIB)"
     },
     "phone_number": {
       "label": "رقم الهاتف",

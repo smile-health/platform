@@ -10,7 +10,7 @@
     "dashboard": {
       "chart": {
         "chart": "مخطط",
-        "target": "الهدف",
+        "target": "الفئة المستهدفة",
         "consumption": "الاستهلاك"
       },
       "table": "جدول",
@@ -34,7 +34,7 @@
   "data": {
     "region": "المنطقة",
     "receipts": "الواردات",
-    "target": "الهدف",
+    "target": "الفئة المستهدفة",
     "consumption": "الاستهلاك"
   },
   "column": {
@@ -45,7 +45,7 @@
     "Bayi Baru Lahir/Surviving Infant": "مولود جديد/رضيع على قيد الحياة",
     "Surviving Infant": "رضيع على قيد الحياة",
     "Baduta": "الأطفال دون سن الثانية",
-    "BIAS": "BIAS",
+    "BIAS": "التحصين المدرسي (BIAS)",
     "group": {
       "< 24 hours": "أقل من 24 ساعة",
       "1 month old": "عمره شهر واحد",

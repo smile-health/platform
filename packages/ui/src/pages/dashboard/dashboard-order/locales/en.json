@@ -6,8 +6,10 @@
     "tabs": {
       "all": "Overall",
       "entity": "Entity",
-      "location": "Region"
-    }
+      "location": "Region",
+      "material": "Material"
+    },
+    "response_time_axis": "Day"
   },
   "description": {
     "response_time": "Order Response Time Report shows the time required [duration] from when an order is received until it is processed, shipped, and received. The time required is calculated as the average <b>from one stage to the next in a single order</b>.",
@@ -86,7 +88,9 @@
     "type": "Type",
     "period": "Period",
     "entity": "Entity",
-    "location": "Location"
+    "location": "Location",
+    "no": "SI.NO",
+    "material": "Material"
   },
   "data": {
     "dayly": "Daily",

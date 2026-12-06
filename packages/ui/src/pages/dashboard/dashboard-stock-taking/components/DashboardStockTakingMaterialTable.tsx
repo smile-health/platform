@@ -67,7 +67,7 @@ export default function DashboardStockTakingMaterialTable({
         <Thead>
           <Tr>
             <Th rowSpan={2} className="ui:sticky ui:start-0 ui:bg-slate-100">
-              No
+              {t('column.no')}
             </Th>
             <Th rowSpan={2} className="ui:sticky ui:start-9 ui:bg-slate-100">
               {t('column.entity.main')}

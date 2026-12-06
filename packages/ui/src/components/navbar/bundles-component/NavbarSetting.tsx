@@ -110,7 +110,7 @@ const NavbarSetting = () => {
           {
             subChild: [
               {
-                title: 'Master WHO PQS',
+                title: t('navbar:nav_master_who_pqs'),
                 url: `/v5/cold-chain-equipment`,
                 isHidden:
                   program?.config?.material?.is_hierarchy_enabled ||

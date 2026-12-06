@@ -180,13 +180,13 @@ export const transactionChartTabs = (
       ? [
           {
             id: TransactionChartType.Total,
-            label: 'Total',
+            label: t('title.total'),
           },
         ]
       : []),
     {
       id: TransactionChartType.Material,
-      label: 'Material',
+      label: t('title.material'),
     },
     ...(isDiscard
       ? [
@@ -224,7 +224,7 @@ export const tableEntityColumns = (
 ) => {
   const schema: Array<ColumnDef<TEntity>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 20,
@@ -277,7 +277,7 @@ export const tableEntityCompleteColumns = (
 
   const schema: Array<ColumnDef<TEntityComplete>> = [
     {
-      header: 'No.',
+      header: t('column.no'),
       accessorKey: 'no',
       size: 20,
       maxSize: 100,
@@ -308,7 +308,9 @@ export const tableEntityCompleteColumns = (
       minSize: 100,
     },
     {
-      header: `Material ${t('data.material_level.active_subtance')}`,
+      header: t('column.material_level', {
+        level: t('data.material_level.active_subtance'),
+      }),
       accessorKey: 'material.parent',
       size: 100,
       minSize: 100,
@@ -410,17 +412,17 @@ export const transactionDataElementTab = (
 
   return {
     [TransactionChartType.Total]: {
-      title: 'Total',
+      title: t('title.total'),
       subtitle: t('description.information', {
-        title: 'total',
+        title: t('title.total')?.toLowerCase(),
         type,
       }),
       exportFileName: '',
     },
     [TransactionChartType.Material]: {
-      title: 'Material',
+      title: t('title.material'),
       subtitle: t('description.information', {
-        title: 'material',
+        title: t('title.material')?.toLowerCase(),
         type,
       }),
       exportFileName: '',

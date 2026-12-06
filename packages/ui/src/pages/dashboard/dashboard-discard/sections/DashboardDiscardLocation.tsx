@@ -48,7 +48,7 @@ const DashboardDiscardLocation = forwardRef<TDashboardIOTHandler, Props>(
     const headers = [
       [
         {
-          label: 'SI.NO',
+          label: t('columns.no'),
           class: periodLabels?.length
             ? 'ui:sticky ui:start-0 ui:min-w-14 ui:w-14'
             : '',

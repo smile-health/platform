@@ -41,7 +41,7 @@
       "longitude": "خط الطول",
       "last_updated": "آخر تحديث",
       "waste_characteristic": "خاصية النفايات",
-      "nib": "NIB",
+      "nib": "رقم تعريف المنشأة (NIB)",
       "action": "إجراء"
     },
     "column_operator": {
@@ -93,8 +93,8 @@
       "placeholder": "أدخل المنصب"
     },
     "nib": {
-      "label": "NIB",
-      "placeholder": "NIB"
+      "label": "رقم تعريف المنشأة (NIB)",
+      "placeholder": "رقم تعريف المنشأة (NIB)"
     },
     "price_kg": {
       "label": "السعر/كجم",

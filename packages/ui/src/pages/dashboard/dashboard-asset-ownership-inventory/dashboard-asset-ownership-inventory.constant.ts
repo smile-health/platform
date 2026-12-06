@@ -24,6 +24,29 @@ export enum AssetOwnershipInventorySummaryType {
   TotalAsset = 'Total Aset',
 }
 
+// Judul kartu/kolom ringkasan aset datang dari API dalam bahasa Inggris/Indonesia.
+// Hanya untuk tampilan: nilai asli tetap dipakai sebagai id/pembanding.
+const ASSET_SUMMARY_TITLE_KEY = {
+  [AssetOwnershipInventorySummaryType.VaccineRefrigerator]:
+    'title.summary.vaccine_refrigerator',
+  [AssetOwnershipInventorySummaryType.Freezer]: 'title.summary.freezer',
+  [AssetOwnershipInventorySummaryType.ColdRoom]: 'title.summary.cold_room',
+  [AssetOwnershipInventorySummaryType.FreezerRoom]:
+    'title.summary.freezer_room',
+  [AssetOwnershipInventorySummaryType.UltraLowTemperature]:
+    'title.summary.ultra_low_temperature',
+  [AssetOwnershipInventorySummaryType.TotalAsset]: 'title.summary.total_asset',
+} as const
+
+export const getAssetSummaryTitle = (
+  t: TFunction<'dashboardAssetOwnershipInventory'>,
+  title?: string
+) => {
+  const key =
+    ASSET_SUMMARY_TITLE_KEY[title as AssetOwnershipInventorySummaryType]
+  return key ? t(key) : title
+}
+
 export const assetOwnershipInventoryChartTabs = (
   t: TFunction<'dashboardAssetOwnershipInventory'>
 ): Array<TDashboardTabs<AssetOwnershipInventoryChartType>> => [

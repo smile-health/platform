@@ -18,12 +18,20 @@
     },
     "tabs": {
       "all": "الكل",
-      "kemenkes": "Kemenkes",
+      "kemenkes": "وزارة الصحة",
       "warehouse": "المستودع",
       "province": "المحافظة",
       "regency": "المنطقة",
       "entity": "الرعاية الصحية الأولية",
-      "hospital": "RS/KKP/TNI/Polri"
+      "hospital": "المستشفيات/مكاتب صحة الموانئ/الجيش/الشرطة"
+    },
+    "summary": {
+      "vaccine_refrigerator": "إجمالي ثلاجات اللقاحات",
+      "freezer": "إجمالي المجمدات",
+      "cold_room": "إجمالي غرف التبريد",
+      "freezer_room": "إجمالي غرف التجميد",
+      "ultra_low_temperature": "إجمالي مجمدات درجات الحرارة المنخفضة جدًا (ULT)",
+      "total_asset": "إجمالي الأصول"
     }
   },
   "description": {
@@ -153,6 +161,8 @@
       "in_transit": "إجمالي المخزون قيد النقل",
       "min": "الحد الأدنى للمخزون",
       "max": "الحد الأقصى للمخزون"
-    }
+    },
+    "no": "الرقم",
+    "total": "الإجمالي"
   }
 }

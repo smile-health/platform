@@ -128,5 +128,8 @@
   "navbar_activeness_management": "إدارة الفاعلية",
   "navbar_report_management": "إدارة التقارير",
   "nav_transaction": "المعاملة",
-  "nav_screening": "الفحص"
+  "nav_screening": "الفحص",
+  "nav_overview": "نظرة عامة",
+  "nav_master_who_pqs": "البيانات الرئيسية لمعدات WHO PQS",
+  "nav_report_lplpo": "تقرير الاستخدام وطلب الأدوية (LPLPO)"
 }

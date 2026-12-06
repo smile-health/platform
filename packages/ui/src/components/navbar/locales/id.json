@@ -128,5 +128,8 @@
   "navbar_activeness_management": "Manajemen Keaktifan",
   "navbar_report_management": "Manajemen Laporan",
   "nav_transaction": "Transaksi",
-  "nav_screening": "Pengujian"
+  "nav_screening": "Pengujian",
+  "nav_overview": "Overview",
+  "nav_master_who_pqs": "Master WHO PQS",
+  "nav_report_lplpo": "LPLPO"
 }

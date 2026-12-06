@@ -135,5 +135,9 @@
         "offline": "غير متصل"
       }
     }
+  },
+  "charts": {
+    "week": "الأسبوع {{week}}",
+    "temp_range": "من {{min}}°C إلى {{max}}°C"
   }
 }

@@ -7,7 +7,8 @@
   "tabs": {
     "all": "Overall",
     "entity": "Entity",
-    "location": "Region"
+    "location": "Region",
+    "material": "Material"
   },
   "form": {
     "period": {
@@ -58,7 +59,9 @@
   "columns": {
     "type": "Type",
     "entity": "Entity",
-    "location": "Location"
+    "location": "Location",
+    "no": "SI.NO",
+    "material": "Material"
   },
   "data": {
     "dayly": "Daily",

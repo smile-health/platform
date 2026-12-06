@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { ColumnDef } from '#utils/table'
 import { Button } from '#components/button'
 import { Checkbox } from '#components/checkbox'
@@ -102,7 +104,10 @@ export const createColumnDiscard = ({
           `ui:text-dark-blue ${getIsSelected(original)}`,
       },
       cell: ({ row: { original } }) =>
-        original.transaction_reason?.title ?? '-',
+        getLocalizedMasterName(
+          original.transaction_reason?.title,
+          i18next.language
+        ) ?? '-',
       minSize: 200,
     },
     {
@@ -258,7 +263,11 @@ export const createColumnCancelDiscardDetail = ({
     meta: {
       cellClassName: 'ui:text-dark-blue',
     },
-    cell: ({ row: { original } }) => original.transaction_reason?.title ?? '-',
+    cell: ({ row: { original } }) =>
+      getLocalizedMasterName(
+        original.transaction_reason?.title,
+        i18next.language
+      ) ?? '-',
     minSize: 200,
   },
   {

@@ -166,11 +166,24 @@ export default function DashboardMicroplanningTargetConsumption<
     ],
   }
 
+  const chartLabelMap = {
+    Target: 'title.dashboard.chart.target',
+    Consumption: 'title.dashboard.chart.consumption',
+  } as const
+
+  // `label` dataset tetap 'Target' | 'Consumption' untuk filter/warna; yang
+  // ditampilkan di chart (tooltip, sumbu) memakai teks terjemahan.
   const finalChartData = {
     ...mergedChartData,
-    datasets: mergedChartData.datasets.filter(
-      (ds) => visibleSeries[ds.label],
+    labels: mergedChartData.labels.map((label) =>
+      t(`column.group.${label}` as unknown as any, { defaultValue: label }),
     ),
+    datasets: mergedChartData.datasets
+      .filter((ds) => visibleSeries[ds.label])
+      .map((ds) => ({
+        ...ds,
+        label: chartLabelMap[ds.label] ? t(chartLabelMap[ds.label]) : ds.label,
+      })),
   }
 
   const colors = finalChartData.datasets.map(
@@ -184,11 +197,6 @@ export default function DashboardMicroplanningTargetConsumption<
     }),
     {} as Record<'Target' | 'Consumption', string>,
   )
-
-  const chartLabelMap = {
-    Target: 'title.dashboard.chart.target',
-    Consumption: 'title.dashboard.chart.consumption',
-  } as const
 
   const chartMinWidth =
     finalChartData.labels.length *
