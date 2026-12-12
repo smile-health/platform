@@ -24,7 +24,7 @@ const PROGRAM_NAMES: Record<string, NameDictionary> = {
       hiv: 'فيروس العوز المناعي البشري (HIV)',
       logistic: 'الأدوية الأساسية',
       dengue: 'حمى الضنك',
-      dengue_beneficiaries: 'حمى الضنك',
+      dengue_beneficiaries: 'حمى الضنك للمستفيدين',
       'bmhp-skrining': 'الفحص الصحي المجاني (PKG)',
       cancer: 'السرطان',
       hepatitis: 'التهاب الكبد الفيروسي',
