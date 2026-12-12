@@ -29,6 +29,17 @@ describe('getLocalizedProgramName', () => {
     ).toBe('تحصين المستفيدين')
   })
 
+  it('keeps dengue and dengue beneficiaries apart', () => {
+    const dengue = getLocalizedProgramName({ key: 'dengue', name: 'DENGUE' }, 'ar')
+    const beneficiaries = getLocalizedProgramName(
+      { key: 'dengue_beneficiaries', name: 'DENGUE' },
+      'ar'
+    )
+    expect(dengue).toBe('حمى الضنك')
+    expect(beneficiaries).toBe('حمى الضنك للمستفيدين')
+    expect(beneficiaries).not.toBe(dengue)
+  })
+
   it('falls back to the label when the key is missing or unknown', () => {
     expect(getLocalizedProgramName({ name: 'MALARIA' }, 'ar')).toBe('الملاريا')
     expect(
