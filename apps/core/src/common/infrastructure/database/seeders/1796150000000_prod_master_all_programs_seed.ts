@@ -20,6 +20,9 @@ import { gunzipSync } from "zlib"
 
 const DATA_DIR = path.join(__dirname, "data", "prod-master-20261201")
 const VIDEO_USERS = ["smilehealth_superadmin", "smilehealth_mobile"]
+// Program yang sudah dipensiunkan di SMILE Health (lihat migration main 1787000000004 dan
+// 1796300000000). Jangan dibuat ulang walaupun masih ada di data prod.
+const RETIRED_PROGRAM_KEYS = new Set(["dengue_beneficiaries"])
 const CHUNK = 500
 
 type Row = Record<string, any>
@@ -132,6 +135,9 @@ export async function seed(database: Kysely<any>): Promise<void> {
         ])
     )
   ) as Record<string, Row[]>
+  D.workspaces = D.workspaces.filter(
+    (w) => !RETIRED_PROGRAM_KEYS.has(norm(w.key))
+  )
 
   console.log("1) Referensi global")
   const byName = (col: string) => (r: Row) => (r[col] ? norm(r[col]) : null)
