@@ -53,9 +53,10 @@ describe("ExcelMiddleware.handleExport", () => {
     "downloads a file named %p",
     async (filename) => {
       const app = new Hono<{ Variables: { file: unknown } }>();
-      app.get("/export", new ExcelMiddleware().handleExport, async (c, next) => {
+      app.get("/export", new ExcelMiddleware().handleExport, async (c) => {
+        // Like the real export routes: only store the file, return nothing.
         c.set("file", { filename, buffer: Buffer.from("data") });
-        await next();
+        return undefined as unknown as Response;
       });
 
       const res = await app.request("/export");
