@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useState } from 'react'
 import { useInfiniteQuery } from '@tanstack/react-query'
 import { Checkbox } from '#components/checkbox'
@@ -124,7 +126,7 @@ export const useDistributionDisposalFormMaterial = () => {
     {
       accessorKey: 'details.total_qty',
       header: t('distributionDisposal:table_material.column.stock_disposal', {
-        activity: activity?.label,
+        activity: getLocalizedMasterName(activity?.label, i18next.language),
       }),
       meta: {
         cellClassName: ({ original }: any) => classRow(original),

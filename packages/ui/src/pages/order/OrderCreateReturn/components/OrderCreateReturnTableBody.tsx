@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import React, { Fragment } from 'react'
 import { Button } from '#components/button'
 import { Exists } from '#components/exists'
@@ -60,7 +60,7 @@ export const OrderCreateReturnTableBody = ({
               </div>
               <div>
                 {t('orderCreateReturn:list.selected.column.activity', {
-                  activity: activity_id?.label,
+                  activity: getLocalizedMasterName(activity_id?.label, i18next.language),
                 })}
               </div>
             </Td>

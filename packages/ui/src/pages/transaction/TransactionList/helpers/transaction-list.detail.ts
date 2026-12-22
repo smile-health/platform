@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import {
   DiseaseHistoryPrevention,
   Patient,
@@ -54,7 +56,7 @@ export const generateBatchSchema = ({
     },
     {
       label: t('transactionList:batch_columns.source_of_fund'),
-      value: transaction?.transaction_purchase?.budget_source?.name ?? '-',
+      value: getLocalizedMasterName(transaction?.transaction_purchase?.budget_source?.name, i18next.language) ?? '-',
     },
     {
       label: t('transactionList:batch_columns.budget_year'),

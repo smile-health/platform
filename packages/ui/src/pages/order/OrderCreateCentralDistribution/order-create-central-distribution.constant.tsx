@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { ColumnDef } from '#utils/table'
 import { Button } from '#components/button'
 import { Checkbox } from '#components/checkbox'
@@ -110,7 +112,7 @@ export function tableFormColumns({
                   {t('label.plan.year')}: {item?.budget_year}
                 </p>
                 <p>
-                  {t('label.plan.source')}: {item?.budget_source?.label}
+                  {t('label.plan.source')}: {getLocalizedMasterName(item?.budget_source?.label, i18next.language)}
                 </p>
                 <p>
                   <strong>Qty: {item?.ordered_qty}</strong>

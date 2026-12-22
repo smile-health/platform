@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { useMemo } from 'react'
 import ActiveLabel from '#components/modules/ActiveLabel'
 import { RenderDetailValue } from '#components/modules/RenderDetailValue'
@@ -58,8 +60,8 @@ const MaterialDetailInfoProgram: React.FC<MaterialDetailInfoProgramProps> = ({
   const generateDetailActivity = (materialActivity: MaterialActivity) => {
     const isPatientNeeded = materialActivity?.is_patient_needed === 1
 
-    if (!isPatientNeeded) return materialActivity?.name
-    return `${materialActivity?.name} (${t('material:form.activity.requires_patient_data')})`
+    if (!isPatientNeeded) return getLocalizedMasterName(materialActivity?.name, i18next.language)
+    return `${getLocalizedMasterName(materialActivity?.name, i18next.language)} (${t('material:form.activity.requires_patient_data')})`
   }
 
   const generateDetailTrademark = () => {

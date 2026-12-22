@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { TManufacturer } from '#types/manufacturer'
 import { TFunction } from 'i18next'
 
@@ -14,7 +16,7 @@ export function generateManufacturerDetail(
     },
     {
       label: t('type'),
-      value: data?.manufacture_type?.name ?? '-',
+      value: getLocalizedMasterName(data?.manufacture_type?.name, i18next.language) ?? '-',
     },
     {
       label: t('description'),

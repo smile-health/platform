@@ -258,7 +258,7 @@ export const EN_NAMES: LanguageNames = {
     reguler: 'Regular',
     regular: 'Regular',
     buffer_pusat: 'Central Buffer Stock',
-    referral_back: 'Back Referral',
+    referral_back: 'Referral Back',
     // Tipe order
     central_distribution: 'Central Distribution',
     extermination: 'Disposal',

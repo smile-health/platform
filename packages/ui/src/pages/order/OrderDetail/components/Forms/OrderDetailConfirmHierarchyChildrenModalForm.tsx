@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useEffect, useMemo } from 'react'
 import { yupResolver } from '@hookform/resolvers/yup'
 import { ColumnDef } from '#utils/table'
@@ -78,7 +80,7 @@ export const OrderDetailConfirmHierarchyChildrenModalForm = ({
       {
         accessorKey: 'material.available_stock',
         header: t('orderDetail:table.column.available_stock_at', {
-          name: data?.activity?.name,
+          name: getLocalizedMasterName(data?.activity?.name, i18next.language),
         }),
         size: 50,
         cell: ({ row }) =>

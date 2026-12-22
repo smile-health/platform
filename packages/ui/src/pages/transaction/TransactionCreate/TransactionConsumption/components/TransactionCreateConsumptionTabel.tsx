@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { useState } from 'react'
 import { Button } from '#components/button'
 import { EmptyState } from '#components/empty-state'
@@ -78,7 +80,7 @@ const TransactionCreateConsumptionTabel = () => {
                   <div className="ui:font-bold">{item.material_name}</div>
                   <div>
                     {t('transactionCreateConsumption:table.column.activity')}:{' '}
-                    {activity?.label}
+                    {getLocalizedMasterName(activity?.label, i18next.language)}
                   </div>
                 </div>
               </Td>

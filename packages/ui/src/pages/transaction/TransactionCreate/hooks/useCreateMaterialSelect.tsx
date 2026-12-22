@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useRouter } from 'next/router'
 import { useInfiniteQuery } from '@tanstack/react-query'
 import { Checkbox } from '#components/checkbox'
@@ -146,7 +148,7 @@ export const useCreateMaterialSelect = ({ search }: { search: string }) => {
           {
             accessorKey: 'details.total_qty',
             header: t('table.column.stock_on_acitvity', {
-              activity_name: activity?.label,
+              activity_name: getLocalizedMasterName(activity?.label, i18next.language),
             }),
             meta: {
               cellClassName: ({ original }: any) => classRow(original),

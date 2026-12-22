@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { Fragment, useCallback, useMemo } from 'react'
 import { yupResolver } from '@hookform/resolvers/yup'
 import { ColumnDef } from '#utils/table'
@@ -250,7 +252,7 @@ const OrderHierarchyAllocatedFormBatchModal = () => {
             {t('orderDetail:data.activity')}
           </FormLabel>
           <div className="ui:text-dark-blue ui:font-bold ui:flex ui:items-baseline ui:gap-1">
-            {allocateBatchFormSelectedRowActivity}
+            {getLocalizedMasterName(allocateBatchFormSelectedRowActivity, i18next.language)}
           </div>
         </FormControl>
       </div>

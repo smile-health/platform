@@ -82,7 +82,7 @@ const DistributionDisposalFormTableButtonBatch = ({
                   </p>
                 )}
                 <p>
-                  {arr?.reason} : {arr?.qty}
+                  {getLocalizedMasterName(arr?.reason, i18next.language)} : {arr?.qty}
                 </p>
               </div>
             )

@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import { ColumnDef } from '@tanstack/react-table'
 import { Button } from '#components/button'
 import { FormErrorMessage } from '#components/form-control'
@@ -107,7 +107,7 @@ export const useDisposalTable = () => {
                           )
                           .map((disposalStock) => (
                             <div>
-                              {disposalStock.transaction_reasons?.title}:{' '}
+                              {getLocalizedMasterName(disposalStock.transaction_reasons?.title, i18next.language)}:{' '}
                               {disposalStock.discard_qty ??
                                 disposalStock.received_qty}
                             </div>

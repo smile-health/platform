@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useMemo, useState } from 'react'
 import { Button } from '#components/button'
 import {
@@ -112,7 +114,7 @@ export default function DashboardTransactionMonitoringV1Page() {
             isLoading={isLoading}
             exportFileName="Dashboard Transaction Monitoring - By Number"
             title={t('title.number', {
-              type: transactionType?.label,
+              type: getLocalizedMasterName(transactionType?.label, i18next.language),
             })}
           />
           <DashboardEntityTagChart
@@ -122,7 +124,7 @@ export default function DashboardTransactionMonitoringV1Page() {
             color={color?.chart}
             exportFileName="Dashboard Transaction Monitoring - By Entity Tag"
             title={t('title.by', {
-              type: transactionType?.label,
+              type: getLocalizedMasterName(transactionType?.label, i18next.language),
               title: t('title.entity.tag'),
             })}
           />
@@ -134,7 +136,7 @@ export default function DashboardTransactionMonitoringV1Page() {
           color={color?.chart}
           exportFileName="Dashboard Transaction Monitoring - By Month"
           title={t('title.by', {
-            type: transactionType?.label,
+            type: getLocalizedMasterName(transactionType?.label, i18next.language),
             title: t('title.month'),
           })}
         />
@@ -143,7 +145,7 @@ export default function DashboardTransactionMonitoringV1Page() {
           tabList={transactionChartTabs(t, isDiscard)}
           setTab={setTab}
           title={t('title.by', {
-            type: transactionType?.label,
+            type: getLocalizedMasterName(transactionType?.label, i18next.language),
             title: elementTab?.title,
           })}
           subtitle={elementTab?.subtitle}

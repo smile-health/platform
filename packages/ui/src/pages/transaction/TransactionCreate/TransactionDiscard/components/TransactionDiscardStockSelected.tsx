@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React from 'react'
 import { DiscardItem } from '../transaction-discard.type'
 import { useTranslation } from 'react-i18next'
@@ -41,7 +43,7 @@ const TransactionDiscardStockSelected: React.FC<Props> = (props) => {
       <p className="ui:text-dark-teal ui:text-sm">
         {t(
           'transaction_discard.form.table.description.batch.reason',
-          { value: stock.transaction_reason?.label ?? '-' }
+          { value: getLocalizedMasterName(stock.transaction_reason?.label ?? '-', i18next.language) }
         )}
       </p>
       <p className="ui:font-bold ui:text-dark-teal">

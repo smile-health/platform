@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React from 'react'
 import { Button } from '#components/button'
 import { DialogContent } from '#components/dialog'
@@ -54,7 +56,7 @@ const TransactionCreateConsumptionIntraDermal = ({
             {t('table.column.method.label')}
           </div>
           <div className="ui:text-dark-blue ui:font-bold">
-            {item?.vaccine_method?.label ?? '-'}
+            {getLocalizedMasterName(item?.vaccine_method?.label ?? '-', i18next.language)}
           </div>
         </div>
       </div>

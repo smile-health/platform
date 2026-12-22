@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useEffect, useMemo, useState } from 'react'
 import { Button } from '#components/button'
 import {
@@ -147,7 +149,7 @@ export default function DashboardTransactionMonitoringV2Page() {
           setTab={setTab}
           isNewLayout
           title={t('title.transaction_by_type', {
-            type: transactionType?.label,
+            type: getLocalizedMasterName(transactionType?.label, i18next.language),
             section: elementTab?.title,
           })}
           subtitle={elementTab?.subtitle}

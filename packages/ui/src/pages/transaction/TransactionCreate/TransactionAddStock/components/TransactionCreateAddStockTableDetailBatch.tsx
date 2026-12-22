@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import React, { useState } from 'react'
 import { Button } from '#components/button'
 import { Exists } from '#components/exists'
@@ -250,7 +250,7 @@ const TransactionCreateAddStockTableDetailBatch = ({
                   </div>
                   <div>
                     {t('table.column.budget_source')}:{' '}
-                    {item.budget_source?.label}
+                    {getLocalizedMasterName(item.budget_source?.label, i18next.language)}
                   </div>
                   <div>
                     {t('table.column.budget_year')}:{' '}

@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useMemo, useState } from 'react'
 import { useInfiniteQuery } from '@tanstack/react-query'
 import { ColumnDef } from '@tanstack/react-table'
@@ -131,7 +133,7 @@ export const useMaterialSelection = () => {
         accessorKey: 'stock_qty',
         header: t('disposalInstructionCreate:table.column.stock_qty_on', {
           activity:
-            disposalInstructionCreate.form.methods.getValues('activity.label'),
+            getLocalizedMasterName(disposalInstructionCreate.form.methods.getValues('activity.label'), i18next.language),
         }),
         size: 100,
         cell: ({ row }) => {
