@@ -104,6 +104,8 @@ export const ReactSelectCreateableAsync: WithAsyncPaginateCreatableType = ({
         } as any
       }
       classNames={{
+        // Placeholder panjang (mis. Rusia) dipotong satu baris, tidak meluber.
+        placeholder: () => 'ui:truncate',
         control: ({ isFocused }) =>
           cx(
             'ui:rounded! ui:border! ui:shadow-none!',

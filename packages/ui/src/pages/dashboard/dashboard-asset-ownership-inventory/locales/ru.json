@@ -127,7 +127,7 @@
     },
     "health_facilities": {
       "label": "Центр здоровья (Puskesmas)",
-      "placeholder": "Выберите центр здоровья (Puskesmas)"
+      "placeholder": "Выберите центр здоровья"
     },
     "information_type": {
       "label": "Вид информации"

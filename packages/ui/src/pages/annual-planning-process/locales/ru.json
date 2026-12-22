@@ -196,7 +196,7 @@
         },
         "health_care": {
           "label": "Центр здоровья (Puskesmas)",
-          "placeholder": "Выберите центр здоровья (Puskesmas)"
+          "placeholder": "Выберите центр здоровья"
         },
         "drawer": {
           "title": "Детали ежемесячного распределения"

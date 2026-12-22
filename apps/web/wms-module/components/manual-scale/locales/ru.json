@@ -9,7 +9,7 @@
       },
       "healthcare_facility_name": {
         "label": "Медицинское учреждение",
-        "placeholder": "Выберите медицинское учреждение"
+        "placeholder": "Выберите медучреждение"
       },
       "date_range": {
         "label": "Период",

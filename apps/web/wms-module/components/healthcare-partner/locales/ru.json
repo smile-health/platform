@@ -8,7 +8,7 @@
       },
       "healthcare_partner": {
         "label": "Медицинское учреждение",
-        "placeholder": "Выберите медицинское учреждение"
+        "placeholder": "Выберите медучреждение"
       },
       "partnership_status": {
         "label": "Статус партнерства",
@@ -58,7 +58,7 @@
     },
     "healthcare_partner": {
       "label": "Медучреждение-клиент",
-      "placeholder": "Выберите медицинское учреждение"
+      "placeholder": "Выберите медучреждение"
     },
     "pic_name": {
       "label": "ФИО ответственного лица",

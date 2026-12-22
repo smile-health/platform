@@ -12,7 +12,7 @@
       },
       "healthcare_facility": {
         "label": "Медицинское учреждение",
-        "placeholder": "Выберите медицинское учреждение"
+        "placeholder": "Выберите медучреждение"
       },
       "asset_type": {
         "label": "Тип оборудования",
@@ -81,7 +81,7 @@
   "form": {
     "healthcare_facility": {
       "label": "Медицинское учреждение",
-      "placeholder": "Выберите медицинское учреждение",
+      "placeholder": "Выберите медучреждение",
       "validation": {
         "required": "Укажите медицинское учреждение"
       }

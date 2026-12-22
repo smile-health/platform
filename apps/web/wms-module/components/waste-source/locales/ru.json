@@ -62,7 +62,7 @@
     },
     "external_waste_source": {
       "label": "Наименование медицинского учреждения",
-      "placeholder": "Выберите медицинское учреждение",
+      "placeholder": "Выберите медучреждение",
       "placeholder_input": "Введите медицинское учреждение"
     },
     "internal_treatment_waste_source": {
@@ -70,7 +70,7 @@
       "placeholder": "Выберите источник отходов"
     },
     "select_healthcare_facility": {
-      "label": "Выберите медицинское учреждение"
+      "label": "Выберите медучреждение"
     },
     "input_healthcare_facility": {
       "label": "Введите медицинское учреждение"

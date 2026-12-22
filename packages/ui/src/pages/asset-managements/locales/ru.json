@@ -233,7 +233,7 @@
   "filter": {
     "primary_health_care": {
       "label": "Центр здоровья (Puskesmas)",
-      "placeholder": "Выберите учреждение первичной медицинской помощи"
+      "placeholder": "Выберите центр здоровья"
     }
   },
   "device_relation": {

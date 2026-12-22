@@ -21,7 +21,7 @@
     },
     "health_center": {
       "label": "Центр здоровья (Puskesmas)",
-      "placeholder": "Выберите центр здоровья (Puskesmas)"
+      "placeholder": "Выберите центр здоровья"
     },
     "receive_date": {
       "label": "Дата получения уведомления"

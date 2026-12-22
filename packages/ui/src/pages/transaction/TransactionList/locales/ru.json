@@ -1,5 +1,5 @@
 {
-  "title": "Операция",
+  "title": "Операции",
   "transaction_list": "Список операций",
   "transaction_detail": "Сведения об операции",
   "transaction_create": "Создать новую операцию",
@@ -42,7 +42,7 @@
     },
     "integrated_healthcare": {
       "label": "Центр здоровья (Puskesmas)",
-      "placeholder": "Выберите центр здоровья (Puskesmas)"
+      "placeholder": "Выберите центр здоровья"
     },
     "consumption_customer_tag": {
       "label": "Тег конечного получателя",

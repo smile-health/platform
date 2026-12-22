@@ -43,7 +43,7 @@
     },
     "integrated_healthcare": {
       "label": "Центр здоровья (Puskesmas)",
-      "placeholder": "Выберите центр здоровья (Puskesmas)"
+      "placeholder": "Выберите центр здоровья"
     },
     "material_kfa_level": {
       "label": "Уровень материала KFA",

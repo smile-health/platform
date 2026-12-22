@@ -61,7 +61,7 @@
     },
     "primary_health_care": {
       "label": "Центр здоровья (Puskesmas)",
-      "placeholder": "Выберите центр здоровья (Puskesmas)"
+      "placeholder": "Выберите центр здоровья"
     },
     "village": {
       "label": "Деревня",
@@ -401,7 +401,7 @@
   },
   "up_to_abbr": "до",
   "programs": "Программы",
-  "item_selected": "выбрано позиций",
+  "item_selected": "выбрано",
   "order": {
     "type": {
       "order": "Заказ",

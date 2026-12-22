@@ -32,7 +32,7 @@
     },
     "health_facilities": {
       "label": "Медицинские учреждения",
-      "placeholder": "Выберите медицинские учреждения"
+      "placeholder": "Выберите медучреждения"
     }
   },
   "information": {

@@ -24,6 +24,7 @@ i18n
     resources,
     lng: "en", // default language
     ns: "common", // default namespace
+    returnEmptyString: true, // i18next 26+ default false: teks kosong tampil sebagai nama key
     interpolation: {
       escapeValue: false, // react already safes from xss
     },

@@ -6,7 +6,7 @@
   "placeholder_select_activity": "Выберите мероприятие",
   "caption_activity": "Отображаются только мероприятия, которые еще активны в этой организации",
   "entity_name": "Наименование организации",
-  "select_entity": "Выберите наименование организации",
+  "select_entity": "Выберите организацию",
   "transaction_type": "Тип операции",
   "select_transaction_type": "Выберите тип операции",
   "transaction_table": "Таблица операции",

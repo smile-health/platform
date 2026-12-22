@@ -75,6 +75,8 @@ export const ReactSelect = React.forwardRef<any, ReactSelectProps>(function Reac
       }}
       classNames={{
         ...props?.classNames,
+        // Placeholder panjang (mis. Rusia) dipotong satu baris, tidak meluber.
+        placeholder: () => 'ui:truncate',
         control: ({ isFocused, ...controlProps }) =>
           cx(
             'ui:rounded! ui:border! ui:shadow-none!',
