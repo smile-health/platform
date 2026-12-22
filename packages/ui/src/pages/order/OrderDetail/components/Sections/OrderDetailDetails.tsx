@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { RenderDetailValue } from '#components/modules/RenderDetailValue'
 import { getFullName } from '#utils/strings'
 import dayjs from 'dayjs'
@@ -37,7 +39,7 @@ export const OrderDetailDetails = () => {
               label: getOrderNumberLabel(),
               value: data?.id,
             },
-            { label: t('data.activity'), value: data?.activity?.name },
+            { label: t('data.activity'), value: getLocalizedMasterName(data?.activity?.name, i18next.language) },
             { label: t('data.delivery_type'), value: data?.delivery_type },
             { label: t('data.contract_number'), value: data?.po_no ?? '-' },
           ]}

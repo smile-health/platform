@@ -1,3 +1,4 @@
+import i18next from 'i18next'
 import { useContext } from 'react'
 import { ColumnDef } from '#utils/table'
 import { Button } from '#components/button'
@@ -21,11 +22,7 @@ import 'dayjs/locale/id'
 import 'dayjs/locale/en'
 
 import { BOOLEAN } from '#constants/common'
-import {
-  getLocalizedActivityName,
-  getLocalizedMasterName,
-  getLocalizedProgramName,
-} from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName, getLocalizedProgramName } from '#utils/localized-name'
 
 import { TRANSACTION_TYPE } from '../../TransactionCreate/transaction-create.constant'
 
@@ -445,7 +442,7 @@ const moreDetails = ({ t, locale, data }: TMoreDetail) => [
   {
     label: t('transactionList:batch_columns.source_of_fund'),
     accessorKey: 'source_of_fund',
-    value: data?.transaction_purchase?.budget_source?.name ?? '-',
+    value: getLocalizedMasterName(data?.transaction_purchase?.budget_source?.name, i18next.language) ?? '-',
   },
   {
     label: t('transactionList:batch_columns.budget_year'),

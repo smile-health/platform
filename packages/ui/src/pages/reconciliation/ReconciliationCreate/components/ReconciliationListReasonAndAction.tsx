@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React from 'react'
 import { Button } from '#components/button'
 import { useTranslation } from 'react-i18next'
@@ -21,11 +23,11 @@ export default function ReconciliationListReasonAndAction({
             key={`${indexReason.toString()}`}
           >
             <div>
-              {t('reconciliation:list.table.reason')}: {itemReason?.title ?? ''}
+              {t('reconciliation:list.table.reason')}: {getLocalizedMasterName(itemReason?.title ?? '', i18next.language)}
             </div>
             <div>
               {t('reconciliation:list.table.action')}:{' '}
-              {item.actions?.[indexReason]?.title ?? ''}
+              {getLocalizedMasterName(item.actions?.[indexReason]?.title ?? '', i18next.language)}
             </div>
           </div>
         ))}

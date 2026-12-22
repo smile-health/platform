@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { ColumnDef } from '#utils/table'
 import { Button } from '#components/button'
 import { Checkbox } from '#components/checkbox'
@@ -130,11 +132,11 @@ export const consumptionColumn = ({
           <TransactionReturnFromFacilityTitleBlock
             arrText={[
               {
-                label: activity?.name ?? '-',
+                label: getLocalizedMasterName(activity?.name, i18next.language) ?? '-',
                 className: 'ui:text-sm ui:font-bold ui:text-dark-teal',
               },
               {
-                label: `${t('transactionCreate:transaction_return_from_facility.taken_from')}: ${stock?.activity?.name ?? '-'}`,
+                label: `${t('transactionCreate:transaction_return_from_facility.taken_from')}: ${getLocalizedMasterName(stock?.activity?.name ?? '-', i18next.language)}`,
                 className: 'ui:text-sm ui:font-normal ui:text-dark-teal',
               },
             ]}

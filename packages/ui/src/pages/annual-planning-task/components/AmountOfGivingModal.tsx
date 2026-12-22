@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { useEffect } from 'react'
 import { Button } from '#components/button'
 import {
@@ -112,7 +114,7 @@ const AmountOfGivingModal: React.FC<Props> = ({
                     {t('common:form.activity.label')}:
                   </h4>
                   <h5 className="ui:text-[16px] ui:leading-[20px] ui:text-dark-blue ui:font-bold">
-                    {activity}
+                    {getLocalizedMasterName(activity, i18next.language)}
                   </h5>
                 </div>
                 <div className="ui:flex ui:flex-col">

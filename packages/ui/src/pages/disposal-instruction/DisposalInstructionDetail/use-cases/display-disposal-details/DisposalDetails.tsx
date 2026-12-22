@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import {
   DataPair,
   RenderDetailValue,
@@ -25,7 +27,7 @@ export const DisposalDetails = () => {
     },
     {
       label: t('disposalInstructionDetail:data.activity'),
-      value: disposalInstructionDetail.data?.activity.name ?? '-',
+      value: getLocalizedMasterName(disposalInstructionDetail.data?.activity.name, i18next.language) ?? '-',
     },
     {
       label: t('disposalInstructionDetail:data.created_at'),

@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { CheckIcon } from '@heroicons/react/24/outline'
 import { Button } from '#components/button'
 import { FormErrorMessage } from '#components/form-control'
@@ -37,7 +39,7 @@ const EntityDetailMaterialManagementEditForm: React.FC<Props> = ({
       <Td>
         {watch('activity_id') && !createMode ? (
           <div className="ui:pt-2">
-            <span>{getValues('activity_id')?.label}</span>
+            <span>{getLocalizedMasterName(getValues('activity_id')?.label, i18next.language)}</span>
           </div>
         ) : (
           <Controller

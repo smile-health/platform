@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { FC, useContext } from 'react'
 import { Button } from '#components/button'
 import Plus from '#components/icons/Plus'
@@ -77,7 +79,7 @@ const DistributionDisposalDetailMaterialReceiveButton: FC<
                       ? t(
                           'distributionDisposal:table.column.batch.stock_from_activity',
                           {
-                            value: itemStock?.activity?.name,
+                            value: getLocalizedMasterName(itemStock?.activity?.name, i18next.language),
                           }
                         )
                       : null,

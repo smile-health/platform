@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import { Fragment } from 'react'
 import { Button } from '#components/button'
 import { EmptyState } from '#components/empty-state'
@@ -102,7 +102,7 @@ const TransactionCancelDiscardSelectedDiscard: React.FC = () => {
                     <p className="ui:mb-0 ui:text-sm ui:font-normal ui:text-dark-blue">
                       {t(
                         'cancel_transaction_discard.table.discard.column.taken',
-                        { value: item.activity?.name ?? '-' }
+                        { value: getLocalizedMasterName(item.activity?.name ?? '-', i18next.language) }
                       )}
                     </p>
                   </Td>

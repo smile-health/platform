@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { forwardRef } from 'react'
 import { CellContext } from '#utils/table'
 import { DataTable } from '#components/data-table'
@@ -73,7 +75,7 @@ const DashboardCountStockOverall = forwardRef<TDashboardIOTHandler, Props>(
                 data={chartData}
                 isLoading={isLoading}
                 range={filter?.range}
-                title={`${filter?.transaction_type?.label}  - ${filter?.reason?.label ?? t('title.all_reason')}`}
+                title={`${getLocalizedMasterName(filter?.transaction_type?.label, i18next.language)}  - ${filter?.reason?.label ?? t('title.all_reason')}`}
               />
             )
           }

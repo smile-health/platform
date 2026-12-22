@@ -94,7 +94,7 @@ export const useSelfDisposalList = (query: Values<Record<string, any>>) => {
           </div>
           <div className='ui:text-gray-500 ui:space-x-1'>
             <span>{t('table.disposal_method')}:</span>
-            <span>{row.original.disposal_method.title}</span>
+            <span>{getLocalizedMasterName(row.original.disposal_method.title, i18next.language)}</span>
           </div>
         </div>
       ),

@@ -36,7 +36,7 @@ import useOrderDetailStore from '../../order-detail.store'
 import { OrderDetailAllocateHierarchyFormValues } from '../../order-detail.type'
 import { AllocatedFormBatchModalValues } from './OrderHierarchyAllocatedFormBatchModal'
 import i18next from 'i18next'
-import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 export type OrderDetailAllocateModalFormValues =
   OrderDetailAllocateHierarchyFormValues['order_items'][number]
@@ -377,7 +377,7 @@ const OrderHierarchyAllocatedFormDrawer = ({
 
             return {
               label: isZeroStock
-                ? `${stock.activity?.name} (${t('orderDetail:text.zero_stock')})`
+                ? `${getLocalizedMasterName(stock.activity?.name, i18next.language)} (${t('orderDetail:text.zero_stock')})`
                 : stock.activity?.name,
               value: stock.activity?.id,
               isDisabled: isZeroStock,

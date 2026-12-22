@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { Fragment, useContext } from 'react'
 import { Button } from '#components/button'
 import { Exists } from '#components/exists'
@@ -74,7 +76,7 @@ export const OrderCreateHierarchyRow: React.FC<Props> = ({
         </div>
         <div id={`cell-${headers?.[1]?.id}-activity`}>
           {t('orderCreate:list.selected.column.material_info.activity', {
-            activity: activity?.label || '-',
+            activity: getLocalizedMasterName(activity?.label || '-', i18next.language),
           })}
         </div>
       </Td>

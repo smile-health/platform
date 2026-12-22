@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import { useMemo } from 'react'
 import { ColumnDef } from '@tanstack/react-table'
 import {
@@ -101,7 +101,7 @@ export const useBatchQtyFormTable = () => {
                   return (
                     <FormControl>
                       <FormLabel htmlFor={id}>
-                        {disposalStock.transaction_reasons?.title} (
+                        {getLocalizedMasterName(disposalStock.transaction_reasons?.title, i18next.language)} (
                         {numberFormatter(
                           disposalStock.disposal_discard_qty,
                           i18n.language
@@ -168,7 +168,7 @@ export const useBatchQtyFormTable = () => {
                   return (
                     <FormControl>
                       <FormLabel htmlFor={id}>
-                        {disposalStock.transaction_reasons?.title} (
+                        {getLocalizedMasterName(disposalStock.transaction_reasons?.title, i18next.language)} (
                         {numberFormatter(
                           disposalStock.disposal_received_qty,
                           i18n.language

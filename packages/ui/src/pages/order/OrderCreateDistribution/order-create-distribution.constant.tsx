@@ -20,7 +20,7 @@ import {
   TOrderFormValues,
 } from './order-create-distribution.type'
 import i18next from 'i18next'
-import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 type TableMaterialColumnsParams = {
   t: TFunction<'orderDistribution'>
@@ -54,7 +54,7 @@ export function tableMaterialColumns({
       },
     },
     {
-      header: t('column.stock.activity', { activity: activity?.label }),
+      header: t('column.stock.activity', { activity: getLocalizedMasterName(activity?.label, i18next.language) }),
       accessorKey: 'total_available_qty',
       cell: ({ getValue }) => {
         const value = getValue<number>()
@@ -132,7 +132,7 @@ export function tableFormColumns({
             <strong>{getValue<string>()}</strong>
           </p>
           <p>
-            {t('label.activity')}: {activity?.label}
+            {t('label.activity')}: {getLocalizedMasterName(activity?.label, i18next.language)}
           </p>
         </>
       ),

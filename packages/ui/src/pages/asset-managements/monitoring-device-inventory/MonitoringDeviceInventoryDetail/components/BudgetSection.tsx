@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { RenderDetailValue } from '#components/modules/RenderDetailValue'
 import { useTranslation } from 'react-i18next'
 
@@ -23,7 +25,7 @@ export const BudgetSection = () => {
           },
           {
             label: t('monitoringDeviceInventory:data.budget_source'),
-            value: data?.budget_source?.name,
+            value: getLocalizedMasterName(data?.budget_source?.name, i18next.language),
           },
         ]}
         loading={isLoading}
