@@ -23,7 +23,11 @@ export const DisposalDetails = () => {
     },
     {
       label: t('disposalInstructionDetail:data.instruction_type'),
-      value: disposalInstructionDetail.data?.instruction_type_label ?? '-',
+      value:
+        getLocalizedMasterName(
+          disposalInstructionDetail.data?.instruction_type_label,
+          i18next.language
+        ) ?? '-',
     },
     {
       label: t('disposalInstructionDetail:data.activity'),

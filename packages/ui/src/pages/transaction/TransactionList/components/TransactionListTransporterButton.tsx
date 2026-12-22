@@ -12,6 +12,7 @@ import useSmileRouter from '#hooks/useSmileRouter'
 import { useTranslation } from 'react-i18next'
 
 import { useTransactionListData } from '../hooks/useTransactionTypeListData'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { getProgramStorage } from '#utils/storage/program'
 import { TRANSACTION_TYPE } from '../../TransactionCreate/transaction-create.constant'
 
@@ -52,7 +53,7 @@ const TransactionListTransporterButton = () => {
                 href={router.getAsLink(`/v5/transaction/${item.id}/create`)}
                 className="ui:px-3 ui:py-2 ui:space-x-2 ui:block"
               >
-                {item.title}
+                {getLocalizedMasterName(item.title, i18n.language)}
               </Link>
             </DropdownMenuItem>
           ))}

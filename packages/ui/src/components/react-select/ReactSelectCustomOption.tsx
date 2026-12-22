@@ -1,6 +1,6 @@
 import { Checkbox } from "#components/checkbox";
 import cx from "#lib/cx";
-import { getLocalizedActivityName } from "#utils/localized-name";
+import { getLocalizedMasterName } from "#utils/localized-name";
 import i18next from "i18next";
 import { components, DropdownIndicatorProps, GroupBase, OptionProps } from "react-select";
 
@@ -21,7 +21,7 @@ export function ReactSelectCustomOption<
 
   return (
     <components.Option {...props} innerProps={innerProps}>
-      {getLocalizedActivityName(label, i18next.language)}
+      {getLocalizedMasterName(label, i18next.language)}
     </components.Option>
   )
 }
@@ -45,7 +45,7 @@ export function ReactSelectCustomOptionCheckbox<
     <components.Option {...props} innerProps={innerProps}>
       <Checkbox
         checked={isSelected}
-        label={getLocalizedActivityName(label, i18next.language)}
+        label={getLocalizedMasterName(label, i18next.language)}
         readOnly
       />
     </components.Option>

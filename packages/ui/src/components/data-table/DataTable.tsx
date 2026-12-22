@@ -41,7 +41,7 @@ import DataTableLoader from './DataTableLoader'
 
 // id kolom hasil accessorKey, mis. `activity.name` -> `activity_name`
 const MASTER_NAME_COLUMN =
-  /(^|_)(activity_name|activity_label|reason_name|transaction_type_name|budget_source_name|transaction_(reason|type)_title|waste(Type|Group|Characteristics|Full)Name)$/
+  /(^|_)(activity_name|activity_label|reason_name|transaction_type_name|budget_source_name|transaction_(reason|type)_title|instruction_type_label|reconciliation_category_label|waste(Type|Group|Characteristics|Full)Name)$/
 
 declare module '@tanstack/react-table' {
   interface ColumnMeta<

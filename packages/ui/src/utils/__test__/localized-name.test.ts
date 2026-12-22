@@ -232,6 +232,28 @@ describe('localizeOptionLabel', () => {
   })
 })
 
+describe('server option labels', () => {
+  it.each([
+    ['Last Mile', 'Последняя миля', 'الميل الأخير'],
+    ['Reduce Stock', 'Уменьшение запаса', 'تخفيض المخزون'],
+    ['Outbreak', 'Вспышка', 'تفشٍ'],
+    ['Low Stock', 'Низкий запас', 'مخزون منخفض'],
+    ['Referral Back', 'Обратное направление', 'إحالة عكسية'],
+    ['Broken', 'Разбито', 'مكسور'],
+    ['Damaged', 'Повреждено', 'تالف'],
+    ['Clinical/Medical', 'Клинические/медицинские', 'سريرية/طبية'],
+    [
+      'Handed over to the Health Unit',
+      'Передано в подразделение гигиены окружающей среды',
+      'تم التسليم إلى وحدة الصحة',
+    ],
+  ])('localizes %s', (label, ru, ar) => {
+    expect(localizeOptionLabel({ label }, 'ru')).toBe(ru)
+    expect(localizeOptionLabel({ label }, 'ar')).toBe(ar)
+    expect(localizeOptionLabel({ label }, 'en')).toBe(label)
+  })
+})
+
 describe('English names', () => {
   it('translates Indonesian backend names', () => {
     const en = (key: string, name: string) =>

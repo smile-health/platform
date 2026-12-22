@@ -13,6 +13,7 @@ import { Table, TableEmpty, Tbody, Td, Th, Thead, Tr } from '#components/table'
 import { useSetLoadingPopupStore } from '#hooks/useSetLoading'
 import { TitleBlock } from '#pages/reconciliation/ReconciliationList/reconciliation-list.helpers'
 import { numberFormatter } from '#utils/formatter'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import dayjs from 'dayjs'
 import { Controller } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
@@ -118,7 +119,10 @@ const ReconciliationTableForm = () => {
             >
               <Td id={`cell-${columns[0].id}`}>{index + 1}</Td>
               <Td id={`cell-${columns[1].id}`}>
-                {item.reconciliation_category_label}
+                {getLocalizedMasterName(
+                  item.reconciliation_category_label,
+                  language
+                )}
               </Td>
               <Td id={`cell-${columns[2].id}`}>
                 {numberFormatter(item.recorded_qty, language)}

@@ -1,5 +1,8 @@
 import i18next from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
+import {
+  getLocalizedActivityName,
+  getLocalizedMasterName,
+} from '#utils/localized-name'
 import { ColumnDef } from '#utils/table'
 import { parseDateTime } from '#utils/date'
 import { numberFormatter } from '#utils/formatter'
@@ -163,7 +166,11 @@ export const detailReconciliationTableSchema = ({
     {
       header: t('list.table.description'),
       accessorKey: 'description',
-      cell: ({ row }) => row.original?.reconciliation_category_label,
+      cell: ({ row }) =>
+        getLocalizedMasterName(
+          row.original?.reconciliation_category_label,
+          i18next.language
+        ),
     },
     {
       header: 'SMILE',
@@ -189,10 +196,10 @@ export const detailReconciliationTableSchema = ({
                 <TitleBlock
                   arrText={[
                     {
-                      label: `${t('list.table.reason')}: ${item.title}`,
+                      label: `${t('list.table.reason')}: ${getLocalizedMasterName(item.title, i18next.language)}`,
                     },
                     {
-                      label: `${t('list.table.action')}: ${row.original?.actions?.[index]?.title}`,
+                      label: `${t('list.table.action')}: ${getLocalizedMasterName(row.original?.actions?.[index]?.title, i18next.language)}`,
                     },
                   ]}
                 />
