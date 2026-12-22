@@ -46,7 +46,10 @@ import {
 } from 'react-hook-form'
 import i18next from 'i18next'
 import { useTranslation } from 'react-i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import {
+  getLocalizedStaticLabel,
+  localizeOptionLabel,
+} from '#utils/localized-name'
 
 const parseISOString = (dateString: string): DateValue | null => {
   if (!dateString) return null
@@ -1164,9 +1167,9 @@ export function useFilter(schema: UseFilter) {
         return isMulti
           ? value
               //@ts-ignore
-              ?.map?.((item: unknown) => item?.label ?? '')
+              ?.map?.((item) => localizeOptionLabel(item, i18next.language) ?? '')
               ?.join(', ')
-          : value.label
+          : localizeOptionLabel(value, i18next.language)
       case 'date-picker':
         return toISOString(value)
       case 'date-range-picker':
