@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { useCallback, useMemo } from 'react'
 import { PlusIcon } from '@heroicons/react/24/solid'
 import { ColumnDef, Row } from '#utils/table'
@@ -85,7 +87,7 @@ export const ReceiveOrderItemsTable = ({
                   )}
                   <div>
                     {t('orderDetail:data.stock_from_activity')}:{' '}
-                    {item._order_item_stock?.activity_name}
+                    {getLocalizedActivityName(item._order_item_stock?.activity_name, i18next.language)}
                   </div>
                   <div className="ui:font-semibold">
                     Qty: {numberFormatter(item.received_qty, i18n.language)}

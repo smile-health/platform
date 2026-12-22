@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { ColumnDef } from '#utils/table'
 import { parseDateTime } from '#utils/date'
 import { numberFormatter } from '#utils/formatter'
@@ -75,7 +77,7 @@ export const reconciliationTableSchema = ({
     {
       header: t('list.table.column.activity'),
       accessorKey: 'activity',
-      cell: ({ row }) => row.original.activity?.name,
+      cell: ({ row }) => getLocalizedActivityName(row.original.activity?.name, i18next.language),
     },
     {
       header: t('list.table.column.period'),

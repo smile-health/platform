@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React, { useState } from 'react'
 import { Button } from '#components/button'
 import { Exists } from '#components/exists'
@@ -154,7 +156,7 @@ const TransactionCreateAddStockTableDetailBatch = ({
                   </div>
                 </div>
               </Td>
-              <Td id="activity_name">{item.activity_name}</Td>
+              <Td id="activity_name">{getLocalizedActivityName(item.activity_name, i18next.language)}</Td>
               <Td id="quantity">
                 <Controller
                   key={`${indexData}-${index}`}

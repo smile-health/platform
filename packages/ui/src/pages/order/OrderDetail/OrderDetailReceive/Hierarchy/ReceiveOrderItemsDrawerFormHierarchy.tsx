@@ -29,7 +29,7 @@ import {
 } from '../../order-detail.type'
 import { ReceiveOrderItemsModalFormHierarchyValues } from './ReceiveOrderItemsModalFormHierarchy'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 export type ReceiveOrderItemStocks = {
   stock_id: number
@@ -230,7 +230,7 @@ export const ReceiveOrderItemsDrawerFormHierarchy = ({
                     )}
                     <div>
                       {t('orderDetail:data.stock_from_activity')}:{' '}
-                      {item._order_stock?.activity_name}
+                      {getLocalizedActivityName(item._order_stock?.activity_name, i18next.language)}
                     </div>
                     <div className="ui:font-semibold">
                       Qty: {numberFormatter(item.received_qty, i18n.language)}

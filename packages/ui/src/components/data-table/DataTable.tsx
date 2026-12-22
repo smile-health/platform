@@ -32,9 +32,16 @@ import {
 import { EmptyState } from '#components/empty-state'
 import cx from '#lib/cx'
 import { useTranslation } from 'react-i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import {
+  getLocalizedMasterName,
+  getLocalizedStaticLabel,
+} from '#utils/localized-name'
 
 import DataTableLoader from './DataTableLoader'
+
+// id kolom hasil accessorKey, mis. `activity.name` -> `activity_name`
+const MASTER_NAME_COLUMN =
+  /(^|_)(activity_name|budget_source_name|transaction_(reason|type)_title)$/
 
 declare module '@tanstack/react-table' {
   interface ColumnMeta<
@@ -154,7 +161,12 @@ export const DataTable = forwardRef<HTMLDivElement, DataTableProps<any>>(
       onSortingChange: setSorting,
       defaultColumn: {
         size: 0,
-        cell: ({ getValue }) => getValue() ?? '-',
+        // Kolom tanpa `cell` sendiri: nama master data (aktivitas, alasan, ...)
+        // dari DB ikut diterjemahkan ke bahasa aktif.
+        cell: ({ column, getValue }) =>
+          (MASTER_NAME_COLUMN.test(column.id)
+            ? getLocalizedMasterName(getValue(), i18n.language)
+            : getValue()) ?? '-',
       },
       enableRowSelection: true,
       onRowSelectionChange: setRowSelection as

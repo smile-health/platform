@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { useMemo } from 'react'
 import { ColumnDef } from '@tanstack/react-table'
 import {
@@ -68,7 +70,7 @@ export const useBatchQtyFormTable = () => {
           accessorKey: 'activity',
           header: t('disposalInstructionCreate:table.column.activity'),
           cell: ({ row }) => {
-            return row.original.activity.name
+            return getLocalizedActivityName(row.original.activity.name, i18next.language)
           },
         },
         {

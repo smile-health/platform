@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName, getLocalizedRoleName } from '#utils/localized-name'
 import Link from 'next/link'
 import { CellContext, ColumnDef } from '#utils/table'
 import { Button } from '#components/button'
@@ -81,7 +83,7 @@ export const columns = (
     enableSorting: true,
     cell: ({ row: { original } }) =>
       isGlobal
-        ? (original?.entity_tag?.title ?? '-')
+        ? (getLocalizedMasterName(original?.entity_tag?.title, i18next.language) ?? '-')
         : original.entity_tag_name || '-',
   },
   {
@@ -225,7 +227,7 @@ export const columnsDetailUserGlobal = (
       row: {
         original: { role_label },
       },
-    }) => role_label || '-',
+    }) => getLocalizedRoleName(role_label, i18next.language) || '-',
     size: 160,
   },
   {

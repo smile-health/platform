@@ -6,6 +6,7 @@ import { getUserStorage } from '#utils/storage/user'
 import { getEntityType } from '#utils/user'
 import { useTranslation } from 'react-i18next'
 import {
+  getLocalizedMasterName,
   getLocalizedRoleName,
   getLocalizedStaticLabel,
 } from '#utils/localized-name'
@@ -136,15 +137,19 @@ export const useAccountManagement = () => {
       },
       {
         label: t('account:field.workspace.entity_type'),
-        value: getEntityType(data?.user?.entity?.type ?? 0) || '-',
+        value:
+          getLocalizedMasterName(
+            getEntityType(data?.user?.entity?.type ?? 0),
+            i18n.language
+          ) || '-',
         id: 'labelEntityType',
       },
       {
         label: getLocalizedStaticLabel('Tag', i18n.language),
         value:
           data?.user?.entity?.is_puskesmas === 1
-            ? ' Puskesmas'
-            : ' Non Puskesmas',
+            ? getLocalizedMasterName('Puskesmas', i18n.language)
+            : getLocalizedMasterName('Non Puskesmas', i18n.language),
         id: 'labelTag',
       },
     ],

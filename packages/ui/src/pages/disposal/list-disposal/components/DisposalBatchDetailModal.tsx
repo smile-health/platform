@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedMasterName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import React, { useMemo } from 'react'
 import { Drawer, DrawerContent, DrawerHeader } from '#components/drawer'
 import { parseDateTime } from '#utils/date'
@@ -127,7 +127,7 @@ const DisposalBatchDetailModal: React.FC<Props> = ({
                   {/* SI.No */}
                   <td className="ui:px-2 ui:py-2 ui:content-start">{i + 1}</td>
                   {/* Activity */}
-                  <td className="ui:px-2 ui:py-2 ui:content-start">{stock.activity?.name || "-"}</td>
+                  <td className="ui:px-2 ui:py-2 ui:content-start">{getLocalizedActivityName(stock.activity?.name, i18next.language) || "-"}</td>
                   {/* Batch Info */}
                   <td className="ui:px-2 ui:py-2 ui:whitespace-pre-line ui:content-start">
                     <span className="ui:font-semibold ui:text-dark-blue">{stock.batch?.code || "-"}</span><br />

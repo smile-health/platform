@@ -213,7 +213,7 @@
         "batch_from": "Batch from",
         "non_batch": "Non batch from",
         "material_active_substance": "Product Template Material",
-        "stock_on_hand_at": "Stok On Hand at {{ name }}",
+        "stock_on_hand_at": "Stock On Hand at {{ name }}",
         "available_stock_at": "Available Stock at {{ name }}",
         "activity_name": "Activity {{ activity_name }}",
         "material_name": "Material {{ material_name }} "

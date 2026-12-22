@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedMasterName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import { ColumnDef } from '#utils/table'
 import { Button } from '#components/button'
 import { Checkbox } from '#components/checkbox'
@@ -82,7 +82,7 @@ export const createColumnDiscard = ({
       }) => (
         <div className="ui:flex ui:flex-col ui:gap-1">
           <p className="ui:mb-0 ui:text-sm ui:font-bold ui:text-dark-blue">
-            {activity?.name ?? '-'}
+            {getLocalizedActivityName(activity?.name, i18next.language) ?? '-'}
           </p>
           <p className="ui:mb-0 ui:text-sm ui:font-normal ui:text-dark-blue">
             {t('cancel_transaction_discard.table.discard.column.taken', {

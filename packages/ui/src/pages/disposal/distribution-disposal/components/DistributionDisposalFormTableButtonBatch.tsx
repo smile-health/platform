@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React from 'react'
 import { Button } from '#components/button'
 import Plus from '#components/icons/Plus'
@@ -56,7 +58,7 @@ const DistributionDisposalFormTableButtonBatch = ({
           .map((ex, exIdx) => ({
             key: `extermination-${stockIdx}-${exIdx}`,
             batchCode,
-            reason: ex.transaction_reason_title,
+            reason: getLocalizedMasterName(ex.transaction_reason_title, i18next.language),
             qty: numberFormatter(
               Number(ex.discard_qty ?? 0) + Number(ex.received_qty ?? 0),
               language

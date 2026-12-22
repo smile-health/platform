@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React, { Fragment, useMemo } from 'react'
 import { XMarkIcon } from '@heroicons/react/24/solid'
 import { ColumnDef } from '#utils/table'
@@ -231,7 +233,7 @@ export const OrderDetailAllocateModalFormHierarchyCustomRow: React.FC<
           </div>
           <div className="ui:font-bold">
             {t('orderDetail:table.trademark.column.activity_name', {
-              activity_name: supportData?._activity?.name,
+              activity_name: getLocalizedActivityName(supportData?._activity?.name, i18next.language),
             })}
           </div>
         </div>

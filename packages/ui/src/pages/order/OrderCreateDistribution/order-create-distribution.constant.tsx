@@ -20,7 +20,7 @@ import {
   TOrderFormValues,
 } from './order-create-distribution.type'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 type TableMaterialColumnsParams = {
   t: TFunction<'orderDistribution'>
@@ -197,7 +197,7 @@ export function tableFormColumns({
                 )}
 
                 <p>
-                  {t('label.stock.from_activity')}: {item?.activity?.name}
+                  {t('label.stock.from_activity')}: {getLocalizedActivityName(item?.activity?.name, i18next.language)}
                 </p>
                 <p>
                   <strong>Qty: {item?.ordered_qty}</strong>

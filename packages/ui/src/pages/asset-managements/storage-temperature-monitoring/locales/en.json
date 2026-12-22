@@ -216,13 +216,13 @@
   "add_relation_asset_logger": "Add Asset Logger Relation",
   "input_sensor": "Input Number of Sensors (1 to 10)",
   "relation": {
-    "delete_relation_confirmation": "Apakah Anda yakin mau menghapus relasi ini?",
-    "yes_sure": "Ya, saya yakin",
+    "delete_relation_confirmation": "Are you sure you want to delete this relation?",
+    "yes_sure": "Yes, I'm sure",
     "toast": {
-      "success_delete": "Penghapusan relasi berhasil",
-      "failed_delete": "Penghapusan relasi gagal",
-      "success_create": "Relasi berhasil dibuat",
-      "create_failed": "Relasi gagal dibuat"
+      "success_delete": "Relation deleted successfully",
+      "failed_delete": "Failed to delete relation",
+      "success_create": "Relation created successfully",
+      "create_failed": "Failed to create relation"
     },
     "sensor_1_10": "Can only be filled with numbers 1 to 10"
   },

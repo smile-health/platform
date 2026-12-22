@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React, { useContext } from 'react'
 import { RenderDetailValue } from '#components/modules/RenderDetailValue'
 import dayjs from 'dayjs'
@@ -64,7 +66,7 @@ const DistributionDisposalDetailBox = () => {
               label: t('common:menu.setting.item.activity'),
               value: (
                 <div className="ui:text-dark-teal ui:font-bold">
-                  : {data?.activity?.name ?? '-'}
+                  : {getLocalizedActivityName(data?.activity?.name, i18next.language) ?? '-'}
                 </div>
               ),
             },

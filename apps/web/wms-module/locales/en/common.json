@@ -433,7 +433,7 @@
           "title": "Activity",
           "item": {
             "user": "User Activity",
-            "immunization": "Immunization Pos Activity",
+            "immunization": "Immunization Post Activity",
             "count_transaction": "Count Transaction",
             "adjust_stock": "Add/Remove Stock",
             "reconciliation": "Reconciliation Activity"
@@ -453,7 +453,7 @@
           }
         },
         "order": {
-          "title": "Pesanan",
+          "title": "Order",
           "item": {
             "time": "Order Response Time",
             "difference": "Order Difference"

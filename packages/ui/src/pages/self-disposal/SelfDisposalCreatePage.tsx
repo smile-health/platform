@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedMasterName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import React, { useState } from 'react'
 import { PlusIcon } from '@heroicons/react/24/solid'
 import { yupResolver } from '@hookform/resolvers/yup'
@@ -217,7 +217,7 @@ const SelfDisposalCreatePage = () => {
             <div className="ui:text-gray-800 ui:font-semibold">
               {row.original.material.name}
             </div>
-            <div>{row.original.activity.name}</div>
+            <div>{getLocalizedActivityName(row.original.activity.name, i18next.language)}</div>
           </div>
         )
       },
@@ -593,7 +593,7 @@ function DetailMaterial({
                 {t('selfDisposal:table.activity')}
               </h2>
               <p className="ui:font-bold ui:text-primary-800">
-                {data?.activity?.name}
+                {getLocalizedActivityName(data?.activity?.name, i18next.language)}
               </p>
             </div>
           </div>
@@ -698,7 +698,7 @@ function DetailMaterial({
                     ) : null}
 
                     <Td className="ui:content-start">
-                      {itemValue?.activity?.name}
+                      {getLocalizedActivityName(itemValue?.activity?.name, i18next.language)}
                     </Td>
                     <Td className="ui:content-start">
                       {numberFormatter(item.disposal_discard_qty, language)}

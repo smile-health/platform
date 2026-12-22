@@ -29,8 +29,8 @@ export const generateDetail = (t: TFunction<'activity'>, detail?: ActivityData) 
       ),
     },
     {
-      label: "Distribusi Akhir",
-      value: detail?.is_final_distribution === 1 ? 'Ya' : 'Tidak'
+      label: t('form.is_final_distribution.label'),
+      value: detail?.is_final_distribution === 1 ? i18next.t('common:yes') : i18next.t('common:no')
     }
   ]
 }

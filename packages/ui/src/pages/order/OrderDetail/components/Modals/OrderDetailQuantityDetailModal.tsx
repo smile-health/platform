@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { useState } from 'react'
 import { numberFormatter } from '#utils/formatter'
 import dayjs from 'dayjs'
@@ -110,7 +112,7 @@ export const OrderDetailQuantityDetailModal = ({
                   </div>
                   <div>
                     {t('orderDetail:data.stock_from_activity')}:{' '}
-                    {stock?.activity_name ?? '-'}
+                    {getLocalizedActivityName(stock?.activity_name, i18next.language) ?? '-'}
                   </div>
                   <div className="ui:font-semibold">
                     Qty:{' '}
@@ -163,7 +165,7 @@ export const OrderDetailQuantityDetailModal = ({
                             </div>
                             <div>
                               {t('orderDetail:data.stock_from_activity')}:{' '}
-                              {stock?.activity_name ?? '-'}
+                              {getLocalizedActivityName(stock?.activity_name, i18next.language) ?? '-'}
                             </div>
                             <div className="ui:font-semibold">
                               Qty:{' '}

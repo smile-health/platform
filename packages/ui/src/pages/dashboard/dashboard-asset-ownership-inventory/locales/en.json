@@ -18,12 +18,12 @@
     },
     "tabs": {
       "all": "All",
-      "kemenkes": "Kemenkes",
+      "kemenkes": "Ministry of Health",
       "warehouse": "Warehouse",
       "province": "Province",
       "regency": "Regency",
       "entity": "Primary Healthcare",
-      "hospital": "RS/KKP/TNI/Polri"
+      "hospital": "Hospitals/Port Health Offices/Military/Police"
     },
     "summary": {
       "vaccine_refrigerator": "Total Vaccine Refrigerator",

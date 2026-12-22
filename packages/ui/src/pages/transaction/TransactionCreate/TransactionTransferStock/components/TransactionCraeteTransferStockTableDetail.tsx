@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React from 'react'
 import { FormControl, FormErrorMessage } from '#components/form-control'
 import { InputNumberV2 } from '#components/input-number-v2'
@@ -86,7 +88,7 @@ const TransactionCraeteTransferStockTableDetail = ({
                 </div>
               </div>
             </Td>
-            <Td id="activity">{item.activity_name}</Td>
+            <Td id="activity">{getLocalizedActivityName(item.activity_name, i18next.language)}</Td>
             <Td id="available_stock">
               {numberFormatter(item.available_qty, language)}
             </Td>

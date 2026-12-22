@@ -230,3 +230,25 @@ describe('localizeOptionLabel', () => {
     expect(localizeOptionLabel(null, 'ar')).toBeUndefined()
   })
 })
+
+describe('English names', () => {
+  it('translates Indonesian backend names', () => {
+    const en = (key: string, name: string) =>
+      getLocalizedProgramName({ key, name }, 'en')
+    expect(en('immunization', 'IMUNISASI')).toBe('Immunization')
+    expect(en('keswa', 'KESEHATAN JIWA')).toBe('Mental Health')
+    expect(getLocalizedProgramName('OBAT ESSENSIAL', 'en')).toBe(
+      'Essential Medicines'
+    )
+    expect(getLocalizedRoleName('Operator Pengangkut', 'en')).toBe(
+      'Transport Operator'
+    )
+    expect(getLocalizedActivityName('Rutin', 'en')).toBe('Routine Immunization')
+    expect(getLocalizedMasterName('Kedaluwarsa/ED', 'en')).toBe('Expired')
+    expect(getLocalizedMasterName('Pengeluaran', 'en')).toBe('Issue')
+    expect(getLocalizedMasterName('APOTEKER', 'en')).toBe('Pharmacist')
+    expect(getLocalizedStaticLabel('Murid Kelas 1 SD', 'en')).toBe(
+      'Grade 1 Students'
+    )
+  })
+})

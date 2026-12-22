@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { useContext } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -338,7 +340,7 @@ const getBudgetDetailInformation = (
     {
       label: t('assetInventory:columns.budget_source'),
       value: renderFieldWithOtherOption(
-        budget_source?.name,
+        getLocalizedMasterName(budget_source?.name, i18next.language),
         other_budget_source_name,
         t,
         'assetInventory:columns.budget_source'

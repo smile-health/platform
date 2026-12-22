@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React, { Fragment } from 'react'
 import { Button } from '#components/button'
 import { Exists } from '#components/exists'
@@ -140,7 +142,11 @@ export const OrderCreateReturnTableBody = ({
                           {t(
                             'orderCreateReturn:list.selected.column.quantity.detail.stock_from_activity',
                             {
-                              activity: stock?.batch_activity?.name ?? '-',
+                              activity:
+                                getLocalizedActivityName(
+                                  stock?.batch_activity?.name,
+                                  i18next.language
+                                ) ?? '-',
                             }
                           )}
                         </div>

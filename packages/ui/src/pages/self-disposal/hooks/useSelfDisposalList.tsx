@@ -1,5 +1,5 @@
 import i18next from 'i18next'
-import { getLocalizedMasterName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { ColumnDef } from '@tanstack/react-table'
@@ -74,7 +74,7 @@ export const useSelfDisposalList = (query: Values<Record<string, any>>) => {
           </div>
           <div className="ui:text-gray-500 ui:space-x-1">
             <span>{t('table.activity')}:</span>
-            <span>{row.original?.activity.name}</span>
+            <span>{getLocalizedActivityName(row.original?.activity.name, i18next.language)}</span>
           </div>
         </div>
       ),

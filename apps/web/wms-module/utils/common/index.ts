@@ -1,3 +1,5 @@
+import i18n from '@/locales/i18n';
+
 interface ArrayListItem {
   [key: string]: string | number;
 }
@@ -42,7 +44,7 @@ export const parseError = (error: ErrorResponse): ParseErrorResult => {
   const errorMessage =
     resp && resp.data && resp.data.message
       ? resp.data.message
-      : 'Maaf, terjadi kesalahan, Silakan coba lagi dalam beberapa saat';
+      : i18n.t('message.common.error');
   const errorField =
     resp && resp.data && resp.data.errors ? resp.data.errors : '';
   let message = errorMessage;

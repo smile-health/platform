@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { useContext } from 'react'
 import { FormErrorMessage } from '#components/form-control'
 import { InputNumberV2 } from '#components/input-number-v2'
@@ -210,7 +212,7 @@ const DistributionDisposalDetailMaterialStockDrawerTable: React.FC<
                     ]}
                   />
                 </Td>
-                <Td>{data?.activity?.name}</Td>
+                <Td>{getLocalizedActivityName(data?.activity?.name, i18next.language)}</Td>
                 <Td>
                   {thousandFormatter({
                     value: totalShipped,
