@@ -274,3 +274,20 @@ describe('Russian names', () => {
     )
   })
 })
+
+describe('location level labels', () => {
+  it('translates the English server fallback in Russian', () => {
+    const ru = (label: string) => getLocalizedStaticLabel(label, 'ru')
+    expect(ru('Province')).toBe('Провинция')
+    expect(ru('Select regency')).toBe('Выберите город/округ')
+    expect(ru('Sub-district')).toBe('Подокруг')
+    expect(ru('Select village')).toBe('Выберите деревню')
+  })
+
+  it('keeps labels the server already translated', () => {
+    expect(getLocalizedStaticLabel('Провинция', 'ru')).toBe('Провинция')
+    expect(getLocalizedStaticLabel('المحافظة', 'ar')).toBe('المحافظة')
+    expect(getLocalizedStaticLabel('Kecamatan', 'id')).toBe('Kecamatan')
+    expect(getLocalizedStaticLabel('County', 'ru')).toBe('County')
+  })
+})
