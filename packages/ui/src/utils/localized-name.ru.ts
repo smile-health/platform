@@ -114,6 +114,15 @@ export const RU_NAMES: LanguageNames = {
     },
   },
   staticLabels: {
+    // Tingkat lokasi dari GET /core/master/locations/levels
+    province: 'Провинция',
+    select_province: 'Выберите провинцию',
+    regency: 'Город/округ',
+    select_regency: 'Выберите город/округ',
+    sub_district: 'Подокруг',
+    select_sub_district: 'Выберите подокруг',
+    village: 'Деревня',
+    select_village: 'Выберите деревню',
     no: '№',
     si_no: '№',
     status: 'Статус',

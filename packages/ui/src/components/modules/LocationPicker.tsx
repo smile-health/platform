@@ -9,8 +9,10 @@ import {
 import { OptionType, ReactSelectAsync } from '#components/react-select'
 import { getLocationLevels, loadLocations } from '#services/locations'
 import { clearField } from '#utils/form'
+import { getLocalizedStaticLabel } from '#utils/localized-name'
 import { getReactSelectValue } from '#utils/react-select'
 import { useEffect, useRef } from 'react'
+import { useTranslation } from 'react-i18next'
 import {
   Control,
   Controller,
@@ -125,8 +127,13 @@ export function LocationPicker({
   // actually added). A call site that passes maxLevel explicitly never
   // needs this for depth, but still uses it for labels unless it also
   // passes its own levelLabels/levelPlaceholders override.
+  // The language is part of the key: the labels are translated server-side,
+  // so switching language must not reuse the previous language's response.
+  const {
+    i18n: { language },
+  } = useTranslation()
   const { data: fetchedLevels } = useQuery({
-    queryKey: ['location-levels'],
+    queryKey: ['location-levels', language],
     queryFn: getLocationLevels,
     staleTime: Infinity,
   })
@@ -209,15 +216,23 @@ export function LocationPicker({
   // maxLevel -- already resolved server-side, no frontend locale lookup.
   // A level the fetch hasn't returned (still loading, or genuinely beyond
   // what the backend knows about) falls back to a plain "Level N" rather
-  // than rendering blank.
+  // than rendering blank. When the server has no translation for the current
+  // language it answers in English; known English terms are then translated
+  // here, anything else passes through untouched.
   const resolveLevelLabel = (level: number) => {
     if (levelLabels?.[level]) return levelLabels[level]
-    return fetchedLevels?.[level]?.label ?? `Level ${level}`
+    return getLocalizedStaticLabel(
+      fetchedLevels?.[level]?.label ?? `Level ${level}`,
+      language
+    )
   }
 
   const resolveLevelPlaceholder = (level: number) => {
     if (levelPlaceholders?.[level]) return levelPlaceholders[level]
-    return fetchedLevels?.[level]?.placeholder
+    return getLocalizedStaticLabel(
+      fetchedLevels?.[level]?.placeholder,
+      language
+    )
   }
 
   // Multi-select mode collapses every level's selection into one flat

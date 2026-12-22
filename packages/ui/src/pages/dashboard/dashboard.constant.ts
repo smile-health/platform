@@ -1,8 +1,9 @@
+import { getLocalizedActivityName } from '#utils/localized-name'
 import {
   getProgramStorage,
   getRoutineActivityStorage,
 } from '#utils/storage/program'
-import { TFunction } from 'i18next'
+import i18next, { TFunction } from 'i18next'
 
 export const DEFAULT_DOWNLOAD_EXTENSIONS = ['png', 'jpg', 'pdf']
 
@@ -50,6 +51,7 @@ export const yearList = (year?: number) => {
  * id 26 hanya benar di data seed, di SMILE Health dev "Rutin" ber-id 9026,
  * sehingga filter lama mengirim activity_ids=26 dan semua datamart kosong.
  * Kalau belum ketemu, kembalikan array kosong (tanpa filter activity).
+ * Labelnya lewat kamus nama aktivitas supaya sama dengan isi tabel dan opsi lain.
  */
 export const getDefaultImmunizationActivities = (
   t: TFunction<'dashboard'>
@@ -60,7 +62,10 @@ export const getDefaultImmunizationActivities = (
 
   return [
     {
-      label: t('data.activity.routine'),
+      label: getLocalizedActivityName(
+        routine.name || t('data.activity.routine'),
+        i18next.language
+      ),
       value: routine.id,
     },
   ]
