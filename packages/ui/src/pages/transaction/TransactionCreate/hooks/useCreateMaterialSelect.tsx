@@ -138,7 +138,7 @@ export const useCreateMaterialSelect = ({ search }: { search: string }) => {
     {
       accessorKey: 'material.name',
       header: t('table.column.material_name'),
-      size: 350,
+      size: 280,
       meta: {
         cellClassName: ({ original }: any) => classRow(original),
       },
@@ -151,6 +151,7 @@ export const useCreateMaterialSelect = ({ search }: { search: string }) => {
               activity_name: getLocalizedMasterName(activity?.label, i18next.language),
             }),
             meta: {
+              headerMaxWidth: 130,
               cellClassName: ({ original }: any) => classRow(original),
             },
             cell: ({ row: { original } }: any) => {
@@ -171,6 +172,7 @@ export const useCreateMaterialSelect = ({ search }: { search: string }) => {
       accessorKey: 'total_qty',
       header: t('table.column.total_available_stock'),
       meta: {
+        headerMaxWidth: 130,
         cellClassName: ({ original }: any) => classRow(original),
       },
       cell: ({ row: { original } }: any) => {

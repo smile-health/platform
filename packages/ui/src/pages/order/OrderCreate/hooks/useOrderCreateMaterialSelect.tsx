@@ -49,7 +49,7 @@ export const useOrderCreateMaterialSelect = ({
     {
       header: t('orderCreate:list.material.column.material_name'),
       accessorKey: 'material.name',
-      size: 350,
+      size: 280,
       meta: {
         cellClassName: ({ original }: any) => classRow(original),
       },
@@ -60,6 +60,7 @@ export const useOrderCreateMaterialSelect = ({
       }),
       accessorKey: 'avaliable_qty_activity',
       meta: {
+        headerMaxWidth: 130,
         cellClassName: ({ original }: any) => classRow(original),
       },
       cell: ({ row: { original } }: any) => {
@@ -71,6 +72,7 @@ export const useOrderCreateMaterialSelect = ({
       header: t('orderCreate:list.material.column.available_stock'),
       accessorKey: 'available_qty',
       meta: {
+        headerMaxWidth: 130,
         cellClassName: ({ original }: any) => classRow(original),
       },
       cell: ({ row: { original } }: any) => {

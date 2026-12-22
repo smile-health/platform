@@ -67,7 +67,7 @@ export const useOrderCreateMaterialTable = <T extends { order_items?: any[] }>({
     {
       header: t('orderCreate:list.material.column.material_name'),
       accessorKey: 'material.name',
-      size: 350,
+      size: 280,
       meta: {
         cellClassName: ({ original }: any) => classRow(original),
       },
@@ -78,6 +78,7 @@ export const useOrderCreateMaterialTable = <T extends { order_items?: any[] }>({
       }),
       accessorKey: 'total_avaliable_qty',
       meta: {
+        headerMaxWidth: 130,
         cellClassName: ({ original }: any) => classRow(original),
       },
       cell: ({ row: { original } }: any) => {
@@ -92,6 +93,7 @@ export const useOrderCreateMaterialTable = <T extends { order_items?: any[] }>({
       header: t('orderCreate:list.material.column.available_stock'),
       accessorKey: 'total_qty',
       meta: {
+        headerMaxWidth: 130,
         cellClassName: ({ original }: any) => classRow(original),
       },
       cell: ({ row: { original } }: any) => {

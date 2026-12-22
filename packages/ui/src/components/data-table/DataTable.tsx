@@ -51,6 +51,8 @@ declare module '@tanstack/react-table' {
   > {
     hidden?: boolean | null
     headerClassName?: string
+    /** Lebar maksimum judul (px). Judul yang lebih panjang turun baris. */
+    headerMaxWidth?: number
     footerClassName?: string
     cellClassName?: string | ((row: TanstackRow<TFeatures, TData>) => string)
     headerSubComponent?: React.ReactNode
@@ -324,6 +326,9 @@ export const DataTable = forwardRef<HTMLDivElement, DataTableProps<any>>(
                               'ui:grid ui:grid-cols-[1fr_16px] ui:gap-2':
                                 sortable,
                             })}
+                            style={{
+                              maxWidth: header.column.columnDef.meta?.headerMaxWidth,
+                            }}
                           >
                             {header.isPlaceholder
                               ? null

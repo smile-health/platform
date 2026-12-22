@@ -140,6 +140,7 @@ export const RU_NAMES: LanguageNames = {
     top_down: 'Сверху вниз',
     bottom_up: 'Снизу вверх',
     default: 'По умолчанию',
+    selection: 'Выбор',
     rabies: 'Бешенство',
     dengue: 'Лихорадка денге',
     ...TARGET_GROUPS,

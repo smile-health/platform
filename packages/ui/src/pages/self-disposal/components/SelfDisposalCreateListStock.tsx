@@ -55,6 +55,7 @@ const SelfDisposalCreateListStock = ({
       accessorKey: 'details.total_qty',
       header: t('create.material_table.stock_of_disposal', { value: getLocalizedMasterName(activity?.label ?? '', i18next.language) }),
       meta: {
+        headerMaxWidth: 150,
         cellClassName: ({ original }) =>
           classRow(original?.total_disposal_discard_qty + original?.total_disposal_received_qty),
       },
