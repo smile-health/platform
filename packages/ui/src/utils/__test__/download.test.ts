@@ -107,6 +107,20 @@ describe('parseDownload', () => {
     })
   })
 
+  describe('Encoded file names', () => {
+    it.each([
+      ['Latin', 'Stock Report.xlsx', 'Stock Report.xlsx'],
+      ['Russian', encodeURIComponent('Отчёт о запасах.xlsx'), 'Отчёт о запасах.xlsx'],
+      ['Arabic', encodeURIComponent('تقرير المخزون.xlsx'), 'تقرير المخزون.xlsx'],
+      ['plain percent sign', 'Coverage 95%.xlsx', 'Coverage 95%.xlsx'],
+      ['encoded percent sign', 'Coverage%2095%25.xlsx', 'Coverage 95%.xlsx'],
+    ])('should restore a %s name', (_label, header, expected) => {
+      parseDownload('data', header)
+
+      expect(mockSetAttribute).toHaveBeenCalledWith('download', expected)
+    })
+  })
+
   describe('Data types handling', () => {
     it('should handle string data', () => {
       // given

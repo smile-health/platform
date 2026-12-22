@@ -1,3 +1,7 @@
+import {
+  buildContentDisposition,
+  encodeFilenameHeader,
+} from "@smile-health/lib/download-headers.js"
 import { RoleMiddleware } from "@/common/middlewares/role-validation.middleware.js"
 import { DEVICE_TYPE } from "@/common/constants/headers.js"
 import { USER_ROLE } from "@/common/constants/role.js"
@@ -129,10 +133,13 @@ export class MonitoringTransactionController extends BaseController {
         const file = await this.module.getExportCsv(c, queryParams)
         c.res.headers.set(
           "Content-Disposition",
-          `attachment; filename="${file.filename}.csv"`
+          buildContentDisposition(`${file.filename}.csv`)
         )
         c.res.headers.set("Access-Control-Expose-Headers", "Filename")
-        c.res.headers.set("Filename", `${file.filename}.csv`)
+        c.res.headers.set(
+          "Filename",
+          encodeFilenameHeader(`${file.filename}.csv`)
+        )
         c.res.headers.set(
           "Content-Type",
           "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"

@@ -1,6 +1,10 @@
 import { createMiddleware } from "hono/factory";
 import { Readable } from "stream";
 import { getClamav } from "../clamav";
+import {
+  buildContentDisposition,
+  encodeFilenameHeader,
+} from "../download-headers";
 import { BadRequestError, ValidationError } from "../error";
 import { FileRequest } from "../types/file";
 
@@ -18,10 +22,10 @@ export class ExcelMiddleware {
 
     c.res.headers.set(
       "Content-Disposition",
-      `attachment; filename="${filename}.xlsx"`
+      buildContentDisposition(`${filename}.xlsx`)
     );
     c.res.headers.set("Access-Control-Expose-Headers", "Filename");
-    c.res.headers.set("Filename", `${filename}.xlsx`);
+    c.res.headers.set("Filename", encodeFilenameHeader(`${filename}.xlsx`));
     c.res.headers.set(
       "Content-Type",
       "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
