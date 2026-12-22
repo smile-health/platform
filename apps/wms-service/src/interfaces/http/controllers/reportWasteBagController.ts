@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import GetAllTransactionWasteBagUseCase from '../../../application/use-cases/waste-bag/GetAllTransactionWasteBag';
 import ReportWasteBagRepositoryImpl from '../../../infrastructure/database/repositories/ReportWasteBagRepositoryImpl';
@@ -228,7 +229,7 @@ export async function getWasteBagDetailsInternalTreatmentController(req: Request
     }
 
     const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-    const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+    const lang = masterDataLanguage(acceptLanguage);
 
     const repo = new ReportWasteBagRepositoryImpl();
     const useCase = new GetWasteBagDetailsInternalTreatmentUseCase(repo);

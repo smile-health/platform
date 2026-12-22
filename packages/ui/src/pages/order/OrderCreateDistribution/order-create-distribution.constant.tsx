@@ -49,6 +49,7 @@ export function tableMaterialColumns({
     {
       header: t('column.material.name'),
       accessorKey: 'material.name',
+      size: 280,
       meta: {
         cellClassName: ({ original }) => getClass(original, selectedMaterial),
       },
@@ -61,6 +62,7 @@ export function tableMaterialColumns({
         return formatNumber(value)
       },
       meta: {
+        headerMaxWidth: 130,
         cellClassName: ({ original }) => getClass(original, selectedMaterial),
       },
     },
@@ -72,6 +74,7 @@ export function tableMaterialColumns({
         return formatNumber(value)
       },
       meta: {
+        headerMaxWidth: 130,
         cellClassName: ({ original }) => getClass(original, selectedMaterial),
       },
     },

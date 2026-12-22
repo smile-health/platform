@@ -1,0 +1,156 @@
+{
+  "page": {
+    "title": "Сведения о температуре оборудования холодовой цепи",
+    "title_warehouse": "Сведения о температуре склада"
+  },
+  "section": {
+    "device_info": {
+      "title": "Информация об устройстве"
+    },
+    "operational_details": {
+      "title": "Сведения об эксплуатации"
+    },
+    "entity": {
+      "title": "Организация"
+    },
+    "budget": {
+      "title": "Бюджет"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "Связь эксплуатируемого оборудования с устройствами мониторинга"
+    }
+  },
+  "button": {
+    "more_details": "Подробнее",
+    "change_status": "Изменить рабочий статус"
+  },
+  "modal": {
+    "change_status": {
+      "title": "Изменить рабочий статус",
+      "fields": {
+        "operational_status": {
+          "label": "Рабочее состояние",
+          "placeholder": "Выберите рабочее состояние"
+        }
+      },
+      "button": {
+        "cancel": "Отмена",
+        "save": "Изменить"
+      }
+    },
+    "change_threshold": {
+      "title": "Предупреждение",
+      "description": "Вы действительно хотите изменить этот порог температуры?",
+      "warning": "Изменение порога температуры повлияет на расчеты прогноза емкости на панели мониторинга",
+      "button": {
+        "cancel": "Отмена",
+        "yes": "Да, подтверждаю"
+      }
+    }
+  },
+  "message": {
+    "storage_temperature_monitoring": "мониторинг температуры хранения",
+    "temperature_threshold": "порог температуры"
+  },
+  "data": {
+    "asset_type": "Тип оборудования",
+    "budget_source": "Источник финансирования",
+    "budget_year": "Бюджетный год",
+    "temperature_threshold": {
+      "label": "Порог температуры",
+      "minimum": "Мин.",
+      "maximum": "Макс.",
+      "button": {
+        "change_threshold": "Изменить порог температуры",
+        "cancel": "Отмена",
+        "save": "Сохранить изменения"
+      }
+    },
+    "humidity_threshold": {
+      "label": "Порог влажности",
+      "minimum": "Мин.",
+      "maximum": "Макс."
+    },
+    "operational_status": "Рабочее состояние",
+    "contact_person": "Ответственное лицо {{ number }}",
+    "production_year": "Год производства"
+  },
+  "relation_table": {
+    "title_cce": "Температура оборудования",
+    "title_warehouse": "Температура и влажность оборудования",
+    "columns": {
+      "description": {
+        "label": "Описание"
+      },
+      "sensor": {
+        "label": "Датчик"
+      },
+      "asset_temperature": {
+        "label": "Температура",
+        "label_warehouse": "Температура и влажность",
+        "temperature": "Температура",
+        "humidity": "Влажность",
+        "description": "Описание"
+      },
+      "connection_and_power": {
+        "label": "Статус устройства",
+        "connection_status": {
+          "online": "В сети",
+          "offline": "Не в сети"
+        },
+        "power_status": {
+          "connected": "Подключено",
+          "disconnected": "Отключено",
+          "on": "Питание включено",
+          "off": "Питание отключено"
+        }
+      }
+    }
+  },
+  "logger_activity": {
+    "title": "Активность регистратора температуры",
+    "tabs": {
+      "temperature": "Мониторинг температуры",
+      "humidity": "Мониторинг влажности"
+    },
+    "export": {
+      "title": "Активность регистратора ({{ type }}) - {{ device_information }}",
+      "type": {
+        "temperature": "Температура",
+        "humidity": "Влажность"
+      }
+    },
+    "chart": {
+      "temperature": "Температура",
+      "humidity": "Влажность",
+      "threshold": "Порог: {{ type }} ({{ metric }})",
+      "lower_threshold": "Нижний порог ({{ metric }})",
+      "upper_threshold": "Верхний порог ({{ metric }})"
+    },
+    "filters": {
+      "logger": {
+        "label": "Регистратор температуры",
+        "placeholder": "Выберите регистратор"
+      },
+      "date_range": {
+        "label": "Период",
+        "placeholder": "Выберите период"
+      }
+    },
+    "button": {
+      "search": "Поиск",
+      "export": "Экспорт"
+    },
+    "activity_table": {
+      "columns": {
+        "date": "Дата",
+        "temperature": "Температура (°C)",
+        "humidity": "Влажность (%)",
+        "cold_chain_status": "Статус оборудования холодовой цепи",
+        "room_status": "Состояние помещения",
+        "temperature_threshold": "Порог температуры",
+        "humidity_threshold": "Порог влажности"
+      }
+    }
+  }
+}

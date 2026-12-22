@@ -1,0 +1,17 @@
+{
+  "list": {
+    "list": "Описание классификации отходов",
+    "column": {
+      "waste_type": "Тип отходов",
+      "waste_type_description": "Описание типа отходов",
+      "waste_group": "Группа отходов",
+      "waste_group_description": "Описание группы отходов",
+      "waste_characteristics": "Характеристики отходов",
+      "waste_characteristics_description": "Описание характеристик отходов"
+    },
+    "message": {
+      "no_characteristics": "Характеристики не заданы.",
+      "no_data": "Спецификации отходов отсутствуют."
+    }
+  }
+}

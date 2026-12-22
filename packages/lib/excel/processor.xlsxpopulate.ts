@@ -31,6 +31,10 @@ export class XLSXPopulateProcessor
     this.workbook = await XlsxPopulate.fromDataAsync(buffer);
   }
 
+  public hasSheet(sheetName: string): boolean {
+    return !!this.workbook?.sheet(sheetName);
+  }
+
   public async loadFromFile(path: string) {
     this.workbook = await XlsxPopulate.fromFileAsync(path);
   }

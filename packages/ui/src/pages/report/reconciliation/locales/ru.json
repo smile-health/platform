@@ -1,0 +1,51 @@
+{
+  "title": {
+    "page": "Активность по сверке",
+    "tab": {
+      "all": "Все",
+      "entity": "По организациям"
+    },
+    "chart": "Отчет о сверке мероприятий",
+    "yLabel": "Всего мероприятий",
+    "xLabel": "Месяц"
+  },
+  "export": "Экспорт",
+  "export_as": "Экспорт в формате {{type}}",
+  "form": {
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Выберите мероприятие"
+    },
+    "period": {
+      "label": "Период",
+      "placeholder": "Выберите месяц и год"
+    },
+    "province": {
+      "label": "Провинция",
+      "placeholder": "Выберите провинцию"
+    },
+    "regency": {
+      "label": "Округ",
+      "placeholder": "Выберите округ"
+    },
+    "health_facilities": {
+      "label": "Медицинские учреждения",
+      "placeholder": "Выберите медучреждения"
+    },
+    "entity_tag": {
+      "label": "Тег организации",
+      "placeholder": "Выберите тег организации"
+    },
+    "created_data": {
+      "label": "Дата создания",
+      "placeholder": "Выберите дату создания"
+    }
+  },
+  "columns": {
+    "entity": "Организация",
+    "frequency": {
+      "total": "Общая частота",
+      "average": "Средняя частота"
+    }
+  }
+}

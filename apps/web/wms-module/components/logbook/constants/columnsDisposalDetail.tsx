@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import i18n from '@/locales/i18n';
 import { TWasteGroup, TWasteGroupDetail, WasteBag } from '@/types/waste-group';
 import { ColumnDef } from '@repo/ui/utils/table';
@@ -51,15 +52,15 @@ export const ColumnsWasteGroupDetail = (
         <>
           {i18n.language === 'id'
             ? original.wasteTypeName
-            : original.wasteTypeNameEn}{' '}
+            : getLocalizedMasterName(original.wasteTypeNameEn, i18n.language)}{' '}
           /{' '}
           {i18n.language === 'id'
             ? original.wasteGroupName
-            : original.wasteGroupNameEn}{' '}
+            : getLocalizedMasterName(original.wasteGroupNameEn, i18n.language)}{' '}
           /{' '}
           {i18n.language === 'id'
             ? original.wasteCharacteristicsName
-            : original.wasteCharacteristicsNameEn}
+            : getLocalizedMasterName(original.wasteCharacteristicsNameEn, i18n.language)}
         </>
       ),
     },
@@ -121,8 +122,8 @@ export const ColumnsWasteGroupDetailItem = (
       enableSorting: false,
       cell: ({ row: { original } }) => (
         <>
-          {original.wasteTypeName ?? '-'} / {original.wasteGroupName ?? '-'} /{' '}
-          {original.wasteCharacteristicsName ?? '-'}
+          {getLocalizedMasterName(original.wasteTypeName, i18n.language) ?? '-'} / {getLocalizedMasterName(original.wasteGroupName, i18n.language) ?? '-'} /{' '}
+          {getLocalizedMasterName(original.wasteCharacteristicsName, i18n.language) ?? '-'}
         </>
       ),
     },
@@ -169,8 +170,8 @@ export const ColumnsWasteBagDetailItem = (
       enableSorting: false,
       cell: ({ row: { original } }) => (
         <>
-          {original.wasteTypeName ?? '-'} / {original.wasteGroupName ?? '-'} /{' '}
-          {original.wasteCharacteristicsName ?? '-'}
+          {getLocalizedMasterName(original.wasteTypeName, i18n.language) ?? '-'} / {getLocalizedMasterName(original.wasteGroupName, i18n.language) ?? '-'} /{' '}
+          {getLocalizedMasterName(original.wasteCharacteristicsName, i18n.language) ?? '-'}
         </>
       ),
     },

@@ -1,5 +1,6 @@
 import FlagAr from '#components/icons/FlagAr'
 import FlagId from '#components/icons/FlagId'
+import FlagRu from '#components/icons/FlagRu'
 import FlagUs from '#components/icons/FlagUs'
 
 export const LANGUAGE = {
@@ -17,6 +18,11 @@ export const LANGUAGE = {
     value: 'ar',
     label: 'العربية',
     icon: FlagAr,
+  },
+  ru: {
+    value: 'ru',
+    label: 'Русский',
+    icon: FlagRu,
   },
 }
 

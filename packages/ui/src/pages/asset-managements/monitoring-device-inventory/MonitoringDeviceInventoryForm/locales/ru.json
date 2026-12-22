@@ -1,0 +1,123 @@
+{
+  "page": {
+    "title_create": "Добавление устройства мониторинга",
+    "title_edit": "Изменение устройства мониторинга"
+  },
+  "section": {
+    "asset_specification": {
+      "title": "Характеристики оборудования"
+    },
+    "operational_status": {
+      "title": "Рабочее состояние"
+    },
+    "entity": {
+      "title": "Организация"
+    },
+    "budget": {
+      "title": "Бюджет"
+    }
+  },
+  "field": {
+    "asset_type": {
+      "label": "Тип оборудования",
+      "placeholder": "Дистанционный мониторинг температуры",
+      "validation": {
+        "required": "Укажите тип оборудования"
+      }
+    },
+    "asset_model": {
+      "label": "Модель оборудования",
+      "placeholder": "Выберите модель оборудования",
+      "validation": {
+        "required": "Укажите модель оборудования"
+      }
+    },
+    "manufacturer": {
+      "label": "Производитель",
+      "placeholder": "Выберите производителя",
+      "validation": {
+        "required": "Укажите производителя"
+      }
+    },
+    "vendor": {
+      "label": "Поставщик",
+      "placeholder": "Выберите поставщика",
+      "validation": {
+        "required": "Укажите поставщика"
+      }
+    },
+    "communication_provider": {
+      "label": "Оператор связи",
+      "placeholder": "Выберите оператора связи",
+      "validation": {
+        "required": "Укажите оператора связи"
+      }
+    },
+    "serial_number": {
+      "label": "Серийный номер",
+      "placeholder": "Серийный номер",
+      "validation": {
+        "required": "Укажите серийный номер",
+        "max": "Серийный номер не может быть длиннее 255 символов"
+      }
+    },
+    "production_year": {
+      "label": "Год производства",
+      "placeholder": "Выберите год производства",
+      "validation": {
+        "required": "Укажите год производства",
+        "max": "Год производства не может быть в будущем",
+        "production_year_must_be_less_than_budget_year": "Год производства должен быть меньше года финансирования"
+      }
+    },
+    "operational_status": {
+      "label": "Рабочее состояние",
+      "placeholder": "Выберите рабочее состояние",
+      "validation": {
+        "required": "Укажите рабочий статус"
+      }
+    },
+    "entity": {
+      "label": "Организация",
+      "placeholder": "Выберите организацию",
+      "validation": {
+        "required": "Укажите организацию"
+      }
+    },
+    "contact_person": {
+      "label": "Ответственное лицо {{number}}",
+      "placeholder": "Выберите ответственное лицо",
+      "validation": {
+        "required": "Укажите ответственное лицо"
+      }
+    },
+    "phone_number": {
+      "label": "Номер телефона {{number}}",
+      "placeholder": "Введите номер телефона",
+      "validation": {
+        "required": "Укажите номер телефона"
+      }
+    },
+    "budget_year": {
+      "label": "Бюджетный год",
+      "placeholder": "Выберите год финансирования",
+      "validation": {
+        "required": "Укажите год финансирования",
+        "budget_year_must_be_greater_than_production_year": "Год финансирования должен быть больше года производства"
+      }
+    },
+    "budget_source": {
+      "label": "Источник финансирования",
+      "placeholder": "Выберите источник финансирования",
+      "validation": {
+        "required": "Укажите источник финансирования"
+      }
+    }
+  },
+  "api": {
+    "create_success": "Устройство мониторинга создано",
+    "update_success": "Устройство мониторинга обновлено",
+    "create_failed": "Не удалось создать устройство мониторинга",
+    "update_failed": "Не удалось обновить устройство мониторинга"
+  }
+}

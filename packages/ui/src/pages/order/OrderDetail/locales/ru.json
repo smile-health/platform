@@ -1,0 +1,407 @@
+{
+  "title": {
+    "request": "Сведения о заказе",
+    "distribution": "Сведения о распределении",
+    "return": "Сведения о возврате",
+    "central_distribution": "Сведения о централизованном распределении",
+    "relocation": "Сведения о перераспределении",
+    "allocate_request": "Резервирование заказа",
+    "allocate_relocation": "Резервирование перераспределения",
+    "receive_order": "Получить заказ",
+    "receive_distribution": "Получить распределение",
+    "receive_return": "Получить возврат",
+    "receive_central_distribution": "Получить централизованное распределение",
+    "receive_relocation": "Получить перераспределение"
+  },
+  "order_status": {
+    "title": "Статус заказа"
+  },
+  "customer": {
+    "title": "Получатель"
+  },
+  "vendor": {
+    "title": "Отправитель"
+  },
+  "details": {
+    "title": "Подробности"
+  },
+  "comment": {
+    "title": "Комментарий"
+  },
+  "history": {
+    "title": "История заказа"
+  },
+  "modal": {
+    "hierarchy": {
+      "button": {
+        "show": "Показать количество по сериям",
+        "hide": "Скрыть количество по сериям"
+      }
+    },
+    "add_item": {
+      "title": "Добавить позицию",
+      "empty_data_title": "Нет данных",
+      "empty_data_desc": "Список пока пуст. Сначала выберите материал."
+    },
+    "edit_item": {
+      "title": "Изменение позиции"
+    },
+    "cancel_order": {
+      "title": "Отменить заказ"
+    },
+    "validate_order": {
+      "title": "Проверка заказа"
+    },
+    "confirm_order": {
+      "title": "Подтвердить заказ",
+      "trademark_popup": {
+        "title": "Вариант продукта",
+        "button": {
+          "save": "Сохранить"
+        }
+      },
+      "product_template": "Шаблон продукта"
+    },
+    "cancel_confirmation": {
+      "title": "Отменить подтверждение",
+      "description": "Продолжить отмену подтверждения и вернуть заказ в статус «В ожидании».",
+      "submit_button": "Да, отменить подтверждение"
+    },
+    "allocate": {
+      "title_batch": "Добавить количество по сериям",
+      "title_non_batch": "Добавить количество",
+      "add_stock_from_other_activity": "Взять запас из других мероприятий"
+    },
+    "quantity_detail": {
+      "title": "Сведения о количестве",
+      "title_hierarchy": "Сведения о количестве варианта продукта"
+    },
+    "ship_order": {
+      "title": "Отправка заказа"
+    },
+    "order_history_detail": {
+      "title": "Подробная история заказа"
+    },
+    "input_qty": "Введите количество"
+  },
+  "drawer": {
+    "hierarchy": {
+      "allocate": {
+        "button": {
+          "add_trademark": "Вариант продукта"
+        }
+      }
+    },
+    "validate_order": {
+      "title": "Проверка заказа"
+    },
+    "confirm_order": {
+      "title": "Подтвердить заказ"
+    },
+    "allocate": {
+      "title": "Резервирование заказа"
+    },
+    "batch_list": {
+      "title": "Вариант продукта"
+    }
+  },
+  "info": {
+    "receive": "Если количество позиций или номер серии не совпадают, не нажимайте кнопку получения и сообщите об этом в службу поддержки"
+  },
+  "data": {
+    "customer_name": "Наименование получателя",
+    "address": "Адрес",
+    "required_by_date": "Требуется к дате",
+    "vendor_name": "Наименование отправителя",
+    "delivery_number": "Номер накладной (DO)",
+    "do_number": "Номер накладной (DO)",
+    "request_number": "Номер заказа",
+    "distribution_number": "Номер распределения",
+    "return_number": "Номер возврата",
+    "central_distribution_number": "Номер централизованной поставки",
+    "relocation_number": "Номер перераспределения",
+    "activity": "Мероприятие",
+    "stock_from_activity": "Запас из мероприятия",
+    "delivery_type": "Тип доставки",
+    "contract_number": "Номер договора",
+    "created_by": "Создал",
+    "created_at": "Создано",
+    "release_date": "Дата выпуска",
+    "actual_shipment_date": "Фактическая дата отправки",
+    "actual_receipt_date": "Фактическая дата получения",
+    "submit_comment": "Отправить комментарий",
+    "status_at_posting": "Статус на момент публикации",
+    "batch_code": "Код серии",
+    "expired_date": "Срок годности",
+    "service_type": "Тип услуги",
+    "quantity": "Количество"
+  },
+  "button": {
+    "letter_report": "Письмо-заявка",
+    "var_report": "Акт о получении товара",
+    "batch_note": "Ведомость резервирования",
+    "sbbk": "Накладная",
+    "confirmation_note": "Накладная подтверждения",
+    "view_shipment_detail": "Посмотреть сведения об отправке",
+    "cancel_order": "Отменить заказ",
+    "cancel_confirmation": "Отменить подтверждение",
+    "allocate": "Зарезервировать",
+    "ship_order": "Отправить заказ",
+    "confirm_order": "Подтвердить заказ",
+    "receive": "Подтвердить получение",
+    "receive_order": "Получить заказ",
+    "submit_comment": "Отправить комментарий",
+    "submit_validation": "Отправить проверку",
+    "submit_confirmation": "Отправить подтверждение",
+    "submit_allocation": "Отправить резервирование",
+    "quantity": "Количество",
+    "batch_quantity": "Количество по сериям",
+    "update_quantity": "Обновить количество",
+    "update_batch_quantity": "Обновить количество по сериям",
+    "validate": "Проверить",
+    "copy_history": "Копировать историю",
+    "update_product_variant": "Изменить вариант продукта"
+  },
+  "table": {
+    "title": {
+      "item": "Таблица позиций"
+    },
+    "column": {
+      "si_number": "№ п/п",
+      "material_name": "Материал",
+      "product_variant": "Вариант продукта",
+      "ordered": "Заказано",
+      "validated": "Проверено",
+      "confirmed": "Подтверждено",
+      "allocated": "Зарезервировано",
+      "shipped": "Отправлено",
+      "received": "Получено",
+      "total_available_stock": "Общий доступный запас",
+      "available_stock": "Доступный запас",
+      "available_stock_at": "Доступный запас: {{ name }}",
+      "stock_on_hand": "Запас в наличии",
+      "allocation": "Резервирование",
+      "batch_info": "Информация о серии",
+      "batch_detail": "Сведения о серии",
+      "activity": "Мероприятие",
+      "quantity": "Количество",
+      "total_quantity": "Общее количество",
+      "material_status": "Статус материала",
+      "reason": "Причина",
+      "trademark_material": "Вариант продукта"
+    },
+    "trademark": {
+      "batch": {
+        "production_date": "Дата производства: {{ date }}",
+        "expired_date": "Срок годности: {{ date }}",
+        "manufacturer": "Производитель: {{ name }}"
+      },
+      "column": {
+        "received_qty": {
+          "placeholder": "Напр.: 100",
+          "validation": {
+            "multiply": "Количество должно быть кратно {{value}}"
+          }
+        },
+        "allocated_qty": {
+          "placeholder": "Напр.: 100",
+          "validation": {
+            "multiply": "Количество должно быть кратно {{value}}",
+            "less_than": "Количество должно быть меньше {{value}}"
+          }
+        },
+        "batch_from": "Серии из",
+        "non_batch": "Без серии, из",
+        "material_active_substance": "Шаблон продукта",
+        "stock_on_hand_at": "Запас в наличии: {{ name }}",
+        "available_stock_at": "Доступный запас: {{ name }}",
+        "activity_name": "Мероприятие: {{ activity_name }}",
+        "material_name": "Материал: {{ material_name }} "
+      },
+      "validation": {
+        "min_qty": "Укажите хотя бы одно количество",
+        "required": "Укажите количество"
+      },
+      "button": {
+        "close": "Закрыть",
+        "save": "Сохранить"
+      }
+    },
+    "view_product_variant": "Посмотреть вариант продукта",
+    "product_variant": "Вариант продукта",
+    "enter_product_variant_qty": "Введите кол-во варианта продукта"
+  },
+  "form": {
+    "allocated_qty": {
+      "validation": {
+        "less_than": "Количество должно быть меньше {{value}}",
+        "multiply": "Количество должно быть кратно {{value}}",
+        "total_must_same_as_confirmed_qty": "Общее зарезервированное количество должно совпадать с подтвержденным ({{value}})"
+      }
+    },
+    "received_qty": {
+      "placeholder": "напр.: 100",
+      "validation": {
+        "multiply": "Количество должно быть кратно {{value}}"
+      }
+    },
+    "material": {
+      "label": "Добавить материал",
+      "placeholder": "Выберите материал",
+      "validation": {
+        "required": "Укажите материал"
+      }
+    },
+    "letter_number": {
+      "label": "Номер письма",
+      "placeholder": "Введите номер письма",
+      "validation": {
+        "required": "Номер письма не может быть пустым"
+      }
+    },
+    "comment": {
+      "label": "Комментарий",
+      "placeholder": "Введите комментарий",
+      "validation": {
+        "required": "Комментарий не может быть пустым"
+      }
+    },
+    "ordered_qty": {
+      "label": "Количество в заказе",
+      "placeholder": "Введите количество для заказа",
+      "helper": "Рекомендуемое количество",
+      "validation": {
+        "zero": "Количество должно быть больше 0",
+        "required": "Укажите количество",
+        "multiply": "Количество должно быть кратно {{value}}",
+        "must_lesser_than_vendor_stock": "Количество должно быть меньше запаса поставщика: {{value}}"
+      },
+      "button": {
+        "update_trademark_material": "Изменить вариант продукта",
+        "add_trademark_material": "Вариант продукта"
+      }
+    },
+    "reason": {
+      "label": "Причина",
+      "placeholder": "Выберите причину",
+      "validation": {
+        "required": "Укажите причину"
+      }
+    },
+    "other_reason": {
+      "label": "Другая причина",
+      "placeholder": "Введите другую причину",
+      "validation": {
+        "required": "Укажите другую причину"
+      }
+    },
+    "validated_qty": {
+      "placeholder": "Введите количество",
+      "validation": {
+        "required": "Укажите количество",
+        "multiply": "Количество должно быть кратно {{value}}",
+        "max": "Нельзя ввести количество больше доступного запаса"
+      }
+    },
+    "confirmed_qty": {
+      "placeholder": "Введите количество",
+      "validation": {
+        "required": "Укажите количество",
+        "multiply": "Количество должно быть кратно {{value}}",
+        "max": "Нельзя ввести количество больше доступного запаса"
+      }
+    },
+    "receive_qty": {
+      "placeholder": "Введите количество",
+      "validation": {
+        "required": "Укажите количество",
+        "equal": "Количество должно быть равно отправленному ({{ value }})"
+      }
+    },
+    "material_status": {
+      "label": "Статус материала",
+      "placeholder": "Выберите статус"
+    },
+    "allocations": {
+      "validation": {
+        "at_least_one": "Укажите хотя бы одно резервирование",
+        "is_match_with_confirmed_qty": "Резервирование не соответствует подтвержденному количеству"
+      }
+    },
+    "sales_ref": {
+      "label": "Справочный номер",
+      "placeholder": "Справочный номер",
+      "validation": {
+        "required": "Укажите справочный номер"
+      }
+    },
+    "estimated_date": {
+      "label": "Ожидаемая дата прибытия",
+      "placeholder": "Ожидаемая дата прибытия",
+      "validation": {
+        "required": "Укажите ожидаемую дату прибытия"
+      }
+    },
+    "taken_by_customer": {
+      "label": "Забирает получатель?",
+      "validation": {
+        "required": "Укажите, забирает ли заказ получатель"
+      }
+    },
+    "actual_shipment_date": {
+      "label": "Фактическая дата отправки",
+      "placeholder": "Фактическая дата отправки",
+      "validation": {
+        "required": "Укажите фактическую дату отправки",
+        "max": "Фактическая дата отправки не может быть позже сегодняшней"
+      }
+    },
+    "received_date": {
+      "label": "Дата получения",
+      "placeholder": "Дата получения",
+      "validation": {
+        "required": "Укажите дату получения",
+        "format": "Неверный формат даты получения.",
+        "future_date": "Дата получения не может быть позже сегодняшней",
+        "past_date": "Выбранная дата слишком далека от фактической даты отправки."
+      }
+    }
+  },
+  "text": {
+    "zero_stock": "Нулевой запас"
+  },
+  "message": {
+    "add_item_success": "Заказ добавлен",
+    "add_item_failed": "Не удалось добавить заказ",
+    "edit_item_success": "Заказ изменен",
+    "edit_item_failed": "Не удалось изменить заказ",
+    "comment_success": "Комментарий отправлен",
+    "comment_failed": "Не удалось отправить комментарий",
+    "cancel_order_success": "Заказ отменен",
+    "cancel_order_failed": "Не удалось отменить заказ",
+    "validate_order_success": "Заказ проверен",
+    "validate_order_failed": "Не удалось проверить заказ",
+    "confirm_order_success": "Заказ подтвержден",
+    "confirm_order_failed": "Не удалось подтвердить заказ",
+    "cancel_confirmation_success": "Подтверждение отменено",
+    "cancel_confirmation_failed": "Не удалось отменить подтверждение",
+    "allocate_order_success": "Заказ зарезервирован",
+    "allocate_order_failed": "Не удалось зарезервировать заказ",
+    "ship_order_success": "Заказ отправлен",
+    "ship_order_failed": "Не удалось отправить заказ",
+    "receive_order_success": "Заказ получен",
+    "receive_order_failed": "Не удалось получить заказ",
+    "status_not_eligible": "Недопустимый статус",
+    "status_already_fulfilled": "Заказ уже выполнен",
+    "status_already_allocated": "Заказ уже зарезервирован"
+  },
+  "capacity_projection": {
+    "title": "Прогноз емкости холодильного хранения",
+    "projection_of_total_stock_volume": "Прогноз общего объема заказа (л)",
+    "storage_net_capacity": "Полезная емкость холодильного хранения (л)",
+    "projection_of_percentage_used": "Прогноз использования емкости (%)",
+    "based_on_ordered_qty": "По заказанному кол-ву",
+    "based_on_confirmed_qty": "По подтвержденному кол-ву",
+    "based_on_allocated_qty": "По зарезервированному кол-ву"
+  }
+}

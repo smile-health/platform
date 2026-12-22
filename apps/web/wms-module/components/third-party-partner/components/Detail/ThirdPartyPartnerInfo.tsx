@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { getPartnershipStatusOptions } from '@/components/partnership/utils/helper';
 import i18n from '@/locales/i18n';
 import { TPartnership } from '@/types/partnership';
@@ -71,7 +72,7 @@ const ThirdPartyPartnerInfo: React.FC<ThirdPartyPartnerProps> = ({
             value:
               (i18n.language === 'id'
                 ? data?.wasteClassification?.wasteCharacteristics?.name
-                : data?.wasteClassification?.wasteCharacteristics?.nameEn) ??
+                : getLocalizedMasterName(data?.wasteClassification?.wasteCharacteristics?.nameEn, i18n.language)) ??
               '-',
           },
           {

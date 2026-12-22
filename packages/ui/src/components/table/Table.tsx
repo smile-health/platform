@@ -8,7 +8,9 @@ import {
 } from '@heroicons/react/24/solid'
 import { Spinner } from '#components/spinner'
 import cx from '#lib/cx'
+import { getLocalizedStaticLabel } from '#utils/localized-name'
 import { AnimatePresence, motion } from 'framer-motion'
+import i18next from 'i18next'
 
 export type VerticalAlignment = 'top' | 'center' | 'bottom'
 
@@ -137,7 +139,9 @@ export function Th({
       onClick={toggleSort}
     >
       <div className="ui:flex ui:items-center ui:justify-between ui:space-x-3">
-        <div className="ui:w-full">{children}</div>
+        <div className="ui:w-full">
+          {getLocalizedStaticLabel(children, i18next.language)}
+        </div>
         {sortable ? (
           <div>
             {sort?.column !== columnKey ? (

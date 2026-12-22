@@ -33,7 +33,7 @@ import { EmptyState } from '#components/empty-state'
 import cx from '#lib/cx'
 import { useTranslation } from 'react-i18next'
 import {
-  getLocalizedMasterName,
+  getLocalizedCompositeName,
   getLocalizedStaticLabel,
 } from '#utils/localized-name'
 
@@ -41,7 +41,7 @@ import DataTableLoader from './DataTableLoader'
 
 // id kolom hasil accessorKey, mis. `activity.name` -> `activity_name`
 const MASTER_NAME_COLUMN =
-  /(^|_)(activity_name|activity_label|reason_name|transaction_type_name|budget_source_name|transaction_(reason|type)_title)$/
+  /(^|_)(activity_name|activity_label|reason_name|transaction_type_name|budget_source_name|transaction_(reason|type)_title|waste(Type|Group|Characteristics|Full)Name)$/
 
 declare module '@tanstack/react-table' {
   interface ColumnMeta<
@@ -51,6 +51,8 @@ declare module '@tanstack/react-table' {
   > {
     hidden?: boolean | null
     headerClassName?: string
+    /** Lebar maksimum judul (px). Judul yang lebih panjang turun baris. */
+    headerMaxWidth?: number
     footerClassName?: string
     cellClassName?: string | ((row: TanstackRow<TFeatures, TData>) => string)
     headerSubComponent?: React.ReactNode
@@ -165,7 +167,7 @@ export const DataTable = forwardRef<HTMLDivElement, DataTableProps<any>>(
         // dari DB ikut diterjemahkan ke bahasa aktif.
         cell: ({ column, getValue }) =>
           (MASTER_NAME_COLUMN.test(column.id)
-            ? getLocalizedMasterName(getValue(), i18n.language)
+            ? getLocalizedCompositeName(getValue(), i18n.language)
             : getValue()) ?? '-',
       },
       enableRowSelection: true,
@@ -324,6 +326,9 @@ export const DataTable = forwardRef<HTMLDivElement, DataTableProps<any>>(
                               'ui:grid ui:grid-cols-[1fr_16px] ui:gap-2':
                                 sortable,
                             })}
+                            style={{
+                              maxWidth: header.column.columnDef.meta?.headerMaxWidth,
+                            }}
                           >
                             {header.isPlaceholder
                               ? null

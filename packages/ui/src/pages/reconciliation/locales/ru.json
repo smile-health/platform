@@ -1,0 +1,136 @@
+{
+  "title": {
+    "reconciliation": "Сверка",
+    "tab": {
+      "list": "Список",
+      "report": "Отчет"
+    },
+    "list": "Список сверок",
+    "report": {
+      "reconciliation_activity": "Отчет о сверке"
+    },
+    "create": {
+      "reconciliation": "Добавить сверку"
+    },
+    "history": {
+      "reconciliation": "Просмотр истории"
+    }
+  },
+  "filter": {
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Выберите мероприятие"
+    },
+    "material": {
+      "label": "Материал",
+      "placeholder": "Выберите материал"
+    },
+    "material_type": {
+      "label": "Тип материала",
+      "placeholder": "Выберите тип материала"
+    },
+    "period": {
+      "label": "Период"
+    },
+    "created_date": {
+      "label": "Дата создания"
+    },
+    "entity_tag": {
+      "label": "Тег организации",
+      "placeholder": "Выберите тег организации"
+    },
+    "province": {
+      "label": "Провинция",
+      "placeholder": "Выберите провинцию"
+    },
+    "city": {
+      "label": "Город/округ",
+      "placeholder": "Выберите город/округ"
+    },
+    "primary_health_care": {
+      "label": "Центр здоровья (Puskesmas)",
+      "placeholder": "Выберите центр здоровья"
+    },
+    "material_kfa_level": {
+      "label": "Уровень материала KFA",
+      "placeholder": "Выберите уровень материала KFA"
+    },
+    "search": "Поиск",
+    "export": "Экспорт"
+  },
+  "list": {
+    "table": {
+      "column": {
+        "no": "Нет",
+        "entity": "Организация",
+        "entity_name": "Наименование организации",
+        "material_info": "Информация о материале",
+        "activity": "Мероприятие",
+        "period": "Период",
+        "remaining_stock": "Остаток запаса",
+        "created_by": "Создал",
+        "action": "Действие"
+      },
+      "view_history": "Просмотр истории",
+      "from": "От",
+      "to": "До",
+      "real": "Факт",
+      "at": "в",
+      "close": "Закрыть",
+      "description": "Описание",
+      "reason_action": "Причина и действие",
+      "reason": "Причина",
+      "action": "Действие",
+      "add_reconciliation": "Добавить сверку"
+    }
+  },
+  "create": {
+    "title_material_select": "Материалы в организации «{{entity_name}}»",
+    "caption_choose_material": "Выберите материал с помощью переключателя. Выбранный материал появится в таблице сверки ниже",
+    "search_material": "Поиск материала",
+    "material_name": "Наименование материала",
+    "selection": "Выбор",
+    "reconciliation_detail": "Сведения о сверке",
+    "entity": {
+      "label": "Организация",
+      "placeholder": "Выберите организацию"
+    },
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Выберите мероприятие"
+    },
+    "table": {
+      "title": "Таблица сверки",
+      "material_selected": "Выбранный материал"
+    },
+    "reset": "Сбросить",
+    "send": "Отправить",
+    "real_placeholder": "Введите количество",
+    "add": "Добавить",
+    "reason": {
+      "label": "Причина",
+      "placeholder": "Выберите причину"
+    },
+    "action": {
+      "label": "Действие",
+      "placeholder": "Выберите действие"
+    },
+    "add_new_reason": "Добавить новую причину",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "validation": {
+      "required": "Обязательное поле",
+      "error_combination": "Сочетание причины и действия не должно повторяться",
+      "numeric_only": "Только цифры"
+    },
+    "reset_dialog": {
+      "title": "Подтверждение",
+      "description": "Вы уверены, что хотите удалить все введенные данные?"
+    },
+    "change_dialog": {
+      "question_material": "Вы уверены, что хотите сменить материал?",
+      "question_detail": "Вы уверены, что хотите это изменить?",
+      "description": "Вся информация, введенная для этого материала, будет потеряна."
+    }
+  }
+}

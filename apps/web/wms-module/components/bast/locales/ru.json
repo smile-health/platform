@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "Акт приема-передачи",
+    "filter": {
+      "handover_document": {
+        "search": {
+          "label": "Поиск",
+          "placeholder": "Поиск акта приема-передачи"
+        }
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "no_handover_document": "Номер акта приема-передачи",
+      "entity_name": "Наименование организации",
+      "created_by": "Создал",
+      "handover_document": "Акт приема-передачи",
+      "description": "Описание",
+      "status": "Статус",
+      "created_at": "Дата подачи",
+      "material_name": "Наименование материала",
+      "qty": "Кол-во",
+      "material_id": "ID материала",
+      "action": "Действие"
+    },
+    "action": {
+      "approve": "Утвердить",
+      "reject": "Отклонить",
+      "description": "Утвердить акт приема-передачи {{bast}}?"
+    }
+  },
+  "title": {
+    "handover_document": "Акт приема-передачи",
+    "handover_document_list": "Список актов приема-передачи",
+    "handover_document_detail": "Сведения об акте приема-передачи",
+    "handover_document_approval": "Утверждение акта приема-передачи"
+  },
+  "bast_status": {
+    "PENDING": "Ожидает утверждения",
+    "APPROVED": "Утверждено",
+    "REJECTED": "Отклонено"
+  }
+}

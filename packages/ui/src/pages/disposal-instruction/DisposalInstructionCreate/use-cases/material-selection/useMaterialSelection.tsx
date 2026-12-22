@@ -136,6 +136,7 @@ export const useMaterialSelection = () => {
             getLocalizedMasterName(disposalInstructionCreate.form.methods.getValues('activity.label'), i18next.language),
         }),
         size: 100,
+        meta: { headerMaxWidth: 150 },
         cell: ({ row }) => {
           return numberFormatter(
             Number(row.original?.total_disposal_discard_qty) +

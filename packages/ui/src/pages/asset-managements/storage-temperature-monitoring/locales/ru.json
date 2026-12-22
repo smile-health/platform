@@ -1,0 +1,271 @@
+{
+  "asset_inventory": "Мониторинг температуры хранения",
+  "asset_inventory_list": "Список устройств мониторинга",
+  "disable": "Отключить",
+  "enable": "Включить",
+  "create_inventory_asset": "Добавить устройство мониторинга",
+  "create": "Создать",
+  "working_status": {
+    "unsubscribed": "Без подписки",
+    "not_used": "Не используется",
+    "defrosting": "Размораживание",
+    "unrepairable": "Не подлежит ремонту",
+    "damaged": "Повреждено",
+    "repair": "В ремонте",
+    "standby": "В резерве",
+    "function": "Исправно",
+    "need_repair": "Требует ремонта"
+  },
+  "form": {
+    "title": {
+      "asset_specifications": "Характеристики оборудования",
+      "working_status": "Статус регистратора",
+      "entity": "Организация",
+      "ownership": "Право собственности",
+      "budget": "Бюджет",
+      "electricity": "Электроснабжение",
+      "warranty": "Гарантия",
+      "calibration": "Калибровка",
+      "maintenance": "Техобслуживание"
+    },
+    "validation": {
+      "group_validation": "Заполните все поля этого раздела",
+      "not_same": "Поле «{{ field_1 }}» не должно совпадать с полем «{{ field_2 }}».",
+      "must_be_higher_or_same": "Значение поля «{{ field_1 }}» должно быть больше или равно значению поля «{{ field_2 }}».",
+      "must_be_lower_or_same": "Значение поля «{{ field_1 }}» должно быть меньше или равно значению поля «{{ field_2 }}»."
+    }
+  },
+  "columns": {
+    "other_option": "({{ option }}: другое)",
+    "asset_name": "Наименование оборудования",
+    "asset_type": {
+      "label": "Тип оборудования",
+      "placeholder": "Выберите тип оборудования"
+    },
+    "temperature_threshold": "Порог температуры",
+    "other_asset_type": "Другой тип оборудования",
+    "other_temperature_threshold": "Другой порог температуры",
+    "production_year": "Год производства",
+    "manufacture": {
+      "label": "Производитель",
+      "placeholder": "Выберите производителя"
+    },
+    "other_manufacture": "Другой производитель",
+    "relation": "Связь",
+    "working_status": {
+      "label": "Статус регистратора",
+      "placeholder": "Выберите статус регистратора"
+    },
+    "entity_tag": "Тег организации",
+    "entity": "Организация",
+    "contact_person": {
+      "label": "Ответственное лицо {{ number }}",
+      "placeholder": "Пример: John Doe"
+    },
+    "phone_number": {
+      "label": "Номер телефона {{ number }}",
+      "placeholder": "Пример: 081234567890"
+    },
+    "temperature_filter": "Фильтр температуры",
+    "vendor": "Поставщик",
+    "communication_provider": "Оператор связи",
+    "asset_model": "Модель оборудования",
+    "asset_model_name": "Наименование модели оборудования",
+    "other_asset_model": "Другая модель оборудования",
+    "temperature": "Температура",
+    "view_temperature": "Посмотреть температуру",
+    "device_status": "Статус устройства",
+    "online": "В сети",
+    "offline": "Не в сети",
+    "connected": "Подключено",
+    "disconnected": "Отключено",
+    "done": "Выполнено",
+    "not_yet": "Еще нет",
+    "verified": "Проверено",
+    "capacity": "Емкость",
+    "pqs_code": "Код PQS",
+    "netto_capacity": "Полезная емкость {{temperature}}",
+    "serial_number": "Серийный номер",
+    "owned_amount": {
+      "label": "Количество ({{ type }})",
+      "placeholder": "напр.: 10",
+      "type": {
+        "owned": "В собственности",
+        "borrowed": "Во временном пользовании"
+      }
+    },
+    "electricity": "Время наличия электричества (в сутки)",
+    "own_status": "Статус собственности",
+    "borrowed_from": "Получено от",
+    "borrowed_from_others": "Получено от других",
+    "maintainers": "Ответственные за техобслуживание",
+    "budget_year": "Бюджетный год",
+    "budget_source": "Источник финансирования",
+    "other_budget_source": "Другой источник финансирования",
+    "asset_temperature": "Температура оборудования",
+    "asset_status": "Рабочее состояние",
+    "ownership_qty": "Количество в собственности",
+    "electricity_available": "Наличие электричества",
+    "status": {
+      "label": "Статус",
+      "placeholder": "Выберите статус"
+    },
+    "warranty": {
+      "start_date": "Дата начала гарантии",
+      "end_date": "Дата окончания гарантии"
+    },
+    "calibration": {
+      "last_calibration_date": "Дата последней калибровки",
+      "schedule": {
+        "label": "График калибровки",
+        "placeholder": "Выберите график калибровки"
+      }
+    },
+    "maintenance": {
+      "last_maintenance_date": "Дата последнего техобслуживания",
+      "schedule": {
+        "label": "График техобслуживания",
+        "placeholder": "Выберите график техобслуживания"
+      }
+    }
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "Холодильник для вакцин",
+    "cold_room": "Холодильная камера",
+    "freezer": "Морозильник"
+  },
+  "relationship": {
+    "with_relation": "Со связью",
+    "without_relation": "Без связи"
+  },
+  "ownership": {
+    "owned": "В собственности",
+    "borrowed": "Во временном пользовании",
+    "status": "Статус"
+  },
+  "temperature_logger": {
+    "normal": "Норма",
+    "above_maximum": "Выше максимума",
+    "below_minimum": "Ниже минимума",
+    "maximum": "Максимум",
+    "minimum": "Минимум"
+  },
+  "capacity": {
+    "netto_capacity": "Полезная емкость",
+    "gross_capacity": "Общая емкость",
+    "litres": "Литры"
+  },
+  "deletion": {
+    "delete_confirmation": "Вы действительно хотите удалить это оборудование?",
+    "send_it": "Отправить",
+    "reason": "Причина",
+    "reason_placeholder": "Укажите причину"
+  },
+  "asset_inventory_detail": "Сведения об устройстве мониторинга",
+  "detail": {
+    "asset_type": "Тип оборудования",
+    "production_year": "Год производства",
+    "maintainer": "Ответственный за техобслуживание",
+    "asset_status": "Статус регистратора",
+    "temperature_threshold": "Порог температуры",
+    "asset_inventory": "Температура оборудования",
+    "change_status": "Изменить статус",
+    "asset_logger_name": "Наименование оборудования/регистратора",
+    "asset_logger_relation": "Связь оборудования и регистратора",
+    "sensor": "Датчик",
+    "logger": "Регистратор температуры",
+    "from_date": "Дата начала",
+    "to_date": "Дата окончания",
+    "date": "Дата",
+    "status": "Статус",
+    "cold_chain_equipment_status": "Статус оборудования холодовой цепи",
+    "pqs_code": "Код PQS",
+    "net_capacity": "Полезная емкость {{ temperature }}",
+    "more_details": "Подробнее"
+  },
+  "disable_confirmation": "Вы действительно хотите отключить это оборудование?",
+  "toast": {
+    "change_status_success": "Статус оборудования изменен",
+    "change_status_failed": "Не удалось изменить статус оборудования",
+    "create_success": "Устройство мониторинга создано",
+    "create_failed": "Не удалось создать устройство мониторинга",
+    "update_success": "Устройство мониторинга обновлено",
+    "update_failed": "Не удалось обновить устройство мониторинга",
+    "delete_success": "Устройство мониторинга удалено",
+    "delete_failed": "Не удалось удалить устройство мониторинга"
+  },
+  "type_to_search": "Введите текст для поиска",
+  "input_qty": "Введите количество",
+  "back_to_detail": "Назад к сведениям об оборудовании",
+  "add_another_option": "Добавить другой вариант",
+  "other_inputs": {
+    "other_asset_type": "Другой тип оборудования",
+    "other_manufacture": "Другой производитель",
+    "other_asset_model": "Другая модель оборудования",
+    "other_budget_source": "Другой источник финансирования",
+    "asset_type_name": "Наименование типа оборудования",
+    "minimum_temperature": "Мин. порог температуры",
+    "maximum_temperature": "Макс. порог температуры",
+    "manufacture_name": "Наименование производителя",
+    "asset_model_name": "Наименование модели оборудования",
+    "gross_capacity": "Общая емкость",
+    "netto_capacity": "Полезная емкость",
+    "budget_source_name": "Наименование источника финансирования",
+    "cannot_more_than": "Не может быть больше {{max}}",
+    "cannot_less_than": "Не может быть меньше {{min}}",
+    "must_more_than": "Должно быть больше {{min}}",
+    "borrowed_from_entity_name": "Наименование организации"
+  },
+  "add_relation_asset_logger": "Добавить связь с регистратором",
+  "input_sensor": "Введите количество датчиков (от 1 до 10)",
+  "relation": {
+    "delete_relation_confirmation": "Вы действительно хотите удалить эту связь?",
+    "yes_sure": "Да, подтверждаю",
+    "toast": {
+      "success_delete": "Связь удалена",
+      "failed_delete": "Не удалось удалить связь",
+      "success_create": "Связь создана",
+      "create_failed": "Не удалось создать связь"
+    },
+    "sensor_1_10": "Можно ввести только числа от 1 до 10"
+  },
+  "filter": {
+    "primary_health_care": {
+      "label": "Центр здоровья (Puskesmas)",
+      "placeholder": "Выберите центр здоровья"
+    }
+  },
+  "device_relation": {
+    "title": {
+      "table": "Связь эксплуатируемого оборудования с устройствами мониторинга",
+      "form": "Добавить связь"
+    },
+    "form": {
+      "asset_type": {
+        "label": "Тип оборудования",
+        "placeholder": "Выберите тип оборудования"
+      },
+      "sensor": {
+        "label": "Датчик",
+        "placeholder": "Выберите датчик"
+      },
+      "monitoring_device_name": {
+        "label": "Наименование устройства мониторинга",
+        "placeholder": "Выберите устройство мониторинга"
+      }
+    },
+    "table": {
+      "no": "Нет",
+      "name": "Имя",
+      "sensor": "Датчик",
+      "asset_type": "Тип оборудования",
+      "asset_temperature": "Температура оборудования",
+      "action": "Действие"
+    },
+    "button": {
+      "add": "Добавить связь",
+      "delete": "Удалить",
+      "save_relation": "Сохранить связь"
+    }
+  }
+}

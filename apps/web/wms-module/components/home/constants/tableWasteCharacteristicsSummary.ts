@@ -1,3 +1,4 @@
+import i18n from '@/locales/i18n';
 import { TWasteCharacteristicSummary } from '@/types/homepage';
 import { useFormatWasteBagWeight } from '@/utils/hooks/useFormatWeight';
 import { ColumnDef } from '@repo/ui/utils/table';
@@ -16,7 +17,7 @@ export const ColumnsWasteCharacteristicsSummary = (
       cell: ({ row: { index } }) => index + 1,
     },
     {
-      header: 'Kode KLHK',
+      header: i18n.t('partnership:list.column.waste_code'),
       accessorKey: 'waste_charateristics',
       id: 'waste_charateristics',
       size: 200,

@@ -1,0 +1,46 @@
+{
+  "title": "Отчет о расходе и заявка на лекарственные средства",
+  "form": {
+    "province": {
+      "label": "Провинция",
+      "placeholder": "Выберите провинцию"
+    },
+    "regency": {
+      "label": "Округ",
+      "placeholder": "Выберите округ"
+    },
+    "subdistrict": {
+      "label": "Подокруг",
+      "placeholder": "Выберите подокруг"
+    },
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Выберите мероприятие"
+    },
+    "entity": {
+      "label": "Организация",
+      "placeholder": "Выберите организацию"
+    },
+    "month-year": {
+      "label": "Период",
+      "placeholder": "Выберите период"
+    },
+    "year": {
+      "label": "Год",
+      "placeholder": "Выберите год"
+    }
+  },
+  "export_all_entities": "Экспорт по всем организациям",
+  "export_with_filter": "Экспорт с фильтром",
+  "column": {
+    "material": "Информация о материале",
+    "unit": "Единица измерения",
+    "opening_stock": "Начальный запас",
+    "closing_stock": "Конечный запас",
+    "receive": "Получение",
+    "usage": "Использование",
+    "budget_source": "Источник финансирования",
+    "description": "Описание"
+  },
+  "yes": "Да"
+}

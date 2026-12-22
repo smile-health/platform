@@ -1,5 +1,6 @@
 import dayjs from 'dayjs'
 import arLocale from 'dayjs/locale/ar'
+import ruLocale from 'dayjs/locale/ru'
 
 // Nama bulan/hari bahasa Arab untuk dayjs. Locale `ar` bawaan dayjs mengubah
 // angka ke digit Arab-Hindi lewat preparse/postformat, sedangkan BA-949
@@ -16,5 +17,6 @@ const {
 
 export function registerDayjsLocales() {
   dayjs.locale({ ...arLatinDigits, name: 'ar' }, undefined, true)
+  dayjs.locale(ruLocale, undefined, true)
 }
 

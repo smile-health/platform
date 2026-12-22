@@ -4,11 +4,13 @@ import { initReactI18next } from 'react-i18next'
 import en from './en'
 import id from './id'
 import ar from './ar'
+import ru from './ru'
 
 const resources = {
   en,
   id,
   ar,
+  ru,
 } as const
 
 // apps/web (packages/ui) already calls i18next's default singleton .init() for its own
@@ -22,6 +24,7 @@ i18n.use(initReactI18next).init({
   resources,
   lng: 'en', // default language
   ns: 'common', // default namespace
+  returnEmptyString: true, // i18next 26+ default false: teks kosong tampil sebagai nama key
   interpolation: {
     escapeValue: false, // react already safes from xss
   },

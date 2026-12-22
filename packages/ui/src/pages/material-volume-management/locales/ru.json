@@ -1,0 +1,129 @@
+{
+  "title": {
+    "material_volume": "Настройка объема упаковки материалов",
+    "list": "Список объемов упаковки материалов",
+    "add": "Добавление объема упаковки материала",
+    "detail": "Сведения об объеме упаковки материала",
+    "edit": "Изменение объема упаковки материала"
+  },
+  "column": {
+    "material_name": "Наименование материала",
+    "dimension": "Размеры коробки (длина x ширина x высота)",
+    "last_updated_at": "Последнее обновление",
+    "action": "Действие"
+  },
+  "detail": {
+    "title": "Сведения об объеме упаковки материала",
+    "section": {
+      "detail": {
+        "header": "Подробности",
+        "label": {
+          "material_name": "Наименование материала",
+          "manufacturer": "Производитель",
+          "dose_per_unit": "Доз во флаконе/единице",
+          "unit_per_box": "Единиц в коробке",
+          "last_updated_at": "Последнее обновление",
+          "last_updated_by": "Последнее обновление"
+        }
+      },
+      "box_dimension": {
+        "header": "Размеры вторичной упаковки",
+        "label": {
+          "length": "Длина (см)",
+          "width": "Ширина (см)",
+          "height": "Высота (см)"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "material": "Материал",
+        "manufacturer": "Производитель",
+        "material_type": "Тип материала"
+      },
+      "placeholder": {
+        "material": "Выберите материал",
+        "manufacturer": "Выберите производителя",
+        "material_type": "Выберите тип материала"
+      }
+    },
+    "column": {
+      "material_name": "Наименование материала",
+      "manufacturer_name": "Производитель",
+      "material_type": "Тип материала",
+      "box_dimension": {
+        "label": "Размеры вторичной упаковки",
+        "length": "Длина",
+        "width": "Ширина",
+        "height": "Высота",
+        "cm": " {{value}} см",
+        "unit": " {{value}} ед.",
+        "doses": " {{value}} доз"
+      },
+      "last_updated_at": "Последнее обновление",
+      "action": "Действие"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "Удалить объем упаковки материала",
+      "confirmation": "Вы уверены, что хотите удалить этот объем упаковки материала?"
+    }
+  },
+  "form": {
+    "material": {
+      "label": "Наименование материала",
+      "placeholder": "Выберите материал",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    },
+    "unit_per_box": {
+      "label": "Единиц в коробке",
+      "placeholder": "Пример: 10",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    },
+    "pieces_per_unit": {
+      "label": "Доз во флаконе/единице",
+      "placeholder": "Выберите материал"
+    },
+    "dimension": {
+      "label": "Размеры коробки (длина x ширина x высота)"
+    },
+    "dose_per_vial_unit": {
+      "label": "Доз во флаконе/единице"
+    },
+    "manufacturer": {
+      "label": "Производитель",
+      "placeholder": "Выберите производителя",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    },
+    "box_length": {
+      "label": "Длина (см)",
+      "placeholder": "Пример: 10,5 см",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    },
+    "box_width": {
+      "label": "Ширина (см)",
+      "placeholder": "Пример: 10,5 см",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    },
+    "box_height": {
+      "label": "Высота (см)",
+      "placeholder": "Пример: 10,5 см",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    }
+  }
+}

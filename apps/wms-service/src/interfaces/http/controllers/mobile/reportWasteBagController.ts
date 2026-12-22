@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import ReportWasteBagRepositoryImpl from '../../../../infrastructure/database/repositories/ReportWasteBagRepositoryImpl';
 import GetWasteBagSummaryByCharacteristicsUseCase from '../../../../application/use-cases/waste-bag/GetWasteBagSummaryByCharacteristics';
@@ -85,7 +86,7 @@ export async function reportWasteBagByStatusController(req: Request, res: Respon
     const useCaseSummaryWasteStatus = new GetWasteBagByWasteStatusUseCase(repo);
 
     const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-    const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+    const lang = masterDataLanguage(acceptLanguage);
 
     const resolvedLimit = Number(limit?.toString());
     const resolvedPage = Number(page?.toString());

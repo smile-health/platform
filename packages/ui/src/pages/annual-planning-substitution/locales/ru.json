@@ -1,0 +1,30 @@
+{
+  "title": "Список замен",
+  "material": "Материал",
+  "select_material": "Выберите материал",
+  "add_substitution": "Добавить замену",
+  "edit_substitution": "Изменить замену",
+  "substitute_material": "Материал-заменитель",
+  "add_material": "Добавить материал",
+  "actual_distribution_material": "Фактически распределяемый материал",
+  "select_actual_distribution_material": "Выберите фактически распределяемый материал",
+  "select_planned_material": "Выберите запланированный материал",
+  "table": {
+    "planned_material": "Запланированный материал",
+    "substitute_material": "Материал-заменитель"
+  },
+  "deletion": {
+    "description": "Вы действительно хотите удалить эту замену в годовом плане?",
+    "subdescription": "Удаленные замены в годовом плане нельзя восстановить."
+  },
+  "toast": {
+    "create_success": "Замена в годовом плане создана.",
+    "update_success": "Замена в годовом плане обновлена.",
+    "delete_success": "Замена в годовом плане удалена.",
+    "download_template_success": "Шаблон замен для годового плана скачан.",
+    "download_template_error": "Не удалось скачать шаблон замен для годового плана.",
+    "import_success": "Замены для годового плана импортированы.",
+    "import_error": "Не удалось импортировать замены для годового плана.",
+    "validation_error": "В импортированном файле есть ошибки проверки."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "list": {
+    "list": "Печать этикетки",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск по источнику / характеристике отходов"
+      },
+      "activity": {
+        "label": "Мероприятие",
+        "placeholder": "Выберите мероприятие"
+      },
+      "hierarchical": {
+        "label": "С иерархией"
+      },
+      "source_type": {
+        "label": "Тип источника",
+        "placeholder": "Выберите тип источника"
+      },
+      "material_type": {
+        "label": "Тип материала",
+        "placeholder": "Выберите тип материала"
+      },
+      "material_level": {
+        "label": "Уровень материала",
+        "placeholder": "Выберите уровень материала",
+        "radio": {
+          "all": "Все",
+          "active_substance": "Шаблон продукта",
+          "trademark": "Вариант продукта",
+          "non_hierarchy": "Без иерархии"
+        }
+      },
+      "program": {
+        "label": "Программа",
+        "placeholder": "Выберите программу"
+      },
+      "without_program": "Программа не применяется",
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "select": "Выбрать",
+      "source_type": "Тип источника",
+      "waste_source_group": "Группа источников отходов",
+      "waste_source": "Источник отходов",
+      "waste_classification": "Классификация отходов",
+      "waste_characteristic": "Характеристика отходов",
+      "total_label": "Всего этикеток",
+      "updated_at": "Обновлено",
+      "updated_by": "Обновил",
+      "print": "Печать",
+      "action": "Действие"
+    },
+    "options": {
+      "tag": "Выберите тег",
+      "type": "Выберите тип"
+    },
+    "action": {
+      "activate": {
+        "title": "Активировать"
+      },
+      "deactivate": {
+        "title": "Деактивировать"
+      }
+    },
+    "button": {
+      "add": "Добавить печать этикетки"
+    }
+  },
+  "title": {
+    "master_waste": "Печать этикетки",
+    "list": "Список этикеток для печати",
+    "create": "Создание этикетки для печати",
+    "edit": "Изменение этикетки для печати"
+  },
+  "detail": {
+    "title": "Сведения о характеристике отходов",
+    "waste_code": "Код отходов",
+    "waste_characteristic": "Характеристика отходов",
+    "waste_bag_color": "Цвет мешка для отходов",
+    "use_cold_storage": "Использовать холодильное хранение",
+    "cold_storage_max_processing": "Макс. срок обработки при холодильном хранении",
+    "temporary_storage_min_processing": "Мин. срок обработки при временном хранении",
+    "temporary_storage_max_processing": "Макс. срок обработки при временном хранении",
+    "internal_treatment": "Внутреннее обезвреживание",
+    "third_party_treatment": "Обезвреживание третьей стороной",
+    "vehicle_type": "Тип транспортного средства",
+    "storage_rule": "Правило хранения",
+    "created_at": "Создано",
+    "created_by": "Создал",
+    "updated_at": "Обновлено",
+    "updated_by": "Обновил"
+  },
+  "action": {
+    "activate": {
+      "button": "Активировать",
+      "confirmation": "Активировать этот продукт?"
+    },
+    "deactivate": {
+      "button": "Деактивировать",
+      "confirmation": "Деактивировать этот продукт?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Шаблон продукта",
+    "trademark": "Вариант продукта",
+    "non_hierarchy": "Без иерархии",
+    "print": "Печать этикетки",
+    "explain_waste_classification": "Описание классификации отходов"
+  },
+  "form": {
+    "source_type": {
+      "label": "Тип источника",
+      "placeholder": "Выберите тип источника",
+      "validation": {
+        "required": "Укажите тип источника"
+      }
+    },
+    "waste_source": {
+      "label": "Источник отходов",
+      "placeholder": "Выберите источник отходов",
+      "validation": {
+        "required": "Укажите источник отходов"
+      }
+    },
+    "waste_type": {
+      "label": "Тип отходов",
+      "placeholder": "Выберите тип отходов",
+      "validation": {
+        "required": "Укажите тип отходов"
+      }
+    },
+    "waste_group": {
+      "label": "Группа отходов",
+      "placeholder": "Выберите группу отходов",
+      "validation": {
+        "required": "Укажите группу отходов"
+      }
+    },
+    "waste_characteristic": {
+      "label": "Характеристика отходов",
+      "placeholder": "Выберите характеристику",
+      "validation": {
+        "required": "Укажите характеристику отходов"
+      }
+    },
+    "total_number": {
+      "label": "Количество печатных копий",
+      "placeholder": "Введите количество печатных копий",
+      "validation": {
+        "required": "Укажите количество"
+      }
+    }
+  },
+  "scroll_list": {
+    "title": "Материал",
+    "description": "Сначала выберите организацию и тип операции",
+    "column": {
+      "material_name": "Наименование материала",
+      "available_stock": "Доступный запас",
+      "current_stock": "Текущий запас"
+    }
+  },
+  "modal": {
+    "confirmation": "Подтверждение",
+    "description": "Этикетка будет напечатана на бумаге. Наклейте ее на видном месте",
+    "copies": "Количество копий"
+  },
+  "message": {
+    "max_characteristics": "Максимальное количество характеристик отходов для одновременной печати: {{max}}."
+  }
+}

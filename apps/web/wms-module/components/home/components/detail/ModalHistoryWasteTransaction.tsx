@@ -1,4 +1,6 @@
 'use client';
+import i18n from '@/locales/i18n';
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { TDetailTransactionWaste } from '@/types/homepage';
 import { useFormatWasteBagWeight } from '@/utils/hooks/useFormatWeight';
 import { Button } from '@repo/ui/components/button';
@@ -54,9 +56,9 @@ export const ModalHistoryWasteTransaction: React.FC<
               {t('home:home_hf.column.waste_hierarchy')}
             </p>
             <p className="ui:text-base ui:text-gray-900">
-              {transactionData?.wasteTypeName} /{' '}
-              {transactionData?.wasteGroupName} /{' '}
-              {transactionData?.wasteCharacteristicsName}
+              {getLocalizedMasterName(transactionData?.wasteTypeName, i18n.language)} /{' '}
+              {getLocalizedMasterName(transactionData?.wasteGroupName, i18n.language)} /{' '}
+              {getLocalizedMasterName(transactionData?.wasteCharacteristicsName, i18n.language)}
             </p>
           </div>
           <div>

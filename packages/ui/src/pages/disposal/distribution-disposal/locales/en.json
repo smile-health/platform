@@ -194,7 +194,7 @@
       "column": {
         "stock_discard": "Discard from Internal",
         "quantity_from_discard": "Disposal Shipment Qty from Internal",
-        "stock_received": "Discard from Extarnal",
+        "stock_received": "Discard from External",
         "quantity_from_received": "Disposal Shipment Qty from External"
       }
     }

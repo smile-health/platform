@@ -31,6 +31,9 @@ jobs:
       - name: Run linter
         run: pnpm turbo lint
 
+      - name: Check translation parity (en, ar, ru)
+        run: pnpm test:i18n
+
   test:
     name: Test
     runs-on: ubuntu-latest

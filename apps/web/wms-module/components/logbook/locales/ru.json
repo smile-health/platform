@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "Операции по уничтожению отходов",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск по номеру группы отходов"
+      },
+      "date_range": {
+        "label": "Период",
+        "placeholder": "Выберите период"
+      },
+      "healthcare_facility_name": {
+        "label": "Наименование медицинского учреждения",
+        "placeholder": "Выберите медучреждение"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "waste_group_number": "Номер группы отходов",
+      "healthcare_facility": "Медицинское учреждение",
+      "weight": "Вес ({{ unit }})",
+      "third_party": "Третья сторона",
+      "transport_officer": "Сотрудник перевозчика",
+      "vehicle_number": "Номер транспортного средства",
+      "pickup_time": "Время вывоза",
+      "drop_time": "Время выгрузки",
+      "process_time": "Время обработки",
+      "landfill_time": "Время захоронения",
+      "recycle_time": "Время переработки",
+      "action": "Действие"
+    },
+    "column_detail": {
+      "waste_bag": "Номер мешка с отходами",
+      "waste_group": "Номер группы отходов",
+      "waste_characteristic": "Тип / группа / характеристики отходов",
+      "weight": "Вес отходов ({{ unit }})"
+    }
+  },
+  "modal": {
+    "title": "Группа отходов"
+  }
+}

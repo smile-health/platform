@@ -1,0 +1,130 @@
+{
+  "list": {
+    "list": "Сторонний партнер",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск по номеру договора"
+      },
+      "healthcare_partner": {
+        "label": "Партнер-медучреждение",
+        "placeholder": "Выберите партнера-медучреждение"
+      },
+      "third_party_patner": {
+        "label": "Сторонний партнер",
+        "placeholder": "Выберите стороннего партнера"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "partnership_type": "Тип партнерства",
+      "third_party_name": "Сторонний партнер",
+      "healthcare_partner": "Партнер-медучреждение",
+      "company_name": "Наименование компании",
+      "healthcare_facility": "Медучреждение-клиент",
+      "entity_name": "Наименование организации",
+      "contract_date": "Дата договора",
+      "contract_start_date": "Дата начала договора",
+      "contract_end_date": "Дата окончания договора",
+      "contract_id": "Номер договора",
+      "partnership_status": "Статус партнерства",
+      "pic_name": "ФИО ответственного лица",
+      "phone_number": "Номер телефона",
+      "position": "Должность",
+      "price_kg": "Цена/кг",
+      "province": "Провинция",
+      "city": "Город",
+      "address": "Адрес",
+      "latitude": "Широта",
+      "longitude": "Долгота",
+      "last_updated": "Последнее обновление",
+      "waste_characteristic": "Характеристика отходов",
+      "nib": "NIB",
+      "action": "Действие"
+    },
+    "column_operator": {
+      "username ": "Имя пользователя",
+      "name": "Имя",
+      "role": "Роль",
+      "company_name": "Наименование компании",
+      "email": "Эл. почта",
+      "phone": "Телефон"
+    },
+    "button": {
+      "add": "Добавить партнерство",
+      "add_characteristic": "Добавить характеристику отходов",
+      "edit_characteristic": "Изменить характеристику отходов"
+    }
+  },
+  "title": {
+    "partnership": "Сторонний партнер",
+    "list": "Список сторонних партнеров",
+    "create": "Добавление стороннего партнера",
+    "edit": "Изменение стороннего партнера"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "Та же компания?"
+    },
+    "partnership_type": {
+      "label": "Тип партнерства",
+      "placeholder": "Выберите тип партнерства"
+    },
+    "company_name": {
+      "label": "Наименование компании",
+      "placeholder": "Выберите наименование компании"
+    },
+    "healthcare_partner": {
+      "label": "Медучреждение-клиент",
+      "placeholder": "Выберите медучреждение"
+    },
+    "pic_name": {
+      "label": "ФИО ответственного лица",
+      "placeholder": "Введите ФИО ответственного лица"
+    },
+    "phone_number": {
+      "label": "Номер телефона",
+      "placeholder": "Введите номер телефона"
+    },
+    "position": {
+      "label": "Должность",
+      "placeholder": "Введите должность"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "price_kg": {
+      "label": "Цена/кг",
+      "placeholder": "Введите цену/кг"
+    },
+    "contract_date": {
+      "label": "Дата договора",
+      "placeholder": "Введите дату договора"
+    },
+    "contract_id": {
+      "label": "Номер договора",
+      "placeholder": "Введите номер договора"
+    },
+    "partnership_status": {
+      "label": "Статус партнерства",
+      "placeholder": "Выберите статус партнерства"
+    },
+    "waste_characteristic": {
+      "label": "Характеристика отходов",
+      "placeholder": "Выберите характеристику"
+    }
+  },
+  "detail": {
+    "third_party_info": "Информация о партнерстве с третьей стороной",
+    "operator_info": "Информация об операторе партнера"
+  },
+  "classification_info": "Характеристики отходов не отображаются, если тип партнерства: перевозчик - обезвреживание / перевозчик - захоронение / перевозчик - переработка",
+  "provider_type": {
+    "LANDFILLER": "Захоронение",
+    "TREATMENT": "Обезвреживание",
+    "RECYCLER": "Переработчик"
+  }
+}

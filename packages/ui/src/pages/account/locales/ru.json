@@ -1,0 +1,96 @@
+{
+  "last_login_info": "Последний вход: {{info}}",
+  "via": "через {{device}}",
+  "information_updated": "Информация обновлена",
+  "see_changes": "Посмотреть изменения",
+  "title": {
+    "edit_profile": "Изменить профиль",
+    "edit_password": "Изменить пароль",
+    "profile_detail": "Информация о пользователе",
+    "info_login_device": "Информация об активности пользователя",
+    "entity": "Организация",
+    "history_change_data": "История изменений",
+    "workspace_entity_info": "Информация о программах и организациях",
+    "profile_title": "Моя учетная запись",
+    "main_info": "Основная информация",
+    "additional_info": "Дополнительная информация"
+  },
+  "button": {
+    "edit_profile": "Изменить профиль",
+    "edit_password": "Изменить пароль"
+  },
+  "change_history": {
+    "firstname": "Имя",
+    "lastname": "Фамилия",
+    "gender": "Пол",
+    "phone_number": "Номер телефона",
+    "password": {
+      "label": "Пароль",
+      "changed": "Ваш пароль обновлен {{date}}"
+    }
+  },
+  "form": {
+    "label": {
+      "mobile_phone": "Номер телефона",
+      "email": "Эл. почта",
+      "password": "Старый пароль",
+      "new_password": "Новый пароль",
+      "password_confirmation": "Подтверждение нового пароля",
+      "firstname": "Имя",
+      "lastname": "Фамилия",
+      "gender": "Пол",
+      "date_of_birth": "Дата рождения",
+      "address": "Адрес"
+    },
+    "placeholder": {
+      "mobile_phone": "Номер телефона",
+      "email": "Эл. почта",
+      "password": "Старый пароль",
+      "new_password": "Новый пароль",
+      "password_confirmation": "Подтверждение нового пароля",
+      "firstname": "Имя",
+      "lastname": "Фамилия",
+      "gender": "Пол",
+      "address": "Введите адрес"
+    },
+    "validation": {
+      "empty_field": "Все поля обязательны. Введите текущий пароль, новый пароль и подтверждение пароля",
+      "empty_old_password": "Укажите старый пароль",
+      "empty_new_password": "Укажите новый пароль",
+      "empty_confirmation_password": "Укажите подтверждение пароля",
+      "password_validation_text": "Пароль: от 8 символов, A-Z, a-z, 0-9, спецсимвол, без пробелов.",
+      "password_confirmation_validation": "Новый пароль и подтверждение не совпадают.",
+      "old_password_same_with_new": "Новый пароль должен отличаться от текущего",
+      "first_name_required": "Укажите имя",
+      "email_required": "Укажите адрес эл. почты",
+      "email": "Неверный адрес эл. почты",
+      "phone_number": "Номер телефона должен содержать не менее 10 символов и начинаться с 08 или 628"
+    },
+    "message": {
+      "change_profile_success": "Данные профиля обновлены"
+    }
+  },
+  "field": {
+    "firstname": "Имя",
+    "lastname": "Фамилия",
+    "username": "Имя пользователя",
+    "name": "Имя",
+    "role": "Роль",
+    "gender": "Пол",
+    "birth_date": "Дата рождения",
+    "phone_number": "Номер телефона",
+    "address": "Адрес",
+    "last_login": "Последний вход",
+    "last_device_access": "Последний доступ с устройства",
+    "entity": {
+      "name": "Имя",
+      "address": "Адрес",
+      "type": "Тип"
+    },
+    "workspace": {
+      "entity_name": "Организация",
+      "entity_address": "Адрес организации",
+      "entity_type": "Тип"
+    }
+  }
+}

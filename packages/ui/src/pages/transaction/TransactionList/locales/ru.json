@@ -1,0 +1,198 @@
+{
+  "title": "Операции",
+  "transaction_list": "Список операций",
+  "transaction_detail": "Сведения об операции",
+  "transaction_create": "Создать новую операцию",
+  "filter": {
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Выберите мероприятие"
+    },
+    "material_type": {
+      "label": "Тип материала",
+      "placeholder": "Выберите тип материала"
+    },
+    "material": {
+      "label": "Материал",
+      "placeholder": "Выберите материал"
+    },
+    "transaction_type": {
+      "label": "Тип операции",
+      "placeholder": "Выберите тип операции"
+    },
+    "reason": {
+      "label": "Причина",
+      "placeholder": "Выберите причину"
+    },
+    "has_order": {
+      "label": "С заказом",
+      "placeholder": "Выберите наличие заказа"
+    },
+    "order_type": {
+      "label": "Тип заказа",
+      "placeholder": "Выберите тип заказа"
+    },
+    "entity_tag": {
+      "label": "Тег организации",
+      "placeholder": "Выберите тег организации"
+    },
+    "primary_vendor": {
+      "label": "Основной поставщик",
+      "placeholder": "Выберите основного поставщика"
+    },
+    "integrated_healthcare": {
+      "label": "Центр здоровья (Puskesmas)",
+      "placeholder": "Выберите центр здоровья"
+    },
+    "consumption_customer_tag": {
+      "label": "Тег конечного получателя",
+      "placeholder": "Выберите тег конечного получателя"
+    },
+    "consumption_customer": {
+      "label": "Конечный получатель",
+      "placeholder": "Выберите конечного получателя"
+    },
+    "material_kfa_level": {
+      "label": "Уровень материала KFA",
+      "placeholder": "Выберите уровень материала KFA"
+    }
+  },
+  "order_number": "Номер заказа",
+  "others": {
+    "active_substance_and_strength": "Шаблон продукта"
+  },
+  "has_order_options": {
+    "yes": "С заказом",
+    "no": "Без заказа"
+  },
+  "order_type_options": {
+    "order": "Заказ",
+    "allocation": "Резервирование",
+    "return": "Возврат",
+    "routine_allocation": "Плановое резервирование"
+  },
+  "columns": {
+    "si_no": "№ п/п",
+    "entity_name": "Наименование организации",
+    "material": "Информация о материале",
+    "activity": "Мероприятие",
+    "opening_stock": "Начальный запас (доз/шт.)",
+    "transaction_type": "Тип операции",
+    "order_number": "Номер заказа",
+    "quantity": "Количество (доз/шт.)",
+    "closing_stock": "Конечный запас (доз/шт.)",
+    "action": "Действие",
+    "device_type": "Устройство",
+    "mobile_phone": "Мобильный телефон",
+    "web": "Веб",
+    "created_by": "Создал",
+    "view_batch": "Посмотреть серии",
+    "open_vial": "Вскрытый флакон",
+    "close_vial": "Невскрытый флакон",
+    "stock_history": "История запаса",
+    "created_at": "Создано"
+  },
+  "batch_columns": {
+    "material_name": "Наименование материала",
+    "batch_from": "Серии из",
+    "patient": "Пациент",
+    "taken_from_activity_stock": "Взято из запаса мероприятия",
+    "batch_code": "Код серии",
+    "expired_date": "Срок годности",
+    "production_date": "Дата производства",
+    "manufacturer": "Производитель",
+    "actual_tranasction_date": "Фактическая дата операции",
+    "source_of_fund": "Источник финансирования",
+    "budget_year": "Бюджетный год",
+    "price": "Цена",
+    "total_price": "Общая стоимость",
+    "view_patient": "Посмотреть пациента"
+  },
+  "patient_columns": {
+    "patient_from": "Пациенты по коду серии",
+    "identity_type": "Тип документа",
+    "patient_id": "ID пациента",
+    "nik": "NIK",
+    "passport": "Паспорт",
+    "vaccination_method": "Метод вакцинации",
+    "vaccination_sequence": "Этап вакцинации"
+  },
+  "list_transaction_create": {
+    "dispatching": "Выдача",
+    "discard": "Списание",
+    "return_health_facilities": "Возврат",
+    "add_stock": "Пополнение запаса",
+    "reduce_stock": "Уменьшение запаса",
+    "cancellation_of_discard": "Отмена списания",
+    "general_transaction": "Общие операции"
+  },
+  "detail": {
+    "vaccination": {
+      "title": "Вакцинация",
+      "alert_updated_by": "Эту операцию обновила организация «{{entityName}}», дата: {{transactionDate}}",
+      "sequence": "Этап",
+      "age_at_vaccination": "Возраст при вакцинации",
+      "material_status": "Статус материала",
+      "disease_history": "Перенесенные заболевания",
+      "type": "Тип",
+      "method": "Метод"
+    },
+    "side_effect": {
+      "title": "История ПППИ (KIPI)",
+      "reaction": "Реакция",
+      "at": "в",
+      "add": {
+        "title": "Добавление отчета о ПППИ (KIPI)",
+        "button_add": "Добавить ПППИ (KIPI)",
+        "reaction_type": {
+          "label": "Реакция после вакцинации",
+          "placeholder": "Выберите реакцию",
+          "error": "Укажите реакцию после вакцинации"
+        },
+        "other_reaction": {
+          "label": "Другая реакция",
+          "placeholder": "Введите другую реакцию",
+          "error": "Укажите другую реакцию"
+        },
+        "actual_reaction_date": {
+          "label": "Фактическая дата реакции",
+          "placeholder": "Выберите дату",
+          "error": {
+            "required": "Укажите фактическую дату реакции",
+            "invalid": "Фактическая дата реакции должна быть не раньше даты вакцинации и не позже 30 дней после нее"
+          }
+        },
+        "success": "Отчет о ПППИ (KIPI) добавлен"
+      }
+    },
+    "patient_identity": {
+      "title": "Личные данные пациента",
+      "number": "Идентификационный номер",
+      "nik": "NIK",
+      "passport": "Паспорт",
+      "fullname": "Полное имя",
+      "gender": "Пол",
+      "date_of_birth": "Дата рождения",
+      "current_age": "Текущий возраст",
+      "status": "Семейное положение",
+      "province": "Провинция",
+      "regency": "Округ",
+      "district": "Деревня/подокруг",
+      "last_education": "Образование",
+      "occupation": "Род занятий",
+      "religion": "Религия",
+      "ethnicity": "Этническая принадлежность",
+      "phone_number": "Номер телефона",
+      "residential_address": "Адрес проживания",
+      "registered_address": "Адрес регистрации"
+    },
+    "disease_history": {
+      "title": "Перенесенные заболевания и профилактика",
+      "dengue": {
+        "has_dengue_question": "Болел ли пациент ранее лихорадкой денге?",
+        "last_time_dengue_question": "Когда пациент последний раз болел лихорадкой денге?",
+        "has_vaccination_question": "Проходил ли пациент добровольную вакцинацию от этого заболевания?"
+      }
+    }
+  }
+}

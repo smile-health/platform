@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { ButtonActionTable } from '@/components/ButtonActionTable';
 import i18n from '@/locales/i18n';
 import {
@@ -37,7 +38,7 @@ export const columnsWasteType = (
     size: 200,
     enableSorting: false,
     cell: ({ row: { original } }) =>
-      (i18n.language === 'id' ? original.name : original.nameEn) ?? '-',
+      (i18n.language === 'id' ? original.name : getLocalizedMasterName(original.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteHierarchy:list.column.description'),
@@ -122,7 +123,7 @@ export const columnsWasteGroup = (
     cell: ({ row: { original } }) =>
       (i18n.language === 'id'
         ? original?.wasteType?.name
-        : original?.wasteType?.nameEn) ?? '-',
+        : getLocalizedMasterName(original?.wasteType?.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteHierarchy:list.column.waste_group'),
@@ -131,7 +132,7 @@ export const columnsWasteGroup = (
     size: 200,
     enableSorting: false,
     cell: ({ row: { original } }) =>
-      (i18n.language === 'id' ? original.name : original.nameEn) ?? '-',
+      (i18n.language === 'id' ? original.name : getLocalizedMasterName(original.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteHierarchy:list.column.description'),
@@ -216,7 +217,7 @@ export const columnsWasteCharacteristic = (
     cell: ({ row: { original } }) =>
       (i18n.language === 'id'
         ? original?.wasteType?.name
-        : original?.wasteType?.nameEn) ?? '-',
+        : getLocalizedMasterName(original?.wasteType?.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteHierarchy:list.column.waste_group'),
@@ -227,7 +228,7 @@ export const columnsWasteCharacteristic = (
     cell: ({ row: { original } }) =>
       (i18n.language === 'id'
         ? original?.wasteGroup?.name
-        : original?.wasteGroup?.nameEn) ?? '-',
+        : getLocalizedMasterName(original?.wasteGroup?.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteHierarchy:list.column.waste_characteristic'),
@@ -236,7 +237,7 @@ export const columnsWasteCharacteristic = (
     size: 200,
     enableSorting: false,
     cell: ({ row: { original } }) =>
-      (i18n.language === 'id' ? original.name : original.nameEn) ?? '-',
+      (i18n.language === 'id' ? original.name : getLocalizedMasterName(original.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteHierarchy:list.column.description'),

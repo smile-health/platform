@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import CoreMasterDataRepositoryImpl from '../../../infrastructure/external-apis/CoreMasterDataRepositoryImpl';
 import {
@@ -26,7 +27,7 @@ function callOptions(req: Request, res: Response): CoreCallOptions | null {
     return null;
   }
   const acceptLanguage = (req.headers['accept-language'] as string | undefined)?.toLowerCase() || 'id';
-  return { token: authHeader.split(' ')[1], lang: acceptLanguage.includes('en') ? 'en' : 'id' };
+  return { token: authHeader.split(' ')[1], lang: masterDataLanguage(acceptLanguage) };
 }
 
 function parseId(req: Request): number | null {

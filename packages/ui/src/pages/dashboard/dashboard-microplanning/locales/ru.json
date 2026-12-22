@@ -1,0 +1,109 @@
+{
+  "title": {
+    "page": "Панель мониторинга микропланирования",
+    "tabs": {
+      "province": "Провинция",
+      "regency": "Город",
+      "subdistrict": "Подокруг",
+      "village": "Деревня"
+    },
+    "dashboard": {
+      "chart": {
+        "chart": "График",
+        "target": "Целевой показатель",
+        "consumption": "Расход"
+      },
+      "table": "Таблица",
+      "appearance": "Вид",
+      "target-consumption-age": "Целевой показатель и расход",
+      "target-consumption-vaccination": "Целевой показатель и факт",
+      "distribution-coverage-achievement": "Распределение достигнутого охвата",
+      "proportion-of-aefi": "Доля ПППИ",
+      "total-target": "Общий целевой показатель"
+    }
+  },
+  "subtitle": {
+    "dashboard": {
+      "target-consumption-age": "Частота данных суммирована по возрасту",
+      "target-consumption-vaccination": "Частота данных суммирована по вакцинации",
+      "distribution-coverage-achievement": "Процент расхода от целевого показателя",
+      "proportion-of-aefi": "Частота данных суммирована по полу",
+      "total-target": "Данные суммированы по целевой группе и вакцине"
+    }
+  },
+  "data": {
+    "region": "Регион",
+    "receipts": "Получение",
+    "target": "Целевой показатель",
+    "consumption": "Расход"
+  },
+  "column": {
+    "age": "Возраст",
+    "vaccine": "Вакцина",
+    "region": "Регион",
+    "Bayi Baru Lahir": "Новорожденные",
+    "Bayi Baru Lahir/Surviving Infant": "Новорожденные/Выжившие младенцы",
+    "Surviving Infant": "Выжившие младенцы",
+    "Baduta": "Дети до 2 лет",
+    "BIAS": "BIAS",
+    "group": {
+      "< 24 hours": "< 24 часов",
+      "1 month old": "1 месяц",
+      "0-1 month old": "0-1 месяц",
+      "2 months old": "2 месяца",
+      "3 months old": "3 месяца",
+      "4 months old": "4 месяца",
+      "9 months old": "9 месяцев",
+      "10 months old": "10 месяцев",
+      "12 months old": "12 месяцев",
+      "18 months old": "18 месяцев",
+      "Usia 7 tahun (Kelas 1)": "7 лет (1 класс)",
+      "Usia 8 tahun (Kelas 2)": "8 лет (2 класс)",
+      "Usia 11 tahun (Kelas 5)": "11 лет (5 класс)"
+    }
+  },
+  "form": {
+    "period": {
+      "label": "Период"
+    },
+    "target": {
+      "group": {
+        "label": "Целевая группа",
+        "placeholder": "Выберите целевую группу"
+      }
+    },
+    "gender": {
+      "label": "Пол",
+      "placeholder": "Выберите пол",
+      "options": {
+        "male": "Мужской",
+        "female": "Женский"
+      }
+    },
+    "province": {
+      "label": "Провинция",
+      "placeholder": "Выберите провинцию"
+    },
+    "city": {
+      "label": "Город",
+      "placeholder": "Выберите город"
+    },
+    "sub-district": {
+      "label": "Подокруг",
+      "placeholder": "Выберите подокруг"
+    },
+    "village": {
+      "label": "Деревня",
+      "placeholder": "Выберите деревню"
+    },
+    "material": {
+      "label": "Материал",
+      "placeholder": "Выберите материал"
+    },
+    "batch": {
+      "label": "Серия",
+      "placeholder": "Выберите серию"
+    }
+  },
+  "close": "Закрыть"
+}

@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Сведения об устройстве мониторинга"
+  },
+  "section": {
+    "device_info": {
+      "title": "Информация об устройстве"
+    },
+    "operational_details": {
+      "title": "Сведения об эксплуатации"
+    },
+    "entity": {
+      "title": "Организация"
+    },
+    "budget": {
+      "title": "Бюджет"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "Связь эксплуатируемого оборудования с устройствами мониторинга"
+    }
+  },
+  "button": {
+    "more_details": "Подробнее"
+  },
+  "modal": {
+    "delete_confirmation": "Вы действительно хотите удалить это устройство?"
+  },
+  "data": {
+    "asset_name": "Наименование оборудования",
+    "serial_number": "Серийный номер",
+    "device_status": "Статус устройства",
+    "operational_status": "Рабочее состояние",
+    "updated_by": "Обновил",
+    "updated_at": "Обновлено",
+    "created_by": "Создал",
+    "created_at": "Создано"
+  }
+}

@@ -136,14 +136,14 @@
         "vehicle_number": "Vehicle Number",
         "manifest_number": "Manifest Number",
         "handover_time_to_transport": "Handover Time To {{ handover }}",
-        "on_site_recyler": "On-site Recyler",
-        "handover_time_to_recyle": "Handover Time To Recyle",
+        "on_site_recyler": "On-site Recycler",
+        "handover_time_to_recyle": "Handover Time To Recycle",
         "action": "Action"
       }
     },
     "tab": {
       "transport": "Transport",
-      "recycle": "Recyle",
+      "recycle": "Recycle",
       "landfill": "Landfill",
       "treatment": "Treatment",
       "government": "Government",

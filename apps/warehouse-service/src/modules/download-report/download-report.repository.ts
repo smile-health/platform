@@ -1,3 +1,4 @@
+import { preGeneratedReportLanguage } from "./download-report.language.js"
 import { Context } from "hono"
 import { group } from "@smile-health/lib/utils.js"
 import { DownloadReportQuery } from "./download-report.query.js"
@@ -52,7 +53,7 @@ export class DownloadReportRepository {
 
   async getExportLogs(c: Context) {
     const programId = c.var.programId
-    const language = c.var.language
+    const language = preGeneratedReportLanguage(c.var.language)
 
     const db = c.var.trx
 

@@ -1,0 +1,17 @@
+{
+  "reconciliation_period": {
+    "title": "Период сверки",
+    "from": "С",
+    "to": "По"
+  },
+  "list": {
+    "title": "Сведения о сверке",
+    "column": {
+      "description": "Описание",
+      "smile_qty": "SMILE",
+      "real_qty": "Факт",
+      "reason": "Причина",
+      "action": "Действие"
+    }
+  }
+}

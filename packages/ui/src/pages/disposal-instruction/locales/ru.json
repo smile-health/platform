@@ -1,0 +1,31 @@
+{
+  "data": {
+    "bast_no": "№ акта об уничтожении",
+    "item": "Позиция",
+    "activity": "Мероприятие",
+    "type": "Тип",
+    "created_by": "Создал",
+    "device_type": "Тип устройства"
+  },
+  "field": {
+    "disposal_report_number": {
+      "label": "№ акта об уничтожении",
+      "placeholder": "Поиск по номеру акта приема-передачи (BAST)"
+    },
+    "disposal_instruction_type": {
+      "label": "Тип распоряжения об уничтожении",
+      "placeholder": "Выберите тип распоряжения"
+    },
+    "created_date": {
+      "label": "Дата создания"
+    },
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Поиск мероприятия"
+    },
+    "search_material": {
+      "label": "Поиск материала",
+      "placeholder": "Поиск материала"
+    }
+  }
+}

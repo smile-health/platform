@@ -1,0 +1,90 @@
+{
+  "title": {
+    "pqs": "Настройка кодов WHO PQS",
+    "list": "Код WHO PQS",
+    "add": "Добавление кода PQS",
+    "detail": "Сведения о коде PQS",
+    "edit": "Изменение кода PQS"
+  },
+  "detail": {
+    "title": "Сведения о коде PQS",
+    "section": {
+      "detail": {
+        "header": "Подробности",
+        "warning": "Изменения запрещены. Этот код PQS уже связан с моделью оборудования.",
+        "label": {
+          "pqs_code": "Код PQS",
+          "pqs_type": "Тип PQS",
+          "cceigat_desc": "Описание CCEIGAT",
+          "last_updated_at": "Последнее обновление",
+          "last_updated_by": "Последнее обновление"
+        }
+      },
+      "capacity": {
+        "header": "Объем по температурному порогу",
+        "label": {
+          "net_capacity": "Полезный объем {{ temperature }}"
+        },
+        "column": {
+          "category": "Категория",
+          "net_capacity": "Полезная емкость",
+          "litre": "{{ value }} л"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "search": "Поиск"
+      },
+      "placeholder": {
+        "search": "Поиск кода PQS"
+      }
+    },
+    "column": {
+      "pqs_code": "Код PQS",
+      "net_capacity": {
+        "label": "Полезный объем {{ temperature }}"
+      },
+      "last_updated_at": "Последнее обновление",
+      "action": "Действие"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "Удалить код PQS",
+      "confirmation": "Вы уверены, что хотите удалить этот код PQS?"
+    }
+  },
+  "form": {
+    "pqs_code": {
+      "label": "Код PQS",
+      "placeholder": "Введите код PQS",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    },
+    "pqs_type": {
+      "label": "Тип PQS",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    },
+    "cceigat_desc": {
+      "label": "Описание CCEIGAT",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Обязательное поле"
+      }
+    },
+    "capacity": {
+      "label": "Полезный объем {{ temperature }}",
+      "placeholder": "Напр.: 3,14",
+      "validation": {
+        "at_least_one_capacity_required": "Укажите хотя бы один объем"
+      }
+    }
+  }
+}

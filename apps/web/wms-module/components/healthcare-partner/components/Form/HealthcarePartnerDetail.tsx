@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { getPartnershipStatusOptions } from '@/components/partnership/utils/helper';
 import { getProviderTypeOptions } from '@/components/third-party-partner/utils/helper';
 import { TPartnership } from '@/types/partnership';
@@ -37,7 +38,7 @@ const HealthcarePartnerDetail: React.FC<HealthcarePartnerDetailProps> = ({
           value:
             i18n.language === 'id'
               ? data?.wasteClassification?.wasteCharacteristics?.name
-              : (data?.wasteClassification?.wasteCharacteristics?.nameEn ??
+              : (getLocalizedMasterName(data?.wasteClassification?.wasteCharacteristics?.nameEn, i18n.language) ??
                 '-'),
         },
         {

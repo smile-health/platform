@@ -1,0 +1,32 @@
+{
+  "notification.message.order_ship": {
+    "en": "SMILE-ID Order {order_id} {activity_name} for {material_name} has been shipped by {vendor_name} to {customer_name} on {ship_date}. If the material has been physically received, click receive immediately.",
+    "id": "SMILE-ID Pesanan {order_id} {activity_name} untuk {material_name} telah dikirim oleh {vendor_name} untuk {customer_name} pada {ship_date}. Jika material sudah diterima secara fisik maka segera klik terima.",
+    "ar": "طلب SMILE-ID رقم {order_id} {activity_name} للمادة {material_name} تم شحنه من {vendor_name} إلى {customer_name} بتاريخ {ship_date}. إذا تم استلام المادة فعليًا، فانقر على استلام فورًا.",
+    "ru": "Заказ SMILE-ID {order_id} {activity_name} с материалом {material_name} отправлен. Отправитель: {vendor_name}, получатель: {customer_name}, дата отправки: {ship_date}. Если материал фактически получен, сразу подтвердите получение."
+  },
+  "order_delivery_type.label.buffer_central": {
+    "en": "Central Buffer",
+    "id": "Buffer Pusat",
+    "ar": "المخزون الاحتياطي المركزي",
+    "ru": "Центральный резерв"
+  },
+  "order_delivery_type.label.regular": {
+    "en": "Regular",
+    "id": "Reguler",
+    "ar": "اعتيادي",
+    "ru": "Обычная"
+  },
+  "transaction.reason.Uji Sampling Kemenkes (Siapkan Berita Acara)": {
+    "en": "MOH Sampling Test (Prepare Minutes)",
+    "id": "Uji Sampling Kemenkes (Siapkan Berita Acara)",
+    "ar": "فحص عينات وزارة الصحة (أعدّ المحضر)",
+    "ru": "Выборочная проверка Минздрава (подготовьте акт)"
+  },
+  "validator.not allowed": {
+    "en": "{field} is not allowed",
+    "id": "{field} tidak diperbolehkan",
+    "ar": "{field} غير مسموح به",
+    "ru": "Поле «{field}» не допускается"
+  }
+}

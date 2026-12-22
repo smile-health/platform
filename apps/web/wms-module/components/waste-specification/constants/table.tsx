@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { ButtonActionTable } from '@/components/ButtonActionTable';
 import i18n from '@/locales/i18n';
 import {
@@ -47,7 +48,7 @@ export const columnsWasteSpecification = (
     cell: ({ row: { original } }) =>
       (i18n.language === 'id'
         ? original.wasteType?.name
-        : original.wasteType?.nameEn) ?? '-',
+        : getLocalizedMasterName(original.wasteType?.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteSpecification:list.column.waste_group'),
@@ -58,7 +59,7 @@ export const columnsWasteSpecification = (
     cell: ({ row: { original } }) =>
       (i18n.language === 'id'
         ? original?.wasteGroup?.name
-        : original?.wasteGroup?.nameEn) ?? '-',
+        : getLocalizedMasterName(original?.wasteGroup?.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteSpecification:list.column.waste_characteristic'),
@@ -69,7 +70,7 @@ export const columnsWasteSpecification = (
     cell: ({ row: { original } }) =>
       (i18n.language === 'id'
         ? original?.wasteCharacteristics?.name
-        : original?.wasteCharacteristics?.nameEn) ?? '-',
+        : getLocalizedMasterName(original?.wasteCharacteristics?.nameEn, i18n.language)) ?? '-',
   },
   {
     header: t('wasteSpecification:list.column.multiple_transporters'),

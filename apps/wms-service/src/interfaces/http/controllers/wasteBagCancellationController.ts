@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import WasteBagCancellationRepositoryImpl from '../../../infrastructure/database/repositories/WasteBagCancellationRepositoryImpl';
 import WasteStatusUpdatePublisher from '../../../infrastructure/queue/rabbitmq/publishers/WasteStatusUpdatePublisher';
@@ -18,9 +19,9 @@ import {
 } from '../request-schemas/wasteBagCancellation.schema';
 import { autoAcknowledgeWasteBagCancellationScheduler } from '../../schedulers/jobs/autoAcknowledgeWasteBagCancellationScheduler';
 
-/** `en`, `en-US`, `en-US,en;q=0.9` → 'en'; selain itu 'id'. */
+/** `id` atau tanpa header → 'id'; bahasa lain → 'en'. */
 const getLang = (req: Request): 'en' | 'id' =>
-  req.headers['accept-language']?.trim().toLowerCase().startsWith('en') ? 'en' : 'id';
+  masterDataLanguage(req.headers['accept-language']);
 
 const FORBIDDEN_CODES = ['FORBIDDEN_ENTITY_MISMATCH', 'FORBIDDEN_ROLE'];
 const NOT_FOUND_CODES = ['CANCELLATION_NOT_FOUND'];

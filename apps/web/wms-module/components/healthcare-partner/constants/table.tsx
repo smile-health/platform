@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { ButtonActionTable } from '@/components/ButtonActionTable';
 import { getPartnershipStatusOptions } from '@/components/partnership/utils/helper';
 import { TPartnership } from '@/types/partnership';
@@ -59,7 +60,7 @@ export const columnsHealthcarePartner = (
       cell: ({ row: { original } }) =>
         i18n.language === 'id'
           ? original.wasteClassification?.wasteCharacteristics?.name
-          : original.wasteClassification?.wasteCharacteristics?.nameEn ?? '-',
+          : getLocalizedMasterName(original.wasteClassification?.wasteCharacteristics?.nameEn, i18n.language) ?? '-',
     },
     {
       header: t('healthcarePartner:list.column.contract_start_date'),

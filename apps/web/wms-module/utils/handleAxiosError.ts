@@ -1,3 +1,4 @@
+import i18n from '@/locales/i18n';
 import { ErrorResponse } from '@/types/common';
 import { toast } from '@repo/ui/components/toast';
 import { AxiosError } from 'axios';
@@ -34,6 +35,6 @@ export const handleAxiosError = (error: unknown) => {
       }
     }
   } else {
-    toast.danger({ description: 'An unknown error occurred.' });
+    toast.danger({ description: i18n.t('message.common.error') });
   }
 };

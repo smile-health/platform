@@ -42,7 +42,7 @@ export function ButtonActionTable({
           variant="subtle"
           className="ui:px-1.5 ui:text-[#0069D2]"
         >
-          <Link href={getMainLink()}>Detail</Link>
+          <Link href={getMainLink()}>{t('detail')}</Link>
         </Button>
       )}
       {isShow('edit') && (

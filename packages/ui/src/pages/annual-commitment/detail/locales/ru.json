@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Сведения о годовом обязательстве"
+  },
+  "section": {
+    "detail": {
+      "title": "Сведения о годовом обязательстве"
+    },
+    "centralAllocation": {
+      "title": "Централизованное выделение"
+    },
+    "buffer": {
+      "title": "Резерв"
+    }
+  },
+  "field": {
+    "contract_number": "Номер договора",
+    "contractDate": "Дата договора",
+    "contract_end_date": "Дата окончания договора",
+    "year": "Год",
+    "supplier": "Поставщик",
+    "information": "Информация"
+  },
+  "table": {
+    "column": {
+      "no": "№",
+      "material": "Материал",
+      "materialName": "Наименование материала",
+      "provinceReceiver": "Провинция-получатель",
+      "numberVial": "Количество (флаконы/единицы)",
+      "numberDose": "Количество (дозы/единицы)",
+      "action": "Действие"
+    }
+  },
+  "button": {
+    "edit": "Изменить"
+  }
+}

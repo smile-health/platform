@@ -73,7 +73,7 @@ const DistanceFormInfo: React.FC<DistanceFormInfoProps> = ({
                 type="submit"
                 loading={isLoading}
               >
-                Save
+                {t('common:save')}
               </Button>
               <Button
                 variant="subtle"

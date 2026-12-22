@@ -17,6 +17,7 @@ describe('toIntlLocale', () => {
 describe('defaultPickerLocale', () => {
   it('follows Arabic, keeps the old en-UK default otherwise', () => {
     expect(defaultPickerLocale('ar')).toBe('ar')
+    expect(defaultPickerLocale('ru')).toBe('ru')
     expect(defaultPickerLocale('ar-SA')).toBe('ar-SA')
     expect(defaultPickerLocale('id')).toBe('en-UK')
     expect(defaultPickerLocale('en')).toBe('en-UK')

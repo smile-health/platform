@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import i18n from '@/locales/i18n';
 import { ColumnDef } from '@repo/ui/utils/table';
 import { TFunction } from 'i18next';
@@ -41,7 +42,7 @@ export const columnsWasteClassification = (
             ? row.original.wasteTypeName
             : null
           : row.original.typeRowSpan
-            ? row.original.wasteTypeNameEn
+            ? getLocalizedMasterName(row.original.wasteTypeNameEn, i18n.language)
             : null,
     },
     {
@@ -83,7 +84,7 @@ export const columnsWasteClassification = (
             ? row.original.wasteGroupName
             : null
           : row.original.groupRowSpan
-            ? row.original.wasteGroupNameEn
+            ? getLocalizedMasterName(row.original.wasteGroupNameEn, i18n.language)
             : null,
     },
     {
@@ -115,7 +116,7 @@ export const columnsWasteClassification = (
       cell: ({ row }) =>
         i18n.language === 'id'
           ? row.original.wasteCharacteristicsName
-          : row.original.wasteCharacteristicsNameEn,
+          : getLocalizedMasterName(row.original.wasteCharacteristicsNameEn, i18n.language),
       meta: {
         cellClassName:
           'font-medium text-gray-700 ui:border-e ui:border-gray-200',

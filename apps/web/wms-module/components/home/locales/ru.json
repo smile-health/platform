@@ -1,0 +1,154 @@
+{
+  "title": "Главная страница",
+  "group": "Группа",
+  "home_superadmin": {
+    "filter": {
+      "date_range": {
+        "label": "Период"
+      },
+      "waste_type": {
+        "label": "Тип отходов",
+        "placeholder": "Выберите тип отходов"
+      },
+      "date_type": {
+        "label": "Тип даты",
+        "placeholder": "Выберите тип даты"
+      },
+      "healthcare_facility": {
+        "label": "Наименование медицинского учреждения",
+        "placeholder": "Введите медучреждение"
+      }
+    },
+    "column": {
+      "province": "Провинция",
+      "total_transaction": "Всего операций",
+      "city": "Город",
+      "healthcare_facility": "Наименование медицинского учреждения",
+      "total_weight": "Общий вес ({{ unit }})",
+      "view_detail_transaction": "Подробнее об операции",
+      "view_detail_district": "Подробнее о городе/округе",
+      "view_detail_healthcare": "Подробнее о медучреждении",
+      "view_history": "Просмотр истории",
+      "view_detail": "Подробнее",
+      "waste_type": "Тип отходов",
+      "waste_weight": "Вес отходов ({{ unit }})"
+    },
+    "column_transaction": {
+      "waste_group_number": "Номер группы отходов",
+      "waste_transporter": "Перевозчик отходов",
+      "waste_treatment_facilitator": "Исполнитель обезвреживания отходов",
+      "waste_characteristic": "Тип / группа / характеристика отходов",
+      "waste_source": "Источник отходов",
+      "waste_in_date": "Дата поступления отходов",
+      "storage_limit": "Предельный срок хранения",
+      "last_follow_up": "Последнее действие",
+      "waste_weight": "Вес отходов ({{ unit }})",
+      "action": "Действие"
+    },
+    "modal": {
+      "waste_status": "Статус отходов",
+      "updated_status": "Дата обновления статуса"
+    },
+    "modal_waste_characteristics_summary": {
+      "waste_characteristic": "Характеристики отходов",
+      "waste_weight": "Вес отходов ({{ unit }})"
+    }
+  },
+  "home_hf": {
+    "title": "Сводка операций",
+    "modal": {
+      "title": "История операций",
+      "waste_status": "Статус отходов",
+      "updated_status": "Дата обновления статуса"
+    },
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск операции"
+      },
+      "waste_group": {
+        "label": "Группа отходов",
+        "placeholder": "Выберите группу отходов"
+      },
+      "waste_type": {
+        "label": "Тип отходов",
+        "placeholder": "Выберите тип отходов"
+      },
+      "waste_characteristic": {
+        "label": "Характеристика отходов",
+        "placeholder": "Выберите характеристику отходов"
+      },
+      "waste_status": {
+        "label": "Статус отходов",
+        "placeholder": "Выберите статус отходов"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "waste_group_number": "Номер группы отходов",
+      "waste_number": "Номер группы отходов",
+      "waste_code": "Номер мешка с отходами",
+      "waste_transporter": "Перевозчик отходов",
+      "waste_treatment": "Обезвреживание отходов",
+      "waste_hierarchy": "Тип/группа/характеристика отходов",
+      "waste_source": "Источник отходов",
+      "waste_date": "Дата поступления отходов",
+      "storage_date_limit": "Максимальный срок хранения (дни)",
+      "last_follow_up": "Последнее действие",
+      "weight": "Вес ({{ unit }})",
+      "action": "Действие"
+    }
+  },
+  "home_tp": {
+    "filter": {
+      "date_range": {
+        "label": "Период"
+      },
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск по организации/номеру группы отходов/сотруднику перевозчика/номеру ТС"
+      },
+      "healthcare_facility": {
+        "label": "Наименование медицинского учреждения",
+        "placeholder": "Введите медучреждение"
+      }
+    },
+    "transport_tab": {
+      "column": {
+        "entity_name": "Наименование организации",
+        "waste_group_number": "Номер группы отходов",
+        "waste_weight": "Вес отходов ({{ unit }})",
+        "transport_officer": "Сотрудник перевозчика",
+        "treatment_operator": "Оператор обезвреживания",
+        "vehicle_number": "Номер транспортного средства",
+        "handover_time_to_transport": "Время передачи: {{ handover }}",
+        "action": "Действие"
+      }
+    },
+    "recyle_tab": {
+      "column": {
+        "entity_name": "Наименование организации",
+        "waste_group_number": "Номер группы отходов",
+        "waste_weight": "Вес отходов ({{ unit }})",
+        "transport_officer": "Сотрудник перевозчика",
+        "vehicle_number": "Номер транспортного средства",
+        "manifest_number": "Номер манифеста",
+        "handover_time_to_transport": "Время передачи: {{ handover }}",
+        "on_site_recyler": "Переработчик на месте",
+        "handover_time_to_recyle": "Время передачи на переработку",
+        "action": "Действие"
+      }
+    },
+    "tab": {
+      "transport": "Перевозка",
+      "recycle": "Переработка",
+      "landfill": "Захоронение",
+      "treatment": "Обезвреживание",
+      "government": "Государственная служба",
+      "waste_bank": "Банк отходов",
+      "specialized": "Специализированное обезвреживание"
+    }
+  }
+}

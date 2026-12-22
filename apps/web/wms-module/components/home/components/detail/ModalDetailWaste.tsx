@@ -1,4 +1,6 @@
 'use client';
+import i18n from '@/locales/i18n';
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { TWasteCharacteristicSummary } from '@/types/homepage';
 import { useFormatWasteBagWeight } from '@/utils/hooks/useFormatWeight';
 import { Button } from '@repo/ui/components/button';
@@ -60,7 +62,7 @@ export const ModalDetailWaste: React.FC<ModalDetailWasteProps> = ({
   return (
     <Dialog open={open} onOpenChange={onClose} size="xl">
       <DialogHeader className="ui:text-center ui:w-full ui:text-lg ui:py-2">
-        Detail
+        {t('common:detail')}
       </DialogHeader>
       <DialogContent className="ui:flex ui:flex-col ui:text-center ui:py-6 ui:border-y">
         <div className="ui:grid ui:grid-cols-3 ui:gap-x-6 ui:gap-y-4 ui:text-start ui:mb-4">
@@ -99,7 +101,7 @@ export const ModalDetailWaste: React.FC<ModalDetailWasteProps> = ({
               {t('home:home_superadmin.column.waste_type')}
             </p>
             <p className="ui:text-base ui:text-gray-900">
-              {wasteDetail.wasteTypeName ?? '-'}
+              {getLocalizedMasterName(wasteDetail.wasteTypeName, i18n.language) ?? '-'}
             </p>
           </div>
           <div>

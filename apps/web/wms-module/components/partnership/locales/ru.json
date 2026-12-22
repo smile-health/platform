@@ -1,0 +1,187 @@
+{
+  "list": {
+    "list": "Партнерство",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск по номеру договора"
+      },
+      "company_name": {
+        "label": "Наименование компании",
+        "placeholder": "Выберите наименование компании"
+      },
+      "waste_characteristic": {
+        "label": "Характеристика",
+        "placeholder": "Выберите характеристику"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "partnership_type": "Тип партнерства",
+      "company_name": "Наименование компании",
+      "entitas_name": "Наименование организации",
+      "entity_name": "Наименование организации",
+      "contract_date": "Дата договора",
+      "contract_start_date": "Дата начала договора",
+      "contract_end_date": "Дата окончания договора",
+      "contract_id": "Номер договора",
+      "partnership_status": "Статус партнерства",
+      "pic_name": "ФИО ответственного лица",
+      "phone_number": "Номер телефона",
+      "position": "Должность",
+      "price_kg": "Цена/кг",
+      "province": "Провинция",
+      "city": "Город",
+      "address": "Адрес",
+      "latitude": "Широта",
+      "longitude": "Долгота",
+      "waste_type": "Тип отходов",
+      "waste_group": "Группа отходов",
+      "waste_characteristic": "Характеристика отходов",
+      "last_updated": "Последнее обновление",
+      "waste_code": "Код KLHK",
+      "nib": "NIB",
+      "action": "Действие"
+    },
+    "column_third_party": {
+      "treatment_company ": "Компания по обезвреживанию",
+      "landfill_company": "Компания по захоронению",
+      "recycle_company": "Компания по переработке"
+    },
+    "column_vehicle": {
+      "vehicle_type ": "Тип транспортного средства",
+      "vehicle_number": "Номер транспортного средства",
+      "capacity": "Вместимость (кг)"
+    },
+    "column_operator": {
+      "username ": "Имя пользователя",
+      "name": "Имя",
+      "role": "Роль",
+      "company_name": "Наименование компании",
+      "company_type": "Тип компании",
+      "email": "Эл. почта",
+      "phone": "Телефон"
+    },
+    "column_classification_partnership": {
+      "waste_characteristics": "Характеристика отходов",
+      "waste_code": "Код KLHK",
+      "price": "Цена/кг",
+      "partnership_type": "Тип партнерства",
+      "contract_date": "Дата договора",
+      "contract_start_date": "Дата начала договора",
+      "contract_end_date": "Дата окончания договора",
+      "contract_id": "Номер договора",
+      "partnership_status": "Статус партнерства"
+    },
+    "button": {
+      "add": "Добавить партнерство",
+      "add_specification": "Добавить спецификацию отходов",
+      "edit_specification": "Изменение спецификации отходов"
+    }
+  },
+  "title": {
+    "partnership": "Партнерство",
+    "list": "Список партнерств",
+    "create": "Создание партнерства",
+    "edit": "Изменение партнерства"
+  },
+  "form": {
+    "waste_specification": {
+      "label": "Спецификация отходов",
+      "placeholder": "Выберите спецификацию отходов"
+    },
+    "waste_type": {
+      "label": "Тип отходов",
+      "placeholder": "Выберите тип отходов"
+    },
+    "waste_group": {
+      "label": "Группа отходов",
+      "placeholder": "Выберите группу отходов"
+    },
+    "waste_characteristic": {
+      "label": "Характеристика отходов",
+      "placeholder": "Выберите характеристику"
+    },
+    "partnership_type": {
+      "label": "Тип партнерства",
+      "placeholder": "Выберите тип партнерства"
+    },
+    "waste_category": {
+      "label": "Категория отходов",
+      "placeholder": "Выберите категорию отходов"
+    },
+    "company_name": {
+      "label": "Наименование компании",
+      "placeholder": "Выберите наименование компании"
+    },
+    "pic_name": {
+      "label": "ФИО ответственного лица",
+      "placeholder": "Введите ФИО ответственного лица"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "phone_number": {
+      "label": "Номер телефона",
+      "placeholder": "Введите номер телефона"
+    },
+    "position": {
+      "label": "Должность",
+      "placeholder": "Введите должность"
+    },
+    "price_kg": {
+      "label": "Цена/кг",
+      "placeholder": "Введите цену/кг"
+    },
+    "contract_date": {
+      "label": "Дата договора",
+      "placeholder": "Введите дату договора"
+    },
+    "contract_id": {
+      "label": "Номер договора",
+      "placeholder": "Введите номер договора"
+    },
+    "partnership_status": {
+      "label": "Статус партнерства",
+      "placeholder": "Выберите статус партнерства"
+    },
+    "help_text_characteristic": "Оставьте поле пустым, чтобы выбрать все характеристики этой группы"
+  },
+  "detail": {
+    "healthcare_info": "Информация о партнерстве с медучреждением",
+    "operator_info": "Информация об операторе партнера",
+    "vehicle_info": "Информация о транспортном средстве партнера",
+    "third_party_info": "Информация о партнерстве с третьей стороной",
+    "classification_partnership_info": "Информация о характеристике"
+  },
+  "status_partnership": {
+    "ACTIVE": "Активно",
+    "SUSPENDED": "Приостановлено",
+    "PENDING": "В ожидании",
+    "TERMINATED": "Расторгнуто",
+    "EXPIRED": "Срок истек"
+  },
+  "status_partnership_info": {
+    "ACTIVE": "Договор действует",
+    "SUSPENDED": "Действие договора временно приостановлено",
+    "PENDING": "Договор ожидает утверждения",
+    "TERMINATED": "Договор расторгнут или не продлен",
+    "EXPIRED": "Срок действия договора истек"
+  },
+  "provider_type": {
+    "TRANSPORTER": "Только перевозчик",
+    "TRANSPORTER_TREATMENT": "Перевозчик - обезвреживание",
+    "TRANSPORTER_LANDFILL": "Перевозчик - захоронение",
+    "TRANSPORTER_RECYCLER": "Перевозчик - переработка",
+    "SPECIALIZED_TREATMENT_PROVIDER": "Перевозчик - специализированное обезвреживание",
+    "TRANSPORTER_GOVERNMENT": "Перевозчик - государственная служба",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Перевозчик - государственный банк отходов"
+  },
+  "information": {
+    "title": "Партнерство",
+    "description": "Раздел «Партнерство» позволяет отслеживать данные о третьих сторонах, участвующих в управлении отходами, и управлять ими"
+  }
+}

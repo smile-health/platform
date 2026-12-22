@@ -1,0 +1,313 @@
+{
+  "title": "Операции",
+  "transaction_form": "Форма операции",
+  "transaction_detail": "Сведения об операции",
+  "select_activity": "Выберите мероприятие",
+  "placeholder_select_activity": "Выберите мероприятие",
+  "caption_activity": "Показаны только мероприятия, которые активны в этой организации",
+  "entity_name": "Наименование организации",
+  "select_entity": "Выберите организацию",
+  "transaction_type": "Тип операции",
+  "select_transaction_type": "Выберите тип операции",
+  "transaction_table": "Таблица операции",
+  "send": "Отправить",
+  "reset": "Сбросить",
+  "select_reason": "Выберите причину",
+  "enter_reason": "Введите причину",
+  "batch": "Серия",
+  "detail": "Подробности",
+  "add_material": "Добавить материал",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "from": "От",
+  "select_status": "Выберите статус",
+  "delete": "Убрать",
+  "max": "макс.",
+  "close": "Закрыть",
+  "enter_qty": "Введите количество",
+  "caption_detail_batch": "{{type}}: список",
+  "table": {
+    "column": {
+      "activity": "Мероприятие",
+      "stock_on_hand": "Запас в наличии",
+      "available_stock": "Доступный запас",
+      "quantity": "Количество",
+      "reason": "Причина",
+      "action": "Действие",
+      "batch_code": "Код серии",
+      "production_date": "Дата производства",
+      "manufacturer": "Производитель",
+      "expired_date": "Срок годности",
+      "allocated": "Зарезервирован",
+      "material_status": "Статус материала",
+      "unit": "Единица измерения",
+      "budget_source": "Источник финансирования",
+      "budget_year": "Бюджетный год",
+      "total_price": "Общая стоимость",
+      "purchase_per_unit": "Цена закупки",
+      "material_info": "Информация о материале",
+      "stock_info": "Сведения о запасе",
+      "batch_info": "{{type}}: сведения",
+      "budget_info": "Сведения о финансировании",
+      "edit": "Изменить",
+      "vaccine_type": {
+        "label": "Тип вакцинации",
+        "placeholder": "Выберите тип"
+      },
+      "method": {
+        "label": "Метод",
+        "placeholder": "Выберите метод"
+      },
+      "type": "Тип",
+      "transactions": "Операции"
+    },
+    "button": {
+      "vaccination_patient": "Вакцинация и пациент"
+    },
+    "content": {
+      "dengue": {
+        "gender": "Пол",
+        "birthdate": "Дата рождения",
+        "had_dengue_fever_before": "Ранее болел(а) лихорадкой денге",
+        "history": "Перенесенные заболевания",
+        "reaction": [
+          "Реакция",
+          "Реакция (другая)"
+        ]
+      }
+    }
+  },
+  "patient_identity": {
+    "label": "Данные о вакцинации и пациенте",
+    "description": "Заполните формы для всех пациентов",
+    "tab": [
+      "Вакцинация",
+      "Личные данные",
+      "Перенесенные заболевания"
+    ],
+    "form_completion": "Заполнение формы",
+    "patient": "Пациент {{counter}}",
+    "add_new_patient": "Добавить нового пациента",
+    "identity_type": {
+      "label": "Тип документа",
+      "placeholder": "Выберите тип документа"
+    },
+    "patient_id": {
+      "label": "Идентификационный номер",
+      "placeholder": "Введите идентификационный номер"
+    },
+    "phone_number": "Номер телефона",
+    "vaccination_sequence": {
+      "label": "Этап вакцинации",
+      "placeholder": "Выберите этап"
+    },
+    "sequence": "Этап",
+    "warning_exist": "Данные пациента уже есть в SMILE.",
+    "warning_unmatch_method": "Добавьте другого пациента с типом «{{type}}» и внутрикожным методом",
+    "warning_unmatch_method_new_patient": "Тип и метод вакцинации не соответствуют",
+    "reaction_id": {
+      "label": "Реакция после вакцинации",
+      "placeholder": "Выберите реакцию после вакцинации"
+    },
+    "other_reaction": {
+      "label": "Другая реакция",
+      "placeholder": "Введите другую реакцию"
+    },
+    "dose": [
+      "доза",
+      "Доза"
+    ],
+    "dengue_sequence": [
+      "Доза 1",
+      "Доза 2"
+    ],
+    "identity": {
+      "generate_from_nik": "Личные данные на основе NIK",
+      "full_name": {
+        "label": "Полное имя",
+        "placeholder": "Введите полное имя"
+      },
+      "gender": {
+        "label": "Пол",
+        "placeholder": "Выберите пол",
+        "options": [
+          "Мужской",
+          "Женский"
+        ]
+      },
+      "birth_date": {
+        "label": "Дата рождения",
+        "placeholder": "Выберите дату рождения"
+      },
+      "status": {
+        "label": "Статус",
+        "placeholder": "Выберите статус"
+      },
+      "last_education": {
+        "label": "Образование",
+        "placeholder": "Выберите образование"
+      },
+      "work": {
+        "label": "Род занятий",
+        "placeholder": "Выберите род занятий"
+      },
+      "religion": {
+        "label": "Религия",
+        "placeholder": "Выберите религию"
+      },
+      "ethnic": {
+        "label": "Этническая группа",
+        "placeholder": "Выберите этническую группу"
+      },
+      "phone_number": {
+        "label": "Номер телефона",
+        "placeholder": "Введите номер телефона"
+      },
+      "province": {
+        "label": "Провинция",
+        "placeholder": "Выберите провинцию"
+      },
+      "district": {
+        "label": "Город/округ",
+        "placeholder": "Выберите город/округ"
+      },
+      "registered_address": {
+        "label": "Полный адрес регистрации",
+        "placeholder": "Введите полный адрес регистрации"
+      },
+      "is_matched_address": {
+        "label": "Адрес проживания совпадает с адресом регистрации",
+        "placeholder": "Укажите, совпадает ли адрес проживания с адресом регистрации"
+      },
+      "residential_address_description": {
+        "label": "Полный адрес проживания",
+        "placeholder": "Введите адрес проживания"
+      },
+      "marital_status": [
+        "Не в браке",
+        "В браке",
+        "В разводе",
+        "Вдовец/вдова"
+      ]
+    },
+    "history_medical": {
+      "is_dengue_before": {
+        "label": "Болел ли пациент ранее лихорадкой денге?",
+        "options": [
+          "Да",
+          "Нет"
+        ]
+      },
+      "dengue_received_vaccine": {
+        "label": "Проходил ли пациент вакцинацию от лихорадки денге самостоятельно?",
+        "options": [
+          "Да",
+          "Нет"
+        ]
+      },
+      "month": [
+        "Январь",
+        "Февраль",
+        "Март",
+        "Апрель",
+        "Май",
+        "Июнь",
+        "Июль",
+        "Август",
+        "Сентябрь",
+        "Октябрь",
+        "Ноябрь",
+        "Декабрь"
+      ],
+      "last_dengue_diagnosis": {
+        "label": "Когда пациент последний раз болел лихорадкой денге?",
+        "placeholder": [
+          "Месяц",
+          "Год"
+        ]
+      }
+    },
+    "patient_has_record": {
+      "vaccination": "Для пациента с NIK {{patient_no}} уже есть данные о вакцинации:"
+    },
+    "warning_skip_sequence": {
+      "description": "Для пациента ({{identity_type}}: <strong>{{patient_id}}</strong>) еще нет данных о вакцинации «{{next_sequence}}». Вы уверены, что хотите выбрать этап вакцинации «{{skip_sequence}}»?"
+    },
+    "warning_duplicate_sequence": {
+      "description": "Для пациента с NIK <strong>{{patient_id}}</strong> уже есть данные о вакцинации «{{sequence}}». Вы уверены, что хотите добавить операцию для этапа «{{sequence}}»?"
+    },
+    "at": "в"
+  },
+  "validation": {
+    "quantity_must_multiply": "Количество должно быть кратно {{number}}",
+    "required_materials": "Материалы еще не добавлены",
+    "max_qty": "Количество не может превышать доступный запас",
+    "min_qty": "Количество должно быть больше 0",
+    "max_qty_rabies": "Количество не может превышать {{number}}",
+    "min_qty_rabies": "Количество не может быть меньше {{number}}",
+    "patient_id": "ID пациента должен состоять из 16 цифр",
+    "required": "Обязательное поле",
+    "phone_min": "Номер телефона должен содержать не менее 8 символов",
+    "phone_max": "Номер телефона должен содержать не более 15 символов",
+    "uniq_patient_id": "ID пациента уже используется",
+    "max_open_vial_qty": "Количество не может превышать доступный запас вскрытых флаконов",
+    "max_close_vial_qty": "Количество не может превышать доступный запас невскрытых флаконов",
+    "generate_nik": {
+      "month_not_valid": "Неверный месяц в NIK",
+      "date_not_valid": "Неверный день в NIK",
+      "birth_date_not_valid": "Неверная дата рождения в NIK"
+    },
+    "close_qty_supporting_text": "Используйте невскрытые флаконы только после полного использования вскрытых",
+    "open_vial_still_available": "Еще остались вскрытые флаконы. Используйте их, прежде чем добавлять невскрытый флакон",
+    "history_medical": "Дата заболевания не может быть позже текущей даты"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "error_actual_date": "Дата конечного распределения не может быть раньше сегодняшней",
+  "take_stock_from_others_activities": "Взять запас из других мероприятий:",
+  "error_message_complete_data": "Заполните все данные",
+  "toast": {
+    "success": {
+      "create": "Операция конечного распределения сохранена"
+    }
+  },
+  "nik": "Идентификационный номер гражданина Индонезии (NIK)",
+  "non_nik": "Другой идентификационный номер (не NIK)",
+  "add": "Добавить",
+  "completed_sequence": {
+    "confirmation": "Подтверждение",
+    "second_title": {
+      "dengue": "Для пациента {{patient_no}} нет данных о вакцинации «{{dose}}». Заполните данные ниже."
+    },
+    "description": {
+      "rabies": "Для введенного идентификационного номера нарушен порядок этапов. Если указанный этап вакцинации верен, добавьте данные о датах вакцинации"
+    },
+    "validation": {
+      "date_sequence_not_valid": "Неверная последовательность дат",
+      "date_not_valid": "Неверная дата",
+      "more_than_actual_date": "Первая дата не может быть позже фактической даты конечного распределения",
+      "less_then_previous_date": "Дата не может быть раньше предыдущей"
+    },
+    "error": {
+      "date_sequence_empty": "Чтобы продолжить, укажите дату предыдущей вакцинации."
+    },
+    "information": {
+      "label": {
+        "entity": "Место вакцинации"
+      },
+      "placeholder": {
+        "date": "Дата вакцинации: {{dose}}",
+        "entity": "Место вакцинации: {{dose}}"
+      },
+      "current": "Текущая операция",
+      "missing": "Подтвердите записанную дату вакцинации ",
+      "dose": [
+        "Первая доза",
+        "Вторая доза"
+      ]
+    }
+  },
+  "open_vial": "Вскрытый флакон",
+  "close_vial": "Невскрытый флакон"
+}

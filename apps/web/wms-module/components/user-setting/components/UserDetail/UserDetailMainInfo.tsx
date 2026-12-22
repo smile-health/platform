@@ -1,3 +1,5 @@
+import i18n from '@/locales/i18n';
+import { getLocalizedRoleName } from '@repo/ui/utils/localized-name';
 import { RenderDetailValue } from '@/components/RenderDetailValue';
 import { CommonType } from '@/types/common';
 import { TUser } from '@/types/user';
@@ -39,7 +41,7 @@ export default function UserDetailMainInfo(props: UserDetailMainInfoProps) {
           },
           {
             label: t('column.role'),
-            value: detailData?.userRole?.name ?? '-',
+            value: getLocalizedRoleName(detailData?.userRole?.name, i18n.language) ?? '-',
           },
           {
             label: t('column.email'),

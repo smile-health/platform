@@ -1,11 +1,13 @@
 import { EN_NAMES } from './localized-name.en'
+import { RU_NAMES } from './localized-name.ru'
 import type { NameDictionary } from './localized-name.types'
 
 /**
  * Nama program dan nama role berasal dari data backend (kolom `workspaces.name`
  * dan `roles.name`), bukan teks UI, jadi tidak ikut kamus i18next. Backend
  * menyimpannya dalam bahasa Indonesia, jadi untuk bahasa lain nama
- * diterjemahkan di klien (kamus `en` ada di localized-name.en.ts).
+ * diterjemahkan di klien (kamus `en` dan `ru` ada di
+ * localized-name.en.ts dan localized-name.ru.ts).
  * Pencarian memakai `key` program dulu, lalu label yang dinormalisasi. Kalau
  * tidak ada terjemahan, nama asli dikembalikan apa adanya.
  *
@@ -14,6 +16,7 @@ import type { NameDictionary } from './localized-name.types'
 
 export const PROGRAM_NAMES: Record<string, NameDictionary> = {
   en: EN_NAMES.programs,
+  ru: RU_NAMES.programs,
   ar: {
     byKey: {
       waste_management: 'إدارة النفايات',
@@ -73,6 +76,7 @@ export const PROGRAM_NAMES: Record<string, NameDictionary> = {
 
 export const ROLE_NAMES: Record<string, NameDictionary> = {
   en: EN_NAMES.roles,
+  ru: RU_NAMES.roles,
   ar: {
     byLabel: {
       super_admin: 'المسؤول العام',
@@ -154,6 +158,7 @@ export function getLocalizedRoleName(
  */
 export const STATIC_LABELS: Record<string, Record<string, string>> = {
   en: EN_NAMES.staticLabels,
+  ru: RU_NAMES.staticLabels,
   ar: {
     no: 'رقم',
     si_no: 'رقم',
@@ -207,6 +212,7 @@ export function getLocalizedStaticLabel<T>(
  */
 export const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
   en: EN_NAMES.activities,
+  ru: RU_NAMES.activities,
   // Istilah mengikuti terminologi WHO EMRO (EPI, Global TB Programme, malaria).
   ar: {
     malaria_rutin: 'الملاريا - روتيني',
@@ -261,6 +267,7 @@ export const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
  */
 export const MASTER_NAMES: Record<string, Record<string, string>> = {
   en: EN_NAMES.masters,
+  ru: RU_NAMES.masters,
   ar: {
     // Tipe transaksi
     pengeluaran: 'صرف',
@@ -478,6 +485,23 @@ export function getLocalizedMasterName<T>(
   const lang = baseLanguage(language)
   const key = normalizeLabel(name)
   return ACTIVITY_NAMES[lang]?.[key] ?? MASTER_NAMES[lang]?.[key] ?? name
+}
+
+/**
+ * Nama gabungan seperti `Domestic - Inorganic - Metal` (hierarki limbah WMS):
+ * tiap bagian diterjemahkan sendiri.
+ */
+export function getLocalizedCompositeName<T>(
+  name: T,
+  language?: string | null
+): T | string {
+  if (typeof name !== 'string' || !name) return name
+  const whole = getLocalizedMasterName(name, language)
+  if (whole !== name) return whole
+  return name
+    .split(' - ')
+    .map((part) => getLocalizedMasterName(part, language))
+    .join(' - ')
 }
 
 /**

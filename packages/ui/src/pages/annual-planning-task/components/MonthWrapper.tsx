@@ -31,6 +31,23 @@ const MONTHS_IN = [
   'DES',
 ]
 
+const MONTHS_RU = [
+  'ЯНВ',
+  'ФЕВ',
+  'МАР',
+  'АПР',
+  'МАЙ',
+  'ИЮН',
+  'ИЮЛ',
+  'АВГ',
+  'СЕН',
+  'ОКТ',
+  'НОЯ',
+  'ДЕК',
+]
+
+const MONTHS: Record<string, string[]> = { id: MONTHS_IN, ru: MONTHS_RU }
+
 type MonthlyWrapperProps = {
   values: number[]
   onClick: (monthIndex: number) => void
@@ -39,7 +56,7 @@ type MonthlyWrapperProps = {
 export const MonthWrapper = ({ values, onClick }: MonthlyWrapperProps) => {
   const { i18n } = useTranslation()
 
-  const months = i18n.language === 'id' ? MONTHS_IN : MONTHS_EN
+  const months = MONTHS[i18n.language] ?? MONTHS_EN
 
   return (
     <div className="ui:grid ui:grid-cols-3 ui:gap-1">
