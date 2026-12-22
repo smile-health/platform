@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import QrCodeConfigImpl from '../../../infrastructure/database/repositories/QrCodeConfigRepoitoryImpl';
 import CreateQrCodeConfig from '../../../application/use-cases/qr-code-config/CreateQrCodeConfig';
@@ -79,7 +80,7 @@ export async function getAllQrCodeConfigs(req: Request, res: Response): Promise<
         const token = authHeader?.split(' ')[1];
 
         const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const lang = masterDataLanguage(acceptLanguage);
 
         const validSortBy =
             sortBy === 'wasteCharacteristicsName' ||

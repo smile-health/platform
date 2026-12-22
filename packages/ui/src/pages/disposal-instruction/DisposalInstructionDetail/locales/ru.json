@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "Сведения о распоряжении об уничтожении"
+  },
+  "section": {
+    "handover_info": {
+      "title": "Информация о приеме-передаче"
+    },
+    "sender": {
+      "title": "Отправитель"
+    },
+    "receiver": {
+      "title": "Получатель"
+    },
+    "details": {
+      "title": "Подробности"
+    },
+    "comment": {
+      "title": "Комментарий"
+    },
+    "view_qty_detail": {
+      "title": "Сведения о количестве"
+    },
+    "view_wms_detail": {
+      "title": "Сведения WMS"
+    },
+    "opening_and_closing_of_total_discard": {
+      "title": "Списание на начало и конец"
+    },
+    "view_wms_status_history": {
+      "title": "История статусов WMS"
+    }
+  },
+  "data": {
+    "name": "Имя",
+    "unit": "Единица измерения",
+    "entity": "Организация",
+    "address": "Адрес",
+    "bast_no": "Номер акта приема-передачи (BAST)",
+    "instruction_type": "Тип распоряжения об уничтожении",
+    "activity": "Мероприятие",
+    "created_at": "Создано",
+    "created_by": "Создал",
+    "batch_info": "Информация о серии",
+    "disposal_instruction_from_internal": "К уничтожению из внутреннего списания",
+    "disposal_instruction_from_external": "К уничтожению из внешнего списания",
+    "opening_of_total_discard": "Всего списано на начало",
+    "closing_of_total_discard": "Всего списано на конец",
+    "total_weight": "Общий вес (кг)",
+    "waste_bag_code": "Код мешка с отходами",
+    "waste_type": "Тип отходов",
+    "weight_per_bag": "Вес мешка (кг)",
+    "landfilled": "Захоронено",
+    "ready_for_treatment": "Готово к обезвреживанию",
+    "in_transit": "В пути",
+    "incinerated": "Сожжено",
+    "in_temporary_storage": "На временном хранении",
+    "wms_status_history": "История статусов WMS"
+  },
+  "form": {
+    "field": {
+      "comment": {
+        "label": "Комментарий",
+        "placeholder": "Введите комментарий...",
+        "validation": {
+          "required": "Комментарий не может быть пустым"
+        }
+      }
+    }
+  },
+  "info": {
+    "wms_not_available": "Данные WMS пока недоступны"
+  },
+  "button": {
+    "submit_comment": "Отправить комментарий",
+    "view_qty_detail": "Сведения о количестве",
+    "view_wms_detail": "Сведения WMS",
+    "download_handover_report_letter": "Акт приема-передачи (BAST)",
+    "view_history": "Просмотр истории"
+  },
+  "api_response": {
+    "comment_success": "Комментарий отправлен",
+    "comment_failed": "Не удалось отправить комментарий"
+  }
+}

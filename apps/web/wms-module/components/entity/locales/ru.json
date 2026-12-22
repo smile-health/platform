@@ -1,0 +1,250 @@
+{
+  "global": {
+    "title": "Настройка организаций"
+  },
+  "list": {
+    "status": "Статус организации",
+    "list": "Настройка организаций",
+    "tab": {
+      "list": "Настройка организаций",
+      "create": "Добавить организацию"
+    },
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Введите наименование организации"
+      },
+      "type": {
+        "label": "Тип",
+        "placeholder": "Выберите тип"
+      },
+      "tag": {
+        "placeholder": "Выберите тег"
+      },
+      "status": {
+        "label": "Статус",
+        "placeholder": "Выберите статус",
+        "active": "Активно",
+        "inactive": "Неактивно"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "name": "Наименование организации",
+      "location": "Местоположение",
+      "province": "Провинция",
+      "city": "Город/округ",
+      "status": "Статус",
+      "satu_sehat_code": "Код SATUSEHAT",
+      "action": "Действие"
+    },
+    "options": {
+      "tag": "Выберите тег",
+      "type": "Выберите тип"
+    },
+    "action": {
+      "activate": {
+        "title": "Активировать"
+      },
+      "deactivate": {
+        "title": "Деактивировать"
+      }
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Добавить организацию",
+      "detail": "Сведения об организации",
+      "edit": "Изменение организации"
+    },
+    "information": {
+      "title": "Информация об организации",
+      "label": {
+        "code": "Код организации",
+        "name": "Наименование организации",
+        "type": "Тип",
+        "vendor": "Является отправителем?",
+        "hc": "Является центром здоровья (Puskesmas)?",
+        "asik": "Интеграция с ASIK?",
+        "registration_code": "Регистрационный код",
+        "satu_sehat_code": "Код SATUSEHAT",
+        "head_name": "ФИО руководителя",
+        "gender": "Пол",
+        "email": "Адрес электронной почты",
+        "phone": "Телефон"
+      },
+      "placeholder": {
+        "code": "Код организации",
+        "name": "Наименование организации",
+        "type": "Выберите тип",
+        "tag": "Выберите тег",
+        "head_name": "Введите ФИО руководителя",
+        "email": "Введите адрес электронной почты"
+      }
+    },
+    "location": {
+      "title": "Местоположение",
+      "label": {
+        "province": "Провинция",
+        "city": "Город/округ",
+        "district": "Подокруг",
+        "subdistrict": "Деревня",
+        "postal": "Почтовый индекс",
+        "address": "Адрес"
+      },
+      "placeholder": {
+        "select": "Выбрать"
+      }
+    },
+    "time": {
+      "title": "Период проведения мероприятия",
+      "label": {
+        "start": "Дата начала",
+        "end": "Дата окончания"
+      },
+      "setup_data": "Настройка данных"
+    },
+    "programs": {
+      "description": "После сохранения данных отменить выбор программ (снять отметку) нельзя",
+      "search": "Поиск по наименованию программы",
+      "selected": "Выбрано"
+    },
+    "users": {
+      "search": "Имя пользователя"
+    },
+    "errors": {
+      "at_least_one_required": "Не удалось сохранить данные. Укажите хотя бы одну дату начала",
+      "invalid_date_format": "Неверный формат даты",
+      "invalid_only_end_date": "Если указана дата окончания, необходимо указать дату начала",
+      "invalid_end_date": "Дата окончания должна быть позже даты начала",
+      "invalid_start_date": "Дата начала должна быть раньше даты окончания",
+      "invalid_current_start_date": "Дата начала должна быть позже предыдущей даты окончания",
+      "prev_end_date_required": "Если указана следующая дата начала, необходимо указать предыдущую дату окончания",
+      "max_greater_than_min": "Максимальное значение должно быть больше минимального",
+      "min_less_than_max": "Минимальное значение должно быть меньше максимального",
+      "insert_with_number": "Введите число",
+      "error_fetching_data": "Ошибка при получении данных"
+    },
+    "success": {
+      "activity_implementation_time": "Данные о периоде проведения мероприятия обновлены",
+      "success_update_customer": "Данные обновлены: {{customerType}}",
+      "success_import_customer": "Данные о получателях импортированы",
+      "success_delete_customer": "Данные о получателе удалены",
+      "success_update_material_entity": "Связь материала с организацией изменена",
+      "success_add_material_entity": "Связь материала с организацией добавлена",
+      "success_delete_material_entity": "Связь материала с организацией удалена",
+      "save": "Организация сохранена",
+      "update": "Организация обновлена",
+      "import": "Данные об организациях импортированы"
+    },
+    "gender": {
+      "label": "Пол",
+      "male": "Мужской",
+      "female": "Женский"
+    },
+    "phone": {
+      "label": "Номер телефона",
+      "placeholder": "Введите номер телефона"
+    }
+  },
+  "detail": {
+    "title": "Сведения об организации",
+    "details": {
+      "title": "Подробности",
+      "tag": "Теги организации",
+      "last_update": "Последнее обновление"
+    },
+    "users": {
+      "title": "Пользователи",
+      "placeholder": "Поиск по имени пользователя"
+    },
+    "tabs_title": {
+      "detail": "Подробности",
+      "activity_implementation_time": "Период проведения мероприятия",
+      "customer_vendor": "Получатель и отправитель",
+      "entity_material_activity_relation": "Управление материалами организации"
+    },
+    "information": {
+      "table_title": {
+        "distribution_customer": "Получатель распределения",
+        "consumption_customer": "Конечный получатель",
+        "vendor": "Отправитель"
+      },
+      "entity_type": "Тип организации"
+    },
+    "additional": {
+      "title": "Дополнительные сведения",
+      "vendor": "Является отправителем",
+      "is_primary_health_care": "Является центром здоровья (Puskesmas)",
+      "asik": "Интеграция с ASIK"
+    },
+    "customer_vendor": {
+      "customer_add": "Добавить: {{type}}",
+      "activity": "Мероприятие",
+      "customer": "Получатель",
+      "add_customer": "Добавить получателя",
+      "customer_name": "Наименование получателя",
+      "edit_activity": "Изменение мероприятия",
+      "delete_confirmation": "Удалить этого получателя?",
+      "delete_description": "Удаленный элемент нельзя восстановить",
+      "edit_activity_on_customer": "Изменение мероприятия: {{type}}",
+      "are_you_sure_discard_customer": "Отменить настройку получателя?",
+      "your_change_will_not_saved": "При отмене внесенные изменения будут потеряны. Продолжить отмену?",
+      "import_data_customer": "Импорт данных о получателях",
+      "vendor_name": "Наименование отправителя",
+      "customer_cannot_same": "Получатели не должны повторяться",
+      "select_customer": "Выберите получателя",
+      "select_activity": "Выберите мероприятие"
+    },
+    "material_entity": {
+      "title": "Управление материалами организации",
+      "add_relation": "Добавить связь",
+      "temp_min": "Мин. температура",
+      "temp_max": "Макс. температура",
+      "view_details": "Подробнее",
+      "confirmation_ensure_save": "Сохранить эти данные?",
+      "edit_material_entity": "Изменение материала организации",
+      "detail_of_material_on_activities": "Сведения о материале организации",
+      "consumption_rate": "Уровень расхода",
+      "retailer_price": "Розничная цена",
+      "tax": "Налог",
+      "min": "Мин.",
+      "max": "Макс.",
+      "edit_data": "Изменить данные",
+      "delete_confirmation": "Удалить этот материал организации?",
+      "delete_material_activity_warning": "Материал [{{materialName}}] в мероприятии [{{activityName}}] больше не будет здесь отображаться",
+      "edit_relation": "Изменить связь",
+      "go_to_material_bulk": "Перейти к массовым действиям с материалами организаций",
+      "select_material": "Выберите материал"
+    },
+    "partnership": {
+      "thirdparty_transporter": "Сторонний перевозчик",
+      "thirdparty_treatment": "Обезвреживание третьей стороной",
+      "thirdparty_landfill": "Захоронение третьей стороной",
+      "thirdparty_recycler": "Сторонний переработчик"
+    }
+  },
+  "action": {
+    "activate": {
+      "button": "Активировать",
+      "confirmation": "Активировать этот элемент?"
+    },
+    "deactivate": {
+      "button": "Деактивировать",
+      "confirmation": "Деактивировать этот элемент?"
+    },
+    "description": "Описание или риск действия"
+  },
+  "message": {
+    "data_currently_empty": "Данные пока отсутствуют. Выполните настройку, чтобы заполнить их."
+  },
+  "import": {
+    "description": "Загрузите файл .xls или .xlsx (макс. 10 МБ)"
+  },
+  "information": {
+    "title": "Список организаций",
+    "description": "Раздел «Настройка организаций» позволяет управлять данными об организациях в системе."
+  }
+}

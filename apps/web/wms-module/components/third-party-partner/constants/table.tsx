@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { ButtonActionTable } from '@/components/ButtonActionTable';
 import { getPartnershipStatusOptions } from '@/components/partnership/utils/helper';
 import i18n from '@/locales/i18n';
@@ -65,7 +66,7 @@ export const columnsThirdPartyPartner = (
       cell: ({ row: { original } }) =>
         (i18n.language === 'id'
           ? original?.wasteClassification?.wasteCharacteristics?.name
-          : original?.wasteClassification?.wasteCharacteristics?.nameEn) ?? '-',
+          : getLocalizedMasterName(original?.wasteClassification?.wasteCharacteristics?.nameEn, i18n.language)) ?? '-',
     },
     {
       header: t('thirdPartyPartner:list.column.contract_id'),

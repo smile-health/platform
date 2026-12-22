@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "Создание распоряжения об уничтожении"
+  },
+  "section": {
+    "detail_form": {
+      "title": "Сведения об уничтожении"
+    },
+    "select_material": {
+      "title": "Материал",
+      "title_in_entity": "Материалы в организации: {{entity}}",
+      "instruction": "Сначала заполните сведения об уничтожении",
+      "description": "Отметьте материал флажком, чтобы выбрать его. Выбранный материал появится в таблице уничтожения ниже"
+    },
+    "disposal_table": {
+      "title": "Таблица уничтожения"
+    },
+    "batch_qty_drawer": {
+      "title": "Количество по сериям"
+    },
+    "add_batch_qty": {
+      "title": "Добавить количество по сериям"
+    }
+  },
+  "table": {
+    "column": {
+      "activity": "Мероприятие",
+      "si_no": "№",
+      "material_name": "Наименование материала",
+      "material_info": "Информация о материале",
+      "stock_qty_on": "Запас: {{activity}}",
+      "selection": "Выбор",
+      "total_discard": "Всего списано",
+      "quantity": "Количество",
+      "action": "Действие",
+      "batch_info": "Информация о серии",
+      "production_date": "Дата производства",
+      "manufacturer": "Производитель",
+      "expired_date": "Срок годности",
+      "discard_from_internal": "Внутреннее списание",
+      "disposal_instruction_qty_from_internal": "Кол-во к уничтожению из внутреннего списания",
+      "discard_from_external": "Внешнее списание",
+      "disposal_instruction_qty_from_external": "Кол-во к уничтожению из внешнего списания"
+    }
+  },
+  "field": {
+    "discard_qty": {
+      "validation": {
+        "max_qty": "Количество не может превышать максимум для возврата"
+      }
+    },
+    "received_qty": {
+      "validation": {
+        "max_qty": "Количество не может превышать максимум для возврата"
+      }
+    },
+    "bast_no": {
+      "label": "Номер акта приема-передачи (BAST)",
+      "placeholder": "Введите номер акта приема-передачи (BAST)"
+    },
+    "comment": {
+      "label": "Комментарий",
+      "placeholder": "Введите комментарий..."
+    }
+  },
+  "form": {
+    "activity": {
+      "info": "Показаны только мероприятия, которые активны в этой организации"
+    },
+    "validation": {
+      "stock_at_least_one_qty": "Ничего не выбрано. Проверьте добавленный материал и нажмите кнопку сохранения в серии, чтобы сохранить изменения.",
+      "qty_unit": "Количество должно быть кратно {{amount}}"
+    }
+  },
+  "button": {
+    "add_batch_quantity": "Количество по сериям",
+    "add_quantity": "Количество",
+    "update_batch_quantity": "Обновить количество по сериям",
+    "update_quantity": "Обновить количество",
+    "submit_confirmation": "Отправить"
+  },
+  "api": {
+    "create_success": "Распоряжение об уничтожении создано"
+  }
+}

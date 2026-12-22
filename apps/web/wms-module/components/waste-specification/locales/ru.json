@@ -1,0 +1,208 @@
+{
+  "list": {
+    "list": "Спецификация отходов",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Введите ключевое слово"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "waste_code": "Код отходов",
+      "waste_type": "Тип отходов",
+      "waste_group": "Группа отходов",
+      "waste_characteristic": "Характеристика отходов",
+      "multiple_transporters": "Более одной третьей стороны",
+      "use_cold_storage": "Использовать холодильное хранение",
+      "internal_treatment": "Внутреннее обезвреживание",
+      "external_treatment": "Внешнее обезвреживание",
+      "vehicle_type": "Тип транспортного средства",
+      "updated_at": "Обновлено",
+      "updated_by": "Обновил",
+      "action": "Действие"
+    },
+    "options": {
+      "tag": "Выберите тег",
+      "type": "Выберите тип"
+    },
+    "action": {
+      "activate": {
+        "title": "Активировать"
+      },
+      "deactivate": {
+        "title": "Деактивировать"
+      }
+    }
+  },
+  "title": {
+    "waste_specification": "Спецификация отходов",
+    "list": "Список спецификаций отходов",
+    "create": "Спецификация отходов",
+    "edit": "Изменение спецификации отходов"
+  },
+  "detail": {
+    "title": "Сведения о спецификации отходов",
+    "waste_code": "Код отходов",
+    "waste_type": "Тип отходов",
+    "waste_group": "Группа отходов",
+    "waste_characteristic": "Характеристика отходов",
+    "waste_bag_color": "Цвет мешка для отходов",
+    "minimum_decay_time_process": "Мин. время распада",
+    "multiple_transporters": "Более одной третьей стороны",
+    "use_cold_storage": "Использовать холодильное хранение",
+    "cold_storage_max_processing": "Макс. срок холодильного хранения",
+    "temporary_storage_max_processing": "Макс. срок временного хранения",
+    "internal_treatment": "Внутреннее обезвреживание",
+    "external_treatment": "Обезвреживание третьей стороной",
+    "vehicle_type": "Тип транспортного средства",
+    "created_at": "Создано",
+    "created_by": "Создал",
+    "updated_at": "Обновлено",
+    "updated_by": "Обновил"
+  },
+  "action": {
+    "activate": {
+      "button": "Активировать",
+      "confirmation": "Активировать этот продукт?"
+    },
+    "deactivate": {
+      "button": "Деактивировать",
+      "confirmation": "Деактивировать этот продукт?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Шаблон продукта",
+    "trademark": "Вариант продукта",
+    "non_hierarchy": "Без иерархии"
+  },
+  "form": {
+    "waste_type": {
+      "label": "Тип отходов",
+      "placeholder": "Выберите тип отходов",
+      "validation": {
+        "required": "Укажите тип отходов"
+      }
+    },
+    "waste_group": {
+      "label": "Группа отходов",
+      "placeholder": "Выберите группу отходов",
+      "validation": {
+        "required": "Укажите группу отходов"
+      }
+    },
+    "waste_characteristic": {
+      "label": "Характеристика отходов",
+      "placeholder": "Выберите характеристику",
+      "validation": {
+        "required": "Укажите характеристику отходов"
+      }
+    },
+    "waste_code": {
+      "label": "Код отходов",
+      "placeholder": "Введите код отходов"
+    },
+    "waste_bag_color": {
+      "label": "Цвет мешка для отходов",
+      "placeholder": "Выберите цвет мешка для отходов",
+      "validation": {
+        "required": "Укажите мешок для отходов"
+      }
+    },
+    "use_cold_storage": {
+      "label": "Использовать холодильное хранение",
+      "validation": {
+        "required": "Укажите, используется ли холодильное хранение"
+      }
+    },
+    "multiple_transporters": {
+      "label": "Более одной третьей стороны"
+    },
+    "storage_rule": {
+      "label": "Правило хранения",
+      "placeholder": "Введите правило хранения"
+    },
+    "cold_storage_max_processing_type": {
+      "label": "Макс. срок холодильного хранения (дни)"
+    },
+    "cold_storage_max_processing_time": {
+      "placeholder": "Введите макс. срок холодильного хранения"
+    },
+    "temporary_storage_min_processing_type": {
+      "label": "Мин. срок временного хранения"
+    },
+    "temporary_storage_min_processing_time": {
+      "placeholder": "Введите мин. срок временного хранения"
+    },
+    "temporary_storage_max_processing_type": {
+      "label": "Макс. срок временного хранения (дни)"
+    },
+    "minimum_decay_time_process": {
+      "label": "Мин. время распада (дни)",
+      "placeholder": "Введите мин. время распада"
+    },
+    "temporary_storage_max_processing_time": {
+      "placeholder": "Введите макс. срок временного хранения"
+    },
+    "waste_internal_treatment": {
+      "label": "Внутреннее обезвреживание отходов",
+      "placeholder": "Выберите внутреннее обезвреживание"
+    },
+    "waste_external_treatment": {
+      "label": "Внешнее обезвреживание отходов",
+      "placeholder": "Выберите внешнее обезвреживание",
+      "transport_auto_selected": "Перевозка выбирается автоматически при выборе обезвреживания, переработки или захоронения",
+      "validation": {
+        "required": "Укажите внешнее обезвреживание отходов"
+      }
+    },
+    "vehicle_type": {
+      "label": "Тип транспортного средства",
+      "placeholder": "Выберите тип транспортного средства",
+      "validation": {
+        "required": "Укажите тип транспортного средства"
+      }
+    }
+  },
+  "master_waste_create": "Добавить спецификацию отходов",
+  "internal_treatment": {
+    "PYROLYSIS": "Сжигание/пиролиз",
+    "DISINFECTION": "Стерилизация/дезинфекция",
+    "INTERNAL_LANDFILL": "Захоронение"
+  },
+  "external_treatment": {
+    "TRANSPORTER_TREATMENT": "Перевозка - обезвреживание",
+    "TRANSPORTER_LANDFILL": "Перевозка - захоронение",
+    "TRANSPORTER_RECYCLER": "Перевозка - переработка",
+    "SPECIALIZED_TREATMENT_PROVIDER": "Специализированное обезвреживание",
+    "TRANSPORTER_GOVERNMENT": "Перевозка - государственная служба",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Перевозка - государственный банк отходов"
+  },
+  "waste_bag_color": {
+    "BLACK": "Черный",
+    "GRAY": "Серый",
+    "PURPLE": "Фиолетовый",
+    "BROWN": "Коричневый",
+    "RED": "Красный",
+    "YELLOW": "Желтый",
+    "NONE": "Нет"
+  },
+  "vehicle_type": {
+    "BOX_TRUCK": "Грузовой фургон",
+    "REFRIGERATED_BOX_TRUCK": "Рефрижератор",
+    "OPEN_BODY_TRUCK": "Бортовой грузовик",
+    "TANKER": "Автоцистерна",
+    "HAZARDOUS_MATERIAL_TRUCK": "Грузовик для опасных грузов",
+    "RADIOACTIVE_MATERIAL_TRUCK": "Грузовик для радиоактивных материалов",
+    "FLATBED_TRUCK": "Грузовик-платформа",
+    "LOADER_TRUCK": "Грузовик-погрузчик",
+    "TRAILER": "Прицеп",
+    "VAN": "Микроавтобус"
+  },
+  "information": {
+    "title": "Спецификация отходов",
+    "description": "Спецификации отходов позволяют регистрировать и отслеживать данные о классификации и спецификации отходов по типу, группе, характеристикам, способам хранения и обработки, а также управлять ими."
+  }
+}

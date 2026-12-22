@@ -1,0 +1,70 @@
+{
+  "title": "План программы",
+  "list_program_plan": "Список планов программ",
+  "add_program_plan": "Добавить план программы",
+  "edit_program_plan": "Изменить план программы",
+  "delete_program_plan": "Удалить план программы",
+  "program_plan_name": "Наименование плана программы",
+  "confirm": "Подтвердить",
+  "optional": "Необязательно",
+  "message": {
+    "import_success": "Планы программ импортированы",
+    "successfully_created": "План программы создан"
+  },
+  "table": {
+    "year": "Год",
+    "year_plan": "Плановый год",
+    "previous_year": "План программы",
+    "select_data_to_be_copied": "Выберите данные для копирования",
+    "type": "Тип",
+    "status": "Статус",
+    "approach": "Подход"
+  },
+  "placeholder": {
+    "select_year": "Выберите год",
+    "select_year_plan": "Выберите плановый год",
+    "select_previous_year": "Выберите план программы"
+  },
+  "tabs": {
+    "target_group": "Целевая группа",
+    "population": "Население",
+    "task": "Задача",
+    "ratio": "Соотношение",
+    "substitution": "Замена",
+    "needs_calculation": "Задача",
+    "material_ratio": "Соотношение",
+    "material_substitution": "Замена материалов"
+  },
+  "status": {
+    "activate": "Активировать",
+    "deactivate": "Деактивировать",
+    "target_group": "Целевая группа",
+    "population": "Население",
+    "need_calculation": "Задача",
+    "material_ratio": "Соотношение",
+    "final": "Итоговый",
+    "draft": "Черновик",
+    "mark_as_final": {
+      "label": "Отметить как итоговый",
+      "confirmation": "Вы уверены, что хотите отметить этот план как итоговый?"
+    }
+  },
+  "mark_as_final": "Отметить как итоговый",
+  "deactivate": "Деактивировать",
+  "activate": "Активировать",
+  "detail_and_configure": "Сведения и настройка",
+  "cannot_modify_final_plan": "Итоговый план нельзя изменить.",
+  "confirmation_activation": {
+    "description": "Вы уверены, что хотите отметить этот план как итоговый?",
+    "subdescription_top": "Прежде чем продолжить, убедитесь, что все обязательные данные ниже заполнены.",
+    "subdescription_bottom": "Кнопка «Да» недоступна, пока не заполнены все обязательные данные."
+  },
+  "use_data_from_prev_year": "Использовать данные другого плана программы",
+  "required_when_using_data_from_prev_year": "Обязательно при использовании данных другого плана программы",
+  "toast": {
+    "activate_success": "План программы активирован",
+    "deactivate_success": "План программы деактивирован",
+    "create": "План программы создан",
+    "mark_as_final_success": "План программы отмечен как итоговый"
+  }
+}

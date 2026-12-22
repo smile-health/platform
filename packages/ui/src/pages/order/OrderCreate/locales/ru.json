@@ -1,0 +1,111 @@
+{
+  "title": {
+    "form": "Сведения о заказе",
+    "list": "Таблица заказа",
+    "material_in": "Материалы в организации",
+    "meta": "Форма заказа",
+    "create": "Создание заказа",
+    "new_order": "Новый заказ"
+  },
+  "form": {
+    "customer_id": {
+      "label": "Получатель",
+      "placeholder": "Выберите получателя"
+    },
+    "activity_id": {
+      "label": "Выберите мероприятие",
+      "placeholder": "Выберите мероприятие",
+      "activity_entity_relation_info": "Показаны только мероприятия, которые активны в этой организации"
+    },
+    "vendor_id": {
+      "label": "Отправитель",
+      "placeholder": "Выберите отправителя"
+    },
+    "required_date": {
+      "label": "Требуется к дате",
+      "placeholder": "Выберите дату"
+    },
+    "order_comment": {
+      "label": "Комментарий",
+      "placeholder": "Введите комментарий"
+    },
+    "search": {
+      "placeholder": "Поиск материала"
+    }
+  },
+  "material_table": {
+    "click_to_select": "Отметьте флажком нужный материал. Выбранные материалы появятся в таблице заказа ниже",
+    "complete_detail_transaction": "Сначала заполните сведения об операции"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "Мероприятие",
+        "material_info": {
+          "label": "Материал",
+          "activity": "Мероприятие: {{activity}}"
+        },
+        "stock_on_hand": "Запас в наличии",
+        "stock_available": {
+          "label": "Доступный запас"
+        },
+        "quantity": {
+          "label": "Количество",
+          "recommendation": "Рекомендуется: {{value}}",
+          "input": "Введите рекомендуемое количество",
+          "error": {
+            "zero": "Количество должно быть больше 0",
+            "multiply": "Количество должно быть кратно {{value}}",
+            "required": "Укажите количество"
+          },
+          "detail": {
+            "material_name": "Материал: {{name}}",
+            "qty": "Кол-во: {{value}}"
+          }
+        },
+        "add_material": "Добавить материал",
+        "reason": {
+          "label": "Причина",
+          "placeholder": "Выберите причину"
+        },
+        "other_reason": {
+          "placeholder": "Введите причину"
+        },
+        "action": "Действие"
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "Наименование материала",
+        "available_stock": "Общий доступный запас",
+        "stock_on_activity": "Запас по мероприятию «{{activity_name}}»",
+        "selection": "Выбор"
+      }
+    }
+  },
+  "button": {
+    "send": "Отправить",
+    "reset": "Сбросить",
+    "trademark": {
+      "add": "Вариант продукта",
+      "update": "Изменить вариант продукта"
+    }
+  },
+  "modal": {
+    "reset": {
+      "title": "Подтверждение",
+      "description": "Вы уверены, что хотите удалить все введенные данные?"
+    },
+    "save": {
+      "title": "Подтверждение",
+      "description": "Вы уверены, что хотите сохранить эти данные?"
+    }
+  },
+  "drawer": {
+    "header": "Вариант продукта",
+    "stock_on_hand": "Запас в наличии",
+    "available_stock": "Доступный запас",
+    "min": "Мин.",
+    "max": "Макс."
+  }
+}

@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { GetWasteSpecificationDetailResponse } from '@/types/waste-specification';
 import { RenderDetailValue } from '@repo/ui/components/modules/RenderDetailValue';
 import { Spinner } from '@repo/ui/components/spinner';
@@ -40,21 +41,21 @@ const WasteSpecificationDetailInfo: React.FC<WasteSpecificationDetailProps> = ({
               value:
                 i18n.language === 'id'
                   ? data?.data?.wasteType.name
-                  : data?.data?.wasteType.nameEn || '-',
+                  : getLocalizedMasterName(data?.data?.wasteType.nameEn, i18n.language) || '-',
             },
             {
               label: t('wasteSpecification:detail.waste_group'),
               value:
                 i18n.language === 'id'
                   ? data?.data?.wasteGroup.name
-                  : data?.data?.wasteGroup.nameEn || '-',
+                  : getLocalizedMasterName(data?.data?.wasteGroup.nameEn, i18n.language) || '-',
             },
             {
               label: t('wasteSpecification:detail.waste_characteristic'),
               value:
                 i18n.language === 'id'
                   ? data?.data?.wasteCharacteristics.name
-                  : data?.data?.wasteCharacteristics.nameEn || '-',
+                  : getLocalizedMasterName(data?.data?.wasteCharacteristics.nameEn, i18n.language) || '-',
             },
             {
               label: t('wasteSpecification:detail.waste_bag_color'),

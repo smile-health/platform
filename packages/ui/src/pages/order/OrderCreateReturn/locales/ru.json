@@ -1,0 +1,165 @@
+{
+  "title": {
+    "form": "Сведения о заказе",
+    "list": "Таблица заказа",
+    "material_in": "Материалы в организации",
+    "meta": "Форма заказа",
+    "create": "Создание возврата",
+    "new_return": "Возврат"
+  },
+  "form": {
+    "customer_id": {
+      "label": "Получатель",
+      "placeholder": "Выберите получателя"
+    },
+    "activity_id": {
+      "label": "Выберите мероприятие",
+      "placeholder": "Выберите мероприятие",
+      "activity_entity_relation_info": "Показаны только мероприятия, которые активны в этой организации"
+    },
+    "vendor_id": {
+      "label": "Отправитель",
+      "placeholder": "Выберите отправителя"
+    },
+    "required_date": {
+      "label": "Дата возврата",
+      "placeholder": "Выберите дату"
+    },
+    "order_comment": {
+      "label": "Комментарий",
+      "placeholder": "Введите комментарий"
+    },
+    "search": {
+      "placeholder": "Поиск материала"
+    }
+  },
+  "material_table": {
+    "click_to_select": "Отметьте флажком нужный материал. Выбранные материалы появятся в таблице возврата ниже",
+    "complete_detail_transaction": "Сначала заполните сведения об операции"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "Мероприятие: {{activity}}",
+        "material_info": "Информация о материале",
+        "stock_info": {
+          "label": "Сведения о запасе",
+          "stock_on_hand": "Запас в наличии: {{stock_on_hand}}",
+          "available_stock": "Доступный запас: {{available_stock}}",
+          "min": "мин.: {{value}}",
+          "max": "макс.: {{value}}"
+        },
+        "quantity": {
+          "label": "Количество",
+          "button": {
+            "batch": {
+              "qty": "Количество по сериям",
+              "update": "Изменить серию"
+            },
+            "non_batch": {
+              "qty": "Количество",
+              "update": "Обновить количество"
+            }
+          },
+          "recommendation": "Рекомендуется: {{value}}",
+          "input": "Введите рекомендуемое количество",
+          "error": {
+            "zero": "Количество должно быть больше 0",
+            "multiply": "Количество должно быть кратно {{value}}",
+            "required": "Укажите количество"
+          },
+          "detail": {
+            "batch_code": "Код серии: {{ code }}",
+            "expired_date": "Срок годности: {{ date }}",
+            "stock_from_activity": "Запас из мероприятия: {{ activity }}",
+            "qty": "Кол-во: {{ value }}"
+          }
+        },
+        "add_material": "Добавить материал",
+        "reason": {
+          "placeholder": "Выберите причину"
+        },
+        "other_reason": {
+          "placeholder": "Введите причину"
+        },
+        "action": {
+          "label": "Действие",
+          "remove": "Убрать"
+        }
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "Наименование материала",
+        "available_stock": "Общий доступный запас",
+        "stock_on_activity": "Запас по мероприятию «{{activity_name}}»",
+        "selection": "Выбор"
+      }
+    }
+  },
+  "button": {
+    "send": "Отправить",
+    "reset": "Сбросить"
+  },
+  "modal": {
+    "companion": {
+      "title": "Заказать без сопутствующих материалов?",
+      "description": "Нажимая «Да», вы подтверждаете, что заказываете этот материал без следующих сопутствующих материалов?",
+      "button": {
+        "order": "Да, продолжить заказ"
+      }
+    },
+    "reset": {
+      "title": "Подтверждение",
+      "description": "Вы уверены, что хотите удалить все введенные данные?"
+    },
+    "save": {
+      "title": "Подтверждение",
+      "description": "Вы уверены, что хотите сохранить эти данные?"
+    }
+  },
+  "drawer": {
+    "header": "Список серий",
+    "stock_on_hand": "Запас в наличии",
+    "available_stock": "Доступный запас",
+    "take_stock_from_other_activities": {
+      "label": "Взять запас из других мероприятий:",
+      "placeholder": "Выберите мероприятие"
+    },
+    "table": {
+      "valid_material": "Серии материала",
+      "expired_material": "Серии материала с истекшим сроком годности",
+      "column": {
+        "batch_info": {
+          "label": "Информация о серии",
+          "production_date": "Дата производства: {{date}}",
+          "manufacturer": "Производитель: {{manufacturer}}",
+          "expired_date": "Срок годности:"
+        },
+        "stock_info": {
+          "label": "Сведения о запасе",
+          "stock_on_hand": "Запас в наличии: {{value}}",
+          "available_stock": "Доступный запас: {{value}}",
+          "allocated": "Зарезервировано: {{value}}"
+        },
+        "activity": {
+          "label": "Мероприятие"
+        },
+        "quantity": {
+          "label": "Количество",
+          "placeholder": "Введите количество",
+          "validation": {
+            "max": "Нельзя ввести количество больше доступного запаса",
+            "multiply": "Количество должно быть кратно {{value}}"
+          }
+        },
+        "material_status": {
+          "label": "Статус материала",
+          "placeholder": "Выберите статус"
+        }
+      },
+      "validation": "Ничего не выбрано. Проверьте добавленный материал и нажмите кнопку сохранения в серии, чтобы сохранить изменения.",
+      "empty": "Список пока пуст. Возьмите запас из других мероприятий."
+    }
+  }
+}

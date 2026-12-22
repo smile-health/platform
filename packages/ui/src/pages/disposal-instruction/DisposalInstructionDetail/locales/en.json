@@ -38,7 +38,7 @@
     "address": "Address",
     "bast_no": "Handover Report Number",
     "instruction_type": "Disposal Instruction Type",
-    "activity": "Activitiy",
+    "activity": "Activity",
     "created_at": "Created At",
     "created_by": "Created By",
     "batch_info": "Batch Info",

@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import HealthcareFacilityAssetImpl from '../../../infrastructure/database/repositories/HealthcareFacilityAssetImpl';
 import GetHealthcareFacilityAsset from '../../../application/use-cases/healthcare-facility-asset/GetHealthcareFacilityAsset';
@@ -55,7 +56,7 @@ export async function getHealthcareAssetById(req: Request, res: Response): Promi
     const useCase = new GetHealthcareAssetById(repo);
 
     const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-    const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+    const lang = masterDataLanguage(acceptLanguage);
 
     // Ambil dari query param atau body (sesuaikan kebutuhan)
     const healthcareFacilityIdParam =

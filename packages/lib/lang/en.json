@@ -131,7 +131,7 @@
   },
   "asset_vendor_type": {
     "label": {
-      "continous_temperature_monitoring": "Continous Temperature Monitoring",
+      "continous_temperature_monitoring": "Continuous Temperature Monitoring",
       "refrigerator": "Refrigerator",
       "vaccine": "Vaccine"
     }
@@ -146,7 +146,7 @@
       "repair": "Repair",
       "standby": "Standby",
       "unrepairable": "Unrepairable",
-      "unsubcribes": "Unsubcribes"
+      "unsubcribes": "Unsubscribed"
     }
   },
   "auth": {
@@ -718,7 +718,7 @@
       "immunization": "Immunization",
       "ingredient": "Ingredient",
       "packaging": "Packaging",
-      "template": "Active Subtance",
+      "template": "Active Substance",
       "variant": "Trademark"
     }
   },
@@ -898,7 +898,7 @@
       "total_per_batch": "Total per Batch",
       "updated_at": "Updated At",
       "updated_by": "Updated by (Full Name)",
-      "vehicle_platel": "Vehicle platel:",
+      "vehicle_platel": "Vehicle plate:",
       "vendor_id": "Sender ID",
       "vendor_name": "Sender Name"
     }
@@ -1222,7 +1222,7 @@
       "order_status_label": "Order Status",
       "order_type": "Order Type",
       "parent_material_id": "Parent Material ID",
-      "parent_material_name": "Active Subtance Name",
+      "parent_material_name": "Active Substance Name",
       "patient": "Patient",
       "stock_activity_name": "Taken from activities",
       "stock_allocated_qty": "Allocated Stock",
@@ -1282,7 +1282,7 @@
       "Perbedaan Stok": "Stock Differences",
       "Perpanjangan ED": "Expiry Date Extension",
       "Persediaan Mencukupi": "Sufficient Supplies",
-      "Persediaan Menipis": "Unsufficient Supplies",
+      "Persediaan Menipis": "Insufficient Supplies",
       "Recall": "Recall",
       "Rusak": "Damaged",
       "Salah Batch/ED Pesanan Diterima": "Wrong Batch/ED Order Received",
@@ -1378,7 +1378,7 @@
       "67": "-",
       "68": "-",
       "69": "-",
-      "7": "Unsufficient Supplies",
+      "7": "Insufficient Supplies",
       "70": "-",
       "71": "-",
       "72": "-",
@@ -1498,7 +1498,7 @@
   "validator": {
     "active": "{ field } is active",
     "activity_not_exist_in_material": "Activity is not exist in this material",
-    "activiyt_not_integrated": "Acitivty is not yet integrated",
+    "activiyt_not_integrated": "Activity is not yet integrated",
     "all_marked_as_read": "All {field} Have Been Marked as Read",
     "already_used": "{ field } is already in use",
     "array": "{ field } must be array format",

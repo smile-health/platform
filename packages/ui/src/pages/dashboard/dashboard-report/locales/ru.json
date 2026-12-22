@@ -1,0 +1,49 @@
+{
+  "title": {
+    "monthly": "Ежемесячный отчет",
+    "yearly": "Годовой отчет"
+  },
+  "form": {
+    "province": {
+      "label": "Провинция",
+      "placeholder": "Выберите провинцию"
+    },
+    "regency": {
+      "label": "Округ",
+      "placeholder": "Выберите округ"
+    },
+    "subdistrict": {
+      "label": "Подокруг",
+      "placeholder": "Выберите подокруг"
+    },
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Выберите мероприятие"
+    },
+    "entity": {
+      "label": "Организация",
+      "placeholder": "Выберите организацию"
+    },
+    "month-year": {
+      "label": "Месяц и год",
+      "placeholder": "Выберите месяц и год"
+    },
+    "year": {
+      "label": "Год",
+      "placeholder": "Выберите год"
+    }
+  },
+  "export_all_entities": "Экспорт по всем организациям",
+  "column": {
+    "vaccine": "Вакцины/Материалы",
+    "opening": "Запас на начало месяца",
+    "acceptance": "Получение",
+    "stock": "Запас + получение",
+    "usage": "Использование",
+    "disposal": "Уничтожение",
+    "closing": "Остаток материалов",
+    "total": "Общий охват",
+    "vaccine_ip": "IP вакцин",
+    "no": "№"
+  }
+}

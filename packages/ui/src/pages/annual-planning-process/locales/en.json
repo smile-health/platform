@@ -14,7 +14,7 @@
       "activate_selected_item": "Activate Selected Item",
       "already_activated": "Activated",
       "toast": {
-        "description": "Are you sure want to activate min max provnice for {{province}} ?",
+        "description": "Are you sure want to activate min max province for {{province}} ?",
         "success": "Min Max Activated Successfully"
       }
     },
@@ -104,7 +104,7 @@
           "placeholder": "Select program plan"
         }
       },
-      "adjustment": "Adjusment",
+      "adjustment": "Adjustment",
       "column": [
         "Health Care Name",
         "Population Adjustment",

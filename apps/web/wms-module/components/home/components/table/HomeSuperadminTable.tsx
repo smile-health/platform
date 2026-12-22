@@ -1,3 +1,5 @@
+import i18n from '@/locales/i18n';
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { CommonType } from '@/types/common';
 import { TDetailTransactionWaste } from '@/types/homepage';
 import { parseDateTime } from '@/utils/date';
@@ -253,8 +255,8 @@ export default function HomeSuperadminTable({
                       {row.treatmentOperatorName ?? '-'}
                     </Td>
                     <Td className="ui:border-e ui:border-gray-300">
-                      {row.wasteTypeName} / {row.wasteGroupName} /{' '}
-                      {row.wasteCharacteristicsName}
+                      {getLocalizedMasterName(row.wasteTypeName, i18n.language)} / {getLocalizedMasterName(row.wasteGroupName, i18n.language)} /{' '}
+                      {getLocalizedMasterName(row.wasteCharacteristicsName, i18n.language)}
                     </Td>
                     <Td className="ui:border-e ui:border-gray-300">
                       {row.wasteSource ?? '-'}

@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import WasteBagMonitoringDashboardRepositoryImpl from '../../../infrastructure/database/repositories/WasteBagMonitoringDashboardRepositoryImpl';
 import GetWasteCharacteristicsSummaryChartUseCase from '../../../application/use-cases/wastebag-monitoring-dashboard/GetWasteCharacteristicsSummaryChart';
@@ -56,7 +57,7 @@ export async function getWasteGroupSummaryChart(req: Request, res: Response) {
         } = req.query;
 
         const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const lang = masterDataLanguage(acceptLanguage);
 
         let isBagsBool: boolean | undefined;
         if (isBags) {
@@ -107,7 +108,7 @@ export async function getWasteCharacteristicsSummaryChart(req: Request, res: Res
         } = req.query;
 
         const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const lang = masterDataLanguage(acceptLanguage);
 
         let isBagsBool: boolean | undefined;
         if (isBags) {
@@ -364,7 +365,7 @@ export async function getEntityWasteBagSummaryByGroup(req: Request, res: Respons
         }
 
         const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const lang = masterDataLanguage(acceptLanguage);
 
         const repo = new WasteBagMonitoringDashboardRepositoryImpl();
         const useCase = new GetEntityWasteBagSummaryByGroupUseCase(repo);
@@ -421,7 +422,7 @@ export async function getEntityWasteBagSummaryByCharacteristics(req: Request, re
         }
 
         const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const lang = masterDataLanguage(acceptLanguage);
 
         const repo = new WasteBagMonitoringDashboardRepositoryImpl();
         const useCase = new GetEntityWasteBagSummaryByCharacteristicsUseCase(repo);
@@ -479,7 +480,7 @@ export async function getEntityWasteBagSummaryByCharacteristicsExport(req: Reque
         }
 
         const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const lang = masterDataLanguage(acceptLanguage);
 
         const repo = new WasteBagMonitoringDashboardRepositoryImpl();
         const useCase = new GetEntityWasteBagSummaryByCharacteristicsExportUseCase(repo);
@@ -549,7 +550,7 @@ export async function getDashboardMonitoringExport(req: Request, res: Response) 
         } = req.query;
 
         const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const lang = masterDataLanguage(acceptLanguage);
         const isBagsBool = isBags ? parseBoolean(isBags.toString()) : undefined;
 
         const useCase = new ExportDashboardMonitoringUseCase(new WasteBagMonitoringDashboardRepositoryImpl());

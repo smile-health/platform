@@ -1,0 +1,248 @@
+{
+  "title": {
+    "notification": "Уведомление"
+  },
+  "info": {
+    "request_accepted": "Запрос принят",
+    "request_accepted_desc": "Принят запрос на ручное взвешивание. Отправитель: {{name}}",
+    "request_rejected": "Запрос отклонен",
+    "request_rejected_desc": "Отклонен запрос на ручное взвешивание. Отправитель: {{name}}"
+  },
+  "request": {
+    "title": "Ручное взвешивание",
+    "description": "Запрос на ручное взвешивание. Отправитель: {{name}} "
+  },
+  "button": {
+    "mark_all_as_read": "Отметить все как прочитанные",
+    "contact_patient": "Связаться с пациентом",
+    "mark_as_finished": "Отметить как завершенное",
+    "action": "Действие",
+    "download": "Скачать"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "Тип уведомления",
+      "placeholder": "Выберите тип уведомления"
+    },
+    "program": {
+      "label": "Программа",
+      "placeholder": "Выберите программу",
+      "without_program": "Без программы"
+    },
+    "health_center": {
+      "label": "Центр здоровья (Puskesmas)",
+      "placeholder": "Выберите центр здоровья (Puskesmas)"
+    },
+    "receive_date": {
+      "label": "Дата получения уведомления"
+    },
+    "entity_tag": {
+      "label": "Тег организации",
+      "placeholder": "Выберите тег организации"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "Отметить все как прочитанные?"
+    },
+    "description": {
+      "mark_all": "При нажатии «Да» все уведомления будут отмечены как прочитанные."
+    }
+  },
+  "partnership.partnership_expired": {
+    "title": "Напоминание об окончании срока партнерства",
+    "message": "Срок действия договора о партнерстве истекает {{dayText}}, {{expiryDate}}. Проверьте договор и при необходимости продлите его."
+  },
+  "partnership.partnership_expired_exceed": {
+    "title": "Срок партнерства истек",
+    "message": "Срок действия договора о партнерстве истек {{expiryDate}}."
+  },
+  "partnership.partnership_created": {
+    "title": "Создано новое партнерство",
+    "message": "Заключен новый договор о партнерстве. Стороны: {{healthcareFacility}} и {{thirdParty}}."
+  },
+  "partnership.partnership_updated": {
+    "title": "Партнерство обновлено",
+    "message": "Договор о партнерстве обновлен. Проверьте актуальные сведения."
+  },
+  "partnership.partnership_compliance_alert": {
+    "title": "Предупреждение о соблюдении условий партнерства",
+    "message": "В договоре выявлены несоответствия требованиям, необходима проверка."
+  },
+  "waste_bag.waste_bag_residue_created": {
+    "title": "Создан мешок с остаточными отходами",
+    "message": "Создан новый мешок с остаточными отходами."
+  },
+  "waste_bag.waste_bag_domestic_created": {
+    "title": "Создан мешок с бытовыми отходами",
+    "message": "Создан новый мешок с бытовыми отходами."
+  },
+  "waste_bag.waste_bag_in_temporary_storage": {
+    "title": "Отходы помещены на временное хранение",
+    "message": "Мешок с отходами помещен на временное хранение."
+  },
+  "waste_bag.waste_bag_out_temporary_storage": {
+    "title": "Отходы изъяты из временного хранения",
+    "message": "Мешок с отходами изъят из временного хранения."
+  },
+  "waste_bag.waste_bag_temporary_storage_expired": {
+    "title": "Срок временного хранения истек",
+    "message": "Превышен максимально допустимый срок временного хранения мешка с отходами."
+  },
+  "waste_bag.waste_bag_in_cold_storage": {
+    "title": "Отходы помещены на холодильное хранение",
+    "message": "Мешок с отходами помещен на холодильное хранение."
+  },
+  "waste_bag.waste_bag_out_cold_storage": {
+    "title": "Отходы изъяты из холодильного хранения",
+    "message": "Мешок с отходами изъят из холодильного хранения."
+  },
+  "waste_bag.waste_bag_cold_storage_expired": {
+    "title": "Срок холодильного хранения истек",
+    "message": "Превышен максимально допустимый срок холодильного хранения мешка с отходами."
+  },
+  "waste_bag_group.waste_bag_group_in_temporary_storage": {
+    "title": "Группа отходов на временном хранении",
+    "message": "Группа отходов помещена на временное хранение."
+  },
+  "waste_bag_group.waste_bag_group_out_temporary_storage": {
+    "title": "Группа отходов изъята из временного хранения",
+    "message": "Группа отходов изъята из временного хранения."
+  },
+  "waste_bag_group.waste_bag_group_temporary_storage_expired": {
+    "title": "Срок временного хранения группы отходов истек",
+    "message": "Превышен максимально допустимый срок временного хранения группы отходов."
+  },
+  "waste_bag_group.waste_bag_group_in_cold_storage": {
+    "title": "Группа отходов на холодильном хранении",
+    "message": "Группа отходов помещена на холодильное хранение."
+  },
+  "waste_bag_group.waste_bag_group_out_cold_storage": {
+    "title": "Группа отходов изъята из холодильного хранения",
+    "message": "Группа отходов изъята из холодильного хранения."
+  },
+  "waste_bag_group.waste_bag_group_cold_storage_expired": {
+    "title": "Срок холодильного хранения группы отходов истек",
+    "message": "Превышен максимально допустимый срок холодильного хранения группы отходов."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfill_in_process": {
+    "title": "Внутреннее захоронение выполняется",
+    "message": "Выполняется внутреннее захоронение группы отходов."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfilled": {
+    "title": "Внутреннее захоронение завершено",
+    "message": "Внутреннее захоронение группы отходов выполнено."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerate_in_process": {
+    "title": "Сжигание выполняется",
+    "message": "Выполняется сжигание группы отходов."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerated": {
+    "title": "Сжигание завершено",
+    "message": "Группа отходов сожжена."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilise_in_process": {
+    "title": "Стерилизация выполняется",
+    "message": "Выполняется стерилизация группы отходов."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilised": {
+    "title": "Стерилизация завершена",
+    "message": "Группа отходов простерилизована."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled_in_process": {
+    "title": "Внешнее захоронение выполняется",
+    "message": "Выполняется внешнее захоронение группы отходов."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled": {
+    "title": "Внешнее захоронение завершено",
+    "message": "Внешнее захоронение группы отходов выполнено."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled_in_process": {
+    "title": "Переработка выполняется",
+    "message": "Выполняется переработка группы отходов."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled": {
+    "title": "Переработка завершена",
+    "message": "Группа отходов переработана."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed_in_process": {
+    "title": "Уничтожение выполняется",
+    "message": "Выполняется уничтожение группы отходов."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed": {
+    "title": "Уничтожение завершено",
+    "message": "Группа отходов уничтожена."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_follow_up": {
+    "title": "Требуется контроль перевозки",
+    "message": "Проверьте статус перевозки группы отходов."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_handover": {
+    "title": "Передача отходов завершена",
+    "message": "Группа отходов передана. Номер транспортного средства: {{vehicleNumber}}."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_pickup": {
+    "title": "Вывоз отходов запланирован",
+    "message": "Запланирован вывоз группы отходов перевозчиком."
+  },
+  "waste_bag_group_transport.waste_bag_group_handover_to_treatment": {
+    "title": "Передача отходов на внешнее обезвреживание",
+    "message": "Перевозчик передал отходы третьей стороне. Групп отходов: {{totalData}}."
+  },
+  "waste_bag_group_treatment.waste_bag_group_treatment_receivment": {
+    "title": "Отходы приняты предприятием по обезвреживанию",
+    "message": "Группа отходов принята предприятием по обезвреживанию."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_end_status": {
+    "title": "Жизненный цикл отходов завершен",
+    "message": "Обработка группы отходов завершена. Статус: {{status}}."
+  },
+  "manual_request.manual_request_created": {
+    "title": "Запрос на ручное взвешивание отправлен",
+    "message": "Отправлен запрос на ручное взвешивание."
+  },
+  "manual_request.manual_request_approved": {
+    "title": "Запрос на ручное взвешивание утвержден",
+    "message": "Запрос на ручное взвешивание утвержден. Утвердил: {{name}}."
+  },
+  "manual_request.manual_request_rejected": {
+    "title": "Запрос на ручное взвешивание отклонен",
+    "message": "Запрос на ручное взвешивание отклонен. Отклонил: {{name}}."
+  },
+  "asset.asset_inactive": {
+    "title": "Обнаружено неактивное оборудование",
+    "message": "Оборудование {{assetName}} сейчас неактивно. Проверьте его статус."
+  },
+  "asset.asset_warranty_expired": {
+    "title": "Напоминание об окончании гарантии на оборудование",
+    "message": "Гарантия на оборудование {{assetName}} истекает {{expiryDate}}."
+  },
+  "asset.asset_calibration_due": {
+    "title": "Требуется калибровка оборудования",
+    "message": "Оборудование {{assetName}} требует калибровки. Дата: {{calibrationDate}}."
+  },
+  "waste.waste_status_changed": {
+    "title": "Статус отходов обновлен",
+    "message": "Статус мешка с отходами изменен: {{oldStatus}} → {{newStatus}}."
+  },
+  "waste.waste_accumulated_update": {
+    "title": "Ежедневные данные о накоплении отходов",
+    "message": "Всего накопленных отходов обработано сегодня: {{summaryData}}."
+  },
+  "bast.create_request": {
+    "title": "Запрошен номер BAST",
+    "message": "Акт BAST с номером {{bastNo}} готов к проверке."
+  },
+  "waste_classification.deleted": {
+    "title": "Классификация отходов деактивирована",
+    "message": "Классификация отходов с ID {{id}} деактивирована"
+  },
+  "waste_hierarchy.deleted": {
+    "title": "Иерархия отходов деактивирована",
+    "message": "Иерархия отходов с ID {{id}} деактивирована"
+  },
+  "waste_bag.waste_bag_in_external_temporary_storage": {
+    "title": "Отходы помещены на внешнее временное хранение",
+    "message": "Группа отходов помещена на внешнее временное хранение"
+  }
+}

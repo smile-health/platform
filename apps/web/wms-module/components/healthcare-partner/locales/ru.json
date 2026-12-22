@@ -1,0 +1,95 @@
+{
+  "list": {
+    "list": "Партнер-медучреждение",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск по статусу партнерства"
+      },
+      "healthcare_partner": {
+        "label": "Медицинское учреждение",
+        "placeholder": "Выберите медицинское учреждение"
+      },
+      "partnership_status": {
+        "label": "Статус партнерства",
+        "placeholder": "Выберите статус партнерства"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "partnership_type": "Тип партнерства",
+      "healthcare_facility": "Медицинское учреждение",
+      "company_name": "Наименование компании",
+      "entity_name": "Наименование организации",
+      "contract_start_date": "Дата начала договора",
+      "contract_end_date": "Дата окончания договора",
+      "partnership_status": "Статус партнерства",
+      "pic_name": "ФИО ответственного лица",
+      "phone_number": "Номер телефона",
+      "position": "Должность",
+      "price_kg": "Цена/кг",
+      "province": "Провинция",
+      "city": "Город",
+      "address": "Адрес",
+      "latitude": "Широта",
+      "longitude": "Долгота",
+      "last_updated": "Последнее обновление",
+      "waste_characteristic": "Характеристика отходов",
+      "action": "Действие"
+    }
+  },
+  "title": {
+    "partnership": "Партнер-медучреждение",
+    "list": "Список партнеров-медучреждений"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "Та же компания?"
+    },
+    "partnership_type": {
+      "label": "Тип партнерства",
+      "placeholder": "Выберите тип партнерства"
+    },
+    "company_name": {
+      "label": "Наименование компании",
+      "placeholder": "Выберите наименование компании"
+    },
+    "healthcare_partner": {
+      "label": "Медучреждение-клиент",
+      "placeholder": "Выберите медицинское учреждение"
+    },
+    "pic_name": {
+      "label": "ФИО ответственного лица",
+      "placeholder": "Введите ФИО ответственного лица"
+    },
+    "phone_number": {
+      "label": "Номер телефона",
+      "placeholder": "Введите номер телефона"
+    },
+    "position": {
+      "label": "Должность",
+      "placeholder": "Введите должность"
+    },
+    "price_kg": {
+      "label": "Цена/кг",
+      "placeholder": "Введите цену/кг"
+    },
+    "contract_start_date": {
+      "label": "Дата начала договора",
+      "placeholder": "Введите дату начала договора"
+    },
+    "contract_end_date": {
+      "label": "Дата окончания договора",
+      "placeholder": "Введите дату окончания договора"
+    },
+    "partnership_status": {
+      "label": "Статус партнерства",
+      "placeholder": "Выберите статус партнерства"
+    }
+  },
+  "detail": {
+    "healthcare_partner_info": "Информация о медицинском учреждении"
+  }
+}

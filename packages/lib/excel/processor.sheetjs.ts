@@ -27,6 +27,10 @@ export class SheetJSProcessor extends MinioExcelProcessor implements IExcelProce
     this.workbook = XLSX.read(buffer, { type: "buffer" });
   }
 
+  public hasSheet(sheetName: string): boolean {
+    return !!this.workbook?.Sheets[sheetName];
+  }
+
   public async loadFromFile(path: string) {
     const fileBuffer = fs.readFileSync(path);
     this.workbook = XLSX.read(fileBuffer, { type: "buffer" });

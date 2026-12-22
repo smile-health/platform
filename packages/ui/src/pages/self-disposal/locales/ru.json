@@ -1,0 +1,161 @@
+{
+  "title": "Самостоятельное уничтожение",
+  "create_title": "Создание самостоятельного уничтожения",
+  "tab": {
+    "list": "Список самостоятельных уничтожений",
+    "create": "Создать"
+  },
+  "filter": {
+    "all_placeholder": "Все",
+    "activity": "Мероприятие",
+    "material_type": "Тип материала",
+    "material_hirearchy": "Шаблон продукта",
+    "transaction_type": "Тип операции",
+    "transaction_reason": "Причина",
+    "created_from": "Создано с",
+    "created_to": "Создано по",
+    "created_at": "Дата создания",
+    "entity_tag": "Тег организации",
+    "primary_vendor": "Основной поставщик",
+    "province": "Провинция",
+    "city": "Город/округ",
+    "primary_health_care": "Центр здоровья (Puskesmas)",
+    "flow": "Метод уничтожения",
+    "search": "Поиск",
+    "reason": "Причина"
+  },
+  "placeholder": {
+    "activity": "Поиск мероприятия",
+    "material_type": "Поиск типа материала",
+    "material": "Поиск по наименованию материала",
+    "entity": "Поиск по наименованию организации",
+    "entity_tag": "Выберите тег организации",
+    "province": "Выберите провинцию",
+    "city": "Выберите город/округ",
+    "primary_health_care": "Выберите центр здоровья (Puskesmas)",
+    "primary_vendor": "Выберите основного поставщика",
+    "reason": "Выберите причину",
+    "flow": "Выберите метод уничтожения"
+  },
+  "table": {
+    "entity": "Организация",
+    "activity": "Мероприятие",
+    "material_info": "Информация о материале",
+    "transaction_reason": "Причина",
+    "opening_stock": "Начальный запас (доз/шт.)",
+    "operation": "Действие",
+    "self_disposal_info": "Сведения о самостоятельном уничтожении",
+    "disposal_number": "Номер уничтожения",
+    "quantity": "Количество (доз/шт.)",
+    "self_disposal_qty": "Кол-во самостоятельно уничтоженного (доз/шт.)",
+    "disposal_method": "Метод уничтожения",
+    "closing_stock": "Конечный запас (доз/шт.)",
+    "created_at": "Дата создания",
+    "created_by": "Создал",
+    "device_type": "Тип устройства",
+    "batch_of": "Серии из",
+    "detail_of": "Сведения из",
+    "take_activity_from": "Взято из мероприятия",
+    "batch_id": "ID серии",
+    "production_date": "Дата производства (дд/мм/гггг)",
+    "manufacturer": "Производитель",
+    "expired_date": "Срок годности (дд/мм/гггг)",
+    "description": "Примечания",
+    "disposal_report_number": "Номер акта об уничтожении",
+    "comment": "Комментарий",
+    "see_batch": "Посмотреть серии",
+    "close": "Закрыть"
+  },
+  "material_type": {
+    "vaccine": "Вакцина",
+    "logistic_bhp": "Расходные материалы (BHP)"
+  },
+  "order_status": {
+    "shipped": "Отправлен",
+    "fulfilled": "Выполнен",
+    "cancelled": "Отменен",
+    "not_yet_received": "Еще не получено"
+  },
+  "to": "До",
+  "from": "От",
+  "mobile_phone": "Мобильный телефон",
+  "web": "Веб",
+  "create": {
+    "disposal_detail": "Сведения об уничтожении",
+    "entity": {
+      "label": "Организация",
+      "placeholder": "Выберите организацию"
+    },
+    "activity": {
+      "label": "Выберите мероприятие",
+      "placeholder": "Выберите мероприятие",
+      "note": "Отображаются только мероприятия, которые еще активны в этой организации"
+    },
+    "flow": {
+      "label": "Метод уничтожения",
+      "placeholder": "Выберите метод уничтожения"
+    },
+    "title_material_select": "Материалы в организации «{{entity_name}}»",
+    "caption_choose_material": "Нажмите на строку таблицы, чтобы выбрать материал",
+    "search_material": "Поиск материала",
+    "material_table": {
+      "material_name": "Наименование материала",
+      "stock_of_disposal": "Запас: {{value}}"
+    },
+    "disposal_table": {
+      "material_info": "Информация о материале",
+      "title": "Таблица уничтожения",
+      "activity": "Мероприятие",
+      "stock_of_disposal": "Всего списано",
+      "quantity": "Количество",
+      "action": "Действие"
+    },
+    "disposal_batch_table": {
+      "title": "Количество",
+      "title_batch": "Количество по сериям",
+      "batch_info": "Информация о серии",
+      "batch_id": "ID серии",
+      "production_date": "Дата производства",
+      "manufacturer": "Производитель",
+      "expired_date": "Срок годности",
+      "stock_from_discard": "Внутреннее списание",
+      "qty_stock_from_discard": "Кол-во самостоятельно уничтоженного (внутренний запас)",
+      "quantity": "Количество",
+      "stock_from_received": "Внешнее списание",
+      "qty_stock_from_received": "Кол-во самостоятельно уничтоженного (внешний запас)",
+      "take_from_another_activity": "Взять из другого мероприятия",
+      "enter_qty": "Введите количество"
+    },
+    "validation": {
+      "material_items": "Ничего не выбрано. Проверьте добавленный материал и нажмите кнопку сохранения в серии, чтобы сохранить изменения.",
+      "quantity_must_multiply": "Количество должно быть кратно {{number}}",
+      "required_materials": "Материалы еще не добавлены",
+      "max_qty": "Количество не может превышать доступный запас",
+      "min_qty": "Количество должно быть больше 0"
+    },
+    "warning_changes": [
+      "Вы уверены, что хотите это убрать?",
+      "Вся информация, введенная для этого материала, будет потеряна."
+    ],
+    "comment": "Комментарий",
+    "placeholder_comment": "Введите комментарий...",
+    "disposal_report_number": "Номер акта об уничтожении",
+    "placeholder_disposal_report_number": "Введите номер акта об уничтожении",
+    "send": "Отправить",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "add": "Добавить",
+    "action": {
+      "add_batch_quantity": "Количество по сериям",
+      "update_batch_quantity": "Обновить количество по сериям",
+      "add_detail_quantity": "Подробности",
+      "update_detail_quantity": "Изменить сведения"
+    }
+  },
+  "reset": {
+    "description": "Вы уверены, что хотите удалить все введенные данные?"
+  },
+  "toast": {
+    "create_success": "Самостоятельное уничтожение создано"
+  }
+}

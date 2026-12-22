@@ -1,0 +1,76 @@
+{
+  "title": "Список заказов",
+  "tab": {
+    "all": "Все",
+    "vendor": "Отправитель",
+    "customer": "Получатель"
+  },
+  "create": {
+    "title": "Создать",
+    "order": "Заказ",
+    "distribution": "Распределение",
+    "return": "Возврат",
+    "central": "Централизованное распределение",
+    "relocation": "Перераспределение"
+  },
+  "form": {
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Выберите мероприятие"
+    },
+    "date_range": {
+      "label": "Период"
+    },
+    "order_number": {
+      "label": "Номер заказа",
+      "placeholder": "Введите номер заказа"
+    },
+    "status": {
+      "label": "Статус",
+      "placeholder": "Выберите статус"
+    },
+    "delivery": {
+      "label": "Тип доставки",
+      "placeholder": "Выберите тип доставки"
+    },
+    "type": {
+      "label": "Тип заказа",
+      "placeholder": "Выберите тип заказа"
+    },
+    "integration_type": {
+      "label": "Тип интеграции",
+      "placeholder": "Выберите тип интеграции"
+    },
+    "entity_tag": {
+      "label": "Тег организации",
+      "placeholder": "Выберите тег организации"
+    },
+    "province": {
+      "label": "Провинция",
+      "placeholder": "Выберите провинцию"
+    },
+    "district": {
+      "label": "Город/округ",
+      "placeholder": "Выберите город/округ"
+    },
+    "primary": {
+      "vendor": {
+        "label": "Основной поставщик",
+        "placeholder": "Выберите основного поставщика"
+      },
+      "health_care": {
+        "label": "Центр здоровья (Puskesmas)",
+        "placeholder": "Выберите центр здоровья (Puskesmas)"
+      }
+    }
+  },
+  "column": {
+    "order_number": "Номер заказа",
+    "activity": "Мероприятие",
+    "vendor": "Отправитель",
+    "created": "Создал",
+    "customer": "Получатель",
+    "device": "Тип устройства",
+    "action": "Действие"
+  }
+}

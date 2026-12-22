@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "Список мониторинга температуры хранения"
+  },
+  "filter": {
+    "search": {
+      "label": "Поиск",
+      "placeholder": "Поиск по серийному номеру"
+    },
+    "asset_type": {
+      "label": "Тип оборудования",
+      "placeholder": "Выберите тип оборудования"
+    },
+    "manufacturer": {
+      "label": "Производитель",
+      "placeholder": "Выберите производителя"
+    },
+    "asset_relation": {
+      "label": "Связь",
+      "placeholder": "Выберите связь"
+    },
+    "operational_status": {
+      "label": "Рабочее состояние",
+      "placeholder": "Выберите рабочее состояние"
+    },
+    "device_status": {
+      "label": "Статус устройства",
+      "placeholder": "Выберите статус устройства"
+    },
+    "entity_tag": {
+      "label": "Тег организации",
+      "placeholder": "Выберите тег организации"
+    },
+    "temperature_filter": {
+      "label": "Фильтр температуры",
+      "placeholder": "Выберите фильтр температуры"
+    },
+    "asset_model": {
+      "label": "Модель оборудования",
+      "placeholder": "Выберите модель оборудования"
+    }
+  },
+  "table": {
+    "title": "Список мониторинга температуры хранения",
+    "column": {
+      "no": "№",
+      "asset_name": "Наименование оборудования",
+      "asset_type": "Тип оборудования",
+      "temperature_humidity": "Температура и влажность",
+      "temperature": "Температура",
+      "connection_power": "Подключение и питание",
+      "operational_status": "Рабочее состояние",
+      "not_related": "Еще не связано",
+      "not_detected": "Не обнаружено",
+      "device_status": "Статус устройства"
+    }
+  },
+  "temperature_status": {
+    "normal": "Норма",
+    "above_threshold": "Выше порога",
+    "below_threshold": "Ниже порога"
+  }
+}

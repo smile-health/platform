@@ -1,0 +1,44 @@
+{
+  "monitoring_device": "устройство мониторинга",
+  "text": {
+    "online": "В сети",
+    "offline": "Не в сети"
+  },
+  "data": {
+    "asset_type": "Тип оборудования",
+    "temperature_threshold": "Порог температуры",
+    "asset_model_name": "Наименование модели оборудования",
+    "capacity": "Емкость",
+    "manufacturer": "Производитель",
+    "vendor": "Поставщик",
+    "serial_number": "Серийный номер",
+    "production_year": "Год производства",
+    "operational_status": "Рабочее состояние",
+    "entity": "Организация",
+    "person_in_charge": "Ответственное лицо",
+    "budget_year": "Бюджетный год",
+    "budget_source": "Источник финансирования",
+    "communication_provider": "Оператор связи",
+    "device_status": "Статус устройства"
+  },
+  "table": {
+    "column": {
+      "no": "№",
+      "asset_name": "Наименование оборудования",
+      "device_status": "Статус устройства",
+      "operational_status": "Рабочее состояние",
+      "updated_by": "Обновил",
+      "action": "Действие",
+      "operational_asset_name": "Наименование эксплуатируемого оборудования",
+      "sensor": "Датчики",
+      "asset_temperature": "Температура оборудования"
+    }
+  },
+  "field": {
+    "serial_number": {
+      "label": "Серийный номер",
+      "placeholder": "Введите серийный номер",
+      "maxLength": 255
+    }
+  }
+}

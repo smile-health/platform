@@ -4,6 +4,7 @@ import { initReactI18next } from "react-i18next";
 import en from "./en";
 import id from "./id";
 import ar from "./ar";
+import ru from "./ru";
 import { registerDayjsLocales } from "../utils/dayjs-locale";
 
 // Dipanggil eksplisit: packages/ui ditandai sideEffects-free, jadi import
@@ -14,6 +15,7 @@ const resources = {
   en,
   id,
   ar,
+  ru,
 } as const;
 
 i18n

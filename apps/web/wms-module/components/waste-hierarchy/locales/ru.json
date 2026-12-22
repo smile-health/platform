@@ -1,0 +1,129 @@
+{
+  "list": {
+    "list": "Иерархия отходов",
+    "tab": {
+      "waste_type": "Тип отходов",
+      "waste_group": "Группа отходов",
+      "waste_characteristic": "Характеристика отходов"
+    },
+    "filter": {
+      "waste_type": {
+        "search": {
+          "label": "Поиск",
+          "placeholder": "Поиск типа отходов"
+        },
+        "waste_type": {
+          "label": "Тип отходов",
+          "placeholder": "Выберите тип отходов"
+        }
+      },
+      "waste_group": {
+        "search": {
+          "label": "Поиск",
+          "placeholder": "Поиск группы отходов"
+        },
+        "waste_group": {
+          "label": "Группа отходов",
+          "placeholder": "Выберите группу отходов"
+        }
+      },
+      "waste_characteristic": {
+        "search": {
+          "label": "Поиск",
+          "placeholder": "Поиск характеристики отходов"
+        }
+      },
+      "is_active": {
+        "label": "Статус",
+        "placeholder": "Выберите статус"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "waste_type": "Тип отходов",
+      "waste_group": "Группа отходов",
+      "waste_characteristic": "Характеристика отходов",
+      "residue": "Остаточные отходы",
+      "description": "Описание",
+      "status": "Статус",
+      "updated_at": "Обновлено",
+      "updated_by": "Обновил",
+      "action": "Действие",
+      "is_active": {
+        "0": "Неактивно",
+        "1": "Активно"
+      }
+    },
+    "action": {
+      "activate": {
+        "title": "Активировать"
+      },
+      "deactivate": {
+        "title": "Деактивировать"
+      }
+    },
+    "button": {
+      "add_waste_type": "Добавить тип отходов",
+      "add_waste_group": "Добавить группу отходов",
+      "add_waste_characteristic": "Добавить характеристику отходов"
+    }
+  },
+  "title": {
+    "waste_type": "Тип отходов",
+    "waste_group": "Группа отходов",
+    "waste_characteristic": "Характеристика отходов",
+    "list_waste_type": "Список типов отходов",
+    "list_waste_group": "Список групп отходов",
+    "list_waste_characteristic": "Список характеристик отходов",
+    "create_waste_type": "Тип отходов",
+    "create_waste_group": "Группа отходов",
+    "create_waste_characteristic": "Характеристика отходов",
+    "explain_waste_classification": "Описание классификации отходов"
+  },
+  "action": {
+    "activate": {
+      "button": "Активировать",
+      "confirmation": "Активировать этот продукт?"
+    },
+    "deactivate": {
+      "button": "Деактивировать",
+      "confirmation": "Деактивировать этот продукт?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Шаблон продукта",
+    "trademark": "Вариант продукта",
+    "non_hierarchy": "Без иерархии"
+  },
+  "form": {
+    "waste_group": {
+      "label": "Группа отходов",
+      "placeholder": "Введите группу отходов",
+      "placeholder_select": "Выберите группу отходов"
+    },
+    "waste_type": {
+      "label": "Тип отходов",
+      "placeholder": "Введите тип отходов",
+      "placeholder_select": "Выберите тип отходов"
+    },
+    "waste_characteristic": {
+      "label": "Характеристика отходов",
+      "placeholder": "Введите характеристику отходов"
+    },
+    "status": {
+      "label": "Статус",
+      "active": "Активно",
+      "non_active": "Неактивно"
+    },
+    "description": {
+      "label": "Описание",
+      "placeholder": "Введите описание"
+    }
+  },
+  "information": {
+    "title": "Иерархия отходов",
+    "description": "Иерархия отходов позволяет классифицировать, регистрировать и отслеживать данные об отходах по типу, группе и характеристикам, а также управлять ими."
+  }
+}

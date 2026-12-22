@@ -1,3 +1,4 @@
+import { toIntlLocale } from '@repo/ui/utils/locale';
 import { formatAllowedVehicleTypes } from '@/components/waste-specification/utils/helper';
 import i18n from '@/locales/i18n';
 import { TPartnershipVehicle } from '@/types/partnership-vehicle';
@@ -42,7 +43,7 @@ export const columnsVehicleTable = (
       const num = Number(original.capacityInKgs);
       if (isNaN(num)) return '0';
 
-      return new Intl.NumberFormat(i18n.language === 'id' ? 'id-ID' : 'en-US', {
+      return new Intl.NumberFormat(toIntlLocale(i18n.language), {
         minimumFractionDigits: 3,
         maximumFractionDigits: 3,
       }).format(num);

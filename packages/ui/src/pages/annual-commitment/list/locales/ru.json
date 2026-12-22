@@ -1,0 +1,43 @@
+{
+  "title": "Годовое обязательство",
+  "table": {
+    "title": "Список годовых обязательств",
+    "column": {
+      "no": "Нет",
+      "contract_number": "Номер договора",
+      "year": "Год",
+      "material": "Материал",
+      "supplier": "Поставщик",
+      "lastUpdatedAt": "Последнее обновление",
+      "action": "Действие"
+    }
+  },
+  "button": {
+    "create": "Добавить годовое обязательство",
+    "import": "Импорт",
+    "export": "Экспорт",
+    "downloadTemplate": "Скачать шаблон"
+  },
+  "field": {
+    "contract_number": {
+      "label": "Номер договора",
+      "placeholder": "Выберите номер контракта"
+    },
+    "year": {
+      "label": "Год",
+      "placeholder": "Введите текст для поиска"
+    },
+    "materialName": {
+      "label": "Наименование материала",
+      "placeholder": "Выберите наименование материала"
+    },
+    "supplier": {
+      "label": "Поставщик",
+      "placeholder": "Выберите поставщика"
+    },
+    "provinceReceiver": {
+      "label": "Провинция-получатель",
+      "placeholder": "Выберите провинцию-получателя"
+    }
+  }
+}

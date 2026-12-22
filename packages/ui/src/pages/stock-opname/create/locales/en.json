@@ -136,7 +136,7 @@
       "validation": {
         "production_date": "Production date cannot be later than today",
         "expired_date": "Expiration date cannot be less than today",
-        "batch_code_alread_exist": "Batch code alread exist",
+        "batch_code_alread_exist": "Batch code already exists",
         "activity_alread_exist": "Can not add new batch with same activity"
       }
     },

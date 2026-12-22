@@ -15,7 +15,9 @@
     "docs:dev": "pnpm --filter docs dev",
     "docs:build": "pnpm --filter docs build",
     "i18n:pull": "node scripts/i18n-pull.mjs",
-    "test:i18n-pull": "node --test scripts/i18n-pull.test.mjs"
+    "test:i18n-pull": "node --test scripts/i18n-pull.test.mjs",
+    "i18n:check": "node scripts/i18n-check.mjs",
+    "test:i18n": "node --test scripts/i18n-pull.test.mjs scripts/i18n-check.test.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

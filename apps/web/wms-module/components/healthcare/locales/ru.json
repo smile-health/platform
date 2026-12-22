@@ -1,0 +1,165 @@
+{
+  "list": {
+    "list": "Управление оборудованием медучреждений",
+    "tab": {
+      "list": "Список организаций",
+      "create": "Добавить организацию"
+    },
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск модели"
+      },
+      "healthcare_facility": {
+        "label": "Медицинское учреждение",
+        "placeholder": "Выберите медицинское учреждение"
+      },
+      "asset_type": {
+        "label": "Тип оборудования",
+        "placeholder": "Выберите тип оборудования"
+      },
+      "manufacture": {
+        "label": "Производитель",
+        "placeholder": "Выберите производителя"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "healthcare_facility": "Медицинское учреждение",
+      "asset_type": "Тип оборудования",
+      "manufacture": "Производитель",
+      "model": "Модель",
+      "asset_id": "ID оборудования",
+      "sync_status": "Синхронизация",
+      "last_maintenance": "Последнее техобслуживание",
+      "last_calibration": "Последняя калибровка",
+      "asset_status": "Статус",
+      "year_production": "Год производства",
+      "warranty_start": "Дата начала гарантии",
+      "warranty_end": "Дата окончания гарантии",
+      "action": "Действие"
+    },
+    "column_maintenance": {
+      "operator_name": "Имя оператора",
+      "maintenance_date": "Дата техобслуживания"
+    },
+    "column_calibration": {
+      "operator_name": "Имя оператора",
+      "calibration_start_date": "Дата начала калибровки",
+      "calibration_end_date": "Дата окончания калибровки"
+    },
+    "button": {
+      "add": "Добавить оборудование медучреждения"
+    }
+  },
+  "title": {
+    "healthcare": "Оборудование медучреждения",
+    "list": "Список оборудования медучреждений",
+    "create": "Добавление оборудования медучреждения",
+    "edit": "Изменение оборудования медучреждения"
+  },
+  "title_asset_activity": {
+    "maintenance": "Работы по техобслуживанию",
+    "calibration": "Работы по калибровке"
+  },
+  "action": {
+    "activate": {
+      "button": "Активировать",
+      "confirmation": "Активировать этот продукт?"
+    },
+    "deactivate": {
+      "button": "Деактивировать",
+      "confirmation": "Деактивировать этот продукт?"
+    }
+  },
+  "button": {
+    "add_maintenance": "Добавить техобслуживание",
+    "add_calibration": "Добавить калибровку"
+  },
+  "form": {
+    "healthcare_facility": {
+      "label": "Медицинское учреждение",
+      "placeholder": "Выберите медицинское учреждение",
+      "validation": {
+        "required": "Укажите медицинское учреждение"
+      }
+    },
+    "asset_type": {
+      "label": "Тип оборудования",
+      "placeholder": "Выберите тип оборудования",
+      "validation": {
+        "required": "Укажите тип оборудования"
+      }
+    },
+    "manufacture": {
+      "label": "Производитель",
+      "placeholder": "Выберите производителя",
+      "validation": {
+        "required": "Укажите производителя"
+      }
+    },
+    "model": {
+      "label": "Модель",
+      "placeholder": "Выберите модель",
+      "validation": {
+        "required": "Укажите модель"
+      }
+    },
+    "asset_id": {
+      "label": "ID оборудования",
+      "placeholder": "Введите ID оборудования"
+    },
+    "asset_status": {
+      "label": "Статус оборудования",
+      "placeholder": "Введите статус оборудования"
+    },
+    "sync": {
+      "label": "Синхронизация"
+    },
+    "year_production": {
+      "label": "Год производства",
+      "placeholder": "Введите год производства (например: 2024)"
+    },
+    "warranty_start": {
+      "label": "Дата начала гарантии",
+      "placeholder": "Введите дату начала гарантии"
+    },
+    "warranty_end": {
+      "label": "Дата окончания гарантии",
+      "placeholder": "Введите дату окончания гарантии"
+    }
+  },
+  "form_asset_activity": {
+    "operator_name": {
+      "label": "Имя оператора",
+      "placeholder": "Введите имя оператора"
+    },
+    "calibration_start_date": {
+      "label": "Дата начала калибровки",
+      "placeholder": "Выберите дату"
+    },
+    "calibration_end_date": {
+      "label": "Дата окончания калибровки",
+      "placeholder": "Выберите дату"
+    },
+    "maintenance_date": {
+      "label": "Дата техобслуживания",
+      "placeholder": "Выберите дату"
+    }
+  },
+  "detail": {
+    "title": "Об оборудовании медучреждения",
+    "calibration_act": "Работы по калибровке",
+    "maintenance_act": "Работы по техобслуживанию"
+  },
+  "asset_status": {
+    "OPERATIONAL": "Исправно",
+    "UNDER_MAINTAINENCE": "В ремонте",
+    "OUT_OF_SERVICE": "Повреждено",
+    "IDLE": "В резерве",
+    "NEED_REPAIR": "Требует ремонта",
+    "RETIRED": "Утилизировано"
+  }
+}

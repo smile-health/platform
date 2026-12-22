@@ -36,7 +36,7 @@ export const useProgramPlanRatioData = (filter: Filter) => {
   const rows = useMemo(() => {
     return (
       apiData?.data.map((item: ProgramPlanMaterialRatioItem, index: number) => {
-        const locale = language === 'id' ? 'id-ID' : 'en-US'
+        const locale = language === 'en' ? 'en-US' : language
         const leftQty = Number(item.from_material_qty).toLocaleString(toIntlLocale(locale))
         const rightQty = Number(item.to_material_qty).toLocaleString(toIntlLocale(locale))
 

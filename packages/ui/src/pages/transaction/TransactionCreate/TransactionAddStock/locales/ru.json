@@ -1,0 +1,78 @@
+{
+  "title": "Операция",
+  "transaction_form": "Форма операции",
+  "transaction_detail": "Сведения об операции",
+  "select_activity": "Выберите мероприятие",
+  "placeholder_select_activity": "Выберите мероприятие",
+  "caption_activity": "Показаны только мероприятия, которые активны в этой организации",
+  "entity_name": "Наименование организации",
+  "select_entity": "Выберите наименование организации",
+  "transaction_type": "Тип операции",
+  "select_transaction_type": "Выберите тип операции",
+  "transaction_table": "Таблица операции",
+  "send": "Отправить",
+  "reset": "Сбросить",
+  "select_reason": "Выберите причину",
+  "enter_reason": "Введите причину",
+  "batch": "Серия",
+  "detail": "Подробности",
+  "add_material": "Добавить материал",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "from": "От",
+  "select_status": "Выберите статус",
+  "delete": "Убрать",
+  "max": "макс.",
+  "close": "Закрыть",
+  "enter_qty": "Введите количество",
+  "choose_manufacture": "Выберите производителя",
+  "enter_batch_code": "Введите код серии",
+  "choose_budget_source": "Выберите источник финансирования",
+  "choose_budget_year": "Выберите год финансирования",
+  "enter_total_price": "Введите общую стоимость",
+  "caption_detail_batch": "{{type}}: список",
+  "info_purchase_price": "Подсказка: введите количество и общую стоимость, чтобы рассчитать цену (общая стоимость ÷ количество).",
+  "error_message_complete_data": "Заполните все данные",
+  "table": {
+    "column": {
+      "activity": "Мероприятие",
+      "stock_on_hand": "Запас в наличии",
+      "available_stock": "Доступный запас",
+      "quantity": "Количество",
+      "reason": "Причина",
+      "action": "Действие",
+      "batch_code": "Код серии",
+      "production_date": "Дата производства",
+      "manufacturer": "Производитель",
+      "expired_date": "Срок годности",
+      "allocated": "Зарезервирован",
+      "material_status": "Статус материала",
+      "unit": "Единица измерения",
+      "budget_source": "Источник финансирования",
+      "budget_year": "Бюджетный год",
+      "total_price": "Общая стоимость",
+      "purchase_per_unit": "Цена",
+      "material_info": "Информация о материале",
+      "stock_info": "Сведения о запасе",
+      "batch_info": "{{type}}: сведения",
+      "budget_info": "Сведения о финансировании",
+      "edit": "Изменить"
+    }
+  },
+  "validation": {
+    "quantity_must_multiply": "Количество должно быть кратно {{number}}",
+    "required_materials": "Материалы еще не добавлены"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "add_new_batch": "Добавить новую серию",
+  "error_production_date": "Дата производства не может быть позже сегодняшней",
+  "error_expired_date": "Срок годности не может быть раньше сегодняшней даты",
+  "toast": {
+    "success": {
+      "create": "Операция пополнения запаса сохранена"
+    }
+  },
+  "restricted": "Ограничено"
+}

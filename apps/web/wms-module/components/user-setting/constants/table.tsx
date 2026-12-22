@@ -1,3 +1,4 @@
+import { getLocalizedRoleName } from '@repo/ui/utils/localized-name';
 import { ButtonActionTable } from '@/components/ButtonActionTable';
 import { TUser } from '@/types/user';
 import { Badge } from '@repo/ui/components/badge';
@@ -48,7 +49,7 @@ export const columnsUser = (
     cell: ({ row: { original } }) =>
       (i18n.language === 'id'
         ? original.userRole?.name
-        : original.userRole?.name_en) ?? '-',
+        : getLocalizedRoleName(original.userRole?.name_en, i18n.language)) ?? '-',
   },
   {
     header: t('userSetting:column.entity.index'),

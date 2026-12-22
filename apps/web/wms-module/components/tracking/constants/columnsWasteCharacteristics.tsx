@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import i18n from '@/locales/i18n';
 import { TWasteTrackingCharacteristicsRow } from '@/types/tracking';
 import { useFormatWasteBagWeight } from '@/utils/hooks/useFormatWeight';
@@ -44,15 +45,15 @@ export const ColumnsWasteCharacteristics = (
           <>
             {i18n.language === 'id'
               ? row.original.wasteTypeName
-              : row.original.wasteTypeNameEn}{' '}
+              : getLocalizedMasterName(row.original.wasteTypeNameEn, i18n.language)}{' '}
             /{' '}
             {i18n.language === 'id'
               ? row.original.wasteGroupName
-              : row.original.wasteGroupNameEn}{' '}
+              : getLocalizedMasterName(row.original.wasteGroupNameEn, i18n.language)}{' '}
             /{' '}
             {i18n.language === 'id'
               ? row.original.wasteCharacteristicsName
-              : row.original.wasteCharacteristicsNameEn}
+              : getLocalizedMasterName(row.original.wasteCharacteristicsNameEn, i18n.language)}
           </>
         ) : null,
     },

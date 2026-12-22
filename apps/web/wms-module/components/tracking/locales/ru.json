@@ -1,0 +1,72 @@
+{
+  "list": {
+    "list": "Отслеживание отходов",
+    "waste_source": "Сводка по источникам отходов",
+    "waste_bag": "Сводка по мешкам с отходами",
+    "waste_characteristic": "Сводка по характеристикам отходов",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск по коду операции"
+      },
+      "date_range": {
+        "label": "Период",
+        "placeholder": "Выберите период"
+      },
+      "healthcare_facility_name": {
+        "label": "Наименование медицинского учреждения",
+        "placeholder": "Выберите наименование медицинского учреждения"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column_waste_source": {
+      "source_type": "Тип источника",
+      "waste_source_name": "Наименование источника отходов",
+      "total_waste_bag": "Всего мешков с отходами",
+      "total_weight_in_kgs": "Общий вес ({{ unit }})"
+    },
+    "column_waste_bag": {
+      "waste_bag_code": "Код мешка с отходами",
+      "healthcare_facility": "Медицинское учреждение",
+      "carrier": "Перевозчик",
+      "waste_treatment_facilitator": "Исполнитель обезвреживания отходов",
+      "waste_characteristic": "Тип / группа / характеристики отходов",
+      "waste_source": "Источник отходов",
+      "waste_in_date": "Дата поступления отходов",
+      "storage_date_limit": "Предельный срок хранения (дни)",
+      "status": "Статус",
+      "weight_kg": "Вес ({{ unit }})",
+      "healthcare_facility_operator": "Оператор медицинского учреждения",
+      "action": "Действие"
+    },
+    "column_waste_characteristics": {
+      "healthcare_facility": "Медицинское учреждение",
+      "waste_characteristic": "Тип / группа / характеристики отходов",
+      "waste_action": "Дальнейшие действия",
+      "total_weight": "Общий вес ({{ unit }})",
+      "average_weight": "Средний вес в день ({{ unit }})",
+      "total_bag": "Всего мешков (шт.)",
+      "average_bag": "Среднее количество мешков в день (шт.)"
+    },
+    "emptyDescription": "Выберите период для отслеживания отходов"
+  },
+  "modal": {
+    "title": "История операций",
+    "info": {
+      "transaction_code": "Код операции",
+      "healthcare_facility": "Наименование медицинского учреждения",
+      "waste_characteristic": "Характеристика отходов"
+    },
+    "column": {
+      "updated_status": "Дата обновления статуса",
+      "waste_action": "Действие с отходами",
+      "waste_status": "Статус отходов"
+    }
+  },
+  "information": {
+    "title": "Операции по уничтожению отходов",
+    "description": "Раздел «Отслеживание отходов» позволяет контролировать и регистрировать данные об источниках отходов, включая общее количество мешков и общий вес отходов."
+  }
+}

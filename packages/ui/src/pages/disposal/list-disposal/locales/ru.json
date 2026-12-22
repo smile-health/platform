@@ -1,0 +1,104 @@
+{
+  "meta": "SMILE | Всего списано",
+  "title": "Всего списано",
+  "filter": {
+    "label": {
+      "activity": "Мероприятие",
+      "material_type": "Тип материала",
+      "material_hirearchy": "Шаблон продукта",
+      "expired_date": "Срок годности",
+      "expired_from": "Срок годности с",
+      "expired_to": "Срок годности по",
+      "entity": "Организация",
+      "entity_tag": "Тег организации",
+      "province": "Провинция",
+      "city": "Город/округ",
+      "primary_health_care": "Центр здоровья (Puskesmas)",
+      "primary_vendor": "Основной поставщик"
+    },
+    "placeholder": {
+      "activity": "Поиск мероприятия",
+      "material_type": "Выберите тип материала",
+      "material": "Выберите материал",
+      "expired_date": "дд/мм/гггг - дд/мм/гггг",
+      "expired_from": "дд/мм/гггг",
+      "expired_to": "дд/мм/гггг",
+      "entity": "Поиск по наименованию организации",
+      "entity_tag": "Выберите тег организации",
+      "province": "Выберите провинцию",
+      "city": "Выберите округ",
+      "primary_health_care": "Выберите центр здоровья (Puskesmas)",
+      "primary_vendor": "Выберите основного поставщика",
+      "batch": "Выберите серию"
+    },
+    "button": {
+      "close_all_filters": "Скрыть все фильтры"
+    },
+    "value": {
+      "material_type": [
+        "Вакцина",
+        "Расходные материалы (BHP)"
+      ]
+    }
+  },
+  "table": {
+    "column": {
+      "si_no": "№",
+      "enitity_name": "Наименование организации",
+      "stock_from_discard": "Внутреннее списание",
+      "stock_from_received": "Внешнее списание",
+      "action": "Действие",
+      "updated_at": "Последнее обновление",
+      "activity_name": "Мероприятие",
+      "production_date": "Дата производства",
+      "expired_date": "Срок годности",
+      "manufacture_name": "Наименование производителя"
+    },
+    "action": {
+      "detail": "Подробности",
+      "reason": "Посмотреть причину"
+    }
+  },
+  "modal": {
+    "batch_detail_title": "Посмотреть сведения о серии",
+    "batch_disposal_history": "История списаний",
+    "batch_total_shipment": "Всего отправлено на уничтожение",
+    "batch_total_self_disposal": "Всего самостоятельно уничтожено"
+  },
+  "detail": {
+    "title": "Сведения о списании",
+    "meta": "SMILE | Сведения о списании",
+    "entity": {
+      "title": "Организация",
+      "name": "Наименование организации",
+      "address": "Адрес",
+      "updated_at": "Обновлено"
+    },
+    "material": {
+      "title": "Материал",
+      "active_ingredient": "Шаблон продукта",
+      "total_stock_disposal": "Всего списано",
+      "stock_from_discard_transaction": "Внутреннее списание",
+      "stock_from_received_disposal": "Внешнее списание",
+      "stock_from_discard": "Внутреннее списание",
+      "stock_from_received": "Внешнее списание"
+    },
+    "trademark": {
+      "title": "Вариант продукта",
+      "table": {
+        "column": {
+          "sl_no": "№ п/п",
+          "material": "Материал",
+          "stock_from_discard": "Внутреннее списание",
+          "stock_from_received": "Внешнее списание",
+          "updated_at": "Обновлено",
+          "action": "Действие",
+          "batch_info": "Информация о серии"
+        },
+        "action": {
+          "view_detail": "Подробнее"
+        }
+      }
+    }
+  }
+}

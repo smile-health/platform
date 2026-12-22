@@ -1,0 +1,368 @@
+{
+  "title": "Операция: {{type}}",
+  "transaction_form": "Форма операции",
+  "transaction_detail": "Сведения об операции",
+  "select_activity": "Выберите мероприятие",
+  "placeholder_select_activity": "Выберите мероприятие",
+  "caption_activity": "Отображаются только мероприятия, которые еще активны в этой организации",
+  "entity_name": "Наименование организации",
+  "select_entity": "Выберите наименование организации",
+  "transaction_type": "Тип операции",
+  "select_transaction_type": "Выберите тип операции",
+  "transaction_table": "Таблица операции",
+  "send": "Отправить",
+  "reset": "Сбросить",
+  "search_material": "Поиск материала",
+  "caption_choose_material": "Отметьте флажком нужный материал. Выбранные материалы появятся в таблице операции ниже",
+  "table": {
+    "column": {
+      "material_name": "Наименование материала",
+      "activity": "Мероприятие",
+      "stock_on_hand": "Запас в наличии",
+      "available_stock": "Доступный запас",
+      "quantity": "Количество",
+      "action": "Действие",
+      "stock_on_acitvity": "Запас по мероприятию «{{activity_name}}»",
+      "total_available_stock": "Общий доступный запас",
+      "selection": "Выбор"
+    },
+    "placeholder": {
+      "reason": "Выберите причину",
+      "material_status": "Выберите статус материала",
+      "add_material": "Добавить материал"
+    }
+  },
+  "transaction_remove_stock": {
+    "title": "Операция уменьшения запаса",
+    "batch_list": "Список серий",
+    "material_detail": "Сведения о материале",
+    "input_table": {
+      "column": {
+        "activity": "Мероприятие",
+        "material": "Материал",
+        "material_info": "Информация о материале",
+        "stock_info": "Сведения о запасе",
+        "stock_on_hand": "Запас в наличии",
+        "available_stock": "Доступный запас",
+        "quantity": "Количество",
+        "reason": "Причина",
+        "action": "Действие",
+        "batch": "Серия",
+        "other": "Прочее",
+        "placeholder": {
+          "reason": "Выберите причину",
+          "other": "Введите другое"
+        },
+        "validation": {
+          "min_qty": "Укажите хотя бы одно количество",
+          "max_input_qty": "Нельзя ввести количество больше доступного запаса",
+          "quantity_must_multiply": "Количество должно быть кратно {{number}}"
+        },
+        "toast": {
+          "success": {
+            "create": "Операция уменьшения запаса сохранена"
+          }
+        },
+        "reset": "Сбросить",
+        "budget_source": "Источник финансирования",
+        "restricted_budget_source": "Ограниченный источник финансирования"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{batchOrDetail}} из «{{source}}»",
+        "batch_code": "Код серии",
+        "batch_info": "Информация о серии",
+        "stock_info": "Сведения о запасе",
+        "production_date": "Дата производства",
+        "manufacturer": "Производитель",
+        "expired_date": "Срок годности",
+        "allocated": "Зарезервирован",
+        "material_status": "Статус материала",
+        "placeholder": {
+          "status": "Выберите статус",
+          "qty": "Введите количество"
+        }
+      }
+    }
+  },
+  "transaction_return_from_facility": {
+    "title_table": "Возврат из конечного распределения",
+    "batch_list": "Список серий",
+    "material_detail": "Сведения о материале",
+    "take_stock_from_ohter_activities": "Взять запас из других мероприятий",
+    "taken_from": "Взято из",
+    "transaction_date": "Дата операции",
+    "taken_from_activity": "Взято из мероприятия",
+    "description_select_transaction": "Выберите фильтр, чтобы показать операции для возврата",
+    "description_consumption_table": "Нажмите на строку таблицы, чтобы выбрать операции для возврата",
+    "patient_part": {
+      "patient_id": "ID пациента",
+      "vaccination_sequence": "Этап вакцинации",
+      "identity_type": "Тип документа",
+      "phone_number": "Номер телефона",
+      "nik": "NIK",
+      "passport": "Паспорт",
+      "vaccination_info": "Сведения о вакцинации",
+      "type": "Тип",
+      "method": "Метод"
+    },
+    "input_table": {
+      "column": {
+        "activity": "Мероприятие",
+        "material": "Материал",
+        "material_info": "Информация о материале",
+        "stock_info": "Сведения о запасе",
+        "stock_on_hand": "Запас в наличии",
+        "available_stock": "Доступный запас",
+        "quantity": "Количество",
+        "quantity_info": "Сведения о количестве",
+        "max_return_qty": "Макс. кол-во возврата",
+        "max_consumption_qty": "Макс. кол-во конечного распределения",
+        "returned_amount": "Возвращенное количество",
+        "discarded_amount": "Списанное количество",
+        "discard_reason": "Причина списания",
+        "number_or_returns_in_stock": "Количество возвратов в запасе",
+        "reason": "Причина",
+        "action": "Действие",
+        "batch": "Серия",
+        "patient_info": "Сведения о пациенте",
+        "stock_from_activity": "Запас из мероприятия",
+        "other": "Прочее",
+        "open_vial": "Вскрытый флакон",
+        "close_vial": "Невскрытый флакон",
+        "placeholder": {
+          "reason": "Выберите причину списания",
+          "other": "Введите другое"
+        },
+        "validation": {
+          "max_input_qty": "{{input}}: не больше, чем {{target}}",
+          "quantity_must_multiply": "{{target}}: значение должно быть кратно {{number}}",
+          "error_actual_date": "Фактическая дата не может быть раньше сегодняшней",
+          "minimum_1": "Количество должно быть больше 0",
+          "cannot_more_than": "Количество не может превышать {{max}}",
+          "must_less_than": "Количество должно быть меньше {{max}}",
+          "must_equal_open_vial": "Количество списанных вскрытых флаконов должно быть равно количеству возвращенных вскрытых флаконов"
+        },
+        "toast": {
+          "success": {
+            "create": "Возврат сохранен"
+          }
+        },
+        "reset": "Сбросить"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{batchOrDetail}} из «{{source}}»",
+        "batch_code": "Код серии",
+        "batch_info": "Информация о серии",
+        "max_return": "Макс. возврат",
+        "return_amount": "Количество возврата",
+        "close_vial": "Невскрытый флакон",
+        "open_vial": "Вскрытый флакон",
+        "is_anything_discarded": "Есть ли списанные позиции?",
+        "qty_discarded": "Списанное кол-во",
+        "close_vial_discarded": "Списано невскрытых флаконов",
+        "discard_reason": "Причина списания",
+        "number_of_returns_in_stock": "Количество возвратов в запасе",
+        "production_date": "Дата производства",
+        "manufacturer": "Производитель",
+        "expired_date": "Срок годности",
+        "allocated": "Зарезервирован",
+        "material_status": "Статус материала",
+        "placeholder": {
+          "status": "Выберите статус",
+          "qty": "Введите количество"
+        }
+      }
+    }
+  },
+  "transaction_discard": {
+    "detail": {
+      "title": "Серии из мероприятия «{{activity}}», материал «{{material}}»"
+    },
+    "form": {
+      "validation": {
+        "qty": {
+          "unit": "Количество должно быть кратно {{amount}}",
+          "amount": "Количество должно быть больше 0",
+          "max": "Количество не может превышать максимум для возврата"
+        },
+        "open_vial": "Количество вскрытых флаконов должно быть равно количеству вскрытых флаконов в запасе",
+        "close_vial": "Количество невскрытых флаконов должно быть кратно {{value}}",
+        "qty_cannot_more_than": "Количество не может превышать {{value}}",
+        "close_vial_cannot_more_than": "Количество невскрытых флаконов не может превышать {{value}}"
+      },
+      "table": {
+        "title": {
+          "detail": "Подробный список",
+          "batch": "Список серий"
+        },
+        "column": {
+          "material": "Информация о материале",
+          "batch": "Информация о серии",
+          "stock": "Сведения о запасе",
+          "activity": "Мероприятие",
+          "quantity": "Количество",
+          "material_status": "Статус материала",
+          "reason": "Причина",
+          "action": "Действие",
+          "open_vial": "Вскрытый флакон",
+          "close_vial": "Невскрытый флакон",
+          "open_close_vial": "{{open}} (вскрытые флаконы) {{close}} (невскрытые флаконы)"
+        },
+        "description": {
+          "stock": {
+            "on_hand": [
+              "Запас в наличии: {{value}}",
+              "Запас в наличии"
+            ],
+            "available": [
+              "Доступный запас: {{value}}",
+              "Доступный запас"
+            ],
+            "allocated": "Зарезервировано: {{value}}"
+          },
+          "batch": {
+            "production_date": "Дата производства: {{value}}",
+            "manufacturer": "Производитель: {{value}}",
+            "expired_date": "Срок годности: {{value}}",
+            "code": "Код серии: {{value}}",
+            "reason": "Причина: {{value}}"
+          }
+        },
+        "placeholder": {
+          "qty": "Введите количество",
+          "status": "Выберите статус",
+          "reason": "Выберите причину"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Операция списания сохранена"
+      }
+    }
+  },
+  "transaction_type_list": {
+    "stock_count": "Инвентаризация",
+    "last_mile": "Последняя миля",
+    "receive": "Получение",
+    "discard": "Списание",
+    "return_of_health_facilities": "Возврат из конечного распределения",
+    "open_vial_acceptance": "Получение вскрытых флаконов",
+    "add_stock": "Пополнение запаса",
+    "remove_stock": "Уменьшение запаса",
+    "cancellation_of_discard": "Отмена списания",
+    "transfer_stock": "Перераспределение между программами"
+  },
+  "cancel_transaction_discard": {
+    "description": "Выберите фильтр, чтобы показать операции для отмены",
+    "table": {
+      "discard": {
+        "title": "Таблица операций списания",
+        "description": "Нажмите на строку таблицы, чтобы выбрать операции для отмены",
+        "column": {
+          "transaction_date": "Дата операции",
+          "activity": "Мероприятие",
+          "reason": "Причина",
+          "quantity": "Количество",
+          "batch": "Информация о серии",
+          "selection": "Выбор",
+          "taken": "Взято из: {{value}}",
+          "taken_activity": "Взято из мероприятия",
+          "manufacture": "Производитель: {{value}}",
+          "expired_date": "Срок годности: {{value}}",
+          "quantity_accumulation": "Суммарное количество",
+          "action": "Действие",
+          "detail": "Подробности",
+          "remove": "Убрать"
+        }
+      },
+      "cancel": {
+        "title": "Таблица операций отмены списания"
+      },
+      "detail": {
+        "title": [
+          "Код серии",
+          "Производитель",
+          "Срок годности",
+          "Суммарное количество"
+        ]
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Операция отмены списания сохранена"
+      }
+    }
+  },
+  "label_back": "Назад к списку",
+  "title_material_select": "Материалы в организации «{{entity_name}}»",
+  "customer": "Получатель",
+  "select_customer": "Выберите получателя",
+  "actual_last_mile_date": "Фактическая дата конечного распределения",
+  "actual_return_date": "Фактическая дата возврата",
+  "remove_dialog": {
+    "question_one": "Вы уверены, что хотите это убрать?",
+    "question_two": "Вся информация, введенная для этого материала, будет потеряна."
+  },
+  "reset_dialog": {
+    "title": "Подтверждение",
+    "description": "Вы уверены, что хотите удалить все введенные данные?"
+  },
+  "alert_save_batch": "Ничего не выбрано. Проверьте добавленный материал и нажмите кнопку сохранения в серии, чтобы сохранить изменения.",
+  "transaction_transfer_stock": {
+    "destination_program": {
+      "label": "Программа назначения",
+      "placeholder": "Поиск по наименованию программы"
+    },
+    "table_material": {
+      "caption_table_material": "Сначала выберите организацию и целевую программу",
+      "warning": "В списке отображаются только материалы, доступные в обеих выбранных программах",
+      "material_name": "Наименование материала",
+      "total_available_stock": "Общий доступный запас",
+      "selection": "Выбор"
+    },
+    "validation": {
+      "quantity_must_multiply": "Количество должно быть кратно {{number}}",
+      "required_materials": "Материалы еще не добавлены",
+      "max_qty": "Количество не может превышать доступный запас",
+      "min_qty": "Количество должно быть больше 0"
+    },
+    "table": {
+      "material_info": "Информация о материале",
+      "available_stock": "Доступный запас",
+      "quantity": "Количество",
+      "destination_activity": "Мероприятие назначения",
+      "action": "Действие"
+    },
+    "table_batch": {
+      "batch_info": "{{type}}: сведения",
+      "activity": "Мероприятие",
+      "total_available_stock": "Общий доступный запас",
+      "budget_info": "Сведения о финансировании",
+      "quantity": "Количество",
+      "production_date": "Дата производства",
+      "manufacturer": "Производитель",
+      "expired_date": "Срок годности",
+      "budget_source": "Источник финансирования",
+      "price": "Цена",
+      "total_price": "Общая стоимость"
+    },
+    "caption_detail_batch": "{{type}}: список",
+    "enter_qty": "Введите количество",
+    "stock_from_activity": "Запас из мероприятия",
+    "batch_code": "Код серии",
+    "toast": {
+      "success": {
+        "create": "Операция перераспределения между программами сохранена"
+      }
+    },
+    "empty_material": "Список пока пуст. Нет подходящих материалов.",
+    "empty_program": "Список пока пуст. Выберите организацию.",
+    "empty_transaction_table": "Список пока пуст. Выберите материал.",
+    "empty_program_already_requested": "Список пока пуст. Чтобы запросить добавление записей, обратитесь в службу поддержки.",
+    "no_data_found": "Данные не найдены",
+    "desc_acknowledge_one": "Убедитесь, что целевая программа уведомлена об этом перераспределении",
+    "desc_acknowledge_two": "Все целевые программы уже уведомлены об этом перераспределении"
+  },
+  "save": "Сохранить"
+}

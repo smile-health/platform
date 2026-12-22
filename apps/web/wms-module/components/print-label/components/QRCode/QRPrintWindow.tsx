@@ -1,5 +1,6 @@
 'use client';
 
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import i18n from '@/locales/i18n';
 import { TPrintLabel } from '@/types/print-label';
 import { getWasteSourceLabel } from '@/utils/getWasteSourceLabel';
@@ -79,15 +80,15 @@ function QRLabelItem({ item }: { item: TPrintLabel }) {
         >
           {i18n.language === 'id'
             ? item.wasteClassification?.wasteType?.name
-            : item.wasteClassification?.wasteType?.nameEn}{' '}
+            : getLocalizedMasterName(item.wasteClassification?.wasteType?.nameEn, i18n.language)}{' '}
           -{' '}
           {i18n.language === 'id'
             ? item.wasteClassification?.wasteGroup?.name
-            : item.wasteClassification?.wasteGroup?.nameEn}{' '}
+            : getLocalizedMasterName(item.wasteClassification?.wasteGroup?.nameEn, i18n.language)}{' '}
           -{' '}
           {i18n.language === 'id'
             ? item.wasteClassification?.wasteCharacteristics?.name
-            : item.wasteClassification?.wasteCharacteristics?.nameEn}
+            : getLocalizedMasterName(item.wasteClassification?.wasteCharacteristics?.nameEn, i18n.language)}
         </span>
         <hr style={{ borderColor: '#000', margin: '2mm 0' }} />
       </div>

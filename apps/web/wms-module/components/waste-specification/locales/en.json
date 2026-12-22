@@ -137,7 +137,7 @@
       "placeholder": "Enter temporary storage min processing"
     },
     "temporary_storage_max_processing_type": {
-      "label": "Temporary Storage Max Duratio (Days)"
+      "label": "Temporary Storage Max Duration (Days)"
     },
     "minimum_decay_time_process": {
       "label": "Minimum decay time process (Days)",
@@ -175,7 +175,7 @@
   "external_treatment": {
     "TRANSPORTER_TREATMENT": "Transport - Treatment",
     "TRANSPORTER_LANDFILL": "Transport - Landfill",
-    "TRANSPORTER_RECYCLER": "Transport - Recyle",
+    "TRANSPORTER_RECYCLER": "Transport - Recycle",
     "SPECIALIZED_TREATMENT_PROVIDER": "Specialized Treatment",
     "TRANSPORTER_GOVERNMENT": "Transport - Government",
     "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Transport - Government Waste Bank"

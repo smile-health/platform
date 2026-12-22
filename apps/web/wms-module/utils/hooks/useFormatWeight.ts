@@ -1,3 +1,4 @@
+import { toIntlLocale } from '@repo/ui/utils/locale';
 import { RootState } from '@/redux/store';
 import i18n from 'i18next';
 import { useSelector } from 'react-redux';
@@ -11,7 +12,7 @@ export const useFormatWasteBagWeight = () => {
 
     const displayValue = isTon ? num / 1000 : num;
 
-    return new Intl.NumberFormat(i18n.language === 'id' ? 'id-ID' : 'en-US', {
+    return new Intl.NumberFormat(toIntlLocale(i18n.language), {
       minimumFractionDigits: isTon ? 6 : 3,
       maximumFractionDigits: isTon ? 6 : 3,
     }).format(displayValue);

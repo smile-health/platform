@@ -14,7 +14,7 @@
   "description": {
     "response_time": "Order Response Time Report shows the time required [duration] from when an order is received until it is processed, shipped, and received. The time required is calculated as the average <b>from one stage to the next in a single order</b>.",
     "order_difference": "Order Difference Report <b>compares</b> the quantity/number of doses at each stage of the ordering process. The stages in the ordering process are: <b>order, recommend, allocate, ship, and receive</b>.",
-    "consumption_supply": "<b>Receiption and Distribution compare</b> the quantities <b>received by the entity [receipt] and the doses issued [distribution]</b>."
+    "consumption_supply": "<b>Reception and Distribution compare</b> the quantities <b>received by the entity [receipt] and the doses issued [distribution]</b>."
   },
   "information": {
     "response_time": [

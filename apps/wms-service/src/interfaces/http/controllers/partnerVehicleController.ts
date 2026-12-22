@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import PartnerVehicleImpl from '../../../infrastructure/database/repositories/PartnerVehicleRepositoryImpl';
 import CreatePartnerVehicle from '../../../application/use-cases/partner-vehicle/CreatePartnerVehicle';
@@ -330,7 +331,7 @@ export async function getPartnerVehicleExportExcel(req: Request, res: Response):
     }
 
     const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-    const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+    const lang = masterDataLanguage(acceptLanguage);
 
     const result = await useCase.execute(
       token.toString(),

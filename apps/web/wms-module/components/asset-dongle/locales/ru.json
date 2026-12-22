@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "Настройка весов для отходов",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск по наименованию организации"
+      },
+      "type": {
+        "label": "Тип",
+        "placeholder": "Выберите тип"
+      }
+    },
+    "button": {
+      "search": "Поиск",
+      "add_asset_dongle": "Добавить ID IoT-модуля"
+    },
+    "column": {
+      "entity_name": "Наименование организации",
+      "location": "Местоположение",
+      "province": "Провинция",
+      "regency": "Округ",
+      "amount_of_dongle": "Количество IoT-модулей",
+      "dongle_id": "ID IoT-модуля",
+      "created_at": "Создано",
+      "action": "Действие"
+    }
+  },
+  "title": {
+    "list": "Настройка ID IoT-модуля",
+    "create": "Создание настройки ID IoT-модуля",
+    "dongle_id": "ID IoT-модуля"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "ID IoT-модуля",
+      "placeholder": "Введите ID IoT-модуля"
+    }
+  }
+}

@@ -1,3 +1,5 @@
+import i18n from '@/locales/i18n';
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { TClassificationPartnership } from '@/types/partnership';
 import { getCurrencySymbol, numberFormatter } from '@/utils/formatter';
 import { Badge } from '@repo/ui/components/badge';
@@ -30,7 +32,7 @@ export const columnsClassificationPartnerhipTable = (
       size: 200,
       enableSorting: false,
       cell: ({ row: { original } }) =>
-        original?.wasteCharacteristicsName ?? '-',
+        getLocalizedMasterName(original?.wasteCharacteristicsName, i18n.language) ?? '-',
     },
     {
       header: t(

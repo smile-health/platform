@@ -1,0 +1,89 @@
+{
+  "list": {
+    "list": "Источник отходов",
+    "filter": {
+      "waste_source": {
+        "search": {
+          "label": "Поиск",
+          "placeholder": "Поиск источника отходов"
+        },
+        "source_type": {
+          "label": "Тип источника",
+          "placeholder": "Выберите тип источника"
+        }
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "source_type": "Тип источника",
+      "waste_source": "Источник отходов",
+      "updated_at": "Обновлено",
+      "updated_by": "Обновлено",
+      "action": "Действие"
+    },
+    "action": {
+      "activate": {
+        "title": "Активировать"
+      },
+      "deactivate": {
+        "title": "Деактивировать"
+      }
+    },
+    "button": {
+      "add_waste_source": "Добавить источник отходов"
+    }
+  },
+  "title": {
+    "waste_source": "Источник отходов",
+    "list_waste_source": "Список источников отходов",
+    "create_waste_source": "Источник отходов"
+  },
+  "action": {
+    "activate": {
+      "button": "Активировать",
+      "confirmation": "Активировать этот продукт?"
+    },
+    "deactivate": {
+      "button": "Деактивировать",
+      "confirmation": "Деактивировать этот продукт?"
+    }
+  },
+  "button": {},
+  "form": {
+    "source_type": {
+      "label": "Тип источника",
+      "placeholder": "Выберите тип источника"
+    },
+    "internal_waste_source": {
+      "label": "Источник отходов",
+      "placeholder": "Введите источник отходов"
+    },
+    "external_waste_source": {
+      "label": "Наименование медицинского учреждения",
+      "placeholder": "Выберите медицинское учреждение",
+      "placeholder_input": "Введите медицинское учреждение"
+    },
+    "internal_treatment_waste_source": {
+      "label": "Источник отходов",
+      "placeholder": "Выберите источник отходов"
+    },
+    "select_healthcare_facility": {
+      "label": "Выберите медицинское учреждение"
+    },
+    "input_healthcare_facility": {
+      "label": "Введите медицинское учреждение"
+    }
+  },
+  "scroll_list": {},
+  "source_type": {
+    "INTERNAL": "Внутренний",
+    "EXTERNAL": "Внешний",
+    "INTERNAL_TREATMENT": "Внутреннее обезвреживание"
+  },
+  "waste_source_treatment": {
+    "PYROLYSIS": "Сжигание/пиролиз",
+    "DISINFECTION": "Стерилизация/дезинфекция"
+  }
+}

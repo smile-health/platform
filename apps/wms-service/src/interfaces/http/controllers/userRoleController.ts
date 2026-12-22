@@ -1,3 +1,4 @@
+import { masterDataLanguage } from '../../../shared/utils/masterDataLanguage';
 import { Request, Response } from 'express';
 import UserRoleRepositoryImpl from '../../../infrastructure/database/repositories/UserRoleRepositoryImpl';
 import GetUserRole from '../../../application/use-cases/user-role/GetUserRole';
@@ -9,7 +10,7 @@ export async function getAllUserRole(req: Request, res: Response): Promise<void>
         const useCase = new GetUserRole(repo);
 
         const acceptLanguage = (req.headers['accept-language'] as string)?.toLowerCase() || 'id';
-        const lang = acceptLanguage.includes('en') ? 'en' : 'id';
+        const lang = masterDataLanguage(acceptLanguage);
 
         return await useCase
             .executeAll(Number(limit?.toString()), Number(page?.toString()), search?.toString(), lang)

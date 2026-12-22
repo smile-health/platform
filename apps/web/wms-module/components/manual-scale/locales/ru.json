@@ -1,0 +1,41 @@
+{
+  "list": {
+    "list": "Ручное взвешивание",
+    "by": "Автор",
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск операции"
+      },
+      "healthcare_facility_name": {
+        "label": "Медицинское учреждение",
+        "placeholder": "Выберите медицинское учреждение"
+      },
+      "date_range": {
+        "label": "Период",
+        "placeholder": "Выберите период"
+      },
+      "status": {
+        "label": "Статус",
+        "placeholder": "Выберите статус"
+      },
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "title": "Ручное взвешивание"
+    }
+  },
+  "manual_scale_status": {
+    "APPROVED": "Утверждено",
+    "REJECTED": "Отклонено",
+    "PENDING": "В ожидании",
+    "WAITING_FOR_APPROVAL": "Ожидает утверждения",
+    "EXPIRED": "Срок истек"
+  },
+  "information": {
+    "title": "Ручное взвешивание",
+    "description": "Раздел «Утверждение ручного взвешивания» предназначен для проверки и подтверждения результатов взвешивания отходов."
+  }
+}

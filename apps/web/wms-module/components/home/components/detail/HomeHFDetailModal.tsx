@@ -1,4 +1,5 @@
 'use client';
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { getTransactionDetail } from '@/services/transaction';
 import { ErrorResponse } from '@/types/common';
 import {
@@ -63,15 +64,15 @@ export const HomeHFDetailModal: React.FC<HomeHFDetailModalProps> = ({
             <p className="ui:text-base ui:text-gray-900">
               {i18n.language === 'id'
                 ? transactionData?.wasteTypeName
-                : transactionData?.wasteTypeNameEn}{' '}
+                : getLocalizedMasterName(transactionData?.wasteTypeNameEn, i18n.language)}{' '}
               /{' '}
               {i18n.language === 'id'
                 ? transactionData?.wasteGroupName
-                : transactionData?.wasteGroupNameEn}{' '}
+                : getLocalizedMasterName(transactionData?.wasteGroupNameEn, i18n.language)}{' '}
               /{' '}
               {i18n.language === 'id'
                 ? transactionData?.wasteCharacteristicsName
-                : transactionData?.wasteCharacteristicsNameEn}
+                : getLocalizedMasterName(transactionData?.wasteCharacteristicsNameEn, i18n.language)}
             </p>
           </div>
         </div>

@@ -31,6 +31,7 @@ export const PROCESSOR = {
 export interface IExcelProcessor extends MinioExcelProcessor {
   loadFromBuffer(buffer: ArrayBuffer | Buffer): Promise<void>;
   loadFromFile(path: string): Promise<void>;
+  hasSheet(sheetName: string): boolean;
   initSheet(title: string): Promise<void>;
   addRows(
     sheetName: string,

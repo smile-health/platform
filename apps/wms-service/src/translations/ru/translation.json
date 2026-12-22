@@ -1,0 +1,429 @@
+{
+  "common": {
+    "user-info-not-found": "Отсутствует информация о пользователе",
+    "missing-token": "Требуется токен авторизации",
+    "entity-invalid": "Недопустимая организация",
+    "server-error": "Внутренняя ошибка сервера",
+    "limit": "Превышен лимит запросов",
+    "validate-token": "Ошибка проверки токена",
+    "not-found": "Данные не найдены",
+    "invalid-boolean-param": "Значение {{params}} должно быть true или false"
+  },
+  "region": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthfacility": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste": {
+    "error": {
+      "QR_CODE_CANCELLED": "Этот QR-код отменен. Используйте новый QR-код.",
+      "QR_CODE_NOT_FOUND": "QR-код мешка с отходами не найден",
+      "ALREADY_REGISTERED": "QR-код уже зарегистрирован для мешка с отходами",
+      "WASTE_WEIGHT_UNCHANGED": "Вес отходов не изменился. Проверьте новый вес.",
+      "WASTE_CHARACTERISTIC_UNCHANGED": "Характеристика отходов не изменилась. Проверьте новую характеристику.",
+      "WASTE_TRANSPORTATION_GROUP_NOT_FOUND": "ID внешних групп перевозки отходов и ID QR-кодов не могут быть пустыми",
+      "TRANSPORTATION_GROUP_NOT_FOUND": "Внешняя группа перевозки отходов не найдена",
+      "GROUP_ID_NOT_FOUND": "ID группы не найден",
+      "VEHICLE_NOT_FOUND": "Регистрационный номер транспортного средства не найден",
+      "UNSUCCESS_HANDOVER_TREATMENT_WG": "Не удалось создать группу обезвреживания мешков с отходами для передачи",
+      "INVALID_ARRAY_WBQC": "ID QR-кода мешка с отходами обязателен и должен быть массивом",
+      "DUPLICATE_WASTE_BAG_QR_CODE": "Не удалось отправить. Обнаружен повторяющийся QR-код мешка с отходами.",
+      "WG_TRANSPORTATION_EXTERNAL_NOT_FOUND": "ID внешней группы перевозки отходов не найден",
+      "MISSING_FIELD": "Не заполнены обязательные поля для создания мешка с отходами",
+      "MANUAL_REQUEST_REJECT": "Ручной запрос не отправлен или отклонен",
+      "INVALID_BIN": "Неверный номер контейнера",
+      "INVALID_ACTION_TYPE": "Указан недопустимый тип действия",
+      "UNCOMPLETED_ACTION_TYPE": "Последующее действие не завершено",
+      "WASTE_CLASSIFICATION_NOT_FOUND": "Классификация отходов не найдена.",
+      "MIXED_CLASSIFICATION_NOT_ALLOWED": "Все мешки с отходами в одной группе должны иметь одинаковую классификацию отходов",
+      "MAX_STORAGE_TIME_NOT_FOUND": "Не задано максимальное количество часов временного хранения",
+      "MAX_COLD_STORAGE_TIME_NOT_FOUND": "Не задано максимальное количество часов холодильного хранения",
+      "NOT_USE_COLD_STORAGE": "Для этой классификации отходов холодильное хранение не используется",
+      "FACILITY_COLD_STORAGE_NOT_FOUND": "В медицинском учреждении нет холодильного хранения",
+      "UNSUCCESS_CREATE_COLD_STORAGE_WG": "Не удалось создать группу обезвреживания мешков с отходами для холодильного хранения",
+      "UNSUCCESS_CREATE_STERILISE_WG": "Не удалось создать группу обезвреживания мешков с отходами для стерилизации",
+      "UNSUCCESS_CREATE_INCINERATION_WG": "Не удалось создать группу обезвреживания мешков с отходами для сжигания",
+      "UNSUCCESS_CREATE_INTERNAL_LANDFILL_WG": "Не удалось создать группу обезвреживания мешков с отходами для внутреннего захоронения",
+      "UNSUCCESS_CREATE_TP1_WG": "Не удалось создать группу обезвреживания мешков с отходами для группы перевозки 1",
+      "UNSUCCESS_CREATE_TP2_WG": "Не удалось создать группу обезвреживания мешков с отходами для группы перевозки 2",
+      "PARTNERSHIP_TRANSPORTER_NOT_FOUND": "Не найдено партнерство с перевозчиком для характеристик отходов: {{waste_characteristic_en}}",
+      "PARTNERSHIP_THIRD_PARTY_NOT_FOUND": "Не найдено партнерство с третьей стороной для характеристик отходов: {{waste_characteristic_en}}",
+      "NOT_FOUND_WG": "Группа отходов не найдена",
+      "MUST_BE_NUMBER": "Значение {{data}} должно быть числом",
+      "ALREADY_REQUESTED": "Мешок с отходами {{waste_bag_qr_code_id}} уже включен в группу отходов с кодом {{group_id}}, повторно добавить его в группу нельзя.",
+      "NOT_FOUND": "Мешок с отходами не найден"
+    },
+    "success": {
+      "DETAIL": "Сведения о мешке с отходами получены",
+      "RETRIEVED": "Мешки с отходами получены",
+      "FOLLOW_UP_COMPLETED": "Последующее действие выполнено",
+      "NOT_FOUND": "Мешок с отходами не найден"
+    }
+  },
+  "asset": {
+    "error": {
+      "NOT_FOUND_MANUFACTURER": "Производитель оборудования не найден",
+      "NOT_FOUND": "Оборудование не найдено"
+    },
+    "success": ""
+  },
+  "asset-model": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "asset-dongle": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_ASSET_ID": "Такой ID оборудования уже существует."
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-asset": {
+    "error": {
+      "NOT_FOUND": "",
+      "ERROR_DONGLE_ID": "IoT ID не прошел проверку подлинности. Запросите подтверждение в Министерстве здравоохранения.",
+      "ALREADY_EXIST_IN_ASSET_ID": "Этот ID оборудования уже используется для другого оборудования."
+    },
+    "success": ""
+  },
+  "healthcare-facility-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_WASTE_BAG": "Данные о партнерстве нельзя удалить, так как с ними связаны операции."
+    },
+    "success": "",
+    "partnership_created": "Создано новое партнерство",
+    "partnership_expired": "Напоминание об окончании срока партнерства",
+    "partnership_expired_exceed": "Срок партнерства истек",
+    "partnership_updated": "Партнерство обновлено"
+  },
+  "partnership-operator-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership-vehicle-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-hierarchy": {
+    "error": {
+      "ALREADY_EXIST_IN_HIERARCHY": "Нельзя удалить тип отходов, с которым связаны группы отходов. Обратитесь в службу поддержки.",
+      "ALREADY_EXIST_IN_CLASSIFICATION": "Нельзя удалить тип отходов, с которым связаны классификации отходов. Обратитесь в службу поддержки.",
+      "NOT_VALID": "Недопустимый запрос.",
+      "NOT_FOUND": "Иерархия отходов не найдена."
+    },
+    "success": "Иерархия отходов успешно обработана."
+  },
+  "waste-classification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "qr-code-config": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "scale-data": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "transporter-operator-coordinates": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partner-vehicle": {
+    "error": {
+      "NOT_FOUND": "",
+      "DUPLICATE_VEHICLE_NUMBER": "Номер транспортного средства {{vehicle_number}} уже зарегистрирован для следующих медицинских учреждений: {{entity_names}}"
+    },
+    "success": ""
+  },
+  "waste-bag-qrcode": {
+    "error": {
+      "CANCELLED": "Этот QR-код отменен. Используйте новый QR-код.",
+      "NOT_IN_REWEIGH_LIST": "Этого QR-кода нет в списке на повторное взвешивание.",
+      "CANCELLED_WRONG_CHARACTERISTIC": "Этот мешок отменен из-за неверной характеристики. Взвесьте его повторно, отсканировав новую этикетку.",
+      "CANCELLED_REPLACED": "Этот QR-код отменен.",
+      "RADIOACTIVE_STILL_IN_STORAGE": "Срок хранения радиоактивных отходов еще не истек, их пока нельзя обрабатывать",
+      "ALREADY_REGISTERED": "QR-код уже зарегистрирован для мешка с отходами",
+      "NOT_FOUND_WS": "Источник отходов не найден",
+      "NOT_FOUND_CLASSIFICATION": "Классификация отходов не найдена",
+      "NOT_FOUND": "QR-код мешка с отходами не найден"
+    },
+    "success": ""
+  },
+  "waste-transportation-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transportation-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset-activity": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-location": {
+    "error": {
+      "ENTITY_TAG_MISSING": "Не указан тег организации",
+      "ALREADY_EXIST": "Данные уже существуют",
+      "NOT_FOUND": "Местоположение организации не найдено"
+    },
+    "success": ""
+  },
+  "global-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "roles": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "audit-trail": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "manual-scale": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-treatment-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transport-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dashboard": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "notification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": "",
+    "inactive_entity": {
+      "title": "Неактивная организация",
+      "message": "Организация {{entity_name}} {{regency_name}} неактивна. Дней без активности: {{age_days}}. Немедленно проведите взвешивание отходов."
+    },
+    "maximum_temporary_storage": {
+      "title": "Отходы хранятся дольше максимального срока временного хранения (2 дня)",
+      "message": "Мешок с отходами {{waste_bag_qr_code_id}} (организация: {{healthcare_facility_name}}) превысил максимальный срок временного хранения (2 дня). Немедленно примите меры."
+    },
+    "waste_generartion_below_monthly_projection": {
+      "title": "Образование отходов ниже месячного прогноза",
+      "message": "Образование отходов с характеристикой «{{waste_characteristic}}» в организации {{entity_name}} на 15-е число этого месяца составляет {{total_weight}} кг, что ниже прогноза {{projection_weight}} кг (среднее за последние 3 месяца: {{avg_weight}} кг/мес.)."
+    },
+    "waste_bag_cancelled": {
+      "title": "Мешок с отходами отменен",
+      "message": "Отмена мешка с отходами {{waste_bag_id}} отправлена. Отправил: {{cancelled_by_name}}"
+    },
+    "waste_bag_cancellation_acknowledged": {
+      "title": "Отмена мешка с отходами подтверждена",
+      "message": "Отмена мешка с отходами {{waste_bag_id}} подтверждена. Подтвердил: {{acknowledged_by_name}}."
+    },
+    "update_status_manual_weighing_approval": {
+      "title": "Срок запроса на ручное взвешивание истек",
+      "message": "Срок запроса на ручное взвешивание истек: он не был рассмотрен в течение 24 часов."
+    }
+  },
+  "bast": {
+    "create_request": "Номер BAST запрошен"
+  },
+  "manual_request": {
+    "manual_request_approved": "Запрос на ручное взвешивание утвержден",
+    "manual_request_created": "Запрос на ручное взвешивание отправлен",
+    "manual_request_rejected": "Запрос на ручное взвешивание отклонен"
+  },
+  "waste_bag": {
+    "waste_bag_in_external_temporary_storage": "Отходы помещены на внешнее временное хранение",
+    "waste_bag_cancelled": "Мешок с отходами отменен"
+  },
+  "waste_bag_group": {
+    "waste_bag_group_in_cold_storage": "Группа отходов на холодильном хранении"
+  },
+  "waste_bag_group_transport": {
+    "waste_bag_group_handover_to_treatment": "Передача отходов на внешнее обезвреживание",
+    "waste_bag_group_transport_follow_up": "Требуется контроль перевозки",
+    "waste_bag_group_transport_handover": "Передача отходов завершена",
+    "waste_bag_group_transport_pickup": "Вывоз отходов запланирован"
+  },
+  "waste_bag_group_treatment": {
+    "waste_bag_group_treatment_receivment": "Отходы приняты предприятием по обезвреживанию"
+  },
+  "waste_bag_treatment_group": {
+    "waste_bag_treatment_group_end_status": "Отходы приняты предприятием по обезвреживанию",
+    "waste_bag_treatment_group_incinerated": "Сжигание завершено",
+    "waste_bag_treatment_group_incinerate_in_process": "Сжигание выполняется",
+    "waste_bag_treatment_group_sterilised": "Стерилизация завершена",
+    "waste_bag_treatment_group_sterilise_in_process": "Стерилизация выполняется"
+  },
+  "fcm-token": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dispose": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-status": {
+    "INTERNAL_LANDFILL_IN_PROCESS": "Внутреннее захоронение выполняется",
+    "INTERNAL_LANDFILLED": "Захоронено (внутреннее захоронение)",
+    "IN_TEMPORARY_STORAGE": "На временном хранении",
+    "IN_COLD_STORAGE": "На холодильном хранении",
+    "INCINERATION_IN_PROCESS": "Сжигание выполняется",
+    "STERILIZATION_IN_PROCESS": "Стерилизация выполняется",
+    "INCINERATED": "Сожжено",
+    "STERILISED": "Стерилизовано",
+    "READY_FOR_TRANSPORT": "Готово к перевозке",
+    "TRANSPORTATION_REQUEST_CREATED": "Создан запрос на перевозку",
+    "IN_TRANSIT": "В пути",
+    "HANDOVER_TO_TREATMENT": "Передано на обезвреживание",
+    "STORED_FOR_TREATMENT": "Хранится до обезвреживания",
+    "READY_FOR_TREATMENT": "Готово к обезвреживанию",
+    "IN_THIRD_PARTY_STORAGE": "На хранении у третьей стороны",
+    "RECYCLED": "Переработано",
+    "LANDFILLED": "Захоронено",
+    "COLLECTED": "Собрано",
+    "DISPOSED": "Утилизировано"
+  },
+  "waste-bag-cancellation": {
+    "error": {
+      "WASTE_BAG_NOT_FOUND": "Мешок с отходами не найден",
+      "FORBIDDEN_ENTITY_MISMATCH": "Мешок с отходами не принадлежит вашему медицинскому учреждению",
+      "FORBIDDEN_ROLE": "Ваша роль не позволяет выполнить это действие",
+      "INVALID_WASTE_BAG_STATUS": "Отменить можно только мешки с отходами, находящиеся на хранении",
+      "WASTE_BAG_ALREADY_GROUPED": "Мешок с отходами уже включен в группу, отменить его нельзя",
+      "CANCELLATION_NOT_FOUND": "Отмена мешка с отходами не найдена",
+      "ACKNOWLEDGE_EXPIRED": "Срок подтверждения истек, отмена подтверждена системой автоматически",
+      "PREVIOUS_WASTE_BAG_NOT_CANCELLED": "Предыдущий мешок с отходами был отменен не из-за неверной характеристики",
+      "PREVIOUS_WASTE_BAG_ALREADY_CORRECTED": "Предыдущий мешок с отходами уже введен повторно",
+      "PREVIOUS_WASTE_BAG_REPLACED": "Этот QR-код отменен."
+    }
+  },
+  "entity_tag": {
+    "label": {
+      "central_health_crisis_center": "Центральный уровень - Кризисный центр здравоохранения",
+      "central_pharmacy_installation": "Центральный уровень - Фармацевтический склад",
+      "central_vaccine_warehouse": "Центральный уровень - Склад вакцин",
+      "city_district_health_office": "Управление здравоохранения города/округа",
+      "clinic": "Клиника",
+      "clinic_hiv": "Клиника ВИЧ",
+      "community_health_center": "Центр здоровья (Puskesmas)",
+      "community_health_post": "Пункт здоровья (Posyandu)",
+      "emergency_department": "Отделение неотложной помощи",
+      "government_waste_transporter": "Государственный перевозчик отходов",
+      "hospital": "Больница",
+      "in_building": "Внутри учреждения",
+      "independent_midwife": "Частная акушерка",
+      "intelligence_agency": "Разведывательное агентство (BIN)",
+      "laboratory": "Лаборатория",
+      "landfill": "Захоронение",
+      "main_supplier": "Основной поставщик",
+      "mass_vaccination": "Массовая вакцинация",
+      "military": "Вооруженные силы (TNI)",
+      "ministry_of_health": "Министерство здравоохранения",
+      "pharmacy_room": "Аптека",
+      "police": "Полиция",
+      "port_health_services": "Портовая санитарная служба",
+      "producer": "Производитель",
+      "provincial_health_office": "Управление здравоохранения провинции",
+      "recycle": "Переработка",
+      "school": "Школа",
+      "specialized_transporter": "Специализированный перевозчик",
+      "sub_community_health_center": "Филиал центра здоровья",
+      "transporter": "Перевозчик",
+      "treatment": "Обезвреживание",
+      "village_community_health_center": "Сельский центр здоровья"
+    }
+  }
+}

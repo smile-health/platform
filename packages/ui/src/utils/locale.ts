@@ -8,7 +8,7 @@ export const toIntlLocale = (language?: string | null) => {
 }
 
 // Locale bawaan date picker saat pemanggil tidak mengirim `locale`. Selama ini
-// selalu 'en-UK'; untuk Arab ikut bahasa aktif supaya placeholder segmen
-// (يوم/شهر/سنة) dan nama bulan tidak tampil dalam bahasa Inggris.
+// selalu 'en-UK'; untuk Arab dan Rusia ikut bahasa aktif supaya placeholder segmen
+// (يوم/شهر/سنة, дд/мм/гггг) dan nama bulan tidak tampil dalam bahasa Inggris.
 export const defaultPickerLocale = (language?: string | null) =>
-  language?.toLowerCase().startsWith('ar') ? language : 'en-UK'
+  /^(ar|ru)\b/i.test(language ?? '') ? language! : 'en-UK'

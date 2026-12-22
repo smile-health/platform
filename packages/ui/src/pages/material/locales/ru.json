@@ -1,0 +1,349 @@
+{
+  "list": {
+    "title": "Настройки материалов",
+    "tab": {
+      "list": "Список организаций",
+      "create": "Добавить организацию"
+    },
+    "filter": {
+      "search": {
+        "label": "Поиск",
+        "placeholder": "Поиск материала"
+      },
+      "activity": {
+        "label": "Мероприятие",
+        "placeholder": "Выберите мероприятие"
+      },
+      "hierarchical": {
+        "label": "С иерархией"
+      },
+      "material_type": {
+        "label": "Тип материала",
+        "placeholder": "Выберите тип материала"
+      },
+      "material_level": {
+        "label": "Уровень материала",
+        "placeholder": "Выберите уровень материала",
+        "radio": {
+          "all": "Все",
+          "active_substance": "Шаблон продукта",
+          "trademark": "Вариант продукта",
+          "non_hierarchy": "Без иерархии"
+        }
+      },
+      "program": {
+        "label": "Программа",
+        "placeholder": "Выберите программу"
+      },
+      "without_program": "Программа не применяется",
+      "button": {
+        "search": "Поиск"
+      }
+    },
+    "column": {
+      "material_name": "Наименование материала",
+      "material_type": "Тип материала",
+      "material_subtype": "Подтип материала",
+      "updated_by": "Обновил",
+      "managed_by_batch": "Учет по сериям?",
+      "activity_name": "Наименование мероприятия",
+      "min_temperature": "Мин. температура",
+      "max_temperature": "Макс. температура",
+      "action": "Действие",
+      "material_level": {
+        "label": "Уровень материала",
+        "kfa_93": "Вариант продукта",
+        "kfa_92": "Шаблон продукта",
+        "non_hierarchy": "Неиерархический"
+      }
+    },
+    "options": {
+      "tag": "Выберите тег",
+      "type": "Выберите тип"
+    },
+    "action": {
+      "activate": {
+        "title": "Активировать"
+      },
+      "deactivate": {
+        "title": "Деактивировать"
+      }
+    },
+    "button": {
+      "add": "Добавить материал"
+    }
+  },
+  "title": {
+    "material": "Материал",
+    "list": "Список материалов",
+    "create": "Добавить материал",
+    "edit": "Изменение материала"
+  },
+  "detail": {
+    "title": "Сведения о материале",
+    "active_substance": "Шаблон продукта",
+    "active_substance_and_strength": "Шаблон продукта",
+    "trademark": "Вариант продукта",
+    "packaging": "Упаковка",
+    "name": "Наименование материала",
+    "level": "Уровень материала",
+    "description": "Описание",
+    "code": "Код материала",
+    "kfa_92_code": " Код шаблона продукта",
+    "kfa_93_code": " Код варианта продукта",
+    "unit": {
+      "consumption": "Единица расхода",
+      "distribution": "Единица распределения",
+      "distribution_pieces": "Количество единиц расхода в единице распределения"
+    },
+    "retail": {
+      "price_min": "Минимальная розничная цена",
+      "price_max": "Максимальная розничная цена",
+      "validation": {
+        "max_greater_min": "Макс. розничная цена не может быть меньше мин. розничной цены",
+        "min_greater_max": "Мин. розничная цена не может быть больше макс. розничной цены"
+      }
+    },
+    "temperature": {
+      "sensitive": "Чувствителен к температуре",
+      "min": "Мин. температура",
+      "max": "Макс. температура",
+      "validation": {
+        "max_greater_min": "Макс. температура не может быть ниже мин. температуры",
+        "min_greater_max": "Мин. температура не может быть выше макс. температуры"
+      }
+    },
+    "batch": "Учет по сериям",
+    "manufacture": "Производитель",
+    "manufactured": "Производитель",
+    "activity": "Мероприятие",
+    "material": {
+      "type": "Тип материала",
+      "subtype": "Подтип материала",
+      "companion": "Сопутствующий материал",
+      "vaccine": "Вакцинный материал",
+      "sequence": "Требуется этап вакцинации"
+    },
+    "patient": "Пациент",
+    "stock": {
+      "adjust": "Разрешено пополнение/уменьшение запаса",
+      "entity": "Организации для пополнения/уменьшения запаса",
+      "role": "Роли для пополнения/уменьшения запаса"
+    },
+    "so_required": "Обязательно для инвентаризации"
+  },
+  "action": {
+    "activate": {
+      "button": "Активировать",
+      "confirmation": "Активировать этот продукт?"
+    },
+    "deactivate": {
+      "button": "Деактивировать",
+      "confirmation": "Деактивировать этот продукт?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Шаблон продукта",
+    "trademark": "Вариант продукта",
+    "non_hierarchy": "Без иерархии"
+  },
+  "form": {
+    "title": "Информация о материале",
+    "global_info": "Общие сведения",
+    "material_name": {
+      "label": "Наименование материала",
+      "placeholder": "Наименование материала",
+      "validation": {
+        "required": "Укажите наименование материала"
+      }
+    },
+    "hierarchical": {
+      "label": "Метод классификации",
+      "placeholder": "Метод классификации",
+      "option": {
+        "yes": "KFA",
+        "no": "Без классификации"
+      },
+      "validation": {
+        "required": "Укажите метод классификации"
+      }
+    },
+    "material_level": {
+      "label": "Уровень материала",
+      "placeholder": "Уровень материала",
+      "validation": {
+        "required": "Укажите уровень материала"
+      },
+      "radio": {
+        "active_substance": "Шаблон продукта",
+        "trademark": "Вариант продукта"
+      }
+    },
+    "material_active_substance": {
+      "label": "Шаблон продукта",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Укажите шаблон продукта"
+      }
+    },
+    "kfa_93_code": {
+      "label": "Код варианта продукта",
+      "placeholder": "Пример: 93766587",
+      "validation": {
+        "required": "Укажите код варианта продукта"
+      }
+    },
+    "kfa_92_code": {
+      "label": "Код шаблона продукта",
+      "placeholder": "Пример: 92766587",
+      "validation": {
+        "required": "Укажите код шаблона продукта"
+      }
+    },
+    "material_code": {
+      "label": "Код материала",
+      "placeholder": "Пример: 123ABC",
+      "validation": {
+        "required": "Укажите код материала"
+      }
+    },
+    "unit_of_consumption": {
+      "label": "Единица расхода",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Укажите единицу расхода"
+      }
+    },
+    "unit_of_distribution": {
+      "label": "Единица распределения",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Укажите единицу распределения"
+      }
+    },
+    "number_of_unit_consumption_per_unit_distribution": {
+      "label": "Количество единиц расхода в единице распределения",
+      "placeholder": "Пример: 1",
+      "validation": {
+        "required": "Укажите количество единиц расхода в единице распределения"
+      }
+    },
+    "minimum_retail_price": {
+      "label": "Минимальная розничная цена",
+      "placeholder": "Пример: 1000",
+      "validation": {
+        "required": "Укажите минимальную розничную цену"
+      }
+    },
+    "maximum_retail_price": {
+      "label": "Максимальная розничная цена",
+      "placeholder": "Пример: 5000",
+      "validation": {
+        "required": "Укажите максимальную розничную цену"
+      }
+    },
+    "temperature_sensitive": {
+      "label": "Чувствителен к температуре",
+      "placeholder": "Чувствительность к температуре",
+      "validation": {
+        "required": "Укажите чувствительность к температуре"
+      }
+    },
+    "minimum_temperature": {
+      "label": "Мин. температура",
+      "placeholder": "Пример: 5",
+      "validation": {
+        "numeric": "Мин. температура должна быть числом"
+      }
+    },
+    "maximum_temperature": {
+      "label": "Макс. температура",
+      "placeholder": "Пример: 15",
+      "validation": {
+        "numeric": "Макс. температура должна быть числом",
+        "diff": "Макс. температура должна быть выше мин. температуры"
+      }
+    },
+    "material_type": {
+      "label": "Тип материала",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Укажите тип материала"
+      }
+    },
+    "material_subtype": {
+      "label": "Подтип материала",
+      "placeholder": "Выберите подтип материала"
+    },
+    "managed_by_batch": {
+      "label": "Учет по сериям?",
+      "placeholder": "Учет по сериям"
+    },
+    "description": {
+      "label": "Описание",
+      "placeholder": "Описание",
+      "validation": {
+        "required": "Укажите описание материала"
+      }
+    },
+    "manufacture": {
+      "label": "Производитель",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Укажите производителя"
+      }
+    },
+    "activity": {
+      "label": "Мероприятие",
+      "description": "Для мероприятий, требующих данных пациента, отображается параметр «Этап»",
+      "placeholder": "Поиск мероприятия",
+      "is_sequence": "Этап",
+      "requires_patient_data": "Требуются данные пациента",
+      "validation": {
+        "required": "Укажите мероприятие"
+      },
+      "error": {
+        "not_found": "Мероприятие не найдено"
+      }
+    },
+    "companion_material": {
+      "label": "Сопутствующий материал",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Укажите сопутствующий материал"
+      }
+    },
+    "add_remove_stock": {
+      "label": "Пополнение/уменьшение запаса",
+      "validation": {
+        "required": "Укажите пополнение/уменьшение запаса"
+      }
+    },
+    "entity_type": {
+      "label": "Тип организации",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Укажите тип организации"
+      }
+    },
+    "role": {
+      "label": "Выберите роль",
+      "placeholder": "Введите текст для поиска",
+      "validation": {
+        "required": "Укажите роль"
+      }
+    },
+    "so_required": {
+      "label": "Обязательно для инвентаризации"
+    }
+  },
+  "scroll_list": {
+    "title": "Материал",
+    "description": "Сначала выберите организацию и тип операции",
+    "column": {
+      "material_name": "Наименование материала",
+      "available_stock": "Доступный запас",
+      "current_stock": "Текущий запас"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "stock_opname": "Инвентаризация",
+  "stock_opname_list": "Список инвентаризаций",
+  "stock_opname_create": "Создать инвентаризацию",
+  "form": {
+    "activity": {
+      "label": "Мероприятие",
+      "placeholder": "Выберите мероприятие"
+    },
+    "material_type": {
+      "label": "Тип материала",
+      "placeholder": "Выберите тип материала"
+    },
+    "material": {
+      "label": "Материал",
+      "placeholder": "Выберите материал"
+    },
+    "batch": {
+      "label": "Серия",
+      "placeholder": "Поиск по серии"
+    },
+    "entity_tag": {
+      "label": "Тег организации",
+      "placeholder": "Выберите тег организации"
+    },
+    "stock_taking_period": {
+      "label": "Период инвентаризации",
+      "placeholder": "Выберите период инвентаризации",
+      "required": "Укажите период инвентаризации"
+    },
+    "expired_date": {
+      "label": "Срок годности",
+      "start": "Срок годности с",
+      "end": "Срок годности по"
+    },
+    "do_from": {
+      "label": "Проведено с",
+      "start": "Проведено с",
+      "end": "Проведено по"
+    },
+    "show_stock_zero": {
+      "label": "Показать нулевой запас"
+    },
+    "integrated_healthcare": {
+      "label": "Центр здоровья (Puskesmas)",
+      "placeholder": "Выберите центр здоровья (Puskesmas)"
+    },
+    "material_kfa_level": {
+      "label": "Уровень материала KFA",
+      "placeholder": "Выберите уровень материала KFA",
+      "required": "Укажите уровень материала KFA"
+    },
+    "created_at": {
+      "label": "Дата создания"
+    }
+  },
+  "columns": {
+    "entity_name": "Наименование организации",
+    "material_name": "Наименование материала",
+    "material_info": "Информация о материале",
+    "activity": "Мероприятие",
+    "batch": "Серия",
+    "expired_date": "Срок годности",
+    "remaining_stock_in_smile": "Остаток в SMILE",
+    "stock_in_transit": "Запас в пути",
+    "remaining_stock_real": "Фактический остаток",
+    "stock_taking_period": "Период",
+    "compliance": "Соблюдение",
+    "stock_opname_new_has_opnamed": "Инвентаризация проведена",
+    "stock_opname_new_has_not_opnamed": "Не проведена",
+    "do_at": "Дата проведения",
+    "created_by": "Создал",
+    "last_stocktaken_by": "Последнюю инвентаризацию провел"
+  },
+  "others": {
+    "active_substance_and_strength": "Шаблон продукта",
+    "trademark": "Вариант продукта"
+  },
+  "cut_off_time": "Время фиксации запасов"
+}

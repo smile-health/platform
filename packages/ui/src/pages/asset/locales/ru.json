@@ -1,0 +1,55 @@
+{
+  "asset_temperature": "Температура оборудования",
+  "asset_temperature_list": "Список температур оборудования",
+  "columns": {
+    "asset_name": "Наименование оборудования",
+    "asset_type": "Тип оборудования",
+    "show_logger_temperature": "Показать температуру регистратора",
+    "manufacture": "Производитель",
+    "relation": "Связь",
+    "working_status": "Рабочее состояние",
+    "entity_tag": "Тег организации",
+    "temperature_filter": "Фильтр температуры",
+    "asset_model": "Модель оборудования",
+    "temperature": "Температура",
+    "view_temperature": "Посмотреть температуру",
+    "device_status": "Статус устройства",
+    "online": "В сети",
+    "offline": "Не в сети",
+    "connected": "Подключено",
+    "disconnected": "Отключено"
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "Холодильник для вакцин",
+    "cold_room": "Холодильная камера",
+    "freezer": "Морозильник"
+  },
+  "relationship": {
+    "with_relation": "Со связью",
+    "without_relation": "Без связи"
+  },
+  "temperature_logger": {
+    "normal": "Норма",
+    "above_maximum": "Выше максимума",
+    "below_minimum": "Ниже минимума"
+  },
+  "asset_temperature_detail": "Сведения о температуре оборудования",
+  "detail": {
+    "asset_type": "Тип оборудования",
+    "production_year": "Год производства",
+    "maintainer": "Ответственный за техобслуживание",
+    "asset_status": "Статус оборудования",
+    "temperature_threshold": "Порог температуры",
+    "asset_temperature": "Температура оборудования",
+    "change_status": "Изменить статус",
+    "asset_logger_name": "Наименование оборудования/регистратора",
+    "asset_logger_relation": "Связь оборудования и регистратора",
+    "sensor": "Датчик",
+    "logger": "Регистратор температуры",
+    "from_date": "Дата начала",
+    "to_date": "Дата окончания",
+    "date": "Дата",
+    "status": "Статус",
+    "cold_chain_equipment_status": "Статус оборудования холодовой цепи"
+  }
+}

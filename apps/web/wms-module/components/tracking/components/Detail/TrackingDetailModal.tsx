@@ -1,4 +1,6 @@
 'use client';
+import i18n from '@/locales/i18n';
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { getTransactionDetail } from '@/services/transaction';
 import { ErrorResponse } from '@/types/common';
 import {
@@ -68,7 +70,7 @@ export const TrackingDetailModal: React.FC<TrackingDetailModalProps> = ({
               {t('tracking:modal.info.waste_characteristic')}
             </p>
             <p className="ui:font-semibold ui:text-base ui:text-gray-900">
-              {transactionData?.wasteCharacteristicsName}
+              {getLocalizedMasterName(transactionData?.wasteCharacteristicsName, i18n.language)}
             </p>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '@repo/ui/utils/localized-name';
 import { getInternalTreatmentOptions } from '@/components/waste-source/utils/helper';
 import i18n from '@/locales/i18n';
 import { TWasteTransaction } from '@/types/transaction';
@@ -71,15 +72,15 @@ export const ColumnsTransaction = (
           <>
             {i18n.language === 'id'
               ? original.wasteTypeName
-              : original.wasteTypeNameEn}{' '}
+              : getLocalizedMasterName(original.wasteTypeNameEn, i18n.language)}{' '}
             /{' '}
             {i18n.language === 'id'
               ? original.wasteGroupName
-              : original.wasteGroupNameEn}{' '}
+              : getLocalizedMasterName(original.wasteGroupNameEn, i18n.language)}{' '}
             /{' '}
             {i18n.language === 'id'
               ? original.wasteCharacteristicsName
-              : original.wasteCharacteristicsNameEn}
+              : getLocalizedMasterName(original.wasteCharacteristicsNameEn, i18n.language)}
           </>
         );
       },

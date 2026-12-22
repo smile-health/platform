@@ -13,11 +13,11 @@ export default function StockOfMaterials() {
     i18n: { language },
   } = useTranslation('dashboardColdStorageCapacity')
 
-  // Arab ikut bahasa aktif dengan angka Latin; selain itu perilaku lama.
+  // Arab (angka Latin) dan Rusia ikut bahasa aktif; selain itu perilaku lama.
   const intlLocale =
     language === 'id'
       ? 'id-ID'
-      : language?.startsWith('ar')
+      : /^(ar|ru)/.test(language ?? '')
         ? toIntlLocale(language)
         : 'en-US'
 

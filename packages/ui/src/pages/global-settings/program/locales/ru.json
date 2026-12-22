@@ -1,0 +1,79 @@
+{
+  "title": {
+    "list": "Настройки программ",
+    "create": "Добавить программу",
+    "edit": "Изменение программы",
+    "detail": "Сведения о программе"
+  },
+  "create": "Добавить программу",
+  "column": {
+    "name": "Имя",
+    "classification_material": "Классификация материала",
+    "updated_by": "Обновил",
+    "updated_at": "Обновлено",
+    "activity_name": "Наименование мероприятия",
+    "activity_process": "Процесс мероприятия",
+    "protocol": "Протокол"
+  },
+  "filter": {
+    "search": {
+      "label": "Поиск",
+      "placeholder": "Введите наименование программы"
+    },
+    "classification_material": {
+      "label": "Классификация материала",
+      "placeholder": "Выберите классификацию материалов"
+    }
+  },
+  "form": {
+    "success": {
+      "create": "Программа создана",
+      "update": "Программа обновлена"
+    },
+    "label": {
+      "key": "Ключ программы",
+      "name": "Наименование программы",
+      "description": "Описание",
+      "classification_material": "Классификация материала",
+      "color": "Цвет программы",
+      "protocol": "Протокол"
+    },
+    "placeholder": {
+      "classification_material": "Выберите классификацию материалов",
+      "description": "Введите описание...",
+      "protocol": "Поиск протокола"
+    },
+    "error": {
+      "protocol": "Выберите хотя бы один протокол"
+    },
+    "options": {
+      "classification_material": {
+        "hierarchy": "Классификация KFA (иерархическая)",
+        "non_hierarchy": "Без классификации (неиерархическая)"
+      },
+      "activity_process": {
+        "bottom_up": "Снизу вверх",
+        "top_down": "Сверху вниз"
+      },
+      "protocol": {
+        "default": "По умолчанию",
+        "custom": "Бешенство",
+        "dengue": "Денге"
+      }
+    }
+  },
+  "details": {
+    "title": {
+      "detail": "Подробности",
+      "activity": "Список мероприятий"
+    },
+    "button": {
+      "activate": "Активировать",
+      "deactivate": "Деактивировать"
+    },
+    "tabs_title": {
+      "detail": "Подробности",
+      "activity": "Мероприятие"
+    }
+  }
+}

@@ -27,6 +27,7 @@ export abstract class MinioExcelProcessor implements IExcelProcessor {
   }
 
   public abstract loadFromBuffer(buffer: ArrayBuffer | Buffer): Promise<void>;
+  public abstract hasSheet(sheetName: string): boolean;
   public abstract loadFromFile(path: string): Promise<void>;
   public abstract initSheet(title: string): Promise<void>;
   public abstract setColumns(

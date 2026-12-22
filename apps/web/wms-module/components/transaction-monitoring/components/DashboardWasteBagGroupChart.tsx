@@ -1,4 +1,6 @@
 import { BarChart } from '@repo/ui/components/chart';
+import i18n from '@/locales/i18n';
+import { getLocalizedCompositeName } from '@repo/ui/utils/localized-name';
 import DashboardBox from './DashboardBox';
 
 import { DataValue } from '@/types/transaction-monitoring';
@@ -52,7 +54,10 @@ export default function DashboardWasteBagGroupChart({
               data={
                 data?.map((item) => ({
                   ...item,
-                  label: item.labelType + ' - ' + item.label,
+                  label: getLocalizedCompositeName(
+                    item.labelType + ' - ' + item.label,
+                    i18n.language
+                  ),
                 })) || []
               }
               color={data?.map((item) => item.color || color || '#000000')}

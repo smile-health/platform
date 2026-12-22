@@ -1,4 +1,5 @@
 import {
+  getLocalizedCompositeName,
   getLocalizedActivityName,
   getLocalizedMasterName,
   getLocalizedProgramName,
@@ -249,6 +250,27 @@ describe('English names', () => {
     expect(getLocalizedMasterName('APOTEKER', 'en')).toBe('Pharmacist')
     expect(getLocalizedStaticLabel('Murid Kelas 1 SD', 'en')).toBe(
       'Grade 1 Students'
+    )
+  })
+})
+
+describe('Russian names', () => {
+  it('translates names from Indonesian or English labels', () => {
+    expect(getLocalizedProgramName({ key: 'immunization', name: 'IMUNISASI' }, 'ru')).toBe('Иммунизация')
+    expect(getLocalizedMasterName('Pembuangan', 'ru')).toBe('Списание')
+    expect(getLocalizedMasterName('Discard', 'ru')).toBe('Списание')
+    expect(getLocalizedStaticLabel('Status :', 'ru')).toBe('Статус :')
+  })
+
+  it('translates each part of a combined waste name', () => {
+    expect(getLocalizedCompositeName('Domestic - Inorganic - Metal', 'ru')).toBe(
+      'Бытовые - Неорганические - Металл'
+    )
+    expect(getLocalizedCompositeName('Domestic - Anorganik', 'en')).toBe(
+      'Domestic - Inorganic'
+    )
+    expect(getLocalizedCompositeName('Domestic - Inorganic', 'id')).toBe(
+      'Domestic - Inorganic'
     )
   })
 })

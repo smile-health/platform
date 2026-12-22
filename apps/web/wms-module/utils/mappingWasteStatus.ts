@@ -10,8 +10,10 @@ export const mapWasteStatus = (
   let displayLandfilled = 'Ditimbus';
   let displayRecycled = 'Diterima Pemanfaat';
   let displayDisposed = 'Diterima Pembuangan Akhir';
-  let displayLandfilledEn = 'Landfilled';
-  let displayRecycledEn = 'Recycled';
+  const isRu = i18n.language === 'ru';
+  const residue = isRu ? 'Остаток' : 'Residue';
+  let displayLandfilledEn = isRu ? 'Захоронено' : 'Landfilled';
+  let displayRecycledEn = isRu ? 'Переработано' : 'Recycled';
 
   if (providerType) {
     switch (providerType) {
@@ -24,8 +26,8 @@ export const mapWasteStatus = (
       case 'TRANSPORTER_TREATMENT':
         displayLandfilled = 'Residu';
         displayRecycled = 'Residu';
-        displayLandfilledEn = 'Residue';
-        displayRecycledEn = 'Residue';
+        displayLandfilledEn = residue;
+        displayRecycledEn = residue;
         break;
       case 'TRANSPORTER_GOVERNMENT_WASTE_BANK':
         displayDisposed = 'Diolah Bank Sampah';
