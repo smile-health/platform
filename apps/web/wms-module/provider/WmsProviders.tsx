@@ -9,6 +9,7 @@ import {
 } from '@tanstack/react-query';
 import { GrowthBookProvider } from '@growthbook/growthbook-react';
 import { isAxiosError } from 'axios';
+import i18next from 'i18next';
 import Router from 'next/router';
 import NProgress from 'nprogress';
 import React, { useEffect } from 'react';
@@ -55,6 +56,8 @@ export function WmsProviders({
   locale: string;
 }>) {
   useEffect(() => {
+    // Komponen bersama @repo/ui (ReactSelect, Filter) membaca instance global.
+    i18next.changeLanguage(locale);
     i18n.changeLanguage(locale);
     setAxiosLanguage(locale);
     applyDirection(locale);
