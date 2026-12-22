@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import {
   Dialog,
   DialogCloseButton,
@@ -54,7 +56,7 @@ const FormCalculationResultModalDetail = forwardRef<FormCalculationResultModalDe
             {t('annualPlanningProcess:create.form.calculation_result.activity.label')}
           </h2>
           <p className="ui:font-bold ui:text-primary-800 ui:mb-1 ui:break-normal">
-            {activity?.name}
+            {getLocalizedActivityName(activity?.name, i18next.language)}
           </p>
         </div>
         <div>

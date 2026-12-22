@@ -83,7 +83,7 @@
     "asset-dongle": {
         "error": {
             "NOT_FOUND": "",
-            "ALREADY_EXIST_IN_ASSET_ID": "Asset ID sudah ada."
+            "ALREADY_EXIST_IN_ASSET_ID": "Asset ID already exists."
         },
         "success": ""
     },

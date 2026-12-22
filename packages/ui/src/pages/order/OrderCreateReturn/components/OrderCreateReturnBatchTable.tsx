@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React, { Dispatch, SetStateAction } from 'react'
 import { EmptyState } from '#components/empty-state'
 import { OptionType } from '#components/react-select'
@@ -87,7 +89,7 @@ export const OrderCreateReturnBatchTable = ({
                   headers={headers}
                   material_stock={stock}
                 />
-                <Td>{stock?.batch_activity?.name ?? '-'}</Td>
+                <Td>{getLocalizedActivityName(stock?.batch_activity?.name, i18next.language) ?? '-'}</Td>
                 <OrderCreateReturnBatchInputStock
                   headers={headers}
                   indexRow={indexRow}
@@ -139,7 +141,7 @@ export const OrderCreateReturnBatchTable = ({
                   headers={headers}
                   material_stock={stock}
                 />
-                <Td>{stock?.batch_activity?.name ?? '-'}</Td>
+                <Td>{getLocalizedActivityName(stock?.batch_activity?.name, i18next.language) ?? '-'}</Td>
                 <OrderCreateReturnBatchInputStock
                   headers={headers}
                   indexRow={indexRow}

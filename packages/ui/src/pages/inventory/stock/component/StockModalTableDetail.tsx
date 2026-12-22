@@ -1,3 +1,4 @@
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { Button } from '#components/button'
 import { DataTable } from '#components/data-table'
 import { Drawer, DrawerContent, DrawerHeader } from '#components/drawer'
@@ -24,7 +25,7 @@ const StockModalTableDetail: React.FC<Props> = (props) => {
   const getMaterialName = () =>
     isHierarchical
       ? dataParent?.material?.name || '-'
-      : data?.activity?.name || '-'
+      : getLocalizedActivityName(data?.activity?.name, language) || '-'
   const getMaterialDescription = () =>
     isHierarchical
       ? data?.material?.name || '-'

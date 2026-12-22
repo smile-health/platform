@@ -18,7 +18,7 @@ import {
 } from '../../order-detail.type'
 import { OrderDetailDrawer } from '../OrderDetailDrawer'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 type OrderDetailAllocateDrawerFormProps = {
   values: OrderDetailAllocateFormValues['order_items']
@@ -105,7 +105,7 @@ export const OrderDetailAllocateDrawerForm = ({
                   )}
                   <div>
                     {t('orderDetail:data.stock_from_activity')}:{' '}
-                    {value._stock_of_detail_stock?.activity?.name}
+                    {getLocalizedActivityName(value._stock_of_detail_stock?.activity?.name, i18next.language)}
                   </div>
                   <div className="ui:font-semibold">
                     Qty: {numberFormatter(value.allocated_qty, i18n.language)}

@@ -13,7 +13,7 @@ import {
 import { useStorageTemperatureMonitoringDetail } from '../StorageTemperatureMonitoringDetailContext'
 import ThresholdTable from '../use-cases/update-threshold/ThresholdTable'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedMasterName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 export const DeviceDetailInfo = () => {
   const {
@@ -206,7 +206,7 @@ export const DeviceDetailInfo = () => {
           {
             label: t('storageTemperatureMonitoringDetail:data.budget_source'),
             value: handleDetailOtherValue(
-              data?.budget_source?.name,
+              getLocalizedMasterName(data?.budget_source?.name, i18next.language),
               data?.other_budget_source_name,
               t('storageTemperatureMonitoringDetail:data.budget_source')
             ),

@@ -78,7 +78,7 @@
       "placeholder": {
         "code": "Entity code",
         "name": "Entity name",
-        "type": "Select tipe",
+        "type": "Select type",
         "tag": "Select tag",
         "head_name": "Enter head name",
         "email": "Enter email address"

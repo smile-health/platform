@@ -21,7 +21,7 @@
     "column": {
       "partnership_type": "Partnership Type",
       "company_name": "Company Name",
-      "entitas_name": "Entitas Name",
+      "entitas_name": "Entity Name",
       "entity_name": "Entity Name",
       "contract_date": "Contract Date",
       "contract_start_date": "Contract Start Date",

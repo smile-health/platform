@@ -38,7 +38,7 @@
     "last_updated_at": "Last updated at {{time}}",
     "cold_storages_info": {
       "total": "Number of cold storages registered in the SMILE application. This number does not reflect passive cold storages (cold box and vaccine carrier).",
-      "relation_to_rtmd": "Number of active cold storages (Refrigerator, Refrigerator & Freezer, Refrigerator/Freezer, Freezer, dan Freezer Room) registered in the SMILE application and connected to Remote Temperature Monitoring Devices (RTMD) according to settings updated by users."
+      "relation_to_rtmd": "Number of active cold storages (Refrigerator, Refrigerator & Freezer, Refrigerator/Freezer, Freezer, and Freezer Room) registered in the SMILE application and connected to Remote Temperature Monitoring Devices (RTMD) according to settings updated by users."
     },
     "rtmds_info": {
       "total": "Number of RTMDs registered in the SMILE application.",

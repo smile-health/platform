@@ -1,19 +1,19 @@
+import { EN_NAMES } from './localized-name.en'
+import type { NameDictionary } from './localized-name.types'
+
 /**
  * Nama program dan nama role berasal dari data backend (kolom `workspaces.name`
- * dan `roles.name`), bukan teks UI, jadi tidak ikut kamus i18next. Untuk bahasa
- * yang belum didukung backend (saat ini `ar`) nama diterjemahkan di klien.
+ * dan `roles.name`), bukan teks UI, jadi tidak ikut kamus i18next. Backend
+ * menyimpannya dalam bahasa Indonesia, jadi untuk bahasa lain nama
+ * diterjemahkan di klien (kamus `en` ada di localized-name.en.ts).
  * Pencarian memakai `key` program dulu, lalu label yang dinormalisasi. Kalau
  * tidak ada terjemahan, nama asli dikembalikan apa adanya.
  *
  * Hanya untuk tampilan. Jangan dipakai pada nilai form yang dikirim balik ke API.
  */
 
-type NameDictionary = {
-  byKey?: Record<string, string>
-  byLabel: Record<string, string>
-}
-
-const PROGRAM_NAMES: Record<string, NameDictionary> = {
+export const PROGRAM_NAMES: Record<string, NameDictionary> = {
+  en: EN_NAMES.programs,
   ar: {
     byKey: {
       waste_management: 'إدارة النفايات',
@@ -71,7 +71,8 @@ const PROGRAM_NAMES: Record<string, NameDictionary> = {
   },
 }
 
-const ROLE_NAMES: Record<string, NameDictionary> = {
+export const ROLE_NAMES: Record<string, NameDictionary> = {
+  en: EN_NAMES.roles,
   ar: {
     byLabel: {
       super_admin: 'المسؤول العام',
@@ -151,7 +152,8 @@ export function getLocalizedRoleName(
  * DataTable dan Filter supaya ratusan definisi kolom tidak perlu diubah satu
  * per satu. Akhiran titik dua (`'Status :'`) dipertahankan.
  */
-const STATIC_LABELS: Record<string, Record<string, string>> = {
+export const STATIC_LABELS: Record<string, Record<string, string>> = {
+  en: EN_NAMES.staticLabels,
   ar: {
     no: 'رقم',
     si_no: 'رقم',
@@ -203,7 +205,8 @@ export function getLocalizedStaticLabel<T>(
  * label saja karena `code` tidak unik (mis. `ori` dipakai "ORI" dan
  * "ORI/Crash Program").
  */
-const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
+export const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
+  en: EN_NAMES.activities,
   // Istilah mengikuti terminologi WHO EMRO (EPI, Global TB Programme, malaria).
   ar: {
     malaria_rutin: 'الملاريا - روتيني',
@@ -252,11 +255,12 @@ const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
 /**
  * Master data lain yang namanya disimpan di DB (judul tipe dan alasan
  * transaksi, sumber anggaran, satuan, subtipe material, tipe manufaktur).
- * API hanya mengirim `title` (Indonesia) dan kadang `title_en`, jadi untuk
- * `ar` diterjemahkan di klien. Kunci = label Indonesia ATAU Inggris yang
+ * API hanya mengirim `title` (Indonesia) dan kadang `title_en`, jadi bahasa
+ * lain diterjemahkan di klien. Kunci = label Indonesia ATAU Inggris yang
  * dinormalisasi.
  */
-const MASTER_NAMES: Record<string, Record<string, string>> = {
+export const MASTER_NAMES: Record<string, Record<string, string>> = {
+  en: EN_NAMES.masters,
   ar: {
     // Tipe transaksi
     pengeluaran: 'صرف',

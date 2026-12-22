@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { Fragment } from 'react'
 import { Button } from '#components/button'
 import {
@@ -244,7 +246,7 @@ const StockOpnameStockDetail: React.FC<Props> = (props) => {
                             id={`cell-${columns[2].id}`}
                             className="ui:content-start"
                           >
-                            {item?.activity?.name || '-'}
+                            {getLocalizedActivityName(item?.activity?.name, i18next.language) || '-'}
                           </Td>
                           <Td
                             id={`cell-${columns[3].id}`}

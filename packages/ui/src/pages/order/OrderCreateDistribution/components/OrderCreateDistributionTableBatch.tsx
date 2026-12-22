@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { EmptyState } from '#components/empty-state'
 import { FormControl, FormErrorMessage } from '#components/form-control'
 import { InputNumberV2 } from '#components/input-number-v2'
@@ -107,7 +109,7 @@ function OrderCreateDistributionTableBatchBody({
                 {t('label.allocated')}: {formatNumber(item?.allocated_qty)}
               </p>
             </Td>
-            <Td>{item?.activity?.name}</Td>
+            <Td>{getLocalizedActivityName(item?.activity?.name, i18next.language)}</Td>
             <Td className="ui:min-w-64">
               <FormControl className="ui:space-y-1">
                 <InputNumberV2

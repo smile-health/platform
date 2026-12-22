@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { Button } from '#components/button'
 import { DataTable } from '#components/data-table'
 import {
@@ -121,7 +123,7 @@ export default function SelfDisposalListDetail({
                 </div>
               </Td>
               <Td className="ui:content-start">
-                {data?.disposal_stock?.activity?.name}
+                {getLocalizedActivityName(data?.disposal_stock?.activity?.name, i18next.language)}
               </Td>
               <Td className="ui:content-start">
                 {numberFormatter(data?.disposal_discard_qty || 0, language)}

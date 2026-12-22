@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { Controller } from 'react-hook-form';
 import { XMarkIcon } from "@heroicons/react/24/solid"
 
@@ -182,7 +184,7 @@ const FormDefineDistrictIPInput = (props: Props) => {
                     >
                       <Td className="ui:content-start">{i + 1}</Td>
                       <Td className="ui:content-start">{x.material?.name || '-'}</Td>
-                      <Td className="ui:content-start">{x.activity?.name || '-'}</Td>
+                      <Td className="ui:content-start">{getLocalizedActivityName(x.activity?.name, i18next.language) || '-'}</Td>
                       <Td className="ui:content-start">{x.target_group?.name || '-'}</Td>
                       <Td className="ui:content-start">{x.sku || '-'}</Td>
                       <Td className="ui:content-start">{numberFormatter(x.national_ip, language)}</Td>

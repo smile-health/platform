@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { Button } from '#components/button'
 import {
   Drawer,
@@ -84,7 +86,9 @@ export const BatchQtyFormDrawer = () => {
               </h2>
               <h3 className="ui:text-base ui:text-primary-800 ui:font-bold">
                 {batchQtyForm.data.selectedDisposalItem?.material?.activities
-                  .map((activity) => activity.name)
+                  .map((activity) =>
+                    getLocalizedActivityName(activity.name, i18next.language)
+                  )
                   .join(', ')}
               </h3>
             </div>

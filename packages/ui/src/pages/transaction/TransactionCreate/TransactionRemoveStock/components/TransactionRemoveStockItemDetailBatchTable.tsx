@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 import { useContext } from 'react'
 import { FormControl, FormErrorMessage } from '#components/form-control'
 import { InputNumberV2 } from '#components/input-number-v2'
@@ -258,14 +260,14 @@ const TransactionRemoveStockItemDetailBatchTable: React.FC = () => {
                       {
                         label: `${t(
                           'transactionCreate:transaction_remove_stock.input_table.column.budget_source'
-                        )}: ${data?.budget_source?.name ?? '-'}`,
+                        )}: ${getLocalizedMasterName(data?.budget_source?.name, i18next.language) ?? '-'}`,
                         className:
                           'ui:text-dark-teal ui:text-sm ui:font-normal',
                       },
                     ]}
                   />
                 </Td>
-                <Td>{data?.activity?.name}</Td>
+                <Td>{getLocalizedActivityName(data?.activity?.name, i18next.language)}</Td>
                 <Td>
                   <InputNumberV2
                     placeholder={t(

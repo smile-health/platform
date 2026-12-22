@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { CellContext, ColumnDef } from '#utils/table'
 import { ButtonActionTable } from '#components/modules/ButtonActionTable'
 import { TMaterial, TMaterialList } from '#types/material'
@@ -146,7 +148,7 @@ export const columnsMaterialProgram = (
     cell: ({ row: { original } }: CellContext<TMaterial, string>) => {
       return original?.material_activities
         ?.map((item) => {
-          return item?.name
+          return getLocalizedActivityName(item?.name, i18next.language)
         })
         .join(', ')
     },

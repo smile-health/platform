@@ -68,7 +68,7 @@
   },
   "material_type": {
     "vaccine": "Vaccine",
-    "logistic_bhp": "BHP Logistic"
+    "logistic_bhp": "Consumables Logistics (BHP)"
   },
   "order_status": {
     "shipped": "Shipped",

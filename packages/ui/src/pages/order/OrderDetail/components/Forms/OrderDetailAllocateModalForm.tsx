@@ -33,7 +33,7 @@ import {
 } from '../../order-detail.type'
 import { OrderDetailModal } from '../OrderDetailModal'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 export type OrderDetailAllocateModalFormValues =
   OrderDetailAllocateFormValuesOrderItem
@@ -229,7 +229,7 @@ export const OrderDetailAllocateModalForm = ({
           accessorKey: 'activity_name',
           header: t('orderDetail:table.column.activity'),
           cell: ({ row }) =>
-            row.original?._stock_of_detail_stock?.activity?.name ?? '-',
+            getLocalizedActivityName(row.original?._stock_of_detail_stock?.activity?.name, i18next.language) ?? '-',
         },
         {
           accessorKey: 'stock_on_hand',

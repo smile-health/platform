@@ -38,10 +38,10 @@
     "date": {
       "period": {
         "start": {
-          "label": "Periode Start"
+          "label": "Period Start"
         },
         "end": {
-          "label": "Periode End"
+          "label": "Period End"
         }
       }
     },

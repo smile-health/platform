@@ -20,7 +20,7 @@ import { CreateTransactionRemoveForm } from '../transaction-remove-stock.type'
 import 'dayjs/locale/id'
 import 'dayjs/locale/en'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 export type TColumn = {
   t: TFunction<['transactionCreate', 'common']>
@@ -97,7 +97,11 @@ export const MainColumn = ({
                 text1: t(
                   'transactionCreate:transaction_remove_stock.input_table.column.activity'
                 ),
-                text2: row?.original?.activity?.name ?? '',
+                text2:
+                  getLocalizedActivityName(
+                    row?.original?.activity?.name,
+                    i18next.language
+                  ) ?? '',
                 separator: ': ',
               }),
               className: 'ui:text-dark-blue ui:text-sm',

@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React from 'react'
 import { Exists } from '#components/exists'
 import { FormControl, FormErrorMessage } from '#components/form-control'
@@ -118,7 +120,7 @@ const TransactionCreateConsumptionTableDetail = ({
                   </div>
                 </div>
               </Td>
-              <Td id="activity">{item.activity_name}</Td>
+              <Td id="activity">{getLocalizedActivityName(item.activity_name, i18next.language)}</Td>
               <Exists useIt={!!items?.is_vaccine}>
                 <Td id="patient_identity" className="ui:p-0">
                   <TransactionCreateConsumptionPatientIdentity

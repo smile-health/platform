@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { useEffect, useState } from 'react'
 import { Button } from '#components/button'
 import { EmptyState } from '#components/empty-state'
@@ -104,7 +106,7 @@ const EntityMaterialManagementList: React.FC<Props> = ({
                 <Td>{item?.name}</Td>
                 <Td>
                   {item?.entity_master_materials
-                    ?.map((item) => item?.activity?.name)
+                    ?.map((item) => getLocalizedActivityName(item?.activity?.name, i18next.language))
                     ?.join(', ') ?? ''}
                 </Td>
                 <Td>{numberFormatter(item?.min_temperature, language)}</Td>

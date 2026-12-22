@@ -16,7 +16,7 @@ import TransactionDiscardTableDetail from './TransactionDiscardTableDetail'
 import TransactionDiscardStockSelected from './TransactionDiscardStockSelected'
 import { DiscardItem } from '../transaction-discard.type'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 const TransactionDiscardTable: React.FC = () => {
   const {
@@ -88,7 +88,7 @@ const TransactionDiscardTable: React.FC = () => {
                     {t(
                       'transactionCreate:transaction_discard.form.table.column.activity'
                     )}
-                    : {item.activity?.name}
+                    : {getLocalizedActivityName(item.activity?.name, i18next.language)}
                   </p>
                 </Td>
                 <Td

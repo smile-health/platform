@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import { forwardRef, useImperativeHandle } from 'react'
 import { ButtonIcon } from '#components/button-icon'
 import { PieChart } from '#components/chart'
@@ -110,7 +112,7 @@ const UserActivityChart = forwardRef(function UserActivityChart(
             <PieChart
               data={data}
               color={['#22C55E', '#EF4444']}
-              title={`${month} ${activity?.name}`}
+              title={`${month} ${getLocalizedActivityName(activity?.name, i18next.language)}`}
               tooltipFormatter={t('percentage', { total })}
               legendOptions={{
                 formatter: (name) => legendMaps?.[name],

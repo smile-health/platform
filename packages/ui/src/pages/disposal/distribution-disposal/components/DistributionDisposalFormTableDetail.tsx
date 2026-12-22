@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React, { Fragment } from 'react'
 import { Button } from '#components/button'
 import {
@@ -123,7 +125,7 @@ const DistributionDisposalFormTableDetail: React.FC<Props> = (props) => {
                     {t('distributionDisposal:table.column.activity')}
                   </h2>
                   <p className="ui:font-bold ui:text-primary-800 ui:mb-1">
-                    {data?.activity_name}
+                    {getLocalizedActivityName(data?.activity_name, i18next.language)}
                   </p>
                 </div>
               </div>
@@ -253,7 +255,7 @@ const DistributionDisposalFormTableDetail: React.FC<Props> = (props) => {
                           id="cell-activity"
                           className="ui:content-start ui:p-2 ui:text-dark-teal"
                         >
-                          {item.activity_name}
+                          {getLocalizedActivityName(item.activity_name, i18next.language)}
                         </Td>
                         <Td
                           id="cell-stock-discard"

@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React, { useState } from 'react'
 import { Button } from '#components/button'
 import { EmptyState } from '#components/empty-state'
@@ -109,7 +111,7 @@ const TransactionCreateTransferStockTable = () => {
                             )}
                             :{' '}
                             {itemBatch?.activity_name
-                              ? itemBatch?.activity_name
+                              ? getLocalizedActivityName(itemBatch?.activity_name, i18next.language)
                               : '-'}
                           </div>
                           <div className="ui:font-bold">

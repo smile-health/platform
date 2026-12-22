@@ -1,3 +1,4 @@
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React from 'react'
 import {
   FormControl,
@@ -33,10 +34,10 @@ const DistributionDisposalFormStockExterminationsInputNumber: React.FC<
   return stock_exterminations.map((item, idx) => {
     const fieldName =
       `stocks.${index}.stock_exterminations.${idx}.${name}` as const
-    const labelTitle =
-      lang === 'en'
-        ? item.transaction_reason_title_en
-        : item.transaction_reason_title
+    const labelTitle = getLocalizedMasterName(
+      item.transaction_reason_title,
+      lang
+    )
     const quantity =
       name === 'discard_qty'
         ? item.extermination_discard_qty

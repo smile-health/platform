@@ -18,7 +18,7 @@ import { getValueNumber } from "../transaction-discard.helper"
 import { parseDateTime } from "#utils/date"
 import Reload from "#components/icons/Reload"
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 type Props = {
   open: boolean
@@ -176,7 +176,7 @@ const TransactionDiscardTableDetail: React.FC<Props> = (props) => {
                           )}
                         </Td>
                         <Td id={`cell-${columns[3].id}`} className="ui:content-start">
-                          {item.activity.name}
+                          {getLocalizedActivityName(item.activity.name, i18next.language)}
                         </Td>
                         <TransactionDiscardInputQuantity
                           control={methods.control}

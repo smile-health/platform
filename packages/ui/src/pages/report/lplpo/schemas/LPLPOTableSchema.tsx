@@ -1,6 +1,7 @@
 import { ColumnDef } from '#utils/table'
 import { numberFormatter } from '#utils/formatter'
 import { TFunction } from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 
 import { ItemLPLPO } from '../lplpo.type'
 
@@ -55,7 +56,8 @@ const LPLPOTableSchema = (t: TFunction<'lplpo'>, lang: string) => {
               APBD II: {row.original?.budget_source?.apbd_2 ? t('yes') : '-'}
             </p>
             <p>
-              Lainnya: {row.original?.budget_source?.other ? t('yes') : '-'}
+              {getLocalizedMasterName('Lainnya', lang)}:{' '}
+              {row.original?.budget_source?.other ? t('yes') : '-'}
             </p>
           </div>
         )

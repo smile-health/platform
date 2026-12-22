@@ -6,7 +6,7 @@ import { DetailStock, Stock, StockDetailStock } from '#types/stock'
 import { parseDateTime } from '#utils/date'
 import { getBackgroundStock, numberFormatter } from '#utils/formatter'
 import i18next, { TFunction } from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 
 import StockTitleBlock from '../component/StockTitleBlock'
 
@@ -534,7 +534,11 @@ export const columnsBatch = ({
       <div className="ui:flex ui:flex-col ui:gap-1">
         <p className="ui:mb-0 ui:text-sm ui:font-bold ui:text-dark-blue">
           {t('table.column.budget_source.name', {
-            value: original.budget_source?.name ?? '-',
+            value:
+              getLocalizedMasterName(
+                original.budget_source?.name,
+                i18next.language
+              ) ?? '-',
           })}
         </p>
         <p className="ui:mb-0 ui:text-sm ui:font-normal ui:text-dark-blue">

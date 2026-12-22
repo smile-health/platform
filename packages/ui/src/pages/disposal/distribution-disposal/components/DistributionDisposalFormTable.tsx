@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedActivityName } from '#utils/localized-name'
 import React, { Fragment, useState } from 'react'
 import { Button } from '#components/button'
 import { EmptyState } from '#components/empty-state'
@@ -129,7 +131,7 @@ const DistributionDisposalFormTable: React.FC = () => {
                   </p>
                   <p>
                     {t('distributionDisposal:table.column.activity')}:{' '}
-                    {item.activity_name}
+                    {getLocalizedActivityName(item.activity_name, i18next.language)}
                   </p>
                 </Td>
                 <Td
