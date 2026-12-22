@@ -60,7 +60,7 @@ const HealthcareStorageLocationFormInfo: React.FC<HealthcareStorageLocationFormI
                 className="ui:self-end ui:w-fit"
                 onClick={() => setIsEditMode(true)}
               >
-                Edit
+                {t('common:edit')}
               </Button>
             )}
 

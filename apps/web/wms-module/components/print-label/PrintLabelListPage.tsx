@@ -81,7 +81,7 @@ const PrintLabelListPage: React.FC = () => {
       }
     } catch (error) {
       console.error(error);
-      toast.danger({ description: 'Failed to print label QR Code' });
+      toast.danger({ description: t('common:message.common.error') });
     } finally {
       setIsPrintModalOpen(false);
       setIsLoadingPrint(false);

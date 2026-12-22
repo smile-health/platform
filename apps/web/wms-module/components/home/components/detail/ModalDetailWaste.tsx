@@ -62,7 +62,7 @@ export const ModalDetailWaste: React.FC<ModalDetailWasteProps> = ({
   return (
     <Dialog open={open} onOpenChange={onClose} size="xl">
       <DialogHeader className="ui:text-center ui:w-full ui:text-lg ui:py-2">
-        Detail
+        {t('common:detail')}
       </DialogHeader>
       <DialogContent className="ui:flex ui:flex-col ui:text-center ui:py-6 ui:border-y">
         <div className="ui:grid ui:grid-cols-3 ui:gap-x-6 ui:gap-y-4 ui:text-start ui:mb-4">

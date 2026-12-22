@@ -1,3 +1,4 @@
+import i18n from '@/locales/i18n';
 import { TDetailEntity, TEntitiesWms } from '@/types/entity';
 import { TFunction } from 'i18next';
 
@@ -71,12 +72,12 @@ export const generateEntityDetail = (
       id: `detail-information-entity-address`,
     },
     {
-      label: 'Latitude',
+      label: i18n.t('healthcareStorageLocation:column.latitude'),
       value: setValueDetail(data?.latitude),
       id: `detail-information-entity-latitude`,
     },
     {
-      label: 'Longitude',
+      label: i18n.t('healthcareStorageLocation:column.longitude'),
       value: setValueDetail(data?.longitude),
       id: `detail-information-entity-longitude`,
     },
