@@ -1,3 +1,4 @@
+import i18next from 'i18next'
 import { getLocalizedMasterName } from '#utils/localized-name'
 import { useTranslation } from "react-i18next"
 import { Dialog, DialogCloseButton, DialogContent, DialogFooter, DialogHeader } from "#components/dialog"
@@ -43,7 +44,7 @@ const DisposalDetailModalReason: React.FC<Props> = ({ data, handleClose }) => {
 
               <div className="ui:text-left">{t('disposalList:table.column.activity_name')}</div>
               <div>:</div>
-              <div className="ui:text-left">{data?.activity}</div>
+              <div className="ui:text-left">{getLocalizedMasterName(data?.activity, i18next.language)}</div>
             </div>
           </div>
           <div className="mt-6">

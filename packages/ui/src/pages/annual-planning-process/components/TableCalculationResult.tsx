@@ -17,7 +17,7 @@ import { DataCalculationResult } from "../annual-planning-process.types"
 import { useTranslation } from "react-i18next"
 import { MaterialSubType } from "../annual-planning-process.constants"
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedMasterName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 type Props = {
   data: DataCalculationResult[]
@@ -53,7 +53,7 @@ const TableCalculationResult: React.FC<Props> = (props) => {
             {
               !materialName && !activityName ?
                 t('annualPlanningProcess:create.form.calculation_result.column.needs_empty') :
-                t('annualPlanningProcess:create.form.calculation_result.column.needs', { material: materialName, activity: activityName })
+                t('annualPlanningProcess:create.form.calculation_result.column.needs', { material: materialName, activity: getLocalizedMasterName(activityName, i18next.language) })
             }
           </Th>
           <Th className="ui:min-w-48 ui:font-semibold" rowSpan={2}>

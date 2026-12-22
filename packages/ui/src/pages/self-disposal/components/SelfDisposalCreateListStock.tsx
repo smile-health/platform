@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React, { useState } from 'react'
 import { useInfiniteQuery } from '@tanstack/react-query'
 import { ColumnDef } from '@tanstack/react-table'
@@ -51,7 +53,7 @@ const SelfDisposalCreateListStock = ({
     },
     {
       accessorKey: 'details.total_qty',
-      header: t('create.material_table.stock_of_disposal', { value: activity?.label ?? '' }),
+      header: t('create.material_table.stock_of_disposal', { value: getLocalizedMasterName(activity?.label ?? '', i18next.language) }),
       meta: {
         cellClassName: ({ original }) =>
           classRow(original?.total_disposal_discard_qty + original?.total_disposal_received_qty),

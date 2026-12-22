@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React from 'react'
 import { Button } from '#components/button'
 import { EmptyState } from '#components/empty-state'
@@ -189,14 +191,14 @@ const TransactionReturnFromFacilityItemTable = (): JSX.Element => {
                     <TransactionReturnFromFacilityTitleBlock
                       arrText={[
                         {
-                          label: data?.activity?.name ?? '',
+                          label: getLocalizedMasterName(data?.activity?.name, i18next.language) ?? '',
                           className:
                             'ui:text-dark-teal ui:text-sm ui:font-bold',
                         },
                         {
                           label: `${t(
                             'transactionCreate:transaction_return_from_facility.taken_from'
-                          )}: ${data?.stock?.activity?.name ?? '-'}`,
+                          )}: ${getLocalizedMasterName(data?.stock?.activity?.name ?? '-', i18next.language)}`,
                           className:
                             'ui:text-dark-teal ui:text-sm ui:font-normal',
                         },
@@ -354,8 +356,8 @@ const TransactionReturnFromFacilityItemTable = (): JSX.Element => {
                                   'transactionCreate:transaction_return_from_facility.input_table.column.reason'
                                 ),
                                 text2:
-                                  data?.other_reason ??
-                                  data?.discard_reason?.label,
+                                  getLocalizedMasterName(data?.other_reason ??
+                                  data?.discard_reason?.label, i18next.language),
                                 separator: ': ',
                               }),
                               className:

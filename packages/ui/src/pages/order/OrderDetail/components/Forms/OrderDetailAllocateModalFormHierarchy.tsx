@@ -36,7 +36,7 @@ import {
   OrderDetailAllocateModalFormHierarchyCustomRow,
 } from './OrderDetailAllocateModalFormHierarchyCustomRow'
 import i18next from 'i18next'
-import { getLocalizedActivityName, getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 export type OrderDetailAllocateModalFormValues =
   OrderDetailAllocateHierarchyFormValues['order_items'][number]
@@ -144,7 +144,7 @@ export const OrderDetailAllocateModalFormHierarchy = ({
 
             return {
               label: isZeroStock
-                ? `${stock.activity?.name} (${t('orderDetail:text.zero_stock')})`
+                ? `${getLocalizedMasterName(stock.activity?.name, i18next.language)} (${t('orderDetail:text.zero_stock')})`
                 : stock.activity?.name,
               value: stock.activity?.id,
               isDisabled: isZeroStock,

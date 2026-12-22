@@ -86,7 +86,7 @@ export const createColumnDiscard = ({
           </p>
           <p className="ui:mb-0 ui:text-sm ui:font-normal ui:text-dark-blue">
             {t('cancel_transaction_discard.table.discard.column.taken', {
-              value: activity?.name ?? '-',
+              value: getLocalizedMasterName(activity?.name ?? '-', i18next.language),
             })}
           </p>
         </div>

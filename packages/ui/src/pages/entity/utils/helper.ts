@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { entityTypeList } from '#constants/entity'
 import { ActivityData } from '#types/activity'
 import { TDetailEntity } from '#types/entity'
@@ -138,7 +140,7 @@ export const generateEntityDetail = (
     },
     {
       label: t('entity:list.column.tag'),
-      value: isGlobal ? data?.entity_tag?.title : data?.entity_tag_name,
+      value: getLocalizedMasterName(isGlobal ? data?.entity_tag?.title : data?.entity_tag_name, i18next.language),
       id: `detail-information-entity-tag`,
     },
     {
@@ -169,7 +171,7 @@ export const generateActivityImplementationTime = (
   data: ActivityData[]
 ) =>
   data?.map((activity) => ({
-    label: activity?.name,
+    label: getLocalizedMasterName(activity?.name, i18next.language),
     // value: `${activity?.start_date} - ${activity?.end_date || t('common:empty')}`,
     value: '2021-01-01 - 2021-01-02',
   }))

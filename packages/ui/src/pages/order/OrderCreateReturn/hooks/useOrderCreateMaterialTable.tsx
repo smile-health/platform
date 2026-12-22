@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { useInfiniteQuery } from '@tanstack/react-query'
 import { Checkbox } from '#components/checkbox'
 import { OptionType } from '#components/react-select'
@@ -60,7 +62,7 @@ export const useOrderCreateMaterialTable = <T extends { order_items?: any[] }>({
     },
     {
       header: t('orderCreateReturn:list.material.column.stock_on_activity', {
-        activity_name: activity?.label,
+        activity_name: getLocalizedMasterName(activity?.label, i18next.language),
       }),
       accessorKey: 'avaliable_qty_activity',
       meta: {

@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import React from 'react'
 import { RenderDetailValue } from '#components/modules/RenderDetailValue'
 import { MaterialDetailProgramResponse } from '#services/material'
@@ -39,7 +41,7 @@ export const MaterialFormProgramDetail: React.FC<
           },
           {
             label: t('material:detail.level'),
-            value: valueHandler(detailProgram?.material_type?.name),
+            value: valueHandler(getLocalizedMasterName(detailProgram?.material_type?.name, i18next.language)),
           },
           {
             label: t('material:detail.description'),
@@ -97,11 +99,11 @@ export const MaterialFormProgramDetail: React.FC<
           },
           {
             label: t('material:detail.material.type'),
-            value: valueHandler(detailProgram?.material_type?.name),
+            value: valueHandler(getLocalizedMasterName(detailProgram?.material_type?.name, i18next.language)),
           },
           ...isShowGlobalMaterialSubtype ? [{
             label: t('material:detail.material.subtype'),
-            value: valueHandler(detailProgram?.material_subtype?.name),
+            value: valueHandler(getLocalizedMasterName(detailProgram?.material_subtype?.name, i18next.language)),
           }] : [],
           {
             label: `${t('material:detail.batch')}?`,

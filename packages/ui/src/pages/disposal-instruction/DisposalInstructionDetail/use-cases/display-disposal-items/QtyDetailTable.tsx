@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { ColumnDef } from '@tanstack/react-table'
 import { DataTable } from '#components/data-table'
 import { numberFormatter } from '#utils/formatter'
@@ -70,7 +72,7 @@ export const QtyDetailTable = () => {
             </div>
             {row.original.instruction_disposal_stocks?.map((stock) => (
               <div key={stock.transaction_reasons?.id}>
-                {stock.transaction_reasons?.title}:{' '}
+                {getLocalizedMasterName(stock.transaction_reasons?.title, i18next.language)}:{' '}
                 {numberFormatter(
                   (stock.disposal_discard_qty ?? 0) +
                     (stock.disposal_received_qty ?? 0),
@@ -92,7 +94,7 @@ export const QtyDetailTable = () => {
           <div>
             {row.original.instruction_disposal_stocks?.map((stock) => (
               <div key={stock.transaction_reasons?.id}>
-                {stock.transaction_reasons?.title}:{' '}
+                {getLocalizedMasterName(stock.transaction_reasons?.title, i18next.language)}:{' '}
                 {numberFormatter(stock.disposal_discard_qty, i18n.language)}
               </div>
             ))}
@@ -110,7 +112,7 @@ export const QtyDetailTable = () => {
           <div>
             {row.original.instruction_disposal_stocks?.map((stock) => (
               <div key={stock.transaction_reasons?.id}>
-                {stock.transaction_reasons?.title}:{' '}
+                {getLocalizedMasterName(stock.transaction_reasons?.title, i18next.language)}:{' '}
                 {numberFormatter(stock.disposal_received_qty, i18n.language)}
               </div>
             ))}

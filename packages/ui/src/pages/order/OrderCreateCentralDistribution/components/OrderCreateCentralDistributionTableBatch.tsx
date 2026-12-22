@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { Button } from '#components/button'
 import { EmptyState } from '#components/empty-state'
 import { FormControl, FormErrorMessage } from '#components/form-control'
@@ -108,7 +110,7 @@ export default function OrderCreateCentralDistributionTableBatch({
                     {t('label.plan.year')}: {field?.budget_year}
                   </p>
                   <p>
-                    {t('label.plan.source')}: {field?.budget_source?.label}
+                    {t('label.plan.source')}: {getLocalizedMasterName(field?.budget_source?.label, i18next.language)}
                   </p>
                 </Td>
               ) : (

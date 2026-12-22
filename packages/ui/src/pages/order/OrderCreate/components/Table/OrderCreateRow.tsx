@@ -13,7 +13,7 @@ import { columnsOrderCreateTableHeader } from '../../constants/table'
 import { loadReasons } from '../../order-create.service'
 import { MappedMaterialData, TOrderCreateForm } from '../../order-create.type'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import { getLocalizedMasterName, getLocalizedStaticLabel } from '#utils/localized-name'
 
 type OrderCreateRowProps = {
   index: number
@@ -133,7 +133,7 @@ export const OrderCreateRow: React.FC<OrderCreateRowProps> = ({
         </div>
         <div id={`cell-${headers?.[1]?.id}-activity`}>
           {t('orderCreate:list.selected.column.material_info.activity', {
-            activity: activity?.label || '-',
+            activity: getLocalizedMasterName(activity?.label || '-', i18next.language),
           })}
         </div>
       </Td>

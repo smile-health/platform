@@ -52,7 +52,7 @@ import EntityDetailMaterialManagementContext from '../utils/entity-detail-materi
 import EntityDetailLabel from './EntityDetailLabel'
 import EntityDetailMaterialManagementEditForm from './Form/EntityDetailMaterialManagementEditForm'
 import i18next from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
+import { getLocalizedActivityName, getLocalizedMasterName } from '#utils/localized-name'
 
 type Props = {
   open: boolean
@@ -253,7 +253,7 @@ const EntityDetailModalMaterialOnActivities: React.FC<Props> = ({
             'entity:detail.material_entity.delete_material_activity_warning',
             {
               materialName: modalData?.name ?? '',
-              activityName: deleteData?.activity?.name ?? '',
+              activityName: getLocalizedMasterName(deleteData?.activity?.name ?? '', i18next.language),
             }
           )}
           type="delete"

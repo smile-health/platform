@@ -1,3 +1,5 @@
+import i18next from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 import { forwardRef } from 'react'
 import { CellContext, ColumnDef } from '#utils/table'
 import { DataTable } from '#components/data-table'
@@ -46,7 +48,7 @@ const DashboardAbnormalStockOverall = forwardRef<TDashboardIOTHandler, Props>(
         accessorKey: 'label',
       },
       {
-        header: `${filter?.transaction_type?.label} - ${filter?.information_type?.label}`,
+        header: `${getLocalizedMasterName(filter?.transaction_type?.label, i18next.language)} - ${filter?.information_type?.label}`,
         accessorKey: 'value',
         cell: ({ getValue }: CellContext<DataTableRow, unknown>) =>
           numberFormatter(getValue<number>() ?? 0, language),
@@ -67,7 +69,7 @@ const DashboardAbnormalStockOverall = forwardRef<TDashboardIOTHandler, Props>(
                 isLoading={isLoading}
                 range={filter?.range}
                 color={dataSource?.data?.dataset?.[0]?.color}
-                title={`${filter?.transaction_type?.label} - ${filter?.information_type?.label}`}
+                title={`${getLocalizedMasterName(filter?.transaction_type?.label, i18next.language)} - ${filter?.information_type?.label}`}
               />
             )
           }
