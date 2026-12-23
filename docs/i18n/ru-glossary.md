@@ -75,6 +75,7 @@ Acuan istilah untuk web, backend, dan mobile. Sumber istilah: publikasi WHO/UNIC
 | Add stock / Remove stock | Tambah stok / Kurangi stok | Пополнение запаса / Уменьшение запаса |
 | Transfer stock | Transfer stok | Передача запаса |
 | Consumption | Konsumsi | Расход |
+| Last mile (distribusi akhir) | Distribusi akhir | Конечное распределение |
 | Discard (pembuangan) | Pembuangan | Списание |
 | Cancellation of discard | Pembatalan pembuangan | Отмена списания |
 | Disposal / Extermination (pemusnahan) | Pemusnahan | Уничтожение |
@@ -94,6 +95,7 @@ Acuan istilah untuk web, backend, dan mobile. Sumber istilah: publikasi WHO/UNIC
 |---|---|---|
 | Immunization / Vaccination | Imunisasi / Vaksinasi | Иммунизация / Вакцинация |
 | Routine immunization | Rutin | Плановая иммунизация |
+| Outbreak | Wabah | Вспышка |
 | Outbreak response immunization | ORI | Иммунизация в ответ на вспышку (ORI) |
 | School immunization month | BIAS | Месяц школьной иммунизации (BIAS) |
 | Vaccine-preventable diseases | PD3I | Вакциноуправляемые болезни |

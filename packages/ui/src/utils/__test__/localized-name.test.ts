@@ -234,7 +234,7 @@ describe('localizeOptionLabel', () => {
 
 describe('server option labels', () => {
   it.each([
-    ['Last Mile', 'Последняя миля', 'الميل الأخير'],
+    ['Last Mile', 'Конечное распределение', 'الميل الأخير'],
     ['Reduce Stock', 'Уменьшение запаса', 'تخفيض المخزون'],
     ['Outbreak', 'Вспышка', 'تفشٍ'],
     ['Low Stock', 'Низкий запас', 'مخزون منخفض'],

@@ -329,9 +329,9 @@ export const RU_NAMES: LanguageNames = {
     updated: 'Обновлено',
     diperbarui: 'Обновлено',
     last_mile_minus_return_from_last_mile:
-      'Последняя миля за вычетом возврата с последней мили',
+      'Конечное распределение за вычетом возврата из конечного распределения',
     distribusi_akhir_dikurangi_retur_distribusi_akhir:
-      'Последняя миля за вычетом возврата с последней мили',
+      'Конечное распределение за вычетом возврата из конечного распределения',
     discarded: 'Списано',
     distribution: 'Распределение',
     distribusi: 'Распределение',
@@ -381,8 +381,8 @@ export const RU_NAMES: LanguageNames = {
     cacat_produk: 'Дефектный продукт',
     international_funding: 'Международное финансирование',
     penarikan: 'Отзыв',
-    last_mile: 'Последняя миля',
-    distribusi_akhir: 'Последняя миля',
+    last_mile: 'Конечное распределение',
+    distribusi_akhir: 'Конечное распределение',
     relocation_between_program: 'Перераспределение между программами',
     relokasi_antar_program: 'Перераспределение между программами',
     return_from_last_mile: 'Возврат из конечного распределения',
