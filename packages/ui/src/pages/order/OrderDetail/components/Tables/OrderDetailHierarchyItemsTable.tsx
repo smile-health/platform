@@ -10,7 +10,10 @@ import { OrderStatusEnum } from '../../../order.constant'
 import useOrderDetailStore from '../../order-detail.store'
 import { OrderDetailItem } from '../../order-detail.type'
 import i18next from 'i18next'
-import { getLocalizedStaticLabel } from '#utils/localized-name'
+import {
+  getLocalizedMasterName,
+  getLocalizedStaticLabel,
+} from '#utils/localized-name'
 
 const { Pending, Allocated, Shipped, Fulfilled, Confirmed, Draft } =
   OrderStatusEnum
@@ -137,7 +140,10 @@ export const OrderDetailHierarchyItemsTable = () => {
             >
               {data?.metadata?.client_key
                 ? '-'
-                : (row?.original?.reason?.name ?? '-')}
+                : (getLocalizedMasterName(
+                    row?.original?.reason?.name,
+                    i18n.language
+                  ) ?? '-')}
             </div>
             {/* {row?.original?.other_reason && ( */}
             <div>

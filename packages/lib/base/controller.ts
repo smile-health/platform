@@ -1,6 +1,10 @@
 import { Context } from "hono";
 import { validator } from "hono/validator";
 import { ZodType } from "zod";
+import {
+  buildContentDisposition,
+  encodeFilenameHeader,
+} from "../download-headers.js";
 import { ValidationError } from "../error";
 import { BadRequestError } from "../error.js";
 import BaseTemplate from "../excel/";
@@ -52,10 +56,10 @@ export class BaseController {
 
     c.res.headers.set(
       "Content-Disposition",
-      `attachment; filename="${filename}.xlsx"`
+      buildContentDisposition(`${filename}.xlsx`)
     );
     c.res.headers.set("Access-Control-Expose-Headers", "Filename");
-    c.res.headers.set("Filename", `${filename}.xlsx`);
+    c.res.headers.set("Filename", encodeFilenameHeader(`${filename}.xlsx`));
     c.res.headers.set(
       "Content-Type",
       "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"

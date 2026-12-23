@@ -1,3 +1,4 @@
+import { buildContentDisposition } from "@smile-health/lib/download-headers.js"
 import { Hono } from "hono"
 import { stream } from "hono/streaming"
 import { BaseController } from "../base.controller.js"
@@ -35,7 +36,7 @@ export class ExportHistoryController extends BaseController {
           file
         )
 
-        c.header("Content-Disposition", `attachment; filename="${filename}"`)
+        c.header("Content-Disposition", buildContentDisposition(filename))
         c.header(
           "Content-Type",
           filename.endsWith(".zip")

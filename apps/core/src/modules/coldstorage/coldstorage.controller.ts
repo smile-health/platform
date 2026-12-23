@@ -1,3 +1,4 @@
+import { buildContentDisposition } from "@smile-health/lib/download-headers.js"
 import { Hono } from "hono"
 import { BaseController } from "../base.controller"
 import { ColdstorageModule } from "./coldstorage.module"
@@ -95,7 +96,9 @@ export class ColdstorageController extends BaseController {
         return c.body(file.buffer, 200, {
           "Content-Type":
             "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-          "Content-Disposition": `attachment; filename="${file.filename}.xlsx"`,
+          "Content-Disposition": buildContentDisposition(
+            `${file.filename}.xlsx`
+          ),
         })
       }
     )

@@ -1,6 +1,19 @@
 import html2canvas from 'html2canvas'
 import jsPDF from 'jspdf'
 
+/**
+ * The API percent-encodes names that are not plain ASCII (Arabic, Russian),
+ * because HTTP headers cannot carry them. A name with an ordinary "%" is not
+ * valid percent-encoding, so it is kept as is.
+ */
+const decodeFileName = (fileName: string) => {
+  try {
+    return decodeURIComponent(fileName)
+  } catch {
+    return fileName
+  }
+}
+
 export const parseDownload = <T extends BlobPart>(
   data: T,
   fileNameWithFormat?: string
@@ -12,7 +25,10 @@ export const parseDownload = <T extends BlobPart>(
   link.href = window.URL.createObjectURL(new Blob([data]))
 
   // Tell the browser to download, not render, the file.
-  link.setAttribute('download', fileNameWithFormat ?? 'report.xlsx')
+  link.setAttribute(
+    'download',
+    decodeFileName(fileNameWithFormat ?? 'report.xlsx')
+  )
 
   // Place the link in the DOM.
   document.body.appendChild(link)

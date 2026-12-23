@@ -1,5 +1,6 @@
 import { ColumnDef } from '#utils/table'
-import { TFunction } from 'i18next'
+import i18next, { TFunction } from 'i18next'
+import { getLocalizedMasterName } from '#utils/localized-name'
 
 import { ReconciliationItem } from '../reconciliation-detail.service'
 
@@ -18,7 +19,11 @@ export const columsDetailReconciliation = (
     accessorKey: 'description',
     id: 'description',
     size: 500,
-    cell: ({ row: { original } }) => original.stock_category_label ?? '-',
+    cell: ({ row: { original } }) => 
+      getLocalizedMasterName(
+        original.stock_category_label,
+        i18next.language
+      ) ?? '-',
   },
   {
     header: t('reconciliationDetail:list.column.smile_qty'),
@@ -41,7 +46,7 @@ export const columsDetailReconciliation = (
     size: 500,
     cell: ({ row: { original } }) =>
       original.reasons?.map((item: any) => {
-        const reason = `${item.id}. ${item.title}`
+        const reason = `${item.id}. ${getLocalizedMasterName(item.title, i18next.language)}`
         return <p key={item?.id}>{reason ?? '-'}</p>
       }),
   },
@@ -52,7 +57,7 @@ export const columsDetailReconciliation = (
     size: 500,
     cell: ({ row: { original } }) =>
       original.actions?.map((item: any) => {
-        const action = `${item.id}. ${item.title}`
+        const action = `${item.id}. ${getLocalizedMasterName(item.title, i18next.language)}`
         return <p key={item?.id}>{action ?? '-'}</p>
       }),
   },

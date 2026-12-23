@@ -1,3 +1,7 @@
+import {
+  buildContentDisposition,
+  encodeFilenameHeader,
+} from "@smile-health/lib/download-headers.js"
 import { BadRequestError } from "@smile-health/lib/error.js"
 import { createMiddleware } from "hono/factory"
 
@@ -16,10 +20,13 @@ export class ExcelMiddleware {
 
       c.res.headers.set(
         "Content-Disposition",
-        `attachment; filename="${filename}.${extension}"`
+        buildContentDisposition(`${filename}.${extension}`)
       )
       c.res.headers.set("Access-Control-Expose-Headers", "Filename")
-      c.res.headers.set("Filename", `${filename}.${extension}`)
+      c.res.headers.set(
+        "Filename",
+        encodeFilenameHeader(`${filename}.${extension}`)
+      )
       c.res.headers.set(
         "Content-Type",
         "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
