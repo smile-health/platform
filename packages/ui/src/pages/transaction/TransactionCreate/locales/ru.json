@@ -243,7 +243,7 @@
   },
   "transaction_type_list": {
     "stock_count": "Инвентаризация",
-    "last_mile": "Последняя миля",
+    "last_mile": "Конечное распределение",
     "receive": "Получение",
     "discard": "Списание",
     "return_of_health_facilities": "Возврат из конечного распределения",
