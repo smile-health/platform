@@ -1104,7 +1104,7 @@
   "stock_book.label.issue": "发放",
   "targets.target_group.11.1": "11岁男性",
   "bias_immunization_logistics.material_name": "物资名称",
-  "common.vendor": "供应商",
+  "common.vendor": "供货方",
   "validator.same_value_shipment_quantity": "{field}必须与发货数量一致",
   "reconciliation.label.action": "操作",
   "common.id_satu_sehat": "SatuSehat代码",
