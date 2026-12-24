@@ -1,0 +1,136 @@
+{
+  "meta": "库存",
+  "title": "查看库存",
+  "filter": {
+    "label": {
+      "activity": "活动",
+      "material_type": "物资类型",
+      "material_hirearchy": "产品模板",
+      "expired_date": "有效期",
+      "entity": "机构",
+      "entity_tag": "机构标签",
+      "province": "省",
+      "city": "市/县",
+      "primary_health_care": "社区卫生中心（Puskesmas）",
+      "primary_vendor": "主要供货方"
+    },
+    "placeholder": {
+      "activity": "搜索活动",
+      "material_type": "搜索物资类型",
+      "material": "搜索物资名称",
+      "expired_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "entity": "搜索机构名称",
+      "entity_tag": "请选择机构标签",
+      "province": "请选择省",
+      "city": "请选择市/县",
+      "primary_health_care": "请选择社区卫生中心（Puskesmas）",
+      "primary_vendor": "请选择主要供货方",
+      "batch": "请选择批次"
+    }
+  },
+  "table": {
+    "title": {
+      "trademark": "商品名物资",
+      "activity": "活动",
+      "budget_source": "批次{{name}}的资金来源"
+    },
+    "column": {
+      "material": {
+        "material_hirearchy": "产品模板",
+        "enitity_name": "机构名称",
+        "stock_on_hand": "现有库存",
+        "allocated": "已分配",
+        "available_stock": "可用库存",
+        "in_transit": "在途",
+        "action": "操作",
+        "updated_at": "更新时间",
+        "vial": [
+          "{{value}}（已开瓶）",
+          "{{value}}（未开瓶）",
+          "{{value}}（已开瓶）",
+          "{{value}}（未开瓶）"
+        ],
+        "open_vial": "已开瓶",
+        "close_vial": "未开瓶"
+      },
+      "activity": {
+        "name": "活动"
+      },
+      "batch": {
+        "info": "批次信息",
+        "stock_info": "库存信息",
+        "budget_info": "预算信息",
+        "production_date": "生产日期：{{value}}",
+        "expired_date": "有效期：{{value}}",
+        "manufacturer": "生产商：{{value}}",
+        "stock": {
+          "on_hand": "现有库存：{{value}}",
+          "allocated": "已分配：{{value}}",
+          "available": "可用库存：{{value}}",
+          "in_transit": "在途：{{value}}"
+        }
+      },
+      "budget_source": {
+        "name": "资金来源：{{value}}",
+        "price": "价格（{{currency}}）：{{value}}",
+        "total_price": "总价（{{currency}}）：{{value}}"
+      }
+    },
+    "action": {
+      "trademark": "查看商品名物资",
+      "batch": "查看批次",
+      "activity": "查看活动",
+      "budget_source": "查看资金来源",
+      "detail": "详情"
+    }
+  },
+  "popup_batch": {
+    "title": "批次详情",
+    "hierarchy": [
+      "物资 - 产品模板：{{material}}",
+      "产品变体批次 - {{batch}}"
+    ],
+    "non_hierarchy": "活动{{activity}}和物资{{material}}"
+  },
+  "detail": {
+    "title": "库存详情",
+    "entity": {
+      "title": "机构",
+      "name": "机构名称",
+      "address": "地址",
+      "updated_at": "更新时间"
+    },
+    "material": {
+      "name": [
+        "物资名称（产品模板）",
+        "物资名称"
+      ],
+      "stock": {
+        "on_hand": "现有库存",
+        "allocated": "已分配",
+        "available": "可用库存",
+        "in_transit": "在途"
+      }
+    },
+    "title_table": [
+      "商品名物资",
+      "活动"
+    ],
+    "drawer": {
+      "title": [
+        "活动列表",
+        "批次列表"
+      ],
+      "description": {
+        "hiearchy": [
+          "产品模板",
+          "商品名物资"
+        ],
+        "non_hiearchy": [
+          "活动",
+          "物资"
+        ]
+      }
+    }
+  }
+}

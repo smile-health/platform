@@ -313,3 +313,19 @@ describe('location level labels', () => {
     expect(getLocalizedStaticLabel('County', 'ru')).toBe('County')
   })
 })
+
+describe('Chinese names', () => {
+  it('translates names from Indonesian or English labels', () => {
+    expect(
+      getLocalizedProgramName({ key: 'immunization', name: 'IMUNISASI' }, 'zh')
+    ).toBe('免疫接种')
+    expect(getLocalizedRoleName('Operator Pengangkut', 'zh')).toBe('运输操作员')
+    expect(getLocalizedActivityName('Rutin', 'zh-CN')).toBe('常规免疫')
+    expect(getLocalizedMasterName('Pembuangan', 'zh')).toBe('报废')
+    expect(getLocalizedMasterName('Last Mile', 'zh')).toBe('末端分发')
+    expect(getLocalizedStaticLabel('Select regency', 'zh')).toBe('请选择市/县')
+    expect(getLocalizedCompositeName('Domestic - Inorganic - Metal', 'zh')).toBe(
+      '生活垃圾 - 无机 - 金属'
+    )
+  })
+})

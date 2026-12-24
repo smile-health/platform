@@ -1,0 +1,156 @@
+{
+  "page": {
+    "title": "冷链设备温度详情",
+    "title_warehouse": "仓库温度详情"
+  },
+  "section": {
+    "device_info": {
+      "title": "设备信息"
+    },
+    "operational_details": {
+      "title": "运行详情"
+    },
+    "entity": {
+      "title": "机构"
+    },
+    "budget": {
+      "title": "预算"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "运行资产与监测设备关联"
+    }
+  },
+  "button": {
+    "more_details": "更多详情",
+    "change_status": "更改运行状态"
+  },
+  "modal": {
+    "change_status": {
+      "title": "更改运行状态",
+      "fields": {
+        "operational_status": {
+          "label": "运行状态",
+          "placeholder": "请选择运行状态"
+        }
+      },
+      "button": {
+        "cancel": "取消",
+        "save": "更改"
+      }
+    },
+    "change_threshold": {
+      "title": "警告确认",
+      "description": "确定要更改此温度阈值吗？",
+      "warning": "更改温度阈值会影响容量预测仪表板的计算结果",
+      "button": {
+        "cancel": "取消",
+        "yes": "是，确定"
+      }
+    }
+  },
+  "message": {
+    "storage_temperature_monitoring": "贮存温度监测",
+    "temperature_threshold": "温度阈值"
+  },
+  "data": {
+    "asset_type": "资产类型",
+    "budget_source": "资金来源",
+    "budget_year": "预算年度",
+    "temperature_threshold": {
+      "label": "温度阈值",
+      "minimum": "最小值",
+      "maximum": "最大值",
+      "button": {
+        "change_threshold": "更改温度阈值",
+        "cancel": "取消",
+        "save": "保存更改"
+      }
+    },
+    "humidity_threshold": {
+      "label": "湿度阈值",
+      "minimum": "最小值",
+      "maximum": "最大值"
+    },
+    "operational_status": "运行状态",
+    "contact_person": "负责人{{ number }}",
+    "production_year": "生产年份"
+  },
+  "relation_table": {
+    "title_cce": "资产温度",
+    "title_warehouse": "资产温度和湿度",
+    "columns": {
+      "description": {
+        "label": "描述"
+      },
+      "sensor": {
+        "label": "传感器"
+      },
+      "asset_temperature": {
+        "label": "温度",
+        "label_warehouse": "温度和湿度",
+        "temperature": "温度",
+        "humidity": "湿度",
+        "description": "描述"
+      },
+      "connection_and_power": {
+        "label": "设备状态",
+        "connection_status": {
+          "online": "在线",
+          "offline": "离线"
+        },
+        "power_status": {
+          "connected": "已连接",
+          "disconnected": "未连接",
+          "on": "电源已接通",
+          "off": "电源已断开"
+        }
+      }
+    }
+  },
+  "logger_activity": {
+    "title": "温度记录仪活动",
+    "tabs": {
+      "temperature": "温度监测",
+      "humidity": "湿度监测"
+    },
+    "export": {
+      "title": "{{ type }}记录仪活动 - {{ device_information }}",
+      "type": {
+        "temperature": "温度",
+        "humidity": "湿度"
+      }
+    },
+    "chart": {
+      "temperature": "温度",
+      "humidity": "湿度",
+      "threshold": "{{ type }}阈值（{{ metric }}）",
+      "lower_threshold": "阈值下限（{{ metric }}）",
+      "upper_threshold": "阈值上限（{{ metric }}）"
+    },
+    "filters": {
+      "logger": {
+        "label": "记录仪",
+        "placeholder": "请选择记录仪"
+      },
+      "date_range": {
+        "label": "日期范围",
+        "placeholder": "请选择日期范围"
+      }
+    },
+    "button": {
+      "search": "搜索",
+      "export": "导出"
+    },
+    "activity_table": {
+      "columns": {
+        "date": "日期",
+        "temperature": "温度（°C）",
+        "humidity": "湿度（%）",
+        "cold_chain_status": "冷链设备状态",
+        "room_status": "库房状态",
+        "temperature_threshold": "温度阈值",
+        "humidity_threshold": "湿度阈值"
+      }
+    }
+  }
+}

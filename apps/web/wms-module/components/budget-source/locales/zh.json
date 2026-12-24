@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "资金来源管理",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索资金来源"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "name": "资金来源名称",
+      "description": "备注",
+      "updated_at": "更新时间",
+      "updated_by": "更新人",
+      "action": "操作"
+    },
+    "button": {
+      "add": "添加资金来源"
+    }
+  },
+  "title": {
+    "budget_source": "资金来源",
+    "list": "资金来源列表",
+    "create": "资金来源",
+    "edit": "编辑资金来源"
+  },
+  "form": {
+    "budget_source": {
+      "label": "资金来源",
+      "placeholder": "请输入资金来源"
+    },
+    "description": {
+      "label": "描述",
+      "placeholder": "请输入描述"
+    }
+  }
+}

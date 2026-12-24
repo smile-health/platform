@@ -1,0 +1,68 @@
+{
+  "list": {
+    "list": "医疗卫生资产管理",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索序列号"
+      },
+      "working_status": {
+        "label": "运行状态",
+        "placeholder": "请选择运行状态"
+      },
+      "status": {
+        "label": "状态",
+        "placeholder": "请选择状态"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "asset_type": "资产类型",
+      "manufacture": "生产商",
+      "model": "资产型号",
+      "asset_id": "资产ID",
+      "serial_number": "序列号",
+      "asset_status": "状态",
+      "working_status": "运行状态",
+      "ownership_status": "权属状态",
+      "ownership_qty": "拥有数量",
+      "action": "操作"
+    }
+  },
+  "title": {
+    "healthcare": "医疗卫生资产",
+    "list": "医疗卫生资产列表",
+    "create": "添加医疗卫生资产",
+    "edit": "编辑医疗卫生资产",
+    "detail": "医疗卫生资产详情"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "物联网适配器ID",
+      "placeholder": "请输入物联网适配器ID"
+    },
+    "error_dongle_id": "IoT ID未通过认证。请向卫生部申请批准。"
+  },
+  "asset_status": {
+    "OPERATIONAL": "正常",
+    "UNDER_MAINTAINENCE": "维修中",
+    "OUT_OF_SERVICE": "损坏",
+    "IDLE": "备用",
+    "NEED_REPAIR": "需要维修",
+    "RETIRED": "已报废"
+  },
+  "working_status": {
+    "function": "正常",
+    "standby": "备用",
+    "repair": "维修中",
+    "damaged": "损坏",
+    "need_repair": "需要维修",
+    "disposed": "已报废"
+  },
+  "modal": {
+    "title": "警告",
+    "description": "ID {{dongleId}}不匹配或配置失败。请联系设备供应商。"
+  }
+}

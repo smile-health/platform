@@ -1,0 +1,248 @@
+{
+  "title": {
+    "notification": "通知"
+  },
+  "info": {
+    "request_accepted": "请求已接受",
+    "request_accepted_desc": "已接受{{name}}的手动称重请求",
+    "request_rejected": "请求已拒绝",
+    "request_rejected_desc": "已拒绝{{name}}的手动称重请求"
+  },
+  "request": {
+    "title": "手动称重",
+    "description": "{{name}}提交的手动称重请求"
+  },
+  "button": {
+    "mark_all_as_read": "全部标记为已读",
+    "contact_patient": "联系患者",
+    "mark_as_finished": "标记为已完成",
+    "action": "操作",
+    "download": "下载"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "通知类型",
+      "placeholder": "请选择通知类型"
+    },
+    "program": {
+      "label": "项目",
+      "placeholder": "请选择项目",
+      "without_program": "无项目"
+    },
+    "health_center": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "receive_date": {
+      "label": "通知接收日期"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "全部标记为已读？"
+    },
+    "description": {
+      "mark_all": "点击“是”即表示您同意将所有通知标记为已读。"
+    }
+  },
+  "partnership.partnership_expired": {
+    "title": "合作到期提醒",
+    "message": "合作合同将于{{expiryDate}}（{{dayText}}）到期。请查看，如有需要请续签。"
+  },
+  "partnership.partnership_expired_exceed": {
+    "title": "合作已到期",
+    "message": "合作合同已于{{expiryDate}}到期。"
+  },
+  "partnership.partnership_created": {
+    "title": "新合作已创建",
+    "message": "{{healthcareFacility}}与{{thirdParty}}之间的新合作合同已创建。"
+  },
+  "partnership.partnership_updated": {
+    "title": "合作已更新",
+    "message": "合作合同已更新。请查看最新详情。"
+  },
+  "partnership.partnership_compliance_alert": {
+    "title": "合作合规提醒",
+    "message": "合同存在合规问题，需要审核。"
+  },
+  "waste_bag.waste_bag_residue_created": {
+    "title": "残余物废物袋已创建",
+    "message": "新的残余物废物袋已创建。"
+  },
+  "waste_bag.waste_bag_domestic_created": {
+    "title": "生活垃圾袋已创建",
+    "message": "新的生活垃圾袋已创建。"
+  },
+  "waste_bag.waste_bag_in_temporary_storage": {
+    "title": "废物已进入暂存",
+    "message": "废物袋已移入暂存处。"
+  },
+  "waste_bag.waste_bag_out_temporary_storage": {
+    "title": "废物已移出暂存",
+    "message": "废物袋已从暂存处移出。"
+  },
+  "waste_bag.waste_bag_temporary_storage_expired": {
+    "title": "暂存超期",
+    "message": "废物袋已超过暂存的最长允许时限。"
+  },
+  "waste_bag.waste_bag_in_cold_storage": {
+    "title": "废物已进入冷藏贮存",
+    "message": "废物袋已移入冷藏贮存处。"
+  },
+  "waste_bag.waste_bag_out_cold_storage": {
+    "title": "废物已移出冷藏贮存",
+    "message": "废物袋已从冷藏贮存处移出。"
+  },
+  "waste_bag.waste_bag_cold_storage_expired": {
+    "title": "冷藏贮存超期",
+    "message": "废物袋已超过冷藏贮存的最长允许时限。"
+  },
+  "waste_bag_group.waste_bag_group_in_temporary_storage": {
+    "title": "废物组已进入暂存",
+    "message": "废物组已放入暂存处。"
+  },
+  "waste_bag_group.waste_bag_group_out_temporary_storage": {
+    "title": "废物组已移出暂存",
+    "message": "废物组已从暂存处移出。"
+  },
+  "waste_bag_group.waste_bag_group_temporary_storage_expired": {
+    "title": "废物组暂存超期",
+    "message": "废物组已超过暂存的最长允许时限。"
+  },
+  "waste_bag_group.waste_bag_group_in_cold_storage": {
+    "title": "废物组已进入冷藏贮存",
+    "message": "废物组已放入冷藏贮存处。"
+  },
+  "waste_bag_group.waste_bag_group_out_cold_storage": {
+    "title": "废物组已移出冷藏贮存",
+    "message": "废物组已从冷藏贮存处移出。"
+  },
+  "waste_bag_group.waste_bag_group_cold_storage_expired": {
+    "title": "废物组冷藏贮存超期",
+    "message": "废物组已超过冷藏贮存的最长允许时限。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfill_in_process": {
+    "title": "内部填埋进行中",
+    "message": "废物组正在进行内部填埋。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfilled": {
+    "title": "内部填埋已完成",
+    "message": "废物组已完成内部填埋。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerate_in_process": {
+    "title": "焚烧进行中",
+    "message": "废物组正在进行焚烧。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerated": {
+    "title": "焚烧已完成",
+    "message": "废物组已完成焚烧。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilise_in_process": {
+    "title": "灭菌进行中",
+    "message": "废物组正在进行灭菌。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilised": {
+    "title": "灭菌已完成",
+    "message": "废物组已完成灭菌。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled_in_process": {
+    "title": "外部填埋进行中",
+    "message": "废物组正在进行外部填埋。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled": {
+    "title": "外部填埋已完成",
+    "message": "废物组已完成外部填埋。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled_in_process": {
+    "title": "回收利用进行中",
+    "message": "废物组正在进行回收利用。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled": {
+    "title": "回收利用已完成",
+    "message": "废物组已完成回收利用。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed_in_process": {
+    "title": "处置进行中",
+    "message": "废物组正在进行处置。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed": {
+    "title": "处置已完成",
+    "message": "废物组已完成处置。"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_follow_up": {
+    "title": "运输需要跟进",
+    "message": "请跟进废物组的运输状态。"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_handover": {
+    "title": "废物交接已完成",
+    "message": "废物组已交接给车辆{{vehicleNumber}}。"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_pickup": {
+    "title": "废物收运已安排",
+    "message": "已安排运输方收运废物组。"
+  },
+  "waste_bag_group_transport.waste_bag_group_handover_to_treatment": {
+    "title": "废物已交接至外部处理方",
+    "message": "运输方已将{{totalData}}个废物组交接给第三方。"
+  },
+  "waste_bag_group_treatment.waste_bag_group_treatment_receivment": {
+    "title": "处理设施已接收废物",
+    "message": "处理设施已接收废物组。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_end_status": {
+    "title": "废物处理全流程已完成",
+    "message": "废物组处理成功，状态：{{status}}。"
+  },
+  "manual_request.manual_request_created": {
+    "title": "手动称重请求已提交",
+    "message": "手动称重请求已提交。"
+  },
+  "manual_request.manual_request_approved": {
+    "title": "手动称重请求已批准",
+    "message": "{{name}}已批准手动称重请求。"
+  },
+  "manual_request.manual_request_rejected": {
+    "title": "手动称重请求已拒绝",
+    "message": "{{name}}已拒绝手动称重请求。"
+  },
+  "asset.asset_inactive": {
+    "title": "检测到停用资产",
+    "message": "资产{{assetName}}目前处于停用状态。请检查其状态。"
+  },
+  "asset.asset_warranty_expired": {
+    "title": "资产保修到期提醒",
+    "message": "资产{{assetName}}的保修将于{{expiryDate}}到期。"
+  },
+  "asset.asset_calibration_due": {
+    "title": "资产校准到期",
+    "message": "资产{{assetName}}需要在{{calibrationDate}}进行校准。"
+  },
+  "waste.waste_status_changed": {
+    "title": "废物状态已更新",
+    "message": "废物袋状态已从{{oldStatus}}变更为{{newStatus}}。"
+  },
+  "waste.waste_accumulated_update": {
+    "title": "每日废物累计更新",
+    "message": "今日处理的废物累计总量：{{summaryData}}。"
+  },
+  "bast.create_request": {
+    "title": "交接单（BAST）编号申请",
+    "message": "交接单（BAST）编号{{bastNo}}可供审核。"
+  },
+  "waste_classification.deleted": {
+    "title": "废物分类已停用",
+    "message": "ID为{{id}}的废物分类已停用"
+  },
+  "waste_hierarchy.deleted": {
+    "title": "废物层级已停用",
+    "message": "ID为{{id}}的废物层级已停用"
+  },
+  "waste_bag.waste_bag_in_external_temporary_storage": {
+    "title": "废物已移入外部暂存",
+    "message": "废物组已移入外部暂存处"
+  }
+}

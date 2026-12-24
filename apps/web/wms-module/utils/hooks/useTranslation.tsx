@@ -2,8 +2,8 @@ import { useContext } from 'react';
 import { LocaleContext } from '../context/localeContext';
 import { defaultLocale } from '../translations/config';
 import strings from '../translations/strings';
+import { isLanguageCode, type LanguageCode } from '@repo/ui/utils/locale';
 
-type Locale = 'id' | 'en' | 'ar' | 'ru'; // Define the valid locales
 
 interface TranslationStrings {
   [key: string]: string;
@@ -21,9 +21,10 @@ export default function useTranslation() {
   // Destructure and ensure default value for `locale`
   const { locale } = useContext(LocaleContext) || { locale: defaultLocale };
 
-  // Narrow `locale` type to 'id' | 'en' | 'ar' | 'ru' (fallback to defaultLocale if invalid)
-  const currentLocale: Locale =
-    locale === 'id' || locale === 'en' || locale === 'ar' || locale === 'ru' ? locale : defaultLocale;
+  // Fallback to defaultLocale if `locale` is not a supported language
+  const currentLocale: LanguageCode = isLanguageCode(locale)
+    ? (locale as LanguageCode)
+    : defaultLocale;
 
   function __(key: string): string {
     // Access the strings for the current locale, with a fallback if the key doesn't exist

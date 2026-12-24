@@ -1,0 +1,129 @@
+{
+  "title": {
+    "material_volume": "物资包装体积设置",
+    "list": "物资包装体积列表",
+    "add": "添加物资包装体积",
+    "detail": "物资包装体积详情",
+    "edit": "编辑物资包装体积"
+  },
+  "column": {
+    "material_name": "物资包装体积名称",
+    "dimension": "中包装盒尺寸（长x宽x高）",
+    "last_updated_at": "最后更新时间",
+    "action": "操作"
+  },
+  "detail": {
+    "title": "物资包装体积详情",
+    "section": {
+      "detail": {
+        "header": "详情",
+        "label": {
+          "material_name": "物资名称",
+          "manufacturer": "生产商",
+          "dose_per_unit": "每瓶/单位剂数",
+          "unit_per_box": "每盒单位数",
+          "last_updated_at": "最后更新时间",
+          "last_updated_by": "最后更新人"
+        }
+      },
+      "box_dimension": {
+        "header": "中包装盒尺寸",
+        "label": {
+          "length": "长（cm）",
+          "width": "宽（cm）",
+          "height": "高（cm）"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "material": "物资",
+        "manufacturer": "生产商",
+        "material_type": "物资类型"
+      },
+      "placeholder": {
+        "material": "请选择物资",
+        "manufacturer": "请选择生产商",
+        "material_type": "请选择物资类型"
+      }
+    },
+    "column": {
+      "material_name": "物资名称",
+      "manufacturer_name": "生产商",
+      "material_type": "物资类型",
+      "box_dimension": {
+        "label": "中包装盒尺寸",
+        "length": "长",
+        "width": "宽",
+        "height": "高",
+        "cm": " {{value}} cm",
+        "unit": " {{value}}个单位",
+        "doses": " {{value}}剂"
+      },
+      "last_updated_at": "最后更新时间",
+      "action": "操作"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "删除物资包装体积",
+      "confirmation": "确定要删除此物资包装体积吗？"
+    }
+  },
+  "form": {
+    "material": {
+      "label": "物资名称",
+      "placeholder": "输入以搜索物资名称",
+      "validation": {
+        "required": "必填"
+      }
+    },
+    "unit_per_box": {
+      "label": "每盒单位数",
+      "placeholder": "例如：10",
+      "validation": {
+        "required": "必填"
+      }
+    },
+    "pieces_per_unit": {
+      "label": "每瓶/单位剂数",
+      "placeholder": "请选择物资"
+    },
+    "dimension": {
+      "label": "包装盒尺寸（长x宽x高）"
+    },
+    "dose_per_vial_unit": {
+      "label": "每瓶/单位剂数"
+    },
+    "manufacturer": {
+      "label": "生产商",
+      "placeholder": "输入以搜索生产商",
+      "validation": {
+        "required": "必填"
+      }
+    },
+    "box_length": {
+      "label": "长（cm）",
+      "placeholder": "例如：10.5 cm",
+      "validation": {
+        "required": "必填"
+      }
+    },
+    "box_width": {
+      "label": "宽（cm）",
+      "placeholder": "例如：10.5 cm",
+      "validation": {
+        "required": "必填"
+      }
+    },
+    "box_height": {
+      "label": "高（cm）",
+      "placeholder": "例如：10.5 cm",
+      "validation": {
+        "required": "必填"
+      }
+    }
+  }
+}

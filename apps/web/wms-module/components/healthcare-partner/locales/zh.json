@@ -1,0 +1,95 @@
+{
+  "list": {
+    "list": "医疗卫生机构合作方",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索合作状态"
+      },
+      "healthcare_partner": {
+        "label": "医疗卫生机构",
+        "placeholder": "请选择医疗卫生机构"
+      },
+      "partnership_status": {
+        "label": "合作状态",
+        "placeholder": "请选择合作状态"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "partnership_type": "合作类型",
+      "healthcare_facility": "医疗卫生机构",
+      "company_name": "公司名称",
+      "entity_name": "机构名称",
+      "contract_start_date": "合同开始日期",
+      "contract_end_date": "合同结束日期",
+      "partnership_status": "合作状态",
+      "pic_name": "负责人姓名",
+      "phone_number": "电话号码",
+      "position": "职位",
+      "price_kg": "每公斤价格",
+      "province": "省",
+      "city": "市/县",
+      "address": "办公地址",
+      "latitude": "纬度",
+      "longitude": "经度",
+      "last_updated": "最后更新",
+      "waste_characteristic": "废物特性",
+      "action": "操作"
+    }
+  },
+  "title": {
+    "partnership": "医疗卫生机构合作方",
+    "list": "医疗卫生机构合作方列表"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "是否为同一家公司？"
+    },
+    "partnership_type": {
+      "label": "合作类型",
+      "placeholder": "请选择合作类型"
+    },
+    "company_name": {
+      "label": "公司名称",
+      "placeholder": "请选择公司名称"
+    },
+    "healthcare_partner": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "pic_name": {
+      "label": "负责人姓名",
+      "placeholder": "请输入负责人姓名"
+    },
+    "phone_number": {
+      "label": "电话号码",
+      "placeholder": "请输入电话号码"
+    },
+    "position": {
+      "label": "职位",
+      "placeholder": "请输入职位"
+    },
+    "price_kg": {
+      "label": "每公斤价格",
+      "placeholder": "请输入每公斤价格"
+    },
+    "contract_start_date": {
+      "label": "合同开始日期",
+      "placeholder": "请输入合同开始日期"
+    },
+    "contract_end_date": {
+      "label": "合同结束日期",
+      "placeholder": "请输入合同结束日期"
+    },
+    "partnership_status": {
+      "label": "合作状态",
+      "placeholder": "请选择合作状态"
+    }
+  },
+  "detail": {
+    "healthcare_partner_info": "医疗卫生机构合作信息"
+  }
+}

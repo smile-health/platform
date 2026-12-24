@@ -1,0 +1,111 @@
+{
+  "title": {
+    "form": "订单详情",
+    "list": "订单表",
+    "material_in": "物资所在机构",
+    "meta": "订单表单",
+    "create": "新建订单",
+    "new_order": "新订单"
+  },
+  "form": {
+    "customer_id": {
+      "label": "收货方",
+      "placeholder": "请选择收货方"
+    },
+    "activity_id": {
+      "label": "选择活动",
+      "placeholder": "请选择活动",
+      "activity_entity_relation_info": "仅显示该机构中仍处于启用状态的活动"
+    },
+    "vendor_id": {
+      "label": "供货方",
+      "placeholder": "请选择供货方"
+    },
+    "required_date": {
+      "label": "需求日期",
+      "placeholder": "请选择日期"
+    },
+    "order_comment": {
+      "label": "备注",
+      "placeholder": "请输入备注"
+    },
+    "search": {
+      "placeholder": "搜索物资"
+    }
+  },
+  "material_table": {
+    "click_to_select": "点击复选框以选择物资。所选物资将显示在下方的订单表中",
+    "complete_detail_transaction": "请先填写订单详情"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "活动",
+        "material_info": {
+          "label": "物资",
+          "activity": "活动：{{activity}}"
+        },
+        "stock_on_hand": "现有库存",
+        "stock_available": {
+          "label": "可用库存"
+        },
+        "quantity": {
+          "label": "数量",
+          "recommendation": "建议数量{{value}}",
+          "input": "请按建议数量输入",
+          "error": {
+            "zero": "数量必须大于0",
+            "multiply": "数量必须是{{value}}的倍数",
+            "required": "数量为必填项"
+          },
+          "detail": {
+            "material_name": "物资：{{name}}",
+            "qty": "数量：{{value}}"
+          }
+        },
+        "add_material": "添加物资",
+        "reason": {
+          "label": "原因",
+          "placeholder": "请选择原因"
+        },
+        "other_reason": {
+          "placeholder": "请输入原因"
+        },
+        "action": "操作"
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "物资名称",
+        "available_stock": "可用库存总数",
+        "stock_on_activity": "{{activity_name}}的库存",
+        "selection": "选择"
+      }
+    }
+  },
+  "button": {
+    "send": "发送",
+    "reset": "重置",
+    "trademark": {
+      "add": "商品名物资",
+      "update": "更新商品名物资"
+    }
+  },
+  "modal": {
+    "reset": {
+      "title": "确认",
+      "description": "确定要删除所有已填写的数据吗？"
+    },
+    "save": {
+      "title": "确认",
+      "description": "确定要保存这些数据吗？"
+    }
+  },
+  "drawer": {
+    "header": "商品名物资",
+    "stock_on_hand": "现有库存",
+    "available_stock": "可用库存",
+    "min": "最小值",
+    "max": "最大值"
+  }
+}

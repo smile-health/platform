@@ -1,0 +1,17 @@
+{
+  "list": {
+    "list": "废物分类说明",
+    "column": {
+      "waste_type": "废物类型",
+      "waste_type_description": "废物类型说明",
+      "waste_group": "废物类别",
+      "waste_group_description": "废物类别说明",
+      "waste_characteristics": "废物特性",
+      "waste_characteristics_description": "废物特性说明"
+    },
+    "message": {
+      "no_characteristics": "未定义特性。",
+      "no_data": "暂无可用的废物规格。"
+    }
+  }
+}

@@ -1,13 +1,14 @@
 import { EN_NAMES } from './localized-name.en'
 import { RU_NAMES } from './localized-name.ru'
+import { ZH_NAMES } from './localized-name.zh'
 import type { NameDictionary } from './localized-name.types'
 
 /**
  * Nama program dan nama role berasal dari data backend (kolom `workspaces.name`
  * dan `roles.name`), bukan teks UI, jadi tidak ikut kamus i18next. Backend
  * menyimpannya dalam bahasa Indonesia, jadi untuk bahasa lain nama
- * diterjemahkan di klien (kamus `en` dan `ru` ada di
- * localized-name.en.ts dan localized-name.ru.ts).
+ * diterjemahkan di klien (kamus tiap bahasa ada di
+ * localized-name.<bahasa>.ts, kecuali `ar` yang ada di berkas ini).
  * Pencarian memakai `key` program dulu, lalu label yang dinormalisasi. Kalau
  * tidak ada terjemahan, nama asli dikembalikan apa adanya.
  *
@@ -17,6 +18,7 @@ import type { NameDictionary } from './localized-name.types'
 export const PROGRAM_NAMES: Record<string, NameDictionary> = {
   en: EN_NAMES.programs,
   ru: RU_NAMES.programs,
+  zh: ZH_NAMES.programs,
   ar: {
     byKey: {
       waste_management: 'إدارة النفايات',
@@ -77,6 +79,7 @@ export const PROGRAM_NAMES: Record<string, NameDictionary> = {
 export const ROLE_NAMES: Record<string, NameDictionary> = {
   en: EN_NAMES.roles,
   ru: RU_NAMES.roles,
+  zh: ZH_NAMES.roles,
   ar: {
     byLabel: {
       super_admin: 'المسؤول العام',
@@ -159,6 +162,7 @@ export function getLocalizedRoleName(
 export const STATIC_LABELS: Record<string, Record<string, string>> = {
   en: EN_NAMES.staticLabels,
   ru: RU_NAMES.staticLabels,
+  zh: ZH_NAMES.staticLabels,
   ar: {
     no: 'رقم',
     si_no: 'رقم',
@@ -213,6 +217,7 @@ export function getLocalizedStaticLabel<T>(
 export const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
   en: EN_NAMES.activities,
   ru: RU_NAMES.activities,
+  zh: ZH_NAMES.activities,
   // Istilah mengikuti terminologi WHO EMRO (EPI, Global TB Programme, malaria).
   ar: {
     malaria_rutin: 'الملاريا - روتيني',
@@ -268,6 +273,7 @@ export const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
 export const MASTER_NAMES: Record<string, Record<string, string>> = {
   en: EN_NAMES.masters,
   ru: RU_NAMES.masters,
+  zh: ZH_NAMES.masters,
   ar: {
     // Tipe transaksi
     pengeluaran: 'صرف',

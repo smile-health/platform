@@ -1,0 +1,187 @@
+{
+  "list": {
+    "list": "合作",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索合同编号"
+      },
+      "company_name": {
+        "label": "公司名称",
+        "placeholder": "请选择公司名称"
+      },
+      "waste_characteristic": {
+        "label": "废物特性",
+        "placeholder": "请选择废物特性"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "partnership_type": "合作类型",
+      "company_name": "公司名称",
+      "entitas_name": "机构名称",
+      "entity_name": "机构名称",
+      "contract_date": "合同日期",
+      "contract_start_date": "合同开始日期",
+      "contract_end_date": "合同结束日期",
+      "contract_id": "合同编号",
+      "partnership_status": "合作状态",
+      "pic_name": "负责人姓名",
+      "phone_number": "电话号码",
+      "position": "职位",
+      "price_kg": "每公斤价格",
+      "province": "省",
+      "city": "市/县",
+      "address": "办公地址",
+      "latitude": "纬度",
+      "longitude": "经度",
+      "waste_type": "废物类型",
+      "waste_group": "废物类别",
+      "waste_characteristic": "废物特性",
+      "last_updated": "最后更新",
+      "waste_code": "KLHK代码",
+      "nib": "NIB",
+      "action": "操作"
+    },
+    "column_third_party": {
+      "treatment_company ": "处理公司",
+      "landfill_company": "填埋公司",
+      "recycle_company": "回收公司"
+    },
+    "column_vehicle": {
+      "vehicle_type ": "车辆类型",
+      "vehicle_number": "车牌号",
+      "capacity": "载重量（Kg）"
+    },
+    "column_operator": {
+      "username ": "用户名",
+      "name": "名称",
+      "role": "角色",
+      "company_name": "公司名称",
+      "company_type": "公司类型",
+      "email": "电子邮箱",
+      "phone": "电话"
+    },
+    "column_classification_partnership": {
+      "waste_characteristics": "废物特性",
+      "waste_code": "KLHK代码",
+      "price": "每公斤价格",
+      "partnership_type": "合作类型",
+      "contract_date": "合同日期",
+      "contract_start_date": "合同开始日期",
+      "contract_end_date": "合同结束日期",
+      "contract_id": "合同编号",
+      "partnership_status": "合作状态"
+    },
+    "button": {
+      "add": "添加合作",
+      "add_specification": "添加废物规格",
+      "edit_specification": "编辑废物规格"
+    }
+  },
+  "title": {
+    "partnership": "合作",
+    "list": "合作列表",
+    "create": "添加合作",
+    "edit": "编辑合作"
+  },
+  "form": {
+    "waste_specification": {
+      "label": "废物规格",
+      "placeholder": "请选择废物规格"
+    },
+    "waste_type": {
+      "label": "废物类型",
+      "placeholder": "请选择废物类型"
+    },
+    "waste_group": {
+      "label": "废物类别",
+      "placeholder": "请选择废物类别"
+    },
+    "waste_characteristic": {
+      "label": "废物特性",
+      "placeholder": "请选择废物特性"
+    },
+    "partnership_type": {
+      "label": "合作类型",
+      "placeholder": "请选择合作类型"
+    },
+    "waste_category": {
+      "label": "废物种类",
+      "placeholder": "请选择废物种类"
+    },
+    "company_name": {
+      "label": "公司名称",
+      "placeholder": "请选择公司名称"
+    },
+    "pic_name": {
+      "label": "负责人姓名",
+      "placeholder": "请输入负责人姓名"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "phone_number": {
+      "label": "电话号码",
+      "placeholder": "请输入电话号码"
+    },
+    "position": {
+      "label": "职位",
+      "placeholder": "请输入职位"
+    },
+    "price_kg": {
+      "label": "每公斤价格（Rp）",
+      "placeholder": "请输入每公斤价格"
+    },
+    "contract_date": {
+      "label": "合同日期",
+      "placeholder": "请输入合同日期"
+    },
+    "contract_id": {
+      "label": "合同编号",
+      "placeholder": "请输入合同编号"
+    },
+    "partnership_status": {
+      "label": "合作状态",
+      "placeholder": "请选择合作状态"
+    },
+    "help_text_characteristic": "留空则选择该类别下的所有特性"
+  },
+  "detail": {
+    "healthcare_info": "医疗卫生机构合作信息",
+    "operator_info": "合作方操作员信息",
+    "vehicle_info": "合作方车辆信息",
+    "third_party_info": "第三方合作信息",
+    "classification_partnership_info": "特性信息"
+  },
+  "status_partnership": {
+    "ACTIVE": "启用",
+    "SUSPENDED": "已暂停",
+    "PENDING": "待审批",
+    "TERMINATED": "已终止",
+    "EXPIRED": "已过期"
+  },
+  "status_partnership_info": {
+    "ACTIVE": "合同正在履行",
+    "SUSPENDED": "合同已暂停",
+    "PENDING": "合同待批准",
+    "TERMINATED": "合同已终止或未续签",
+    "EXPIRED": "合同已过有效期"
+  },
+  "provider_type": {
+    "TRANSPORTER": "仅运输",
+    "TRANSPORTER_TREATMENT": "运输 - 处理",
+    "TRANSPORTER_LANDFILL": "运输 - 填埋",
+    "TRANSPORTER_RECYCLER": "运输 - 回收利用",
+    "SPECIALIZED_TREATMENT_PROVIDER": "运输 - 专业处理",
+    "TRANSPORTER_GOVERNMENT": "本地废物运输方 - 填埋场",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "本地废物运输方 - 废物银行"
+  },
+  "information": {
+    "title": "合作",
+    "description": "合作模块用于监测和管理参与废物管理的第三方数据"
+  }
+}

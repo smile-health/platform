@@ -1,0 +1,161 @@
+{
+  "title": "自行销毁",
+  "create_title": "创建自行销毁",
+  "tab": {
+    "list": "自行销毁列表",
+    "create": "新建"
+  },
+  "filter": {
+    "all_placeholder": "全部",
+    "activity": "活动",
+    "material_type": "物资类型",
+    "material_hirearchy": "产品模板",
+    "transaction_type": "出入库类型",
+    "transaction_reason": "出入库原因",
+    "created_from": "创建时间从",
+    "created_to": "创建时间至",
+    "created_at": "创建时间",
+    "entity_tag": "机构标签",
+    "primary_vendor": "主要供货方",
+    "province": "省",
+    "city": "市/县",
+    "primary_health_care": "社区卫生中心（Puskesmas）",
+    "flow": "销毁方式",
+    "search": "搜索",
+    "reason": "原因"
+  },
+  "placeholder": {
+    "activity": "搜索活动",
+    "material_type": "搜索物资类型",
+    "material": "搜索物资名称",
+    "entity": "搜索机构名称",
+    "entity_tag": "请选择机构标签",
+    "province": "请选择省",
+    "city": "请选择市/县",
+    "primary_health_care": "请选择社区卫生中心（Puskesmas）",
+    "primary_vendor": "请选择主要供货方",
+    "reason": "请选择原因",
+    "flow": "请选择销毁方式"
+  },
+  "table": {
+    "entity": "机构",
+    "activity": "活动",
+    "material_info": "物资信息",
+    "transaction_reason": "出入库原因",
+    "opening_stock": "期初库存（剂/件）",
+    "operation": "操作",
+    "self_disposal_info": "自行销毁信息",
+    "disposal_number": "销毁编号",
+    "quantity": "数量（剂/件）",
+    "self_disposal_qty": "自行销毁数量（剂/件）",
+    "disposal_method": "销毁方式",
+    "closing_stock": "期末库存（剂/件）",
+    "created_at": "创建时间",
+    "created_by": "创建人",
+    "device_type": "设备类型",
+    "batch_of": "批次来源",
+    "detail_of": "详情来源",
+    "take_activity_from": "取自活动",
+    "batch_id": "批号",
+    "production_date": "生产日期（dd/mm/yyyy）",
+    "manufacturer": "生产商",
+    "expired_date": "有效期（dd/mm/yyyy）",
+    "description": "备注",
+    "disposal_report_number": "销毁记录单编号",
+    "comment": "备注",
+    "see_batch": "查看批次",
+    "close": "关闭"
+  },
+  "material_type": {
+    "vaccine": "疫苗",
+    "logistic_bhp": "耗材物资（BHP）"
+  },
+  "order_status": {
+    "shipped": "已发货",
+    "fulfilled": "已完成",
+    "cancelled": "已取消",
+    "not_yet_received": "未接收"
+  },
+  "to": "至",
+  "from": "从",
+  "mobile_phone": "手机",
+  "web": "网页端",
+  "create": {
+    "disposal_detail": "销毁详情",
+    "entity": {
+      "label": "机构",
+      "placeholder": "请选择机构"
+    },
+    "activity": {
+      "label": "选择活动",
+      "placeholder": "请选择活动",
+      "note": "仅显示该机构中仍处于启用状态的活动"
+    },
+    "flow": {
+      "label": "销毁方式",
+      "placeholder": "请选择销毁方式"
+    },
+    "title_material_select": "{{entity_name}}的物资",
+    "caption_choose_material": "点击表格列以选择物资",
+    "search_material": "搜索物资",
+    "material_table": {
+      "material_name": "物资名称",
+      "stock_of_disposal": "{{value}}的库存"
+    },
+    "disposal_table": {
+      "material_info": "物资信息",
+      "title": "销毁表",
+      "activity": "活动",
+      "stock_of_disposal": "报废总数",
+      "quantity": "数量",
+      "action": "操作"
+    },
+    "disposal_batch_table": {
+      "title": "数量",
+      "title_batch": "批次数量",
+      "batch_info": "批次信息",
+      "batch_id": "批号",
+      "production_date": "生产日期",
+      "manufacturer": "生产商",
+      "expired_date": "有效期",
+      "stock_from_discard": "内部报废",
+      "qty_stock_from_discard": "内部报废的自行销毁数量",
+      "quantity": "数量",
+      "stock_from_received": "外部报废",
+      "qty_stock_from_received": "外部报废的自行销毁数量",
+      "take_from_another_activity": "从其他活动调取",
+      "enter_qty": "请输入数量"
+    },
+    "validation": {
+      "material_items": "未选择任何项目。请检查已添加的物资，并点击批次中的保存按钮以保存更改。",
+      "quantity_must_multiply": "数量必须是{{number}}的倍数",
+      "required_materials": "尚未添加任何物资",
+      "max_qty": "数量不能超过可用库存",
+      "min_qty": "数量必须大于0"
+    },
+    "warning_changes": [
+      "确定要移除此项吗？",
+      "您在该物资中输入的所有信息都将丢失。"
+    ],
+    "comment": "备注",
+    "placeholder_comment": "请输入备注…",
+    "disposal_report_number": "销毁记录单编号",
+    "placeholder_disposal_report_number": "请输入销毁记录单编号",
+    "send": "发送",
+    "cancel": "取消",
+    "save": "保存",
+    "add": "添加",
+    "action": {
+      "add_batch_quantity": "批次数量",
+      "update_batch_quantity": "更新批次数量",
+      "add_detail_quantity": "详情",
+      "update_detail_quantity": "更新详情"
+    }
+  },
+  "reset": {
+    "description": "确定要删除所有已填写的数据吗？"
+  },
+  "toast": {
+    "create_success": "自行销毁已创建"
+  }
+}

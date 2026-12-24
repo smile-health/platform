@@ -1,16 +1,22 @@
+import {
+  LANGUAGE_CODES,
+  type LanguageCode,
+} from '@repo/ui/utils/locale'
+
 // Define valid locales
-export const defaultLocale: 'id' | 'en' | 'ar' | 'ru' = 'en' // Explicitly typing defaultLocale
+export const defaultLocale: LanguageCode = 'en' // Explicitly typing defaultLocale
 
 // List of valid languages
-export const langs: ('id' | 'en' | 'ar' | 'ru')[] = ['id', 'en', 'ar', 'ru'] 
+export const langs: LanguageCode[] = [...LANGUAGE_CODES]
 
 // List of valid locales
-export const locales: ('id' | 'en' | 'ar' | 'ru')[] = ['id', 'en', 'ar', 'ru'] 
+export const locales: LanguageCode[] = [...LANGUAGE_CODES]
 
 // Language names for each locale
-export const languageNames: { [key in 'id' | 'en' | 'ar' | 'ru']: string } = {
+export const languageNames: Record<LanguageCode, string> = {
   id: 'Indonesia',
   en: 'English',
   ar: 'العربية',
   ru: 'Русский',
+  zh: '简体中文',
 }

@@ -1,10 +1,10 @@
-import { locales } from './config';
+import { isLanguageCode, type LanguageCode } from '@repo/ui/utils/locale';
 
-export function Locale(): 'id' | 'en' | 'ar' | 'ru' {
+export function Locale(): LanguageCode {
   return 'id';
 }
 
 export function isLocale(lang: string): boolean {
   // Check if lang is one of the supported locales
-  return locales.includes(lang.toLowerCase() as 'id' | 'en' | 'ar' | 'ru');
+  return isLanguageCode(lang.toLowerCase());
 }

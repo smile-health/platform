@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "贮存温度监测列表"
+  },
+  "filter": {
+    "search": {
+      "label": "搜索",
+      "placeholder": "按序列号搜索"
+    },
+    "asset_type": {
+      "label": "资产类型",
+      "placeholder": "请选择资产类型"
+    },
+    "manufacturer": {
+      "label": "生产商",
+      "placeholder": "请选择生产商"
+    },
+    "asset_relation": {
+      "label": "关联",
+      "placeholder": "请选择关联"
+    },
+    "operational_status": {
+      "label": "运行状态",
+      "placeholder": "请选择运行状态"
+    },
+    "device_status": {
+      "label": "设备状态",
+      "placeholder": "请选择设备状态"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "temperature_filter": {
+      "label": "温度筛选",
+      "placeholder": "请选择温度筛选条件"
+    },
+    "asset_model": {
+      "label": "资产型号",
+      "placeholder": "请选择资产型号"
+    }
+  },
+  "table": {
+    "title": "贮存温度监测列表",
+    "column": {
+      "no": "序号",
+      "asset_name": "资产名称",
+      "asset_type": "资产类型",
+      "temperature_humidity": "温度和湿度",
+      "temperature": "温度",
+      "connection_power": "连接和电源",
+      "operational_status": "运行状态",
+      "not_related": "尚未关联",
+      "not_detected": "未检测到",
+      "device_status": "设备状态"
+    }
+  },
+  "temperature_status": {
+    "normal": "正常",
+    "above_threshold": "高于阈值",
+    "below_threshold": "低于阈值"
+  }
+}

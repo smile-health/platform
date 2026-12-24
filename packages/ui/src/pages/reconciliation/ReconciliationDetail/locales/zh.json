@@ -1,0 +1,17 @@
+{
+  "reconciliation_period": {
+    "title": "核对周期",
+    "from": "从",
+    "to": "至"
+  },
+  "list": {
+    "title": "核对详情",
+    "column": {
+      "description": "描述",
+      "smile_qty": "SMILE",
+      "real_qty": "实际",
+      "reason": "出入库原因",
+      "action": "操作"
+    }
+  }
+}

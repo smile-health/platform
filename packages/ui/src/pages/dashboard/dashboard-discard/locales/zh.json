@@ -1,0 +1,75 @@
+{
+  "title": "报废仪表板",
+  "description": "报废仪表板是按报废原因区分显示报废出入库的报告。所显示的数值为特定时间段内各原因的累计数量/剂数。",
+  "information": [
+    "<b>原因：</b>报废的原因；如需查看所有原因，则无需选择。"
+  ],
+  "tabs": {
+    "all": "总览",
+    "entity": "机构",
+    "location": "地区",
+    "material": "物资"
+  },
+  "form": {
+    "period": {
+      "label": "期间"
+    },
+    "range": {
+      "label": "日期范围"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "level": {
+        "label": "KFA物资级别",
+        "placeholder": "请选择KFA物资级别"
+      },
+      "name": {
+        "label": "物资",
+        "placeholder": "请选择物资"
+      }
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "reason": {
+      "label": "原因",
+      "placeholder": "请选择原因"
+    }
+  },
+  "columns": {
+    "type": "类型",
+    "entity": "机构",
+    "location": "位置",
+    "no": "序号",
+    "material": "物资"
+  },
+  "data": {
+    "dayly": "每日",
+    "montly": "每月",
+    "material_level": {
+      "active_subtance": "产品模板"
+    }
+  },
+  "from_to": "从{{from}}至{{to}}",
+  "last_updated_at": "最后更新时间"
+}

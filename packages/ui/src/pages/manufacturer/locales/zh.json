@@ -1,0 +1,55 @@
+{
+  "title": {
+    "manufacturer": "生产商设置",
+    "list": "生产商列表",
+    "create": "添加生产商",
+    "edit": "编辑生产商",
+    "detail": "生产商详情",
+    "status": "生产商状态"
+  },
+  "column": {
+    "name": "生产商名称"
+  },
+  "action": {
+    "activate": {
+      "confirmation": "确定要启用此生产商吗？"
+    },
+    "deactivate": {
+      "confirmation": "确定要停用此生产商吗？"
+    }
+  },
+  "form": {
+    "search": {
+      "placeholder": "搜索生产商"
+    },
+    "name": {
+      "label": "生产商名称",
+      "placeholder": "生产商名称",
+      "validation": {
+        "required": "生产商名称为必填项"
+      }
+    },
+    "type": {
+      "validation": {
+        "required": "类型为必填项"
+      }
+    },
+    "phone": {
+      "validation": {
+        "match": "电话号码只能包含数字",
+        "min": "电话号码至少需要10位数字",
+        "max": "电话号码不能超过14位数字"
+      }
+    },
+    "email": {
+      "validation": {
+        "invalid": "电子邮箱格式无效"
+      }
+    },
+    "reference_id": {
+      "validation": {
+        "required": "参考ID为必填项"
+      }
+    }
+  }
+}

@@ -5,13 +5,16 @@ import en from './en'
 import id from './id'
 import ar from './ar'
 import ru from './ru'
+import zh from './zh'
+import type { LanguageCode } from '@repo/ui/utils/locale'
 
 const resources = {
   en,
   id,
   ar,
   ru,
-} as const
+  zh,
+} as const satisfies Record<LanguageCode, unknown>
 
 // apps/web (packages/ui) already calls i18next's default singleton .init() for its own
 // pages. Using that same default export here would race with it — whichever init() runs

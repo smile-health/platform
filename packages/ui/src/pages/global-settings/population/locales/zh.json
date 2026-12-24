@@ -1,0 +1,40 @@
+{
+  "title": "人口",
+  "import": {
+    "form": {
+      "year": {
+        "label": "计划年度",
+        "placeholder": "请选择计划年度",
+        "error": "计划年份为必填项"
+      },
+      "file": {
+        "error": "文件为必填项"
+      }
+    }
+  },
+  "toast": {
+    "download": {
+      "success": "人口数据模板已下载"
+    },
+    "import": {
+      "success": "人口数据已导入",
+      "error": "导入人口数据失败"
+    },
+    "export": {
+      "success": "人口数据已导出",
+      "error": "导出人口数据失败"
+    }
+  },
+  "empty": {
+    "no_filter": {
+      "title": "未选择筛选条件",
+      "description": "当前暂无数据。请选择筛选条件以显示人口数据。"
+    }
+  },
+  "active": {
+    "confirmation": {
+      "description": "确定要启用此人口数据吗？",
+      "success": "人口数据已启用"
+    }
+  }
+}

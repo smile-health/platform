@@ -1,0 +1,30 @@
+{
+  "title": "替代列表",
+  "material": "物资",
+  "select_material": "请选择物资",
+  "add_substitution": "添加替代",
+  "edit_substitution": "编辑替代",
+  "substitute_material": "替代物资",
+  "add_material": "添加物资",
+  "actual_distribution_material": "实际分发物资",
+  "select_actual_distribution_material": "请选择实际分发物资",
+  "select_planned_material": "请选择计划物资",
+  "table": {
+    "planned_material": "计划物资",
+    "substitute_material": "替代物资"
+  },
+  "deletion": {
+    "description": "确定要删除此年度计划替代吗？",
+    "subdescription": "年度计划替代删除后无法恢复。"
+  },
+  "toast": {
+    "create_success": "年度计划替代已创建。",
+    "update_success": "年度计划替代已更新。",
+    "delete_success": "年度计划替代已删除。",
+    "download_template_success": "年度计划替代模板已下载。",
+    "download_template_error": "下载年度计划替代模板失败。",
+    "import_success": "年度计划替代已导入。",
+    "import_error": "导入年度计划替代失败。",
+    "validation_error": "导入的文件存在验证错误。"
+  }
+}

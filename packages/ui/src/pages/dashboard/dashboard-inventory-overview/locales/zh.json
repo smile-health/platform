@@ -1,0 +1,97 @@
+{
+  "title": {
+    "page": "库存总览仪表板",
+    "ema": "按库存状态统计的物资-机构-活动",
+    "temperature": "按温度状态统计的疫苗冰箱",
+    "activity": "按用户活跃状态统计的机构",
+    "location": "位置",
+    "material": "物资活动"
+  },
+  "information": {
+    "ema": {
+      "description": "<b>饼图</b>，根据当前库存状态显示各机构和活动的物资情况：",
+      "detail": [
+        "<b>正常</b>：库存介于最低和最高限值之间",
+        "<b>低于最低库存</b>：库存低于最低限值但大于零",
+        "<b>高于最高库存</b>：库存超过最高限值",
+        "<b>缺货</b>：库存为零"
+      ]
+    },
+    "temperature": {
+      "description": "<b>饼图</b>，根据最新温度状态显示疫苗冰箱的情况：",
+      "detail": [
+        "<b>正常</b>：温度在规定的上下限之内",
+        "<b>偏低</b>：温度低于下限",
+        "<b>偏高</b>：温度高于上限",
+        "<b>未知</b>：未收到温度记录仪的温度数据"
+      ]
+    },
+    "activity": {
+      "description": "<b>水平堆叠条形图</b>，根据用户活跃状态显示截至所选“截止日期”的最近7天内的机构分布：",
+      "detail": [
+        "<b>绿色</b>：活跃机构数量",
+        "<b>红色</b>：非活跃机构数量"
+      ]
+    }
+  },
+  "form": {
+    "date": {
+      "period": {
+        "start": {
+          "label": "开始日期"
+        },
+        "end": {
+          "label": "结束日期"
+        }
+      }
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "name": {
+        "label": "物资名称",
+        "placeholder": "请选择物资名称"
+      }
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "operational_status": {
+      "label": "运行状态",
+      "placeholder": "请选择运行状态"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "information_type": {
+      "label": "信息类型"
+    }
+  },
+  "all": "全部",
+  "last_updated": "最后更新",
+  "last_updated_at": "最后更新时间",
+  "entity_tooltip": "{{value}}，1个中的{{count}}个",
+  "functional": "正常",
+  "with_relation": "有关联",
+  "no_access_asset_management": "您无权访问该页面",
+  "temperature": {
+    "above": "高于阈值",
+    "below": "低于阈值"
+  }
+}

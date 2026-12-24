@@ -1,0 +1,89 @@
+{
+  "list": {
+    "list": "废物来源",
+    "filter": {
+      "waste_source": {
+        "search": {
+          "label": "搜索",
+          "placeholder": "搜索废物来源"
+        },
+        "source_type": {
+          "label": "来源类型",
+          "placeholder": "请选择来源类型"
+        }
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "source_type": "来源类型",
+      "waste_source": "废物来源",
+      "updated_at": "更新时间",
+      "updated_by": "已更新",
+      "action": "操作"
+    },
+    "action": {
+      "activate": {
+        "title": "启用"
+      },
+      "deactivate": {
+        "title": "停用"
+      }
+    },
+    "button": {
+      "add_waste_source": "添加废物来源"
+    }
+  },
+  "title": {
+    "waste_source": "废物来源",
+    "list_waste_source": "废物来源列表",
+    "create_waste_source": "废物来源"
+  },
+  "action": {
+    "activate": {
+      "button": "启用",
+      "confirmation": "确定要启用此产品吗？"
+    },
+    "deactivate": {
+      "button": "停用",
+      "confirmation": "确定要停用此产品吗？"
+    }
+  },
+  "button": {},
+  "form": {
+    "source_type": {
+      "label": "来源类型",
+      "placeholder": "请选择来源类型"
+    },
+    "internal_waste_source": {
+      "label": "废物来源",
+      "placeholder": "请输入废物来源"
+    },
+    "external_waste_source": {
+      "label": "医疗卫生机构名称",
+      "placeholder": "请选择医疗卫生机构",
+      "placeholder_input": "请输入医疗卫生机构名称"
+    },
+    "internal_treatment_waste_source": {
+      "label": "废物来源",
+      "placeholder": "请选择废物来源"
+    },
+    "select_healthcare_facility": {
+      "label": "请选择医疗卫生机构"
+    },
+    "input_healthcare_facility": {
+      "label": "请输入医疗卫生机构名称"
+    }
+  },
+  "scroll_list": {},
+  "source_type": {
+    "INTERNAL": "内部",
+    "EXTERNAL": "外部",
+    "INTERNAL_TREATMENT": "内部处理"
+  },
+  "waste_source_treatment": {
+    "PYROLYSIS": "焚烧/热解",
+    "DISINFECTION": "灭菌/消毒"
+  }
+}

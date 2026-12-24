@@ -1,0 +1,168 @@
+{
+  "meta": "SMILE | 添加库存盘点",
+  "title": "添加库存盘点",
+  "form": {
+    "detail": {
+      "title": "库存盘点详情",
+      "label": {
+        "entity": "机构",
+        "periode": "期间"
+      },
+      "placeholder": {
+        "entity": "请选择机构",
+        "periode": "请选择期间"
+      },
+      "cold_storage": [
+        "库存总体积：",
+        "资产净容量：",
+        "已用百分比："
+      ],
+      "warning_changes": [
+        "确定要移除此项吗？",
+        "您在该物资中输入的所有信息都将丢失。"
+      ]
+    },
+    "material": {
+      "title": "产品模板物资",
+      "table": {
+        "search": [
+          "搜索产品模板",
+          "搜索物资"
+        ],
+        "description": [
+          "请先选择机构和库存盘点周期",
+          "点击复选框选择物资。所选物资将显示在下方的出入库表格中"
+        ],
+        "column": {
+          "name": "物资名称",
+          "available_stock": "可用库存",
+          "last_update": "库存盘点最后更新：{{date}}",
+          "selection": "选择",
+          "total_on_hand_stock": "现有库存总数",
+          "remaining_stock": "剩余库存",
+          "mandatory": "必须盘点"
+        }
+      },
+      "yes": "是",
+      "no": "否"
+    },
+    "trademark": {
+      "title": "商品名物资",
+      "table": {
+        "search": "搜索产品变体物资",
+        "column": {
+          "name": "物资名称",
+          "so_info": "盘点信息",
+          "selection": "选择",
+          "remaining_stock": "剩余库存"
+        }
+      }
+    },
+    "transaction": {
+      "title": "库存盘点表格",
+      "action": {
+        "add_batch_quantity": "批次数量",
+        "update_batch_quantity": "更新批次数量",
+        "add_detail_quantity": "详情",
+        "update_detail_quantity": "更新详情"
+      },
+      "columns": {
+        "material_info": "物资信息",
+        "activity": "活动",
+        "expired_date": "有效期",
+        "remaining_stock": "SMILE中的剩余库存",
+        "stock_in_transit": "在途库存",
+        "real_stock": "实际剩余库存",
+        "action": "操作",
+        "batch": "批次信息"
+      },
+      "description": {
+        "batch": {
+          "production_date": "生产日期：{{value}}",
+          "manufacturer": "生产商：{{value}}",
+          "expired_date": "有效期：{{value}}",
+          "code": "批号：{{value}}"
+        },
+        "stock": {
+          "remaining_stock": "SMILE中的剩余库存：{{value}}",
+          "real_stock": "实际剩余库存：{{value}}"
+        }
+      },
+      "placeholder": {
+        "add_material": "添加物资",
+        "activity": "请选择活动",
+        "batch": "请输入批号",
+        "qty": "请输入数量"
+      },
+      "detail": {
+        "title": [
+          "物资{{name}}的批次",
+          "物资{{name}}的明细"
+        ]
+      },
+      "validation": {
+        "qty_unit": "数量必须是{{amount}}的倍数",
+        "material": "未选择物资"
+      },
+      "drawer": {
+        "title": [
+          "批次列表",
+          "明细列表"
+        ],
+        "description": [
+          "产品模板物资",
+          "商品名物资",
+          "可用库存"
+        ]
+      }
+    },
+    "new_batch": {
+      "title": [
+        "添加新批次",
+        "添加新明细"
+      ],
+      "label": {
+        "activity": "活动",
+        "batch_code": "批号",
+        "manufacturer": "生产商",
+        "production_date": "生产日期",
+        "expired_date": "有效期"
+      },
+      "placeholder": {
+        "activity": "请选择活动",
+        "batch_code": "请输入批号",
+        "manufacturer": "请选择生产商"
+      },
+      "validation": {
+        "production_date": "生产日期不能晚于今天",
+        "expired_date": "有效期不能早于今天",
+        "batch_code_alread_exist": "批号已存在",
+        "activity_alread_exist": "无法为同一活动添加新批次"
+      }
+    },
+    "reset": {
+      "description": "确定要删除所有已填写的数据吗？"
+    },
+    "submit": {
+      "error": {
+        "no_material": "没有可保存的条目。请重新检查已添加的物资，并点击批次中的保存按钮以保存更改"
+      },
+      "warning": {
+        "warning_item": "没有可保存的条目。请重新检查已添加的物资，并点击批次中的保存按钮以保存更改",
+        "out_date": [
+          "确定要更新吗？",
+          "该数据在此周期内已完成盘点。"
+        ]
+      },
+      "success": {
+        "out_date": "您正在卫生部规定的盘点日期之外进行库存盘点",
+        "today": "库存盘点已保存"
+      }
+    }
+  },
+  "modal_confirmation_stock": {
+    "desc_one": "部分条目尚未填写",
+    "desc_two": "系统会将这些条目的库存视为0。确定要继续吗？"
+  },
+  "cut_off_time": "库存截止时间"
+}

@@ -1,0 +1,56 @@
+{
+  "list": {
+    "list": "运输车辆",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索车牌号"
+      },
+      "healthcare_partner": {
+        "label": "医疗卫生机构合作方",
+        "placeholder": "请选择医疗卫生机构合作方"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "vehicle_type ": "车辆类型",
+      "vehicle_number": "车牌号",
+      "capacity": "载重量（Kg）",
+      "healthcare_consumer": "医疗卫生机构",
+      "action": "操作"
+    },
+    "button": {
+      "add": "添加合作方车辆"
+    }
+  },
+  "title": {
+    "partnership_vehicle": "合作方车辆",
+    "list": "合作方车辆列表",
+    "create": "添加合作方车辆",
+    "edit": "编辑合作方车辆"
+  },
+  "form": {
+    "healthcare_consumer": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "vehicle_number": {
+      "label": "车牌号",
+      "placeholder": "请输入车牌号",
+      "validation": {
+        "duplicate": "该车牌号已在此机构中登记。",
+        "invalid_format": "车牌号格式无效"
+      }
+    },
+    "capacity": {
+      "label": "载重量（Kg）",
+      "placeholder": "请输入载重量（Kg）"
+    },
+    "vehicle_type": {
+      "label": "车辆类型",
+      "placeholder": "请输入车辆类型"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "title": "出入库",
+  "transaction_form": "出入库表单",
+  "transaction_detail": "出入库详情",
+  "select_activity": "选择活动",
+  "placeholder_select_activity": "请选择活动",
+  "caption_activity": "仅显示该机构中仍处于启用状态的活动",
+  "entity_name": "机构名称",
+  "select_entity": "请选择机构名称",
+  "transaction_type": "出入库类型",
+  "select_transaction_type": "请选择出入库类型",
+  "transaction_table": "出入库表格",
+  "send": "发送",
+  "reset": "重置",
+  "select_reason": "请选择原因",
+  "enter_reason": "请输入原因",
+  "batch": "批次",
+  "detail": "详情",
+  "add_material": "添加物资",
+  "cancel": "取消",
+  "save": "保存",
+  "from": "从",
+  "select_status": "请选择状态",
+  "delete": "移除",
+  "max": "最大",
+  "close": "关闭",
+  "enter_qty": "请输入数量",
+  "choose_manufacture": "请选择生产商",
+  "enter_batch_code": "请输入批号",
+  "choose_budget_source": "请选择资金来源",
+  "choose_budget_year": "请选择预算年度",
+  "enter_total_price": "请输入总价",
+  "caption_detail_batch": "{{type}}列表",
+  "info_purchase_price": "提示：输入数量和总价以计算单价（总价 ÷ 数量）。",
+  "error_message_complete_data": "请填写完整所有数据",
+  "table": {
+    "column": {
+      "activity": "活动",
+      "stock_on_hand": "现有库存",
+      "available_stock": "可用库存",
+      "quantity": "数量",
+      "reason": "原因",
+      "action": "操作",
+      "batch_code": "批号",
+      "production_date": "生产日期",
+      "manufacturer": "生产商",
+      "expired_date": "有效期",
+      "allocated": "已分配",
+      "material_status": "物资状态",
+      "unit": "单位",
+      "budget_source": "资金来源",
+      "budget_year": "预算年度",
+      "total_price": "总价",
+      "purchase_per_unit": "价格",
+      "material_info": "物资信息",
+      "stock_info": "库存信息",
+      "batch_info": "{{type}}信息",
+      "budget_info": "预算信息",
+      "edit": "编辑"
+    }
+  },
+  "validation": {
+    "quantity_must_multiply": "数量必须是{{number}}的倍数",
+    "required_materials": "尚未添加任何物资"
+  },
+  "currency": {
+    "IDR": "印尼盾"
+  },
+  "add_new_batch": "添加新批次",
+  "error_production_date": "生产日期不能晚于今天",
+  "error_expired_date": "有效期不能早于今天",
+  "toast": {
+    "success": {
+      "create": "增加库存记录已保存"
+    }
+  },
+  "restricted": "受限"
+}

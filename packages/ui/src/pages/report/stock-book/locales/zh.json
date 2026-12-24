@@ -1,0 +1,33 @@
+{
+  "title": {
+    "page": "库存账簿报表"
+  },
+  "action": {
+    "export": "导出",
+    "export_all": "全部导出"
+  },
+  "form": {
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动",
+      "required": "活动为必填项"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省",
+      "required": "省为必填项"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "period": {
+      "label": "期间",
+      "placeholder": "请选择年月期间"
+    }
+  }
+}

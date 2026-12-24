@@ -1,0 +1,43 @@
+{
+  "title": "年度承诺",
+  "table": {
+    "title": "年度承诺列表",
+    "column": {
+      "no": "序号",
+      "contract_number": "合同编号",
+      "year": "年份",
+      "material": "物资",
+      "supplier": "供应商",
+      "lastUpdatedAt": "最后更新时间",
+      "action": "操作"
+    }
+  },
+  "button": {
+    "create": "添加年度承诺",
+    "import": "导入",
+    "export": "导出",
+    "downloadTemplate": "下载模板"
+  },
+  "field": {
+    "contract_number": {
+      "label": "合同编号",
+      "placeholder": "请选择合同编号"
+    },
+    "year": {
+      "label": "年份",
+      "placeholder": "输入以搜索"
+    },
+    "materialName": {
+      "label": "物资名称",
+      "placeholder": "请选择物资名称"
+    },
+    "supplier": {
+      "label": "供应商",
+      "placeholder": "请选择供应商"
+    },
+    "provinceReceiver": {
+      "label": "接收省",
+      "placeholder": "请选择接收省"
+    }
+  }
+}

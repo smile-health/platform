@@ -1,0 +1,132 @@
+{
+  "title": {
+    "index": "审计追踪"
+  },
+  "tab": {
+    "smile": "SMILE",
+    "wms": "WMS"
+  },
+  "column": {
+    "created_at": "时间",
+    "actor": "操作人",
+    "module": "模块",
+    "action": "操作",
+    "description": "备注",
+    "wms_waste_bag": "废物袋ID",
+    "wms_status": "状态",
+    "wms_source": "来源",
+    "service": "服务",
+    "detail": "详情"
+  },
+  "form": {
+    "module": {
+      "label": "模块",
+      "placeholder": "请选择模块"
+    },
+    "actor": {
+      "label": "操作人",
+      "placeholder": "搜索操作人"
+    },
+    "program": {
+      "label": "项目",
+      "placeholder": "请选择项目"
+    },
+    "date_range": {
+      "label": "日期"
+    },
+    "wms_search": {
+      "placeholder": "搜索废物袋ID"
+    },
+    "service": {
+      "label": "服务",
+      "placeholder": "请选择服务"
+    },
+    "action": {
+      "label": "操作",
+      "placeholder": "请选择操作"
+    }
+  },
+  "empty_state": {
+    "title": "暂无审计日志"
+  },
+  "action": {
+    "view_detail": "查看详情"
+  },
+  "detail": {
+    "title": "审计日志详情",
+    "metadata": "元数据",
+    "no_metadata": "暂无元数据记录",
+    "ip": "IP地址",
+    "role": "角色",
+    "changes": "变更摘要",
+    "entity_id": "记录ID"
+  },
+  "retention": {
+    "title": "日志保留",
+    "description": "超过此天数的审计日志将自动删除。",
+    "label": "保留期（天）",
+    "hint": "1至90天",
+    "save": "保存",
+    "success": "保留设置已保存",
+    "error": "保存保留设置失败",
+    "invalid": "请输入1至90之间的整数"
+  },
+  "description": {
+    "create": "创建了{{module}}",
+    "create_labeled": "创建了{{module}}“{{label}}”",
+    "update": "更新了{{module}}",
+    "update_labeled": "更新了{{module}}“{{label}}”",
+    "delete": "删除了{{module}}",
+    "delete_labeled": "删除了{{module}}“{{label}}”",
+    "update_status": "更改了{{module}}的状态",
+    "update_status_labeled": "更改了{{module}}“{{label}}”的状态",
+    "activate": "更改了{{module}}的启用状态",
+    "activate_labeled": "更改了{{module}}“{{label}}”的启用状态",
+    "login": "登录了系统",
+    "login_labeled": "登录了系统",
+    "logout": "退出了系统",
+    "logout_labeled": "退出了系统",
+    "export": "导出了{{module}}数据",
+    "export_labeled": "导出了{{module}}数据",
+    "refresh": "刷新了{{module}}",
+    "refresh_labeled": "刷新了{{module}}“{{label}}”",
+    "more": "另有{{count}}项",
+    "items": "（{{count}}项）",
+    "no_changes": "暂无变更详情"
+  },
+  "info": {
+    "title": "关于审计追踪数据",
+    "source_title": "数据来源",
+    "source": [
+      "SMILE各服务（core、main、auth、interop、WMS）中所列模块的每次成功的创建、更新和删除请求，以及登录、退出登录和数据导出。",
+      "“变更后”的值是用户提交的数据。",
+      "“变更前”的值在变更前一刻从数据库读取，仅适用于core主数据（用户、管理层账号、项目、物资、机构、生产商、资金来源、资产类型/型号/供应商）、机构物资的删除，以及订单状态变更（分配、取消、确认、发货、完成、待处理、验证）。",
+      "密码和令牌会被隐藏；电话、电子邮箱、地址和证件号码等个人数据会部分遮盖。",
+      "日志按下方的保留设置保存，到期后自动删除。"
+    ],
+    "excluded_title": "不包括",
+    "excluded": [
+      "查看数据（导出除外）、失败的请求和失败的登录。",
+      "未列入“模块”筛选选项的模块。",
+      "新记录、auth、interop和WMS的数据，以及ID在请求正文中发送的变更（如收货方/供货方关系）的“变更前”值。",
+      "同一请求所更改的其他数据表（如历史记录、工作区关系、下级物资）以及Keycloak中的用户数据。",
+      "直接在数据库中、由后台任务或定时任务进行的变更。"
+    ],
+    "wms": "此标签页的数据来自WMS自身的废物袋历史记录，而非SMILE审计日志。WMS设置和主数据的变更记录在SMILE标签页的WMS服务下。"
+  },
+  "field": {
+    "order_status_id": "订单状态"
+  },
+  "value": {
+    "order_status_id": {
+      "1": "待处理",
+      "2": "已确认",
+      "3": "已分配",
+      "4": "已发货",
+      "5": "已完成",
+      "6": "已取消",
+      "7": "自行销毁",
+      "8": "草稿"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "title": {
+    "page": "冷链容量分析仪表板"
+  },
+  "filter": {
+    "period": {
+      "label": "期间",
+      "placeholder": "请选择期间"
+    },
+    "entity": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    }
+  },
+  "section": {
+    "last_updated_at": "最后更新时间",
+    "capacity_status": {
+      "title": "冷藏容量状态",
+      "info": "根据物资所占容积得出的疫苗冷藏设备容量状态。",
+      "legend_label": "容量"
+    },
+    "number_of_entity": {
+      "title": "机构数量",
+      "title_by": "按冷藏容量状态",
+      "info": "按物资占用冷藏设备容积的比例统计机构分布，分为三类：0%-15%、>15%-85%、>85%-100%。",
+      "entities": "个机构",
+      "category": {
+        "low": "已用容量0% - 15%",
+        "medium": "已用容量>15% - 85%",
+        "high": "已用容量>85% - 100%"
+      }
+    },
+    "avg_order_lead_time": {
+      "title": "平均订单供货周期",
+      "subtitle": "最近12个月的数据",
+      "info": "订单供货周期是指从收货方机构下单，到供货方机构发货并由收货方机构收货所需的时长。<br/><br/>平均订单供货周期是所有订单供货周期的平均时长。<br/><br/>最长时长是完成一个订单流程所记录的最长时间。",
+      "ideal_time": "理想时间",
+      "actual_time": "实际时间",
+      "longest_time": "最长时间",
+      "days": "天"
+    },
+    "avg_monthly_consumption": {
+      "title": "月均消耗",
+      "subtitle": "最近12个月的数据",
+      "info": "12个月内平均使用或分发的库存数量。",
+      "unit": "剂"
+    },
+    "day_of_supply": {
+      "title": "可供应天数",
+      "subtitle": "今日数据",
+      "info": "根据计算得出的消耗速度（发放/分发）估算库存可维持的时间。",
+      "unit": "天"
+    },
+    "details": {
+      "title": "冷藏设备详情",
+      "subtitle": "点击图表中的颜色类别或下方表格中的数据行，可查看详细数据。",
+      "reset": "重置",
+      "certification_status": {
+        "label": "冷藏设备认证状态",
+        "who_pqs": "WHO PQS",
+        "non_who_pqs": "非WHO PQS"
+      }
+    },
+    "functional_status": {
+      "title": "运行状态",
+      "info": "按当前运行状态统计的冷藏设备分布。",
+      "category": {
+        "standby": "备用",
+        "well_functioning": "正常",
+        "need_repair": "需要维修",
+        "broken": "损坏",
+        "under_repair": "维修中"
+      },
+      "entities": "个机构",
+      "assets": "项资产",
+      "temp_not_set_info": "“–”表示尚未选择有效温度。请在温度监测详情菜单中选择有效温度。"
+    },
+    "remaining_capacity": {
+      "title": "按温度阈值统计的剩余容量",
+      "subtitle": "运行状态：正常",
+      "info": "按冷藏设备类型和物资所占容积类别统计的冷藏设备容量状态分布。剩余容积是指冷藏设备中未用于存放疫苗的容积。",
+      "category": {
+        "volume_used": "已用容积",
+        "remaining_volume": "剩余容积"
+      },
+      "entities": "个机构",
+      "to": "至"
+    },
+    "stored_materials": {
+      "title": "已存放物资",
+      "info": "按所占容积统计的冷藏设备中存放的物资类型。信息以容积（升，L）和百分比（%）显示。",
+      "has_volume": "已有容积信息的物资",
+      "no_volume": "尚无容积信息的物资"
+    },
+    "stock_of_materials": {
+      "title": "物资库存",
+      "info": "冷藏设备中存放的库存数量信息，以剂数和容积显示。",
+      "column": {
+        "no": "序号",
+        "material_name": "物资名称",
+        "stock_doses": "库存（剂）",
+        "volume_litre": "容积（升）"
+      },
+      "total": "合计"
+    },
+    "annual_capacity": {
+      "title": "年度冷藏容量",
+      "subtitle": "年份：{{year}}"
+    },
+    "facilities_by_capacity_status_dist_interval": {
+      "title": "按容量状态统计的机构数量",
+      "subtitle": "按分发间隔",
+      "info": "将各机构的冷藏容量与该级别机构规定的标准分发间隔进行比较。<br/><br/>根据计算结果，机构分为：低于间隔、理想和高于间隔。",
+      "entities": "个机构",
+      "category": {
+        "below_interval": "充足",
+        "above_interval": "不足"
+      }
+    },
+    "facilities_by_capacity_status_temp": {
+      "title": "按容量状态统计的机构数量",
+      "subtitle": "按分发间隔和贮存温度",
+      "info": "按温度阈值统计的剩余容量显示冷藏设备中的已用总容量，依据温度阈值计算。已用容积根据符合规定温度阈值的物资计算，不按冷藏设备类型细分。",
+      "entities": "个机构",
+      "to": "至",
+      "category": {
+        "below_interval": "充足",
+        "above_interval": "不足"
+      }
+    },
+    "annual_target_coverage": {
+      "title": "年度目标覆盖率",
+      "info": "已换算为容积（升）的目标数量。<br/><br/>覆盖率是指从年初至今已用容量的累计值。",
+      "unit": "L",
+      "category": {
+        "achievement": "完成情况",
+        "annual_target": "年度目标"
+      }
+    }
+  }
+}

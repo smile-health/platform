@@ -1,0 +1,130 @@
+{
+  "title": "冷藏容量",
+  "info": {
+    "colorCoding": "冷藏容量使用率以颜色表示：黄色为<20%，绿色为20%-80%，红色为>80%。"
+  },
+  "detail": {
+    "title": "冷藏容量详情",
+    "program": {
+      "label": "项目",
+      "placeholder": "请选择项目"
+    },
+    "headerInfo": {
+      "entityName": "机构名称",
+      "program": "项目"
+    },
+    "realCapacity": {
+      "title": "实际总容量",
+      "totalVolumeStock": "库存总体积（升）",
+      "assetNetoCapacity": "资产净容量（升）",
+      "usedPercentage": "已使用百分比"
+    },
+    "projectedCapacity": {
+      "title": "基于最大值的预计总容量",
+      "totalStockVolume": "预计库存总体积（升）",
+      "assetNettoCapacity": "预计资产净容量（升）",
+      "percentageUsed": "预计已使用百分比（升）"
+    },
+    "warning": {
+      "message": "如果使用百分比超过100%，请与相关机构核实。"
+    },
+    "material": {
+      "title": "物资",
+      "subtitle": "存放于冰箱"
+    },
+    "temperatureStorage": {
+      "assetName": "资产名称",
+      "capacity": "容量",
+      "temperature": "温度",
+      "totalVolumeStock": "库存总体积（升）",
+      "assetNetoCapacity": "资产净容量（升）",
+      "usedPercentage": "已使用百分比",
+      "table": {
+        "no": "序号",
+        "material": "物资",
+        "stockDose": "库存（剂）",
+        "stockVial": "库存（瓶）",
+        "stockBox": "库存（盒）",
+        "stockVolume": "库存体积（L）",
+        "maxFillBox": "单一物资最多可存放数量（盒）",
+        "maxDose": "最大剂数",
+        "orderRecommendation": "基于最大值的建议订购数量（剂）",
+        "stockQuantityProjection": "预计库存数量",
+        "tooltip": "该物资由多家生产商供应。各生产商的包装类型、每剂体积和容量计算方式可能不同。系统根据当前库存中登记的批次进行计算。"
+      },
+      "emptyState": {
+        "title": "未找到温控存储设备",
+        "description": "该机构暂无可用的温控存储设备。"
+      }
+    }
+  },
+  "table": {
+    "title": "冷藏容量列表",
+    "column": {
+      "no": "序号",
+      "entityName": "机构名称",
+      "totalUtilizationVolume": "总使用体积（升）",
+      "coldStorageNetCapacity": "冷藏设备净容量（升）",
+      "capacityUtilization": "容量使用率（%）",
+      "action": "操作"
+    }
+  },
+  "field": {
+    "capacityStatus": {
+      "label": "容量状态",
+      "placeholder": "请选择容量状态"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "cityDistrict": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "healthFacility": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "entityTag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "period": {
+      "label": "期间",
+      "placeholder": "请选择期间"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "materialType": {
+      "label": "物资类型",
+      "placeholder": "请选择物资类型"
+    },
+    "materialName": {
+      "label": "物资名称",
+      "placeholder": "请选择物资名称"
+    },
+    "batch": {
+      "label": "批次",
+      "placeholder": "请选择批次"
+    },
+    "expiredDate": {
+      "label": "有效期",
+      "placeholder": "请选择有效期"
+    }
+  },
+  "button": {
+    "export": "导出",
+    "reset": "重置",
+    "showReport": "显示报表",
+    "detail": "详情"
+  },
+  "tooltip": {
+    "capacityWarning": "如果使用百分比超过100%，请与相关机构核实。"
+  },
+  "activeFilter": {
+    "filteredAt": "筛选时间"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "title": {
+    "notification": "通知"
+  },
+  "button": {
+    "mark_all_as_read": "全部标记为已读",
+    "contact_patient": "联系患者",
+    "mark_as_finished": "标记为已完成",
+    "action": "操作",
+    "download": "下载"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "通知类型",
+      "placeholder": "请选择通知类型"
+    },
+    "program": {
+      "label": "项目",
+      "placeholder": "请选择项目",
+      "without_program": "无项目"
+    },
+    "health_center": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "receive_date": {
+      "label": "通知接收日期"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "全部标记为已读？"
+    },
+    "description": {
+      "mark_all": "点击“是”即表示您同意将所有通知标记为已读。"
+    }
+  },
+  "information": {
+    "title": "信息",
+    "description": "屏蔽通知后，您将无法接收实时推送通知。如需启用通知，请在浏览器设置中手动开启。",
+    "button": {
+      "understand": "是，我已了解"
+    }
+  },
+  "finishedVaccine": {
+    "description": "患者{{identityNumber}}的疫苗接种提醒将在下一次预定日期标记为已完成。请注意，此操作将停止提醒。",
+    "description_with_next_schedule": "患者{{identityNumber}}的疫苗接种提醒将在下一次预定日期<strong>（{{nextSchedule}}）</strong>标记为已完成。请注意，此操作将停止提醒。",
+    "form": {
+      "reason": {
+        "label": "原因",
+        "placeholder": "请选择原因",
+        "error": "原因为必填项"
+      }
+    },
+    "success": "该患者的疫苗接种已完成",
+    "error": "将患者标记为已完成疫苗接种时出错",
+    "finished": "已完成"
+  }
+}

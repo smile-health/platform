@@ -2,6 +2,8 @@ import FlagAr from '@/components/icons/FlagAr';
 import FlagId from '@/components/icons/FlagId';
 import FlagRu from '@/components/icons/FlagRu';
 import FlagUs from '@/components/icons/FlagUs';
+import FlagZh from '@/components/icons/FlagZh';
+import type { LanguageCode } from '@repo/ui/utils/locale';
 
 export const LANGUAGE = {
   id: {
@@ -24,7 +26,12 @@ export const LANGUAGE = {
     label: 'Русский',
     icon: FlagRu,
   },
-};
+  zh: {
+    value: 'zh',
+    label: '简体中文',
+    icon: FlagZh,
+  },
+} satisfies Record<LanguageCode, unknown>;
 
 export const listLanguage = Object.values(LANGUAGE);
 

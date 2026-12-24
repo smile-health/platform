@@ -1,0 +1,60 @@
+{
+  "index": {
+    "title": "废物贮存位置",
+    "edit": "编辑废物贮存位置"
+  },
+  "filter": {
+    "search": {
+      "label": "搜索",
+      "placeholder": "搜索位置名称"
+    }
+  },
+  "form": {
+    "facility_name": {
+      "label": "医疗卫生机构名称",
+      "placeholder": "请输入医疗卫生机构名称"
+    },
+    "location_name": {
+      "label": "位置名称",
+      "placeholder": "请输入位置名称"
+    },
+    "latitude": {
+      "label": "纬度",
+      "placeholder": "请输入纬度"
+    },
+    "longitude": {
+      "label": "经度",
+      "placeholder": "请输入经度"
+    },
+    "address": {
+      "label": "地址",
+      "placeholder": "请输入地址"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "city": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "distance_limit": {
+      "label": "距离限制",
+      "placeholder": "请输入距离限制（米）"
+    }
+  },
+  "column": {
+    "facility_name": "医疗卫生机构名称",
+    "location_name": "位置名称",
+    "latitude": "纬度",
+    "longitude": "经度",
+    "address": "地址",
+    "province": "省",
+    "city": "市/县",
+    "action": "操作"
+  },
+  "information": {
+    "title": "废物贮存位置",
+    "description": "废物贮存位置用于监测和管理医疗卫生机构内医疗废物暂存位置的数据。"
+  }
+}

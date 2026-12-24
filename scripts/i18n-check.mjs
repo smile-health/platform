@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Cek kesetaraan kamus bahasa. Gagal (exit 1) kalau:
-//   - key `en` tidak ada (atau berlebih) di ar/ru
+//   - key `en` tidak ada (atau berlebih) di bahasa lain (lihat LANGS)
 //   - terjemahan kosong padahal `en` terisi
 //   - placeholder ({{x}}, {x}) atau tag HTML berbeda dari `en`
 //   - masih ada teks Indonesia di `en`
 //   - kamus nama (packages/ui/src/utils/localized-name.ts) tidak setara
-// Teks ru yang sama persis dengan en hanya dilaporkan.
+// Teks yang sama persis dengan en hanya dilaporkan (kecuali ar).
 //
 //   node scripts/i18n-check.mjs [--verbose]
 //
@@ -18,12 +18,15 @@ import { flatten } from './i18n-pull.mjs'
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
-// Kamus wms-service belum pernah punya `ar`; di sana hanya ru yang dicek.
+// Bahasa terjemahan yang wajib setara dengan `en`. Bahasa baru cukup ditambah di sini.
+export const LANGS = ['ar', 'ru', 'zh']
+
+// Kamus wms-service belum pernah punya `ar`.
 export const LOCALE_ROOTS = [
-  { dir: 'packages/ui/src', langs: ['ar', 'ru'] },
-  { dir: 'apps/web', langs: ['ar', 'ru'] },
-  { dir: 'packages/lib/lang', langs: ['ar', 'ru'] },
-  { dir: 'apps/wms-service/src/translations', langs: ['ru'] },
+  { dir: 'packages/ui/src', langs: LANGS },
+  { dir: 'apps/web', langs: LANGS },
+  { dir: 'packages/lib/lang', langs: LANGS },
+  { dir: 'apps/wms-service/src/translations', langs: LANGS.filter((l) => l !== 'ar') },
 ]
 
 // Kata yang hanya muncul dalam teks Indonesia.
@@ -110,7 +113,7 @@ export const run = async ({ verbose = false, log = console.log } = {}) => {
     errors += keys.length
     log(`GAGAL ${where}: ${what} (${keys.length}): ${keys.slice(0, 10).join(', ')}`)
   }
-  const total = { en: 0, ar: 0, ru: 0 }
+  const total = Object.fromEntries(['en', ...LANGS].map((l) => [l, 0]))
   const same = []
 
   for (const { dir, langs } of LOCALE_ROOTS)
@@ -133,7 +136,7 @@ export const run = async ({ verbose = false, log = console.log } = {}) => {
         fail(name, 'key tidak ada di en', r.extra)
         fail(name, 'kosong', r.empty)
         fail(name, 'placeholder/tag berbeda', r.tokens)
-        if (lang === 'ru') same.push(...r.same.map((k) => `${name}: ${k} = ${other[k]}`))
+        if (lang !== 'ar') same.push(...r.same.map((k) => `${name}: ${k} = ${other[k]}`))
       }
     }
 
@@ -141,14 +144,19 @@ export const run = async ({ verbose = false, log = console.log } = {}) => {
     // Label statis di kode sudah Inggris, jadi `en` tidak perlu memuat semuanya.
     if (name !== 'label')
       fail(`kamus ${name}`, 'ada di ar, tidak di en', Object.keys(d.ar).filter((k) => !filled(d.en[k])))
-    fail(`kamus ${name}`, 'ada di ar, tidak di ru', Object.keys(d.ar).filter((k) => !filled(d.ru[k])))
-    fail(`kamus ${name}`, 'ada di en, tidak di ru', Object.keys(d.en).filter((k) => !filled(d.ru[k])))
+    for (const lang of LANGS.filter((l) => l !== 'ar'))
+      for (const source of ['ar', 'en'])
+        fail(
+          `kamus ${name}`,
+          `ada di ${source}, tidak di ${lang}`,
+          Object.keys(d[source]).filter((k) => !filled(d[lang]?.[k]))
+        )
     fail(`kamus ${name}`, 'teks Indonesia di en', indonesianKeys(d.en))
-    log(`kamus ${name}: en ${Object.keys(d.en).length}, ar ${Object.keys(d.ar).length}, ru ${Object.keys(d.ru).length}`)
+    log(`kamus ${name}: ${['en', ...LANGS].map((l) => `${l} ${Object.keys(d[l] ?? {}).length}`).join(', ')}`)
   }
 
-  log(`terisi: en ${total.en}, ar ${total.ar}, ru ${total.ru} (ar tidak ada di wms-service)`)
-  log(`ru sama dengan en: ${same.length}${verbose ? '' : ' (rincian: --verbose)'}`)
+  log(`terisi: ${Object.entries(total).map(([l, n]) => `${l} ${n}`).join(', ')} (ar tidak ada di wms-service)`)
+  log(`sama dengan en: ${same.length}${verbose ? '' : ' (rincian: --verbose)'}`)
   if (verbose) same.forEach((s) => log(`  ${s}`))
   log(errors ? `${errors} masalah` : 'Setara')
   return { errors, total, same }

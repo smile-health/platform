@@ -1,0 +1,61 @@
+{
+  "title": "机构物资导入设置",
+  "list": {
+    "column": {
+      "import": "导入人",
+      "entities": "机构",
+      "file": "文件名",
+      "date": "日期和时间",
+      "notes": "备注"
+    },
+    "filter": {
+      "label": {
+        "date": "导入日期"
+      }
+    }
+  },
+  "export": {
+    "title": "下载机构物资导入准备模板",
+    "description": "模板将根据您的选择筛选数据，以优化下载。请确保筛选条件正确。",
+    "form": {
+      "title": {
+        "entity": "机构筛选条件",
+        "material": "物资筛选条件"
+      },
+      "label": {
+        "entity": "搜索机构名称",
+        "entity_type": "类型",
+        "entity_tag": "标签",
+        "material": "搜索物资名称",
+        "material_type": "物资类型",
+        "activity": "活动",
+        "level_material": "物资级别",
+        "option_level_material": [
+          "产品模板",
+          "商品名物资"
+        ],
+        "city": "市/县"
+      },
+      "placeholder": {
+        "entity": "机构名称",
+        "entity_type": "所有类型",
+        "entity_tag": "所有标签",
+        "province": "所有省",
+        "regency": "所有市/县",
+        "subdistrict": "所有区",
+        "village": "所有村",
+        "material": "物资名称",
+        "material_type": "所有物资类型",
+        "activity": "所有活动"
+      },
+      "result": {
+        "entity": "机构数据结果：",
+        "material": "物资数据结果："
+      }
+    },
+    "toast": {
+      "success": "机构物资模板已导出",
+      "import": "机构物资数据已导入"
+    }
+  }
+}

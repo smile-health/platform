@@ -1,0 +1,70 @@
+{
+  "title": "项目计划",
+  "list_program_plan": "项目计划列表",
+  "add_program_plan": "添加项目计划",
+  "edit_program_plan": "编辑项目计划",
+  "delete_program_plan": "删除项目计划",
+  "program_plan_name": "项目计划名称",
+  "confirm": "确认",
+  "optional": "选填",
+  "message": {
+    "import_success": "项目计划已导入",
+    "successfully_created": "项目计划已创建"
+  },
+  "table": {
+    "year": "年份",
+    "year_plan": "计划年度",
+    "previous_year": "项目计划",
+    "select_data_to_be_copied": "选择要复制的数据",
+    "type": "类型",
+    "status": "状态",
+    "approach": "方法"
+  },
+  "placeholder": {
+    "select_year": "请选择年份",
+    "select_year_plan": "请选择计划年度",
+    "select_previous_year": "请选择项目计划"
+  },
+  "tabs": {
+    "target_group": "目标人群",
+    "population": "人口",
+    "task": "任务",
+    "ratio": "比例",
+    "substitution": "替代",
+    "needs_calculation": "任务",
+    "material_ratio": "比例",
+    "material_substitution": "物资替代"
+  },
+  "status": {
+    "activate": "启用",
+    "deactivate": "停用",
+    "target_group": "目标人群",
+    "population": "人口",
+    "need_calculation": "任务",
+    "material_ratio": "比例",
+    "final": "最终版",
+    "draft": "草稿",
+    "mark_as_final": {
+      "label": "标记为最终版",
+      "confirmation": "确定要将此项标记为最终版吗？"
+    }
+  },
+  "mark_as_final": "标记为最终版",
+  "deactivate": "停用",
+  "activate": "启用",
+  "detail_and_configure": "详情与配置",
+  "cannot_modify_final_plan": "已定稿的计划无法修改。",
+  "confirmation_activation": {
+    "description": "确定要将此项标记为最终版吗？",
+    "subdescription_top": "继续之前，请确保以下所有必需数据均已填写完整。",
+    "subdescription_bottom": "所有必需数据填写完整后，才能点击“是”。"
+  },
+  "use_data_from_prev_year": "使用其他项目计划的数据",
+  "required_when_using_data_from_prev_year": "使用其他项目计划的数据时为必填项",
+  "toast": {
+    "activate_success": "项目计划已启用",
+    "deactivate_success": "项目计划已停用",
+    "create": "项目计划已创建",
+    "mark_as_final_success": "项目计划已标记为最终版"
+  }
+}

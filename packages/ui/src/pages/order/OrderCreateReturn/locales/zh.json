@@ -1,0 +1,165 @@
+{
+  "title": {
+    "form": "订单详情",
+    "list": "订单表",
+    "material_in": "物资所在机构",
+    "meta": "订单表单",
+    "create": "新建退回",
+    "new_return": "退回"
+  },
+  "form": {
+    "customer_id": {
+      "label": "收货方",
+      "placeholder": "请选择收货方"
+    },
+    "activity_id": {
+      "label": "选择活动",
+      "placeholder": "请选择活动",
+      "activity_entity_relation_info": "仅显示该机构中仍处于启用状态的活动"
+    },
+    "vendor_id": {
+      "label": "供货方",
+      "placeholder": "请选择供货方"
+    },
+    "required_date": {
+      "label": "退回日期",
+      "placeholder": "请选择日期"
+    },
+    "order_comment": {
+      "label": "备注",
+      "placeholder": "请输入备注"
+    },
+    "search": {
+      "placeholder": "搜索物资"
+    }
+  },
+  "material_table": {
+    "click_to_select": "点击复选框以选择物资。所选物资将显示在下方的退回表中",
+    "complete_detail_transaction": "请先填写订单详情"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "活动：{{activity}}",
+        "material_info": "物资信息",
+        "stock_info": {
+          "label": "库存信息",
+          "stock_on_hand": "现有库存：{{stock_on_hand}}",
+          "available_stock": "可用库存：{{available_stock}}",
+          "min": "最低：{{value}}",
+          "max": "最高：{{value}}"
+        },
+        "quantity": {
+          "label": "数量",
+          "button": {
+            "batch": {
+              "qty": "批次数量",
+              "update": "更新批次数量"
+            },
+            "non_batch": {
+              "qty": "数量",
+              "update": "更新数量"
+            }
+          },
+          "recommendation": "建议数量{{value}}",
+          "input": "请按建议数量输入",
+          "error": {
+            "zero": "数量必须大于0",
+            "multiply": "数量必须是{{value}}的倍数",
+            "required": "数量为必填项"
+          },
+          "detail": {
+            "batch_code": "批号：{{ code }}",
+            "expired_date": "有效期：{{ date }}",
+            "stock_from_activity": "库存来源活动：{{ activity }}",
+            "qty": "数量：{{ value }}"
+          }
+        },
+        "add_material": "添加物资",
+        "reason": {
+          "placeholder": "请选择原因"
+        },
+        "other_reason": {
+          "placeholder": "请输入原因"
+        },
+        "action": {
+          "label": "操作",
+          "remove": "移除"
+        }
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "物资名称",
+        "available_stock": "可用库存总数",
+        "stock_on_activity": "{{activity_name}}的库存",
+        "selection": "选择"
+      }
+    }
+  },
+  "button": {
+    "send": "发送",
+    "reset": "重置"
+  },
+  "modal": {
+    "companion": {
+      "title": "不订购配套物资？",
+      "description": "点击“是”即表示您知悉，订购该物资时未包含以下配套物资",
+      "button": {
+        "order": "是，继续订购"
+      }
+    },
+    "reset": {
+      "title": "确认",
+      "description": "确定要删除所有已填写的数据吗？"
+    },
+    "save": {
+      "title": "确认",
+      "description": "确定要保存这些数据吗？"
+    }
+  },
+  "drawer": {
+    "header": "批次列表",
+    "stock_on_hand": "现有库存",
+    "available_stock": "可用库存",
+    "take_stock_from_other_activities": {
+      "label": "从其他活动调取库存：",
+      "placeholder": "请选择活动"
+    },
+    "table": {
+      "valid_material": "物资批次",
+      "expired_material": "已过期物资批次",
+      "column": {
+        "batch_info": {
+          "label": "批次信息",
+          "production_date": "生产日期：{{date}}",
+          "manufacturer": "生产商：{{manufacturer}}",
+          "expired_date": "有效期："
+        },
+        "stock_info": {
+          "label": "库存信息",
+          "stock_on_hand": "现有库存：{{value}}",
+          "available_stock": "可用库存：{{value}}",
+          "allocated": "已分配：{{value}}"
+        },
+        "activity": {
+          "label": "活动"
+        },
+        "quantity": {
+          "label": "数量",
+          "placeholder": "请输入数量",
+          "validation": {
+            "max": "输入数量不能超过可用库存",
+            "multiply": "数量必须是{{value}}的倍数"
+          }
+        },
+        "material_status": {
+          "label": "物资状态",
+          "placeholder": "请选择状态"
+        }
+      },
+      "validation": "未选择任何项目。请检查已添加的物资，并点击批次中的保存按钮以保存更改。",
+      "empty": "列表目前为空。请从其他活动调取库存。"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "list": {
+    "list": "医疗卫生资产管理",
+    "tab": {
+      "list": "机构列表",
+      "create": "添加机构"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索型号"
+      },
+      "healthcare_facility": {
+        "label": "医疗卫生机构",
+        "placeholder": "请选择医疗卫生机构"
+      },
+      "asset_type": {
+        "label": "资产类型",
+        "placeholder": "请选择资产类型"
+      },
+      "manufacture": {
+        "label": "生产商",
+        "placeholder": "请选择生产商"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "healthcare_facility": "医疗卫生机构",
+      "asset_type": "资产类型",
+      "manufacture": "生产商",
+      "model": "型号",
+      "asset_id": "资产ID",
+      "sync_status": "同步",
+      "last_maintenance": "上次维护",
+      "last_calibration": "上次校准",
+      "asset_status": "状态",
+      "year_production": "生产年份",
+      "warranty_start": "保修开始日期",
+      "warranty_end": "保修结束日期",
+      "action": "操作"
+    },
+    "column_maintenance": {
+      "operator_name": "操作员姓名",
+      "maintenance_date": "维护日期"
+    },
+    "column_calibration": {
+      "operator_name": "操作员姓名",
+      "calibration_start_date": "校准开始日期",
+      "calibration_end_date": "校准结束日期"
+    },
+    "button": {
+      "add": "添加医疗卫生资产"
+    }
+  },
+  "title": {
+    "healthcare": "医疗卫生资产",
+    "list": "医疗卫生资产列表",
+    "create": "添加医疗卫生资产",
+    "edit": "编辑医疗卫生资产"
+  },
+  "title_asset_activity": {
+    "maintenance": "维护活动",
+    "calibration": "校准活动"
+  },
+  "action": {
+    "activate": {
+      "button": "启用",
+      "confirmation": "确定要启用此产品吗？"
+    },
+    "deactivate": {
+      "button": "停用",
+      "confirmation": "确定要停用此产品吗？"
+    }
+  },
+  "button": {
+    "add_maintenance": "添加维护",
+    "add_calibration": "添加校准"
+  },
+  "form": {
+    "healthcare_facility": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构",
+      "validation": {
+        "required": "医疗卫生机构为必填项"
+      }
+    },
+    "asset_type": {
+      "label": "资产类型",
+      "placeholder": "请选择资产类型",
+      "validation": {
+        "required": "资产类型为必填项"
+      }
+    },
+    "manufacture": {
+      "label": "生产商",
+      "placeholder": "请选择生产商",
+      "validation": {
+        "required": "生产商为必填项"
+      }
+    },
+    "model": {
+      "label": "型号",
+      "placeholder": "请选择型号",
+      "validation": {
+        "required": "型号为必填项"
+      }
+    },
+    "asset_id": {
+      "label": "资产ID",
+      "placeholder": "请输入资产ID"
+    },
+    "asset_status": {
+      "label": "资产状态",
+      "placeholder": "请输入资产状态"
+    },
+    "sync": {
+      "label": "同步"
+    },
+    "year_production": {
+      "label": "生产年份",
+      "placeholder": "请输入生产年份（例如：2024）"
+    },
+    "warranty_start": {
+      "label": "保修开始日期",
+      "placeholder": "请输入保修开始日期"
+    },
+    "warranty_end": {
+      "label": "保修结束日期",
+      "placeholder": "请输入保修结束日期"
+    }
+  },
+  "form_asset_activity": {
+    "operator_name": {
+      "label": "操作员姓名",
+      "placeholder": "请输入操作员姓名"
+    },
+    "calibration_start_date": {
+      "label": "校准开始日期",
+      "placeholder": "请选择日期"
+    },
+    "calibration_end_date": {
+      "label": "校准结束日期",
+      "placeholder": "请选择日期"
+    },
+    "maintenance_date": {
+      "label": "维护日期",
+      "placeholder": "请选择日期"
+    }
+  },
+  "detail": {
+    "title": "关于医疗卫生资产",
+    "calibration_act": "校准活动",
+    "maintenance_act": "维护活动"
+  },
+  "asset_status": {
+    "OPERATIONAL": "正常",
+    "UNDER_MAINTAINENCE": "维修中",
+    "OUT_OF_SERVICE": "损坏",
+    "IDLE": "备用",
+    "NEED_REPAIR": "需要维修",
+    "RETIRED": "已报废"
+  }
+}

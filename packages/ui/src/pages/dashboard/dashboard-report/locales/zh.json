@@ -1,0 +1,49 @@
+{
+  "title": {
+    "monthly": "月度报告",
+    "yearly": "年度报告"
+  },
+  "form": {
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "subdistrict": {
+      "label": "区",
+      "placeholder": "请选择区"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "entity": {
+      "label": "机构",
+      "placeholder": "请选择机构"
+    },
+    "month-year": {
+      "label": "年月",
+      "placeholder": "请选择年月"
+    },
+    "year": {
+      "label": "年份",
+      "placeholder": "请选择年份"
+    }
+  },
+  "export_all_entities": "导出所有机构",
+  "column": {
+    "vaccine": "疫苗/物资",
+    "opening": "月初库存",
+    "acceptance": "接收",
+    "stock": "库存+接收数量",
+    "usage": "使用量",
+    "disposal": "报废",
+    "closing": "剩余物资",
+    "total": "覆盖总数",
+    "vaccine_ip": "疫苗使用指数",
+    "no": "序号"
+  }
+}

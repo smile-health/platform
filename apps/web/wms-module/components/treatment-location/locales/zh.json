@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "处理位置",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索位置名称"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "location_name": "位置名称",
+      "latitude": "纬度",
+      "longitude": "经度",
+      "address": "地址",
+      "province": "省",
+      "city": "市/县",
+      "action": "操作"
+    },
+    "button": {
+      "add": "添加位置",
+      "distance_limit": "设置距离限制"
+    }
+  },
+  "title": {
+    "create": "创建处理位置",
+    "edit": "编辑处理位置"
+  },
+  "form": {
+    "location_name": {
+      "label": "位置名称",
+      "placeholder": "请输入位置名称"
+    },
+    "latitude": {
+      "label": "纬度",
+      "placeholder": "请输入纬度"
+    },
+    "longitude": {
+      "label": "经度",
+      "placeholder": "请输入经度"
+    },
+    "address": {
+      "label": "地址",
+      "placeholder": "请输入地址"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "city": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "distance_limit": {
+      "label": "距离限制",
+      "placeholder": "请输入距离限制（米）"
+    }
+  },
+  "information": {
+    "title": "处理位置",
+    "description": "处理位置用于监测和管理废物处理方数据，包括合作状态。"
+  }
+}

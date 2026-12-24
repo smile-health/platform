@@ -1,0 +1,272 @@
+{
+  "asset_inventory": "监测设备清单",
+  "asset_inventory_list": "监测设备列表",
+  "disable": "停用",
+  "enable": "启用",
+  "create_inventory_asset": "添加监测设备",
+  "create": "创建",
+  "working_status": {
+    "unsubscribed": "未订阅",
+    "not_used": "未使用",
+    "defrosting": "除霜中",
+    "unrepairable": "无法维修",
+    "damaged": "完全损坏",
+    "repair": "维修中",
+    "standby": "正常，未使用/备用",
+    "function": "正常并使用中",
+    "need_repair": "需要维修"
+  },
+  "form": {
+    "title": {
+      "asset_specifications": "资产规格",
+      "working_status": "记录仪状态",
+      "entity": "机构",
+      "ownership": "权属",
+      "budget": "预算",
+      "electricity": "供电情况",
+      "warranty": "保修",
+      "calibration": "校准",
+      "maintenance": "维护"
+    },
+    "validation": {
+      "group_validation": "请填写此部分的所有字段",
+      "not_same": "{{ field_1 }}不能与{{ field_2 }}相同。",
+      "must_be_higher_or_same": "{{ field_1 }}必须大于或等于{{ field_2 }}。",
+      "must_be_lower_or_same": "{{ field_1 }}必须小于或等于{{ field_2 }}。"
+    }
+  },
+  "columns": {
+    "other_option": "（其他{{ option }}）",
+    "asset_name": "资产名称",
+    "asset_type": {
+      "label": "资产类型",
+      "placeholder": "请选择资产类型",
+      "other_option": "其他资产类型"
+    },
+    "temperature_threshold": "温度阈值",
+    "other_asset_type": "其他资产类型",
+    "other_temperature_threshold": "其他温度阈值",
+    "production_year": "生产年份",
+    "manufacture": {
+      "label": "生产商",
+      "placeholder": "请选择生产商"
+    },
+    "other_manufacture": "其他生产商",
+    "relation": "关联",
+    "working_status": {
+      "label": "记录仪状态",
+      "placeholder": "请选择记录仪状态"
+    },
+    "entity_tag": "机构标签",
+    "entity": "机构",
+    "contact_person": {
+      "label": "负责人{{ number }}",
+      "placeholder": "例如：张三"
+    },
+    "phone_number": {
+      "label": "电话号码{{ number }}",
+      "placeholder": "例如：081234567890"
+    },
+    "temperature_filter": "温度筛选",
+    "vendor": "供应商",
+    "communication_provider": "通信运营商",
+    "asset_model": "资产型号",
+    "asset_model_name": "资产型号名称",
+    "other_asset_model": "其他资产型号",
+    "temperature": "温度",
+    "view_temperature": "查看温度",
+    "device_status": "设备状态",
+    "online": "在线",
+    "offline": "离线",
+    "connected": "已连接",
+    "disconnected": "已断开",
+    "done": "已完成",
+    "not_yet": "未完成",
+    "verified": "已核实",
+    "capacity": "容量",
+    "pqs_code": "PQS代码",
+    "netto_capacity": "净容量{{temperature}}",
+    "serial_number": "序列号",
+    "owned_amount": {
+      "label": "{{ type }}数量",
+      "placeholder": "例如：10",
+      "type": {
+        "owned": "自有",
+        "borrowed": "借用"
+      }
+    },
+    "electricity": "供电时长（每天）",
+    "own_status": "权属状态",
+    "borrowed_from": "借用自",
+    "borrowed_from_others": "借用自（其他）",
+    "maintainers": "维护方",
+    "budget_year": "预算年度",
+    "budget_source": "资金来源",
+    "other_budget_source": "其他资金来源",
+    "asset_temperature": "资产温度",
+    "asset_status": "运行状态",
+    "ownership_qty": "拥有数量",
+    "electricity_available": "供电情况",
+    "status": {
+      "label": "状态",
+      "placeholder": "请选择状态"
+    },
+    "warranty": {
+      "start_date": "保修开始日期",
+      "end_date": "保修结束日期"
+    },
+    "calibration": {
+      "last_calibration_date": "上次校准日期",
+      "schedule": {
+        "label": "校准计划",
+        "placeholder": "请选择校准计划"
+      }
+    },
+    "maintenance": {
+      "last_maintenance_date": "上次维护日期",
+      "schedule": {
+        "label": "维护计划",
+        "placeholder": "请选择维护计划"
+      }
+    }
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "疫苗冰箱",
+    "cold_room": "冷藏库",
+    "freezer": "冷冻柜"
+  },
+  "relationship": {
+    "with_relation": "有关联",
+    "without_relation": "无关联"
+  },
+  "ownership": {
+    "owned": "自有",
+    "borrowed": "借用",
+    "status": "状态"
+  },
+  "temperature_logger": {
+    "normal": "正常",
+    "above_maximum": "高于最大值",
+    "below_minimum": "低于最小值",
+    "maximum": "最大值",
+    "minimum": "最小值"
+  },
+  "capacity": {
+    "netto_capacity": "净容量",
+    "gross_capacity": "总容量",
+    "litres": "升"
+  },
+  "deletion": {
+    "delete_confirmation": "确定要删除此资产吗？",
+    "send_it": "发送",
+    "reason": "原因",
+    "reason_placeholder": "请在此填写原因"
+  },
+  "asset_inventory_detail": "监测设备详情",
+  "detail": {
+    "asset_type": "资产类型",
+    "production_year": "生产年份",
+    "maintainer": "维护方",
+    "asset_status": "记录仪状态",
+    "temperature_threshold": "温度阈值",
+    "asset_inventory": "资产温度",
+    "change_status": "更改状态",
+    "asset_logger_name": "资产/记录仪名称",
+    "asset_logger_relation": "资产与记录仪关联",
+    "sensor": "传感器",
+    "logger": "记录仪",
+    "from_date": "开始日期",
+    "to_date": "结束日期",
+    "date": "日期",
+    "status": "状态",
+    "cold_chain_equipment_status": "冷链设备状态",
+    "pqs_code": "PQS代码",
+    "net_capacity": "净容量{{ temperature }}",
+    "more_details": "更多详情"
+  },
+  "disable_confirmation": "确定要停用此资产吗？",
+  "toast": {
+    "change_status_success": "资产状态已更改",
+    "change_status_failed": "更改资产状态失败",
+    "create_success": "监测设备已创建",
+    "create_failed": "创建监测设备失败",
+    "update_success": "监测设备已更新",
+    "update_failed": "更新监测设备失败",
+    "delete_success": "监测设备已删除",
+    "delete_failed": "删除监测设备失败"
+  },
+  "type_to_search": "输入以搜索",
+  "input_qty": "请输入数量",
+  "back_to_detail": "返回资产清单详情",
+  "add_another_option": "添加其他选项",
+  "other_inputs": {
+    "other_asset_type": "其他资产类型",
+    "other_manufacture": "其他生产商",
+    "other_asset_model": "其他资产型号",
+    "other_budget_source": "其他资金来源",
+    "asset_type_name": "资产类型名称",
+    "minimum_temperature": "温度阈值下限",
+    "maximum_temperature": "温度阈值上限",
+    "manufacture_name": "生产商名称",
+    "asset_model_name": "资产型号名称",
+    "gross_capacity": "总容量",
+    "netto_capacity": "净容量",
+    "budget_source_name": "资金来源名称",
+    "cannot_more_than": "不能大于{{max}}",
+    "cannot_less_than": "不能小于{{min}}",
+    "must_more_than": "必须大于{{min}}",
+    "borrowed_from_entity_name": "机构名称"
+  },
+  "add_relation_asset_logger": "添加资产与记录仪关联",
+  "input_sensor": "请输入传感器数量（1至10）",
+  "relation": {
+    "delete_relation_confirmation": "确定要删除此关联吗？",
+    "yes_sure": "是，确定",
+    "toast": {
+      "success_delete": "关联已删除",
+      "failed_delete": "删除关联失败",
+      "success_create": "关联已创建",
+      "create_failed": "创建关联失败"
+    },
+    "sensor_1_10": "只能填写1至10的数字"
+  },
+  "filter": {
+    "primary_health_care": {
+      "label": "社区卫生中心（Puskesmas）",
+      "placeholder": "请选择社区卫生中心（Puskesmas）"
+    }
+  },
+  "device_relation": {
+    "title": {
+      "table": "运行资产与监测设备关联",
+      "form": "添加关联"
+    },
+    "form": {
+      "asset_type": {
+        "label": "资产类型",
+        "placeholder": "请选择资产类型"
+      },
+      "sensor": {
+        "label": "传感器",
+        "placeholder": "请选择传感器"
+      },
+      "monitoring_device_name": {
+        "label": "监测设备名称",
+        "placeholder": "请选择监测设备"
+      }
+    },
+    "table": {
+      "no": "序号",
+      "name": "名称",
+      "sensor": "传感器",
+      "asset_type": "资产类型",
+      "asset_temperature": "资产温度",
+      "action": "操作"
+    },
+    "button": {
+      "add": "添加关联",
+      "delete": "删除",
+      "save_relation": "保存关联"
+    }
+  }
+}

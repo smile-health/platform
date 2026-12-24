@@ -1,0 +1,231 @@
+{
+  "global": {
+    "title": "机构设置"
+  },
+  "list": {
+    "list": "机构设置",
+    "tab": {
+      "list": "机构列表",
+      "create": "添加机构"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "请输入机构名称"
+      },
+      "type": {
+        "label": "类型",
+        "placeholder": "请选择类型"
+      },
+      "tag": {
+        "placeholder": "请选择标签"
+      },
+      "button": {
+        "search": "搜索"
+      },
+      "program": {
+        "placeholder": "请选择项目"
+      },
+      "without_program": "无项目"
+    },
+    "column": {
+      "name": "机构名称",
+      "location": "位置",
+      "tag": "机构标签",
+      "code": "机构代码",
+      "update": "最后更新",
+      "action": "操作",
+      "configuration": "详情与配置"
+    },
+    "options": {
+      "tag": "请选择标签",
+      "type": "请选择类型"
+    },
+    "action": {
+      "activate": {
+        "title": "启用"
+      },
+      "deactivate": {
+        "title": "停用"
+      }
+    }
+  },
+  "form": {
+    "title": {
+      "add": "添加机构",
+      "detail": "机构详情",
+      "edit": "编辑机构"
+    },
+    "information": {
+      "title": "机构信息",
+      "label": {
+        "code": "机构代码",
+        "name": "机构名称",
+        "type": "类型",
+        "vendor": "是否为供货方？",
+        "hc": "是否为社区卫生中心（Puskesmas）？",
+        "asik": "是否对接ASIK？"
+      },
+      "placeholder": {
+        "code": "机构代码",
+        "name": "机构名称",
+        "type": "请选择类型",
+        "tag": "请选择标签"
+      }
+    },
+    "location": {
+      "title": "位置",
+      "label": {
+        "province": "省",
+        "city": "市/县",
+        "district": "区",
+        "subdistrict": "村",
+        "postal": "邮政编码",
+        "address": "地址"
+      },
+      "placeholder": {
+        "select": "选择"
+      }
+    },
+    "time": {
+      "title": "活动实施时间",
+      "label": {
+        "start": "开始日期",
+        "end": "结束日期"
+      },
+      "setup_data": "设置数据"
+    },
+    "programs": {
+      "description": "数据保存后，已选择的项目将无法取消勾选",
+      "search": "搜索项目名称",
+      "selected": "已选择",
+      "logistics": "物流"
+    },
+    "users": {
+      "search": "用户姓名"
+    },
+    "errors": {
+      "at_least_one_required": "无法保存数据。请至少填写一个开始日期",
+      "invalid_date_format": "日期格式无效",
+      "invalid_only_end_date": "填写结束日期时必须填写开始日期",
+      "invalid_end_date": "结束日期必须晚于开始日期",
+      "invalid_start_date": "开始日期必须早于结束日期",
+      "invalid_current_start_date": "开始日期必须晚于上一个结束日期",
+      "prev_end_date_required": "如已填写下一个开始日期，则必须填写上一个结束日期",
+      "max_greater_than_min": "最大值必须大于最小值",
+      "min_less_than_max": "最小值必须小于最大值",
+      "insert_with_number": "请输入数字",
+      "error_fetching_data": "获取数据出错"
+    },
+    "success": {
+      "activity_implementation_time": "活动实施时间数据已更新",
+      "success_update_customer": "{{customerType}}数据已更新",
+      "success_import_customer": "收货方数据已导入",
+      "success_delete_customer": "收货方数据已删除",
+      "success_update_material_entity": "机构物资关联数据已编辑",
+      "success_add_material_entity": "机构物资关联数据已添加",
+      "success_delete_material_entity": "机构物资关联数据已删除",
+      "save": "机构已保存",
+      "update": "机构已更新",
+      "import": "机构数据已导入"
+    }
+  },
+  "detail": {
+    "title": "机构详情",
+    "details": {
+      "title": "详情",
+      "tag": "机构标签",
+      "last_update": "最后更新"
+    },
+    "users": {
+      "title": "用户",
+      "placeholder": "搜索用户名"
+    },
+    "tabs_title": {
+      "detail": "详情",
+      "activity_implementation_time": "活动实施时间",
+      "customer_vendor": "收货方和供货方",
+      "entity_material_activity_relation": "机构物资管理"
+    },
+    "information": {
+      "table_title": {
+        "distribution_customer": "分发收货方",
+        "consumption_customer": "末端分发收货方",
+        "vendor": "供货方"
+      },
+      "entity_type": "机构类型"
+    },
+    "additional": {
+      "title": "其他详情",
+      "vendor": "是否为供货方",
+      "is_primary_health_care": "是否为社区卫生中心（Puskesmas）",
+      "asik": "ASIK对接",
+      "relocation": "调拨权限",
+      "active_transaction": "有出入库活动的机构"
+    },
+    "customer_vendor": {
+      "customer_add": "添加{{type}}",
+      "activity": "活动",
+      "customer": "收货方",
+      "add_customer": "添加收货方",
+      "customer_name": "收货方名称",
+      "edit_activity": "编辑活动",
+      "delete_confirmation": "确定要删除此收货方吗？",
+      "delete_description": "删除后无法恢复",
+      "edit_activity_on_customer": "编辑{{type}}的活动",
+      "are_you_sure_discard_customer": "确定要放弃收货方设置吗？",
+      "your_change_will_not_saved": "取消后，您所做的更改将会丢失。是否继续取消？",
+      "import_data_customer": "导入收货方数据",
+      "vendor_name": "供货方名称",
+      "customer_cannot_same": "收货方不能相同",
+      "select_customer": "请选择收货方",
+      "select_activity": "请选择活动"
+    },
+    "material_entity": {
+      "title": "机构物资管理",
+      "add_relation": "添加关联",
+      "temp_min": "最低温度",
+      "temp_max": "最高温度",
+      "view_details": "查看详情",
+      "confirmation_ensure_save": "确定要保存吗？",
+      "edit_material_entity": "编辑机构物资",
+      "detail_of_material_on_activities": "机构物资详情",
+      "consumption_rate": "消耗率",
+      "retailer_price": "零售价",
+      "tax": "税费",
+      "min": "最低库存",
+      "max": "最高库存",
+      "edit_data": "编辑数据",
+      "delete_confirmation": "确定要删除此机构物资数据吗？",
+      "delete_material_activity_warning": "活动[{{activityName}}]下的物资[{{materialName}}]将不再显示在此处",
+      "edit_relation": "编辑关联",
+      "go_to_material_bulk": "前往机构物资批量操作",
+      "select_material": "请选择物资"
+    }
+  },
+  "action": {
+    "activate": {
+      "button": "启用",
+      "confirmation": "确定要启用吗？"
+    },
+    "deactivate": {
+      "button": "停用",
+      "confirmation": "确定要停用此项吗？"
+    },
+    "description": "操作说明或风险"
+  },
+  "message": {
+    "data_currently_empty": "当前暂无数据。请进行设置以完善数据。"
+  },
+  "import": {
+    "description": "上传.xls或.xlsx文件（最大10MB）"
+  },
+  "modal_relocation": {
+    "title": "确定要停用供货方身份吗？",
+    "description": "此操作还将停用物资的<strong>调拨权限。</strong><br />由于该机构不再是供货方，调拨权限将自动停用。",
+    "submit": "是，停用供货方"
+  },
+  "satu_sehat_code": "SATUSEHAT代码",
+  "placeholder_satu_sehat_code": "SATUSEHAT代码",
+  "filter_placeholder_satu_sehat_code": "请输入SATUSEHAT代码"
+}

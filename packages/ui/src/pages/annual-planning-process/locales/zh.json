@@ -1,0 +1,246 @@
+{
+  "title": "年度需求计算",
+  "meta": "SMILE | 年度需求计算",
+  "list": {
+    "title": "年度需求计算列表",
+    "create": "创建需求计算",
+    "min_max": {
+      "status_activation": "最低/最高库存启用状态",
+      "status_min_max": "最低/最高库存状态",
+      "activated": "已启用",
+      "not_yet_activated": "未启用",
+      "district_min_max_activation": "市/县最低/最高库存启用",
+      "item_selected": "已选择{{value}}项",
+      "activate_selected_item": "启用所选项",
+      "already_activated": "已启用",
+      "toast": {
+        "description": "确定要为{{province}}启用省级最低/最高库存吗？",
+        "success": "最低/最高库存已启用"
+      }
+    },
+    "min_max_level": {
+      "province": "省级：",
+      "district": "市/县级："
+    },
+    "activate": "启用",
+    "filter": {
+      "program_plan": {
+        "label": "项目计划",
+        "placeholder": "请选择项目计划"
+      },
+      "status": {
+        "placeholder": "请选择状态"
+      }
+    },
+    "column": {
+      "program_plan": "项目计划",
+      "city_district": "市/县",
+      "approval_status": "审批状态",
+      "min_max_status": "最低/最高库存状态"
+    },
+    "action": {
+      "review_entry": "审核录入数据",
+      "continue_calculation": "继续计算",
+      "correct_data": "调整数据"
+    },
+    "empty": {
+      "title": "未选择筛选条件",
+      "description": "当前暂无数据。请应用筛选条件以查看结果。"
+    },
+    "status": {
+      "approved": "已批准",
+      "desk": "审核中",
+      "draft": "草稿",
+      "revision": "需修订"
+    }
+  },
+  "detail": {
+    "title": "年度需求计算详情",
+    "meta": "SMILE | 年度需求计算详情",
+    "section": {
+      "area_program_plan": "地区和项目计划",
+      "population_adjustment": "人口调整",
+      "define_ip": "设定市/县使用指数（IP）",
+      "result": "需求计算结果"
+    },
+    "export": {
+      "toast": {
+        "success": "需求计算结果已导出"
+      }
+    }
+  },
+  "table_title": {
+    "needs_calculation": "需求计算表",
+    "material_list": "物资列表",
+    "health_care_list": "医疗卫生机构列表"
+  },
+  "status": {
+    "draft": "草稿",
+    "desk": "审核中",
+    "revision": "需修订",
+    "approved": "已批准"
+  },
+  "create": {
+    "title": "创建年度需求计算",
+    "meta": "SMILE | 创建年度需求计算",
+    "step": "步骤",
+    "stepper": {
+      "step_3": [
+        "人口调整",
+        "设定市/县使用指数（IP）",
+        "需求计算结果"
+      ],
+      "step_4": [
+        "地区和项目计划",
+        "人口调整",
+        "设定市/县使用指数（IP）",
+        "需求计算结果"
+      ]
+    },
+    "form": {
+      "area_program_plan": {
+        "program_plan": {
+          "label": "项目计划",
+          "placeholder": "请选择项目计划"
+        }
+      },
+      "adjustment": "调整",
+      "column": [
+        "社区卫生中心（Puskesmas）名称",
+        "人口调整",
+        "最后更新人",
+        "百分比",
+        "数量（Pusdatin）",
+        "数量调整"
+      ],
+      "info_correction": "已保存{{filled}}/{{total}}个目标人群",
+      "info_data_column": {
+        "all_approved": "全部已批准",
+        "approved": "已批准：{{value}}",
+        "revision": "需修订：{{value}}",
+        "revised": "已修正{{revised}}/{{revision}}个目标人群"
+      },
+      "button": {
+        "process": "处理",
+        "correction": "添加调整",
+        "update_correction": "更新调整",
+        "fix": "修正",
+        "update": "更新"
+      },
+      "status": {
+        "placeholder": "请选择状态"
+      },
+      "drawer_correction_data": {
+        "title": "添加调整数据",
+        "preview_title": "预览人口调整",
+        "health_care_list": "社区卫生中心（Puskesmas）列表",
+        "health_care_name": "社区卫生中心（Puskesmas）名称",
+        "column": [
+          "目标人群",
+          "百分比",
+          "数量（Pusdatin）",
+          "数量调整"
+        ],
+        "qty_correction": {
+          "placeholder": "请输入数量"
+        },
+        "button": {
+          "preview": "预览",
+          "save_and_next": "保存并继续"
+        },
+        "revision": "修订"
+      },
+      "district_ip": {
+        "column": {
+          "material_name": "物资名称",
+          "activity": "活动",
+          "target_group": "目标人群",
+          "national_ip": "国家使用指数（IP）",
+          "district_ip": "市/县使用指数（IP）",
+          "data_status": "数据状态",
+          "latest_updated_by": "最后更新人"
+        },
+        "drawer": {
+          "title": "修改市/县使用指数（IP）",
+          "approve_all": "全部批准",
+          "revise_all": "全部修订",
+          "see_calculation_result": "查看计算结果"
+        },
+        "validation": {
+          "district_ip": "市/县使用指数（IP）不能超过SKU"
+        }
+      },
+      "calculation_result": {
+        "column": {
+          "health_care_name": "社区卫生中心（Puskesmas）名称",
+          "one_year": "1年",
+          "one_month": "1个月",
+          "one_week": "1周",
+          "monthly_distribution": "每月分发",
+          "latest_updated_by": "最后更新人",
+          "month": "月份",
+          "quantity": "数量",
+          "updated_by": "更新人",
+          "needs": "{{material}} - {{activity}}需求",
+          "needs_empty": "需求"
+        },
+        "dose": "剂",
+        "dose_distribution": "每月{{dose}}（剂）",
+        "activity": {
+          "label": "活动",
+          "placeholder": "选择活动"
+        },
+        "material": {
+          "label": "物资名称",
+          "placeholder": "请选择物资"
+        },
+        "health_care": {
+          "label": "社区卫生中心（Puskesmas）名称",
+          "placeholder": "请选择社区卫生中心（Puskesmas）"
+        },
+        "drawer": {
+          "title": "每月分发详情"
+        },
+        "confirmation": {
+          "description": {
+            "submit": "确定要完成此计算流程吗？",
+            "review": {
+              "approved": "确定要完成此审核流程并同意所有数据吗？",
+              "revised": "确定要完成此审核流程并要求修订部分数据吗？"
+            },
+            "revision": "确定要完成此修订流程吗？"
+          }
+        },
+        "information": {
+          "title": "需求计算"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "年度需求计算已创建",
+        "update": "年度需求计算已更新",
+        "create_population": "人口调整已创建",
+        "update_population": "人口调整已更新",
+        "create_district_ip": "市/县使用指数（IP）已创建",
+        "update_district_ip": "市/县使用指数（IP）已更新",
+        "update_status": "年度需求计算状态已更新"
+      }
+    }
+  },
+  "review": {
+    "title": "年度需求计算审核",
+    "meta": "SMILE | 年度需求计算审核"
+  },
+  "revision": {
+    "title": "需求计算数据调整",
+    "meta": "SMILE | 需求计算数据调整"
+  },
+  "information": {
+    "description": {
+      "column": "<h6 class=\"ui-text-base ui-font-bold\">列说明</h6><ul class=\"ui-list-disc ui-ml-4\"><li><b>1年：</b><div>显示一年的物资总需求量，由所有目标人群的需求累计得出。</div></li><li><b>1个月：</b><div>显示每月平均物资需求量。该数值仅供参考，不得用于反向推算年度需求。</div></li><li><b>1周：</b><div>显示每周平均物资需求量。该数值仅供参考，不得用于反向推算年度需求。</div></li><li><b>最低：</b><div>显示根据物流管理政策，各级机构为防止缺货必须保有的最低库存量。</div></li><li><b>最高：</b><div>显示根据物流管理政策，各级机构应保有的最高库存量。</div></li><li><b>每月分发：</b><div>显示各月物资需求明细。点击“详情”按钮可查看详细信息。</div></li></ul>",
+      "formula": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">各类物资年度需求计算公式</h6><ol style=\"list-style: decimal\" class=\"ui-ml-4\"><li class=\"ui-font-bold\"><b>疫苗</b><ol style=\"list-style: lower-alpha\" class=\"ui-font-normal ui-ml-4\"><li>瓶数需求<div>所需瓶数的计算公式：（人口数 × 目标接种率 × 接种剂次）÷ 疫苗使用指数</div></li><li>剂数需求<div>所需剂数的计算公式：所需瓶数 × 每瓶剂数</div></li></ol></div></li><li class=\"ui-font-bold\"><b>稀释液</b><div class=\"ui-font-normal\">所需稀释液的计算公式：所需疫苗瓶数 × 比例 × 每瓶剂数</div></li><li class=\"ui-font-bold\"><b>疫苗瓶配套件（滴管）</b><div class=\"ui-font-normal\">所需疫苗瓶配套件的计算公式：所需疫苗瓶数 × 比例</div></li><li class=\"ui-font-bold\"><b>注射器具</b><div class=\"ui-font-normal\">所需注射器具的计算公式：所需疫苗瓶数 × 比例 × 使用指数</div></li><li class=\"ui-font-bold\"><b>安全盒</b><div class=\"ui-font-normal\">所需安全盒的计算公式：所需注射器数 × 比例</div></li></ol>",
+      "note": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">备注</h6><ul class=\"ui-list-disc ui-ml-4\"><li>最低/最高库存值仅适用于全年使用的子项目物资。</li></ul>"
+    }
+  }
+}

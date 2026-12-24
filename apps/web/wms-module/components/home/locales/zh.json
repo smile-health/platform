@@ -1,0 +1,154 @@
+{
+  "title": "首页",
+  "group": "类别",
+  "home_superadmin": {
+    "filter": {
+      "date_range": {
+        "label": "日期范围"
+      },
+      "waste_type": {
+        "label": "废物类型",
+        "placeholder": "请选择废物类型"
+      },
+      "date_type": {
+        "label": "日期类型",
+        "placeholder": "请选择日期类型"
+      },
+      "healthcare_facility": {
+        "label": "医疗卫生机构名称",
+        "placeholder": "请输入医疗卫生机构名称"
+      }
+    },
+    "column": {
+      "province": "省",
+      "total_transaction": "记录总数",
+      "city": "市/县",
+      "healthcare_facility": "医疗卫生机构名称",
+      "total_weight": "总重量（{{ unit }}）",
+      "view_detail_transaction": "查看记录详情",
+      "view_detail_district": "查看市/县详情",
+      "view_detail_healthcare": "查看医疗卫生机构详情",
+      "view_history": "查看历史",
+      "view_detail": "查看详情",
+      "waste_type": "废物类型",
+      "waste_weight": "废物重量（{{ unit }}）"
+    },
+    "column_transaction": {
+      "waste_group_number": "废物组编号",
+      "waste_transporter": "废物运输方",
+      "waste_treatment_facilitator": "废物处理方",
+      "waste_characteristic": "废物类型/类别/特性",
+      "waste_source": "废物来源",
+      "waste_in_date": "废物入库日期",
+      "storage_limit": "贮存期限",
+      "last_follow_up": "最近后续处理",
+      "waste_weight": "废物重量（{{ unit }}）",
+      "action": "操作"
+    },
+    "modal": {
+      "waste_status": "废物状态",
+      "updated_status": "状态更新日期"
+    },
+    "modal_waste_characteristics_summary": {
+      "waste_characteristic": "废物特性",
+      "waste_weight": "废物重量（{{ unit }}）"
+    }
+  },
+  "home_hf": {
+    "title": "记录汇总",
+    "modal": {
+      "title": "历史记录",
+      "waste_status": "废物状态",
+      "updated_status": "状态更新日期"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索记录"
+      },
+      "waste_group": {
+        "label": "废物类别",
+        "placeholder": "请选择废物类别"
+      },
+      "waste_type": {
+        "label": "废物类型",
+        "placeholder": "请选择废物类型"
+      },
+      "waste_characteristic": {
+        "label": "废物特性",
+        "placeholder": "请选择废物特性"
+      },
+      "waste_status": {
+        "label": "废物状态",
+        "placeholder": "请选择废物状态"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "waste_group_number": "废物组编号",
+      "waste_number": "废物袋编号",
+      "waste_code": "废物袋编码",
+      "waste_transporter": "废物运输方",
+      "waste_treatment": "废物处理",
+      "waste_hierarchy": "废物类型/类别/特性",
+      "waste_source": "废物来源",
+      "waste_date": "入库日期",
+      "storage_date_limit": "最长贮存期限（天）",
+      "last_follow_up": "最近后续处理",
+      "weight": "重量（{{ unit }}）",
+      "action": "操作"
+    }
+  },
+  "home_tp": {
+    "filter": {
+      "date_range": {
+        "label": "日期范围"
+      },
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索机构名称/废物类别编号/运输人员/车牌号"
+      },
+      "healthcare_facility": {
+        "label": "医疗卫生机构名称",
+        "placeholder": "请输入医疗卫生机构名称"
+      }
+    },
+    "transport_tab": {
+      "column": {
+        "entity_name": "机构名称",
+        "waste_group_number": "废物组编号",
+        "waste_weight": "废物重量（{{ unit }}）",
+        "transport_officer": "运输人员",
+        "treatment_operator": "处理操作员",
+        "vehicle_number": "车牌号",
+        "handover_time_to_transport": "移交{{ handover }}的时间",
+        "action": "操作"
+      }
+    },
+    "recyle_tab": {
+      "column": {
+        "entity_name": "机构名称",
+        "waste_group_number": "废物组编号",
+        "waste_weight": "废物重量（{{ unit }}）",
+        "transport_officer": "运输人员",
+        "vehicle_number": "车牌号",
+        "manifest_number": "转移联单编号",
+        "handover_time_to_transport": "移交{{ handover }}的时间",
+        "on_site_recyler": "现场回收方",
+        "handover_time_to_recyle": "移交回收方的时间",
+        "action": "操作"
+      }
+    },
+    "tab": {
+      "transport": "运输方",
+      "recycle": "回收方",
+      "landfill": "填埋方",
+      "treatment": "处理方",
+      "government": "本地废物处理方",
+      "waste_bank": "废物银行",
+      "specialized": "专业处理方"
+    }
+  }
+}

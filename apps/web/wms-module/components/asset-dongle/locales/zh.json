@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "废物电子秤设置",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索机构名称"
+      },
+      "type": {
+        "label": "类型",
+        "placeholder": "请选择类型"
+      }
+    },
+    "button": {
+      "search": "搜索",
+      "add_asset_dongle": "添加物联网适配器ID"
+    },
+    "column": {
+      "entity_name": "机构名称",
+      "location": "位置",
+      "province": "省",
+      "regency": "市/县",
+      "amount_of_dongle": "物联网适配器数量",
+      "dongle_id": "物联网适配器ID",
+      "created_at": "创建时间",
+      "action": "操作"
+    }
+  },
+  "title": {
+    "list": "物联网适配器ID设置",
+    "create": "创建物联网适配器ID设置",
+    "dongle_id": "物联网适配器ID"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "物联网适配器ID",
+      "placeholder": "请输入物联网适配器ID"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "stock_opname": "库存盘点",
+  "stock_opname_list": "库存盘点列表",
+  "stock_opname_create": "创建库存盘点",
+  "form": {
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material_type": {
+      "label": "物资类型",
+      "placeholder": "请选择物资类型"
+    },
+    "material": {
+      "label": "物资",
+      "placeholder": "请选择物资"
+    },
+    "batch": {
+      "label": "批次",
+      "placeholder": "按批次搜索"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "stock_taking_period": {
+      "label": "库存盘点周期",
+      "placeholder": "请选择库存盘点周期",
+      "required": "库存盘点周期为必填项"
+    },
+    "expired_date": {
+      "label": "有效期",
+      "start": "有效期从",
+      "end": "有效期至"
+    },
+    "do_from": {
+      "label": "盘点日期从",
+      "start": "盘点日期从",
+      "end": "盘点日期至"
+    },
+    "show_stock_zero": {
+      "label": "显示零库存"
+    },
+    "integrated_healthcare": {
+      "label": "社区卫生中心（Puskesmas）",
+      "placeholder": "请选择社区卫生中心（Puskesmas）"
+    },
+    "material_kfa_level": {
+      "label": "KFA物资级别",
+      "placeholder": "请选择KFA物资级别",
+      "required": "物资KFA级别为必填项"
+    },
+    "created_at": {
+      "label": "创建日期"
+    }
+  },
+  "columns": {
+    "entity_name": "机构名称",
+    "material_name": "物资名称",
+    "material_info": "物资信息",
+    "activity": "活动",
+    "batch": "批次",
+    "expired_date": "有效期",
+    "remaining_stock_in_smile": "SMILE中的剩余库存",
+    "stock_in_transit": "在途库存",
+    "remaining_stock_real": "实际剩余库存",
+    "stock_taking_period": "期间",
+    "compliance": "依从性",
+    "stock_opname_new_has_opnamed": "已盘点",
+    "stock_opname_new_has_not_opnamed": "未盘点",
+    "do_at": "盘点时间",
+    "created_by": "创建人",
+    "last_stocktaken_by": "最近盘点人"
+  },
+  "others": {
+    "active_substance_and_strength": "产品模板",
+    "trademark": "商品名物资"
+  },
+  "cut_off_time": "库存截止时间"
+}

@@ -1,0 +1,73 @@
+{
+  "list": {
+    "title": "资金来源",
+    "list": "资金来源设置",
+    "add": "添加资金来源",
+    "status": "资金来源状态",
+    "tab": {
+      "list": "资金来源列表",
+      "create": "添加资金来源"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索资金来源"
+      },
+      "program": {
+        "label": "项目",
+        "placeholder": "请选择项目"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "name": "资金来源名称",
+      "workspace": "项目",
+      "update_at": "更新时间",
+      "update_by": "更新人",
+      "action": "操作"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "添加资金来源",
+      "detail": "资金来源详情",
+      "edit": "编辑资金来源"
+    },
+    "detail": {
+      "label": {
+        "name": "资金来源名称",
+        "description": "描述",
+        "restricted_usage": "限制使用"
+      },
+      "placeholder": {
+        "name": "资金来源名称",
+        "description": "描述",
+        "restricted_usage": "相关批次将无法增加或减少库存"
+      }
+    },
+    "program": {
+      "title": "项目",
+      "without_program": "无项目"
+    }
+  },
+  "detail": {
+    "title": "资金来源详情"
+  },
+  "action": {
+    "delete": {
+      "button": "删除",
+      "confirmation": "确定要删除此资金来源吗？",
+      "description": "删除后无法恢复"
+    },
+    "activate": {
+      "confirmation": "确定要启用此资金来源吗？"
+    },
+    "deactivate": {
+      "confirmation": "确定要停用此资金来源吗？"
+    }
+  },
+  "yes": "是",
+  "no": "否"
+}

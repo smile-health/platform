@@ -5,7 +5,9 @@ import en from "./en";
 import id from "./id";
 import ar from "./ar";
 import ru from "./ru";
+import zh from "./zh";
 import { registerDayjsLocales } from "../utils/dayjs-locale";
+import type { LanguageCode } from "../utils/locale";
 
 // Dipanggil eksplisit: packages/ui ditandai sideEffects-free, jadi import
 // tanpa binding akan dibuang bundler.
@@ -16,7 +18,8 @@ const resources = {
   id,
   ar,
   ru,
-} as const;
+  zh,
+} as const satisfies Record<LanguageCode, unknown>;
 
 i18n
   .use(initReactI18next) // passes i18n down to react-i18next

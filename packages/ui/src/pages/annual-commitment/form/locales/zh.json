@@ -1,0 +1,75 @@
+{
+  "page": {
+    "title": {
+      "label": "年度承诺",
+      "create": "添加年度承诺",
+      "edit": "编辑年度承诺"
+    }
+  },
+  "section": {
+    "detail": {
+      "title": "年度承诺详情"
+    },
+    "centralAllocation": {
+      "title": "中央分配"
+    },
+    "buffer": {
+      "title": "缓冲库存"
+    }
+  },
+  "field": {
+    "contract_number": {
+      "label": "合同编号",
+      "placeholder": "请选择合同编号"
+    },
+    "year": {
+      "label": "年份",
+      "placeholder": "请选择年份"
+    },
+    "contract_start_date": {
+      "label": "合同开始日期",
+      "placeholder": "请选择日期"
+    },
+    "contract_end_date": {
+      "label": "合同结束日期",
+      "placeholder": "请选择日期"
+    },
+    "supplier": {
+      "label": "供应商",
+      "placeholder": "请选择供应商"
+    },
+    "description": {
+      "label": "描述",
+      "placeholder": "请输入描述"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "序号",
+      "materialName": "物资名称",
+      "provinceReceiver": "接收省",
+      "numberVial": "数量（瓶/单位）",
+      "numberDose": "数量（剂/单位）",
+      "action": "操作"
+    },
+    "addMaterial": "添加物资"
+  },
+  "button": {
+    "back": "返回",
+    "save": "保存",
+    "remove": "移除"
+  },
+  "validation": {
+    "provinces": "同名物资不能选择相同的省",
+    "atLeastOneRequired": "中央分配和缓冲库存至少填写一项"
+  },
+  "option": {
+    "create": "创建{{value}}"
+  },
+  "modal": {
+    "confirmNoMaterial": {
+      "title": "确认",
+      "description": "确定要在未填写物资的情况下保存吗？"
+    }
+  }
+}

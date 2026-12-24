@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "关于"
+  },
+  "title": {
+    "list": "信息",
+    "edit": "编辑机构信息"
+  },
+  "info": {
+    "title": "此表单仅用于修改废物产生机构的附加数据",
+    "body": "如需修改账户数据，请通过SMILE首页进入“查看个人资料”菜单"
+  },
+  "button": {
+    "edit": "编辑"
+  },
+  "detail": {
+    "registration_code": "WMS注册码",
+    "satu_sehat_code": "SATUSEHAT代码",
+    "entity_name": "机构名称",
+    "entity_tag": "机构标签",
+    "head_name": "负责人姓名",
+    "gender": "性别",
+    "email": "电子邮箱地址",
+    "phone": "电话号码",
+    "province": "省",
+    "city": "市/县",
+    "address": "地址",
+    "latitude": "纬度",
+    "longitude": "经度",
+    "nib": "NIB",
+    "last_updated": "最后更新",
+    "total_bad_room": "床位数",
+    "percentage_bad_room": "床位使用率（%）"
+  },
+  "form": {
+    "nib": {
+      "label": "NIB",
+      "placeholder": "请输入NIB"
+    },
+    "head_name": {
+      "label": "负责人姓名",
+      "placeholder": "请输入负责人姓名"
+    },
+    "gender": {
+      "label": "性别",
+      "placeholder": "请选择性别"
+    },
+    "email": {
+      "label": "电子邮箱地址",
+      "placeholder": "请输入电子邮箱地址"
+    },
+    "phone": {
+      "label": "电话号码",
+      "placeholder": "请输入电话号码"
+    },
+    "total_bad_room": {
+      "label": "床位数",
+      "placeholder": "请输入床位数"
+    },
+    "percentage_bad_room": {
+      "label": "床位使用率（%）",
+      "placeholder": "请输入床位使用率"
+    }
+  }
+}

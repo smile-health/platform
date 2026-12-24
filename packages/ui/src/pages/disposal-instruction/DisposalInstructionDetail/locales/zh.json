@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "销毁指令详情"
+  },
+  "section": {
+    "handover_info": {
+      "title": "交接信息"
+    },
+    "sender": {
+      "title": "供货方"
+    },
+    "receiver": {
+      "title": "收货方"
+    },
+    "details": {
+      "title": "详情"
+    },
+    "comment": {
+      "title": "备注"
+    },
+    "view_qty_detail": {
+      "title": "查看数量详情"
+    },
+    "view_wms_detail": {
+      "title": "查看WMS详情"
+    },
+    "opening_and_closing_of_total_discard": {
+      "title": "报废总数的期初与期末"
+    },
+    "view_wms_status_history": {
+      "title": "查看WMS状态历史"
+    }
+  },
+  "data": {
+    "name": "名称",
+    "unit": "单位",
+    "entity": "机构",
+    "address": "地址",
+    "bast_no": "交接单编号",
+    "instruction_type": "销毁指令类型",
+    "activity": "活动",
+    "created_at": "创建时间",
+    "created_by": "创建人",
+    "batch_info": "批次信息",
+    "disposal_instruction_from_internal": "内部销毁指令",
+    "disposal_instruction_from_external": "外部销毁指令",
+    "opening_of_total_discard": "报废总数期初值",
+    "closing_of_total_discard": "报废总数期末值",
+    "total_weight": "总重量（kg）",
+    "waste_bag_code": "废物袋编码",
+    "waste_type": "废物类型",
+    "weight_per_bag": "每袋重量（kg）",
+    "landfilled": "已填埋",
+    "ready_for_treatment": "待处理",
+    "in_transit": "在途",
+    "incinerated": "已焚烧",
+    "in_temporary_storage": "暂存中",
+    "wms_status_history": "WMS状态历史"
+  },
+  "form": {
+    "field": {
+      "comment": {
+        "label": "备注",
+        "placeholder": "请输入评论…",
+        "validation": {
+          "required": "评论不能为空"
+        }
+      }
+    }
+  },
+  "info": {
+    "wms_not_available": "WMS数据尚不可用"
+  },
+  "button": {
+    "submit_comment": "提交评论",
+    "view_qty_detail": "查看数量详情",
+    "view_wms_detail": "查看WMS详情",
+    "download_handover_report_letter": "交接单（BAST）",
+    "view_history": "查看历史"
+  },
+  "api_response": {
+    "comment_success": "评论已提交",
+    "comment_failed": "提交评论失败"
+  }
+}

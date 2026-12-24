@@ -1,0 +1,56 @@
+{
+  "title": {
+    "activity": "活动",
+    "settings": "活动设置",
+    "list": "活动列表",
+    "create": "添加活动",
+    "edit": "编辑活动",
+    "information": "活动详情",
+    "search": "搜索活动"
+  },
+  "column": {
+    "name": "活动名称",
+    "activity_process": "活动流程",
+    "protocol": "方案"
+  },
+  "action": {
+    "delete": {
+      "button": "删除活动",
+      "confirmation": "确定要删除该活动吗？",
+      "description": "删除后无法恢复"
+    },
+    "status": {
+      "confirmation": [
+        "确定要启用此项吗？",
+        "确定要停用此项吗？"
+      ],
+      "description": "您将无法在出入库或库存中使用该活动",
+      "success": {
+        "activate": "活动已启用",
+        "deactivate": "活动已停用"
+      }
+    }
+  },
+  "form": {
+    "name": {
+      "label": "活动名称",
+      "placeholder": "请输入活动名称",
+      "validation": {
+        "required": "活动名称为必填项"
+      }
+    },
+    "process": {
+      "label": "活动流程",
+      "validation": {
+        "required": "活动流程为必填项"
+      }
+    },
+    "protocol": {
+      "label": "方案",
+      "placeholder": "请选择方案"
+    },
+    "is_final_distribution": {
+      "label": "末端分发"
+    }
+  }
+}

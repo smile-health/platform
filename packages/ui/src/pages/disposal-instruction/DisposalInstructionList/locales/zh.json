@@ -1,0 +1,15 @@
+{
+  "page": {
+    "title": "销毁指令"
+  },
+  "table": {
+    "title": "销毁指令",
+    "column": {
+      "no": "序号",
+      "action": "操作"
+    }
+  },
+  "button": {
+    "create": "新建"
+  }
+}

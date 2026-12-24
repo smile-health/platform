@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "年度承诺详情"
+  },
+  "section": {
+    "detail": {
+      "title": "年度承诺详情"
+    },
+    "centralAllocation": {
+      "title": "中央分配"
+    },
+    "buffer": {
+      "title": "缓冲库存"
+    }
+  },
+  "field": {
+    "contract_number": "合同编号",
+    "contractDate": "合同日期",
+    "contract_end_date": "合同结束日期",
+    "year": "年份",
+    "supplier": "供应商",
+    "information": "信息"
+  },
+  "table": {
+    "column": {
+      "no": "序号",
+      "material": "物资",
+      "materialName": "物资名称",
+      "provinceReceiver": "接收省",
+      "numberVial": "数量（瓶/单位）",
+      "numberDose": "数量（剂/单位）",
+      "action": "操作"
+    }
+  },
+  "button": {
+    "edit": "编辑"
+  }
+}

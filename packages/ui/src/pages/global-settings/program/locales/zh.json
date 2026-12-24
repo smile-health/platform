@@ -1,0 +1,79 @@
+{
+  "title": {
+    "list": "项目设置",
+    "create": "添加项目",
+    "edit": "编辑项目",
+    "detail": "项目详情"
+  },
+  "create": "添加项目",
+  "column": {
+    "name": "名称",
+    "classification_material": "物资分类",
+    "updated_by": "更新人",
+    "updated_at": "更新时间",
+    "activity_name": "活动名称",
+    "activity_process": "活动流程",
+    "protocol": "方案"
+  },
+  "filter": {
+    "search": {
+      "label": "搜索",
+      "placeholder": "请输入项目名称"
+    },
+    "classification_material": {
+      "label": "物资分类",
+      "placeholder": "请选择物资分类"
+    }
+  },
+  "form": {
+    "success": {
+      "create": "项目已创建",
+      "update": "项目已更新"
+    },
+    "label": {
+      "key": "项目标识",
+      "name": "项目名称",
+      "description": "描述",
+      "classification_material": "物资分类",
+      "color": "项目颜色",
+      "protocol": "方案"
+    },
+    "placeholder": {
+      "classification_material": "请选择物资分类",
+      "description": "请输入描述…",
+      "protocol": "搜索方案"
+    },
+    "error": {
+      "protocol": "请至少选择一个方案"
+    },
+    "options": {
+      "classification_material": {
+        "hierarchy": "KFA分类（有层级）",
+        "non_hierarchy": "非分类（无层级）"
+      },
+      "activity_process": {
+        "bottom_up": "自下而上",
+        "top_down": "自上而下"
+      },
+      "protocol": {
+        "default": "默认",
+        "custom": "狂犬病",
+        "dengue": "登革热"
+      }
+    }
+  },
+  "details": {
+    "title": {
+      "detail": "详情",
+      "activity": "活动列表"
+    },
+    "button": {
+      "activate": "启用",
+      "deactivate": "停用"
+    },
+    "tabs_title": {
+      "detail": "详情",
+      "activity": "活动"
+    }
+  }
+}

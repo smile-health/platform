@@ -1,0 +1,69 @@
+{
+  "list": {
+    "list": "台账",
+    "logbook": "台账",
+    "bags": "袋",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索记录"
+      },
+      "date_range": {
+        "label": "日期范围",
+        "placeholder": "请选择日期范围"
+      },
+      "healthcare_facility_name": {
+        "label": "医疗卫生机构名称",
+        "placeholder": "请选择医疗卫生机构名称"
+      },
+      "waste_group": {
+        "label": "废物类别",
+        "placeholder": "请选择废物类别"
+      },
+      "waste_type": {
+        "label": "废物类型",
+        "placeholder": "请选择废物类型"
+      },
+      "waste_characteristic": {
+        "label": "废物特性",
+        "placeholder": "请选择废物特性"
+      },
+      "waste_treatment": {
+        "label": "废物处理",
+        "placeholder": "请选择废物处理方式"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "waste_group_code": "废物类别代码",
+      "waste_code": "废物代码（依据PP 22/2021）",
+      "waste_bag_code": "废物袋编码",
+      "waste_characteristic": "废物类型/类别/特性",
+      "healthcare_facility": "医疗卫生机构",
+      "waste_in_date": "废物入库日期",
+      "waste_source": "废物来源",
+      "waste_in_weight": "废物入库重量（{{ unit }}）",
+      "storage_date_limit": "最长贮存截止日期",
+      "waste_out_date": "废物出库日期",
+      "waste_out_weight": "废物出库重量（{{ unit }}）",
+      "third_party": "移交对象",
+      "manifest_number": "转移联单编号",
+      "remaining_waste_at_collection_place": "暂存点剩余废物（{{ unit }}）",
+      "action": "操作"
+    },
+    "card": {
+      "total_kg": "总重量（kg）",
+      "total_waste_bag": "废物袋总数",
+      "total_waste_in": "废物入库总量",
+      "total_waste_out": "废物出库总量",
+      "remaining_waste_at_collection_place": "暂存点剩余废物"
+    }
+  },
+  "information": {
+    "title": "台账",
+    "description": "台账按时间顺序实时记录各医疗卫生机构在系统中发生的所有活动、出入库及数据变更。",
+    "sub_description": "作为废物产生方的<bold>卫生部</bold>和<bold>地方卫生部门</bold>用户，只能查看各自拥有或产生的出入库数据。"
+  }
+}
