@@ -1,0 +1,110 @@
+{
+  "title": {
+    "page": "废物产生量监测仪表板",
+    "month": "月份",
+    "province": "省",
+    "regency": "市/县",
+    "total": "废物产生总量（{{informationType}}）",
+    "waste_bag_group": "各废物类别的废物产生量（{{informationType}}）",
+    "waste_bag_characteristic": "各废物特性的废物产生量（{{informationType}}）",
+    "trend_waste_bag_month": "每月废物产生量趋势（{{informationType}}）",
+    "characteristic": "废物特性",
+    "by": "按{{title}}统计的废物产生量（{{informationType}}）",
+    "sort": {
+      "id": "按{{type}}ID排序",
+      "name": "按{{type}}名称排序",
+      "title": "按{{type}}标题排序"
+    },
+    "sort_province": "按省ID排序",
+    "entity": {
+      "main": "机构",
+      "group": "机构废物类别",
+      "complete": "全部机构"
+    }
+  },
+  "description": {
+    "information": "所显示的废物产生量数据按{{title}}累计"
+  },
+  "data": {
+    "information_type": {
+      "bag": "袋",
+      "weight": "重量"
+    }
+  },
+  "column": {
+    "province": "省",
+    "regency": "市/县",
+    "activity": "活动",
+    "material": "物资名称",
+    "manufacturer": "生产商名称",
+    "vendor": "供货方",
+    "customer": "收货方",
+    "created_at": "创建时间",
+    "transaction_type": "出入库类型",
+    "unit": "单位",
+    "total": "废物产生总量",
+    "waste_group": "废物类别",
+    "waste_characteristic": "废物类型/类别/特性",
+    "projection_waste_bag": "预计废物产生量（月）",
+    "max_waste_bag": "最大废物产生量（月）",
+    "gap_waste_bag": "废物产生量差距",
+    "entity": {
+      "tag": "机构标签",
+      "id": "机构ID",
+      "name": "机构名称"
+    },
+    "batch": {
+      "code": "批号",
+      "expired": "批次有效期"
+    },
+    "no": "序号"
+  },
+  "filter": {
+    "date_range": {
+      "label": "日期范围"
+    },
+    "waste_type": {
+      "label": "废物类型",
+      "placeholder": "请选择废物类型"
+    },
+    "waste_group": {
+      "label": "废物类别",
+      "placeholder": "请选择废物类别"
+    },
+    "waste_characteristic": {
+      "label": "废物特性",
+      "placeholder": "请选择废物特性"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "information_type": {
+      "label": "信息类型"
+    }
+  },
+  "all_regions": "所有地区",
+  "empty": "未找到数据",
+  "export_as": "导出为{{type}}",
+  "last_updated_at": "最后更新时间",
+  "sort": {
+    "asc": "升序",
+    "desc": "降序"
+  },
+  "information": {
+    "title": "废物产生量监测仪表板",
+    "description": "废物产生量监测仪表板按时间段、位置和来源类别，以可视化、交互式和实时的方式展示废物产生数据（所产生废物的数量和类型）。"
+  }
+}

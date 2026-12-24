@@ -1,0 +1,31 @@
+{
+  "data": {
+    "bast_no": "销毁报告编号",
+    "item": "项目数",
+    "activity": "活动",
+    "type": "类型",
+    "created_by": "创建人",
+    "device_type": "设备类型"
+  },
+  "field": {
+    "disposal_report_number": {
+      "label": "销毁报告编号",
+      "placeholder": "搜索交接单编号"
+    },
+    "disposal_instruction_type": {
+      "label": "销毁指令类型",
+      "placeholder": "请选择指令类型"
+    },
+    "created_date": {
+      "label": "创建日期"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "搜索活动"
+    },
+    "search_material": {
+      "label": "搜索物资",
+      "placeholder": "搜索物资"
+    }
+  }
+}

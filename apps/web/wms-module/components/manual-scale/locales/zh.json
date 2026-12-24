@@ -1,0 +1,41 @@
+{
+  "list": {
+    "list": "手动称重审批",
+    "by": "由",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索手动称重记录"
+      },
+      "healthcare_facility_name": {
+        "label": "医疗卫生机构",
+        "placeholder": "请选择医疗卫生机构"
+      },
+      "date_range": {
+        "label": "日期范围",
+        "placeholder": "请选择日期范围"
+      },
+      "status": {
+        "label": "状态",
+        "placeholder": "请选择状态"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "title": "手动称重"
+    }
+  },
+  "manual_scale_status": {
+    "APPROVED": "已批准",
+    "REJECTED": "已拒绝",
+    "PENDING": "待处理",
+    "WAITING_FOR_APPROVAL": "待批准",
+    "EXPIRED": "已过期"
+  },
+  "information": {
+    "title": "手动称重审批",
+    "description": "手动称重审批用于审核和验证废物称重结果。"
+  }
+}

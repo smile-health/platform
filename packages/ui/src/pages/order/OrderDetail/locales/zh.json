@@ -1,0 +1,407 @@
+{
+  "title": {
+    "request": "订单详情",
+    "distribution": "分发详情",
+    "return": "退回详情",
+    "central_distribution": "中央分发详情",
+    "relocation": "调拨订单详情",
+    "allocate_request": "分配订单",
+    "allocate_relocation": "分配调拨",
+    "receive_order": "接收订单",
+    "receive_distribution": "接收分发",
+    "receive_return": "接收退回",
+    "receive_central_distribution": "接收中央分发",
+    "receive_relocation": "接收调拨"
+  },
+  "order_status": {
+    "title": "订单状态"
+  },
+  "customer": {
+    "title": "收货方"
+  },
+  "vendor": {
+    "title": "供货方"
+  },
+  "details": {
+    "title": "详情"
+  },
+  "comment": {
+    "title": "备注"
+  },
+  "history": {
+    "title": "订单历史"
+  },
+  "modal": {
+    "hierarchy": {
+      "button": {
+        "show": "显示批次数量",
+        "hide": "隐藏批次数量"
+      }
+    },
+    "add_item": {
+      "title": "添加项目",
+      "empty_data_title": "暂无数据",
+      "empty_data_desc": "列表目前为空。请先选择物资。"
+    },
+    "edit_item": {
+      "title": "编辑项目"
+    },
+    "cancel_order": {
+      "title": "取消订单"
+    },
+    "validate_order": {
+      "title": "验证订单"
+    },
+    "confirm_order": {
+      "title": "确认订单",
+      "trademark_popup": {
+        "title": "商品名物资",
+        "button": {
+          "save": "保存"
+        }
+      },
+      "product_template": "产品模板"
+    },
+    "cancel_confirmation": {
+      "title": "取消确认",
+      "description": "继续操作将取消确认，并使订单恢复为待处理状态。",
+      "submit_button": "是，继续取消确认"
+    },
+    "allocate": {
+      "title_batch": "分配批次",
+      "title_non_batch": "添加数量",
+      "add_stock_from_other_activity": "从其他活动调取库存"
+    },
+    "quantity_detail": {
+      "title": "数量详情",
+      "title_hierarchy": "商品名物资数量详情"
+    },
+    "ship_order": {
+      "title": "订单发货"
+    },
+    "order_history_detail": {
+      "title": "订单历史详情"
+    },
+    "input_qty": "请输入数量"
+  },
+  "drawer": {
+    "hierarchy": {
+      "allocate": {
+        "button": {
+          "add_trademark": "商品名物资"
+        }
+      }
+    },
+    "validate_order": {
+      "title": "验证订单"
+    },
+    "confirm_order": {
+      "title": "确认订单"
+    },
+    "allocate": {
+      "title": "分配订单"
+    },
+    "batch_list": {
+      "title": "商品名物资"
+    }
+  },
+  "info": {
+    "receive": "如果物品数量与批号不符，请勿点击接收，并向服务台报告"
+  },
+  "data": {
+    "customer_name": "收货方名称",
+    "address": "地址",
+    "required_by_date": "需求日期",
+    "vendor_name": "供货方名称",
+    "delivery_number": "交货单（DO）编号",
+    "do_number": "交货单（DO）编号",
+    "request_number": "订单编号",
+    "distribution_number": "分发编号",
+    "return_number": "退回编号",
+    "central_distribution_number": "中央分发编号",
+    "relocation_number": "调拨订单编号",
+    "activity": "活动",
+    "stock_from_activity": "库存来源活动",
+    "delivery_type": "交付类型",
+    "contract_number": "合同编号",
+    "created_by": "创建人",
+    "created_at": "创建时间",
+    "release_date": "放行日期",
+    "actual_shipment_date": "实际发货日期",
+    "actual_receipt_date": "实际收货日期",
+    "submit_comment": "提交评论",
+    "status_at_posting": "提交时的状态",
+    "batch_code": "批号",
+    "expired_date": "有效期",
+    "service_type": "服务类型",
+    "quantity": "数量"
+  },
+  "button": {
+    "letter_report": "申领函",
+    "var_report": "收货报告",
+    "batch_note": "分配单",
+    "sbbk": "出库单（SBBK）",
+    "confirmation_note": "确认单",
+    "view_shipment_detail": "查看发货详情",
+    "cancel_order": "取消订单",
+    "cancel_confirmation": "取消确认",
+    "allocate": "分配",
+    "ship_order": "订单发货",
+    "confirm_order": "确认订单",
+    "receive": "提交接收",
+    "receive_order": "接收订单",
+    "submit_comment": "提交评论",
+    "submit_validation": "提交验证",
+    "submit_confirmation": "提交确认",
+    "submit_allocation": "提交分配",
+    "quantity": "数量",
+    "batch_quantity": "批次数量",
+    "update_quantity": "更新数量",
+    "update_batch_quantity": "更新批次数量",
+    "validate": "验证",
+    "copy_history": "复制历史",
+    "update_product_variant": "更新商品名物资"
+  },
+  "table": {
+    "title": {
+      "item": "订单项目"
+    },
+    "column": {
+      "si_number": "序号",
+      "material_name": "物资",
+      "product_variant": "商品名物资",
+      "ordered": "订购数量",
+      "validated": "已验证",
+      "confirmed": "已确认",
+      "allocated": "已分配",
+      "shipped": "已发货",
+      "received": "已接收",
+      "total_available_stock": "可用库存总数",
+      "available_stock": "可用库存",
+      "available_stock_at": "{{ name }}的可用库存",
+      "stock_on_hand": "现有库存",
+      "allocation": "分配",
+      "batch_info": "批次信息",
+      "batch_detail": "批次详情",
+      "activity": "活动",
+      "quantity": "数量",
+      "total_quantity": "总数量",
+      "material_status": "物资状态",
+      "reason": "原因",
+      "trademark_material": "商品名物资"
+    },
+    "trademark": {
+      "batch": {
+        "production_date": "生产日期：{{ date }}",
+        "expired_date": "有效期：{{ date }}",
+        "manufacturer": "生产商：{{ name }}"
+      },
+      "column": {
+        "received_qty": {
+          "placeholder": "例如：100",
+          "validation": {
+            "multiply": "数量必须是{{value}}的倍数"
+          }
+        },
+        "allocated_qty": {
+          "placeholder": "例如：100",
+          "validation": {
+            "multiply": "数量必须是{{value}}的倍数",
+            "less_than": "数量必须小于{{value}}"
+          }
+        },
+        "batch_from": "批次来源",
+        "non_batch": "非批次来源",
+        "material_active_substance": "产品模板物资",
+        "stock_on_hand_at": "{{ name }}的现有库存",
+        "available_stock_at": "{{ name }}的可用库存",
+        "activity_name": "活动{{ activity_name }}",
+        "material_name": "物资{{ material_name }} "
+      },
+      "validation": {
+        "min_qty": "至少须填写1项数量",
+        "required": "数量为必填项"
+      },
+      "button": {
+        "close": "关闭",
+        "save": "保存"
+      }
+    },
+    "view_product_variant": "查看商品名物资",
+    "product_variant": "商品名物资",
+    "enter_product_variant_qty": "请输入商品名物资数量"
+  },
+  "form": {
+    "allocated_qty": {
+      "validation": {
+        "less_than": "数量必须小于{{value}}",
+        "multiply": "数量必须是{{value}}的倍数",
+        "total_must_same_as_confirmed_qty": "分配总数量必须与确认数量（{{value}}）一致"
+      }
+    },
+    "received_qty": {
+      "placeholder": "例如：100",
+      "validation": {
+        "multiply": "数量必须是{{value}}的倍数"
+      }
+    },
+    "material": {
+      "label": "添加物资",
+      "placeholder": "请选择物资",
+      "validation": {
+        "required": "物资为必填项"
+      }
+    },
+    "letter_number": {
+      "label": "函件编号",
+      "placeholder": "请输入函件编号",
+      "validation": {
+        "required": "函件编号不能为空"
+      }
+    },
+    "comment": {
+      "label": "备注",
+      "placeholder": "请输入评论",
+      "validation": {
+        "required": "评论不能为空"
+      }
+    },
+    "ordered_qty": {
+      "label": "订购数量",
+      "placeholder": "请输入订购数量",
+      "helper": "建议数量",
+      "validation": {
+        "zero": "数量必须大于0",
+        "required": "订购数量为必填项",
+        "multiply": "数量必须是{{value}}的倍数",
+        "must_lesser_than_vendor_stock": "数量不能超过供货方库存{{value}}"
+      },
+      "button": {
+        "update_trademark_material": "更新商品名物资",
+        "add_trademark_material": "商品名物资"
+      }
+    },
+    "reason": {
+      "label": "原因",
+      "placeholder": "请选择原因",
+      "validation": {
+        "required": "原因为必填项"
+      }
+    },
+    "other_reason": {
+      "label": "其他原因",
+      "placeholder": "请输入其他原因",
+      "validation": {
+        "required": "其他原因为必填项"
+      }
+    },
+    "validated_qty": {
+      "placeholder": "请输入数量",
+      "validation": {
+        "required": "数量为必填项",
+        "multiply": "数量必须是{{value}}的倍数",
+        "max": "输入数量不能超过可用库存"
+      }
+    },
+    "confirmed_qty": {
+      "placeholder": "请输入数量",
+      "validation": {
+        "required": "数量为必填项",
+        "multiply": "数量必须是{{value}}的倍数",
+        "max": "输入数量不能超过可用库存"
+      }
+    },
+    "receive_qty": {
+      "placeholder": "请输入数量",
+      "validation": {
+        "required": "数量为必填项",
+        "equal": "数量必须等于发货数量（{{ value }}）"
+      }
+    },
+    "material_status": {
+      "label": "物资状态",
+      "placeholder": "请选择状态"
+    },
+    "allocations": {
+      "validation": {
+        "at_least_one": "至少须填写一项分配",
+        "is_match_with_confirmed_qty": "分配数量不一致"
+      }
+    },
+    "sales_ref": {
+      "label": "参考编号",
+      "placeholder": "请输入参考编号",
+      "validation": {
+        "required": "参考编号为必填项"
+      }
+    },
+    "estimated_date": {
+      "label": "预计到货日期",
+      "placeholder": "请输入预计到货日期",
+      "validation": {
+        "required": "预计到货日期为必填项"
+      }
+    },
+    "taken_by_customer": {
+      "label": "由收货方自提？",
+      "validation": {
+        "required": "“由收货方自提”为必填项"
+      }
+    },
+    "actual_shipment_date": {
+      "label": "实际发货日期",
+      "placeholder": "请输入实际发货日期",
+      "validation": {
+        "required": "实际发货日期为必填项",
+        "max": "实际发货日期不能晚于今天"
+      }
+    },
+    "received_date": {
+      "label": "接收日期",
+      "placeholder": "请输入接收日期",
+      "validation": {
+        "required": "接收日期为必填项",
+        "format": "接收日期格式无效。",
+        "future_date": "接收日期不能晚于今天",
+        "past_date": "所选日期与实际发货日期相差过远。"
+      }
+    }
+  },
+  "text": {
+    "zero_stock": "零库存"
+  },
+  "message": {
+    "add_item_success": "项目已添加",
+    "add_item_failed": "添加项目失败",
+    "edit_item_success": "订单已编辑",
+    "edit_item_failed": "编辑订单失败",
+    "comment_success": "评论已提交",
+    "comment_failed": "提交评论失败",
+    "cancel_order_success": "订单已取消",
+    "cancel_order_failed": "取消订单失败",
+    "validate_order_success": "订单已验证",
+    "validate_order_failed": "验证订单失败",
+    "confirm_order_success": "订单已确认",
+    "confirm_order_failed": "确认订单失败",
+    "cancel_confirmation_success": "已取消确认",
+    "cancel_confirmation_failed": "取消确认失败",
+    "allocate_order_success": "订单已分配",
+    "allocate_order_failed": "分配订单失败",
+    "ship_order_success": "订单已发货",
+    "ship_order_failed": "订单发货失败",
+    "receive_order_success": "订单已接收",
+    "receive_order_failed": "接收订单失败",
+    "status_not_eligible": "请先完成前一状态，再确认此状态",
+    "status_already_fulfilled": "状态已为已完成",
+    "status_already_allocated": "状态已为已分配"
+  },
+  "capacity_projection": {
+    "title": "预计冷藏容量",
+    "projection_of_total_stock_volume": "预计订单总体积（升）",
+    "storage_net_capacity": "冷藏设备净容量（升）",
+    "projection_of_percentage_used": "预计容量使用率（%）",
+    "based_on_ordered_qty": "基于订购数量",
+    "based_on_confirmed_qty": "基于确认数量",
+    "based_on_allocated_qty": "基于分配数量"
+  }
+}

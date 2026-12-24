@@ -1,0 +1,168 @@
+{
+  "title": {
+    "index": "用户设置",
+    "add": "添加用户",
+    "edit": "编辑用户",
+    "list": {
+      "index": "用户列表",
+      "management": "用户设置"
+    },
+    "user": "用户",
+    "detail": "用户详情",
+    "main": "主要信息",
+    "additional": "附加信息",
+    "status": "用户状态",
+    "change_history": "变更历史",
+    "log": "用户活动信息",
+    "entity": "机构信息"
+  },
+  "column": {
+    "username": "用户名",
+    "fullname": "姓名",
+    "role": "角色",
+    "firstname": "名字",
+    "lastname": "姓氏",
+    "location": "位置",
+    "entity": {
+      "index": "机构",
+      "name": "机构名称",
+      "address": "机构地址"
+    },
+    "mobile_phone": "电话号码",
+    "birthdate": "出生日期",
+    "gender": "性别",
+    "last": {
+      "login": "上次登录",
+      "device": "上次登录设备"
+    },
+    "status": "状态",
+    "action": "操作"
+  },
+  "form": {
+    "name": {
+      "placeholder": "搜索用户名、名字、姓氏",
+      "label": "搜索"
+    },
+    "role": {
+      "label": "角色",
+      "placeholder": "请选择角色",
+      "validation": {
+        "required": "角色为必填项"
+      }
+    },
+    "wms_role": {
+      "label": "WMS角色",
+      "placeholder": "请选择WMS角色",
+      "validation": {
+        "required": "WMS角色为必填项"
+      }
+    },
+    "primary_vendor": {
+      "label": "主要供货方",
+      "placeholder": "请选择主要供货方"
+    },
+    "date": {
+      "label": "日期"
+    },
+    "username": {
+      "label": "用户名",
+      "placeholder": "请输入用户名",
+      "validation": {
+        "required": "用户名为必填项",
+        "invalid": "用户名只能包含字母、数字、点和下划线。"
+      }
+    },
+    "firstname": {
+      "label": "名字",
+      "placeholder": "请输入名字",
+      "validation": {
+        "required": "名字为必填项"
+      }
+    },
+    "lastname": {
+      "label": "姓氏",
+      "placeholder": "请输入姓氏"
+    },
+    "email": {
+      "placeholder": "请输入电子邮箱",
+      "validation": {
+        "required": "电子邮箱为必填项",
+        "invalid": "电子邮箱格式无效"
+      },
+      "daily_recap_email": "接收每日汇总邮件"
+    },
+    "password": {
+      "label": "密码",
+      "placeholder": "请输入密码",
+      "validation": {
+        "required": "密码为必填项",
+        "invalid": "密码必须至少包含1个大写字母、1个小写字母、1个数字和1个特殊字符"
+      }
+    },
+    "password_confirmation": {
+      "label": "确认密码",
+      "placeholder": "请再次输入密码",
+      "validation": {
+        "required": "确认密码为必填项",
+        "match": "两次输入的密码不一致"
+      }
+    },
+    "manufacturer": {
+      "label": "物联网生产商/供应商",
+      "placeholder": "请选择物联网生产商/供应商",
+      "validation": {
+        "required": "物联网生产商/供应商为必填项"
+      }
+    },
+    "address": {
+      "label": "地址",
+      "placeholder": "请输入地址",
+      "other_label": "位置"
+    },
+    "mobile_phone": {
+      "label": "手机号码",
+      "placeholder": "请输入手机号码"
+    },
+    "birthdate": {
+      "label": "出生日期",
+      "placeholder": "请输入出生日期"
+    },
+    "gender": {
+      "label": "性别",
+      "male": "男",
+      "female": "女",
+      "validation": {
+        "required": "性别为必填项"
+      }
+    },
+    "view_only": {
+      "label": "仅查看",
+      "disabled_information": "超级管理员不可使用仅查看权限"
+    },
+    "entity": {
+      "program": "选择机构后才可使用工作区。",
+      "validation": {
+        "required": "机构为必填项"
+      }
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "question": "确定要启用此项吗？"
+    },
+    "deactivate": {
+      "question": "确定要停用此项吗？",
+      "description": "该用户将无法再访问SMILE。"
+    }
+  },
+  "action": {
+    "see_changes": "查看更改"
+  },
+  "history": {
+    "information": "变更信息",
+    "add": "添加",
+    "changed": "更改为",
+    "removed": "已移除",
+    "password": "您的密码已于{{date}}更新"
+  }
+}

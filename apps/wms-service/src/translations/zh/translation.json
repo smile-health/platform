@@ -1,0 +1,429 @@
+{
+  "common": {
+    "user-info-not-found": "未找到用户信息",
+    "missing-token": "需要授权令牌",
+    "entity-invalid": "机构无效",
+    "server-error": "服务器内部错误",
+    "limit": "请求次数超出限制",
+    "validate-token": "令牌验证失败",
+    "not-found": "未找到数据",
+    "invalid-boolean-param": "{{params}}必须为true或false"
+  },
+  "region": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthfacility": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste": {
+    "error": {
+      "QR_CODE_CANCELLED": "此二维码已取消。请使用新的二维码。",
+      "QR_CODE_NOT_FOUND": "未找到废物袋二维码",
+      "ALREADY_REGISTERED": "该二维码已绑定废物袋",
+      "WASTE_WEIGHT_UNCHANGED": "废物重量未变更。请检查新的重量。",
+      "WASTE_CHARACTERISTIC_UNCHANGED": "废物特性未变更。请检查新的特性。",
+      "WASTE_TRANSPORTATION_GROUP_NOT_FOUND": "废物外部运输组ID和二维码ID不能为空",
+      "TRANSPORTATION_GROUP_NOT_FOUND": "未找到废物外部运输组",
+      "GROUP_ID_NOT_FOUND": "未找到组ID",
+      "VEHICLE_NOT_FOUND": "未找到车牌号",
+      "UNSUCCESS_HANDOVER_TREATMENT_WG": "创建交接的废物袋处理组失败",
+      "INVALID_ARRAY_WBQC": "废物袋二维码ID为必填项，且必须为数组",
+      "DUPLICATE_WASTE_BAG_QR_CODE": "提交失败。检测到重复的废物袋二维码。",
+      "WG_TRANSPORTATION_EXTERNAL_NOT_FOUND": "未找到废物外部运输组ID",
+      "MISSING_FIELD": "缺少创建废物袋所需的必填字段",
+      "MANUAL_REQUEST_REJECT": "手动称重申请未提交或已被拒绝",
+      "INVALID_BIN": "废物桶编号无效",
+      "INVALID_ACTION_TYPE": "操作类型无效",
+      "UNCOMPLETED_ACTION_TYPE": "后续操作尚未完成",
+      "WASTE_CLASSIFICATION_NOT_FOUND": "未找到废物分类。",
+      "MIXED_CLASSIFICATION_NOT_ALLOWED": "同一批次中的所有废物袋必须属于相同的废物分类",
+      "MAX_STORAGE_TIME_NOT_FOUND": "尚未设置暂存的最长时数",
+      "MAX_COLD_STORAGE_TIME_NOT_FOUND": "尚未设置冷藏的最长时数",
+      "NOT_USE_COLD_STORAGE": "该废物分类不使用冷藏设备",
+      "FACILITY_COLD_STORAGE_NOT_FOUND": "该医疗卫生机构没有冷藏设备",
+      "UNSUCCESS_CREATE_COLD_STORAGE_WG": "创建冷藏的废物袋处理组失败",
+      "UNSUCCESS_CREATE_STERILISE_WG": "创建灭菌的废物袋处理组失败",
+      "UNSUCCESS_CREATE_INCINERATION_WG": "创建焚烧的废物袋处理组失败",
+      "UNSUCCESS_CREATE_INTERNAL_LANDFILL_WG": "创建内部填埋的废物袋处理组失败",
+      "UNSUCCESS_CREATE_TP1_WG": "创建运输组1的废物袋处理组失败",
+      "UNSUCCESS_CREATE_TP2_WG": "创建运输组2的废物袋处理组失败",
+      "PARTNERSHIP_TRANSPORTER_NOT_FOUND": "未找到适用于以下废物特性的运输方合作：{{waste_characteristic_en}}",
+      "PARTNERSHIP_THIRD_PARTY_NOT_FOUND": "未找到适用于以下废物特性的第三方合作：{{waste_characteristic_en}}",
+      "NOT_FOUND_WG": "未找到废物袋分组",
+      "MUST_BE_NUMBER": "{{data}}必须为数字",
+      "ALREADY_REQUESTED": "废物袋{{waste_bag_qr_code_id}}已归入编号为{{group_id}}的废物分组，不能再次分组。",
+      "NOT_FOUND": "未找到废物袋"
+    },
+    "success": {
+      "DETAIL": "已成功获取废物袋详情",
+      "RETRIEVED": "已成功获取废物袋数据",
+      "FOLLOW_UP_COMPLETED": "后续操作已完成",
+      "NOT_FOUND": "未找到废物袋"
+    }
+  },
+  "asset": {
+    "error": {
+      "NOT_FOUND_MANUFACTURER": "未找到资产生产商",
+      "NOT_FOUND": "未找到资产"
+    },
+    "success": ""
+  },
+  "asset-model": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "asset-dongle": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_ASSET_ID": "资产ID已存在。"
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-asset": {
+    "error": {
+      "NOT_FOUND": "",
+      "ERROR_DONGLE_ID": "IoT ID未通过认证。请向卫生部申请批准。",
+      "ALREADY_EXIST_IN_ASSET_ID": "资产ID已被其他资产使用。"
+    },
+    "success": ""
+  },
+  "healthcare-facility-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_WASTE_BAG": "该合作已有相关记录，无法删除合作数据。"
+    },
+    "success": "",
+    "partnership_created": "新合作已创建",
+    "partnership_expired": "合作即将到期",
+    "partnership_expired_exceed": "合作已过期",
+    "partnership_updated": "合作已更新"
+  },
+  "partnership-operator-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership-vehicle-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-hierarchy": {
+    "error": {
+      "ALREADY_EXIST_IN_HIERARCHY": "无法删除仍有关联废物类别的废物类型。请联系服务台。",
+      "ALREADY_EXIST_IN_CLASSIFICATION": "无法删除仍有关联废物分类的废物类型。请联系服务台。",
+      "NOT_VALID": "请求无效。",
+      "NOT_FOUND": "未找到废物层级。"
+    },
+    "success": "废物层级处理成功。"
+  },
+  "waste-classification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "qr-code-config": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "scale-data": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "transporter-operator-coordinates": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partner-vehicle": {
+    "error": {
+      "NOT_FOUND": "",
+      "DUPLICATE_VEHICLE_NUMBER": "车牌号{{vehicle_number}}已在以下医疗卫生机构登记：{{entity_names}}"
+    },
+    "success": ""
+  },
+  "waste-bag-qrcode": {
+    "error": {
+      "CANCELLED": "此二维码已取消。请使用新的二维码。",
+      "NOT_IN_REWEIGH_LIST": "此二维码不在重新称重列表中。",
+      "CANCELLED_WRONG_CHARACTERISTIC": "此废物袋因特性错误已取消。请扫描新标签重新称重。",
+      "CANCELLED_REPLACED": "此二维码已取消。",
+      "RADIOACTIVE_STILL_IN_STORAGE": "放射性废物仍处于贮存期内，暂时无法处理",
+      "ALREADY_REGISTERED": "该二维码已绑定废物袋",
+      "NOT_FOUND_WS": "未找到废物来源",
+      "NOT_FOUND_CLASSIFICATION": "未找到废物分类",
+      "NOT_FOUND": "未找到废物袋二维码"
+    },
+    "success": ""
+  },
+  "waste-transportation-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transportation-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset-activity": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-location": {
+    "error": {
+      "ENTITY_TAG_MISSING": "缺少机构标签",
+      "ALREADY_EXIST": "数据已存在",
+      "NOT_FOUND": "未找到机构位置"
+    },
+    "success": ""
+  },
+  "global-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "roles": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "audit-trail": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "manual-scale": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-treatment-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transport-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dashboard": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "notification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": "",
+    "inactive_entity": {
+      "title": "不活跃机构",
+      "message": "机构{{entity_name}}（{{regency_name}}）已{{age_days}}天没有活动。请立即进行废物称重。"
+    },
+    "maximum_temporary_storage": {
+      "title": "废物存放超过最长暂存时间（2天）",
+      "message": "机构{{healthcare_facility_name}}的废物袋{{waste_bag_qr_code_id}}已超过最长暂存时间（2天）。请立即处理。"
+    },
+    "waste_generartion_below_monthly_projection": {
+      "title": "废物产生量低于月度预测",
+      "message": "截至本月15日，机构{{entity_name}}的{{waste_characteristic}}废物产生量为{{total_weight}} kg，低于预测值{{projection_weight}} kg（近3个月平均：{{avg_weight}} kg/月）。"
+    },
+    "waste_bag_cancelled": {
+      "title": "废物袋已取消",
+      "message": "{{cancelled_by_name}}已提交废物袋{{waste_bag_id}}的取消申请"
+    },
+    "waste_bag_cancellation_acknowledged": {
+      "title": "废物袋取消已知悉",
+      "message": "{{acknowledged_by_name}}已知悉废物袋{{waste_bag_id}}的取消。"
+    },
+    "update_status_manual_weighing_approval": {
+      "title": "手动称重申请已过期",
+      "message": "手动称重申请在24小时内未获审批，已过期。"
+    }
+  },
+  "bast": {
+    "create_request": "已申请交接单（BAST）编号"
+  },
+  "manual_request": {
+    "manual_request_approved": "手动称重请求已批准",
+    "manual_request_created": "手动称重请求已提交",
+    "manual_request_rejected": "手动称重请求已拒绝"
+  },
+  "waste_bag": {
+    "waste_bag_in_external_temporary_storage": "废物已移入外部暂存",
+    "waste_bag_cancelled": "废物袋已取消"
+  },
+  "waste_bag_group": {
+    "waste_bag_group_in_cold_storage": "废物组已进入冷藏贮存"
+  },
+  "waste_bag_group_transport": {
+    "waste_bag_group_handover_to_treatment": "废物已交接至外部处理设施",
+    "waste_bag_group_transport_follow_up": "废物运输需要跟进",
+    "waste_bag_group_transport_handover": "废物交接已完成",
+    "waste_bag_group_transport_pickup": "废物收运已安排"
+  },
+  "waste_bag_group_treatment": {
+    "waste_bag_group_treatment_receivment": "处理设施已接收废物"
+  },
+  "waste_bag_treatment_group": {
+    "waste_bag_treatment_group_end_status": "废物处理已达到最终状态",
+    "waste_bag_treatment_group_incinerated": "废物焚烧已完成",
+    "waste_bag_treatment_group_incinerate_in_process": "废物焚烧进行中",
+    "waste_bag_treatment_group_sterilised": "灭菌已完成",
+    "waste_bag_treatment_group_sterilise_in_process": "灭菌中"
+  },
+  "fcm-token": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dispose": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-status": {
+    "INTERNAL_LANDFILL_IN_PROCESS": "内部填埋进行中",
+    "INTERNAL_LANDFILLED": "已内部填埋",
+    "IN_TEMPORARY_STORAGE": "暂存中",
+    "IN_COLD_STORAGE": "冷藏中",
+    "INCINERATION_IN_PROCESS": "焚烧进行中",
+    "STERILIZATION_IN_PROCESS": "灭菌中",
+    "INCINERATED": "已内部焚烧处理",
+    "STERILISED": "已灭菌",
+    "READY_FOR_TRANSPORT": "待运输",
+    "TRANSPORTATION_REQUEST_CREATED": "已创建运输申请",
+    "IN_TRANSIT": "在途",
+    "HANDOVER_TO_TREATMENT": "已移交处理方/填埋方/回收方",
+    "STORED_FOR_TREATMENT": "已贮存待处理",
+    "READY_FOR_TREATMENT": "待处理方/填埋方/回收方处理",
+    "IN_THIRD_PARTY_STORAGE": "第三方贮存中",
+    "RECYCLED": "已回收利用",
+    "LANDFILLED": "已填埋",
+    "COLLECTED": "已收运",
+    "DISPOSED": "废物银行已处理"
+  },
+  "waste-bag-cancellation": {
+    "error": {
+      "WASTE_BAG_NOT_FOUND": "未找到废物袋",
+      "FORBIDDEN_ENTITY_MISMATCH": "该废物袋不属于您的医疗卫生机构",
+      "FORBIDDEN_ROLE": "您的角色无权执行此操作",
+      "INVALID_WASTE_BAG_STATUS": "只能取消已贮存状态的废物袋",
+      "WASTE_BAG_ALREADY_GROUPED": "废物袋已分组，无法取消",
+      "CANCELLATION_NOT_FOUND": "未找到废物袋取消记录",
+      "ACKNOWLEDGE_EXPIRED": "确认知悉的期限已过，系统已自动确认此次取消",
+      "PREVIOUS_WASTE_BAG_NOT_CANCELLED": "原废物袋并非因特性错误而取消",
+      "PREVIOUS_WASTE_BAG_ALREADY_CORRECTED": "原废物袋已重新录入",
+      "PREVIOUS_WASTE_BAG_REPLACED": "此二维码已取消。"
+    }
+  },
+  "entity_tag": {
+    "label": {
+      "central_health_crisis_center": "中央 - 卫生危机中心",
+      "central_pharmacy_installation": "中央 - 药品库房",
+      "central_vaccine_warehouse": "中央 - 疫苗仓库",
+      "city_district_health_office": "市/县卫生局",
+      "clinic": "诊所",
+      "clinic_hiv": "艾滋病毒诊所",
+      "community_health_center": "社区卫生中心（Puskesmas）",
+      "community_health_post": "社区卫生服务站（Posyandu）",
+      "emergency_department": "急诊科",
+      "government_waste_transporter": "政府废物运输方",
+      "hospital": "医院",
+      "in_building": "院内",
+      "independent_midwife": "独立执业助产士",
+      "intelligence_agency": "国家情报局（BIN）",
+      "laboratory": "实验室",
+      "landfill": "填埋方",
+      "main_supplier": "主要供货方",
+      "mass_vaccination": "大规模疫苗接种",
+      "military": "军队（TNI）",
+      "ministry_of_health": "卫生部",
+      "pharmacy_room": "药房",
+      "police": "警察",
+      "port_health_services": "口岸卫生服务",
+      "producer": "生产方",
+      "provincial_health_office": "省卫生厅",
+      "recycle": "回收利用",
+      "school": "学校",
+      "specialized_transporter": "专业运输方",
+      "sub_community_health_center": "社区卫生分中心",
+      "transporter": "运输方",
+      "treatment": "处理方",
+      "village_community_health_center": "村级社区卫生中心"
+    }
+  }
+}

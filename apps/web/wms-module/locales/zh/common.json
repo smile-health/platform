@@ -1,0 +1,618 @@
+{
+  "item": "项",
+  "action": "操作",
+  "all": "全部",
+  "name": "名称",
+  "address": "地址",
+  "at": "于",
+  "on_for_date": "于",
+  "at_for_time": "时间",
+  "attach_file": "添加附件",
+  "back": "返回",
+  "back_to_list": "返回列表",
+  "by": "由",
+  "cancel": "取消",
+  "confirmation": "确认",
+  "contact_name": "联系人姓名",
+  "delete": "删除",
+  "remove": "移除",
+  "approval": "审批",
+  "loading": "加载中",
+  "description": "描述",
+  "detail": "详情",
+  "download_template": "下载模板",
+  "edit": "编辑",
+  "add": "添加",
+  "empty": "空",
+  "hours": "小时",
+  "days": "天",
+  "delete_confirmation": "确定要删除此数据吗？",
+  "delete_all_selected": "删除所有选中项",
+  "data_has_been_selected": "已选择{{selectedRows}}条数据",
+  "created_at": "创建时间",
+  "updated_at": "更新时间",
+  "created_by": "创建人",
+  "updated_by": "更新人",
+  "see_more": "展开",
+  "see_less": "收起",
+  "submit": "提交",
+  "example": "示例",
+  "send": "发送",
+  "add_item": "添加项目",
+  "view_detail": "查看详情",
+  "form": {
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "city": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "subdistrict": {
+      "label": "区",
+      "placeholder": "请选择区"
+    },
+    "primary_health_care": {
+      "label": "社区卫生中心（Puskesmas）",
+      "placeholder": "请选择社区卫生中心（Puskesmas）"
+    },
+    "village": {
+      "label": "村",
+      "placeholder": "请选择村"
+    },
+    "entity": {
+      "label": "机构",
+      "placeholder": "请选择机构"
+    },
+    "healthcare_facility_name": {
+      "label": "医疗卫生机构名称",
+      "placeholder": "请选择医疗卫生机构名称"
+    },
+    "entity_type": {
+      "label": "机构类型",
+      "placeholder": "请选择机构类型"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "integrated_healthcare": {
+      "label": "社区卫生中心（Puskesmas）",
+      "placeholder": "请选择社区卫生中心（Puskesmas）"
+    },
+    "program": {
+      "title": "项目",
+      "information": "数据建立关联后，所选项目将无法取消勾选",
+      "no_program": "无项目",
+      "placeholder": {
+        "name": "搜索项目名称",
+        "select": "请选择项目"
+      }
+    },
+    "date_range": {
+      "label": "日期范围",
+      "placeholder": "请选择日期范围"
+    },
+    "color": {
+      "placeholder": "请选择颜色"
+    }
+  },
+  "validation": {
+    "min": "不能小于{{value}}",
+    "max": "不能大于{{value}}",
+    "char": {
+      "min": "至少{{char}}个字符",
+      "max": "最多{{char}}个字符"
+    },
+    "phone_start_with": "必须以{{local}}或{{international}}开头",
+    "numeric_only": "仅限数字",
+    "required": "必填",
+    "numeric_cannot_negative": "数值不能为负数",
+    "message_invalid_date": "日期格式无效，请输入有效日期",
+    "message_invalid_year": "年份无效，请输入有效的年份",
+    "date_must_be_after_start_date": "结束日期必须等于或晚于开始日期",
+    "max_range_contract": "合同期限最长为1年",
+    "min_date_today": "合同结束日期不能早于今天。",
+    "email": "电子邮箱格式无效",
+    "coordinate": "格式无效",
+    "percentage": "百分比格式无效"
+  },
+  "export": "导出",
+  "gender": {
+    "male": "男",
+    "female": "女"
+  },
+  "import": "导入",
+  "litre": "升",
+  "logistic": "耗材（BHP）",
+  "message": {
+    "common": {
+      "error": "抱歉，发生错误。请稍后重试"
+    },
+    "empty": {
+      "title": "暂无数据",
+      "description": "当前列表为空。如需新增条目，请联系服务台。"
+    },
+    "success": {
+      "add": "{{type}}已添加",
+      "create": "{{type}}已创建",
+      "update": "{{type}}已更新",
+      "update_status": "{{type}}状态已更新",
+      "delete": "{{type}}已删除",
+      "download": "{{type}}下载成功"
+    },
+    "failed": {
+      "add": "添加{{type}}失败",
+      "create": "创建{{type}}失败",
+      "update": "更新{{type}}失败",
+      "update_status": "更新{{type}}状态失败",
+      "delete": "删除{{type}}失败",
+      "download": "{{type}}下载失败"
+    }
+  },
+  "phone_number": "电话号码",
+  "reference": "参考",
+  "refrigerator": "冰箱",
+  "to": "至",
+  "from": "从",
+  "save": "保存",
+  "reset": "重置",
+  "search": "搜索",
+  "search_by": "搜索方式",
+  "select_activity": "请选择活动",
+  "select_type": "请选择类型",
+  "status": {
+    "active": "启用",
+    "inactive": "停用",
+    "activate": "启用",
+    "deactivate": "停用",
+    "success": "成功",
+    "failed": "失败"
+  },
+  "temperature": {
+    "min": "最低温度",
+    "max": "最高温度"
+  },
+  "type": "类型",
+  "vaccine": "疫苗",
+  "yes": "是",
+  "no": "否",
+  "close": "关闭",
+  "accept": "接收",
+  "reject": "拒绝",
+  "selected": "已选择",
+  "updated": {
+    "by": "更新人",
+    "at": "更新时间"
+  },
+  "expand_filter": {
+    "hide": "收起全部筛选",
+    "show": "查看全部筛选"
+  },
+  "expand_active_filter": {
+    "less": "收起",
+    "show": "显示全部"
+  },
+  "active_filter": "当前筛选",
+  "filtered_at": "筛选时间",
+  "pagination": {
+    "empty": "显示第0条，共0条结果",
+    "data": "显示第{{start}}至{{end}}条，共{{result}}条结果",
+    "showing": "显示",
+    "items_per_page": "条/页",
+    "previous": "上一页",
+    "next": "下一页"
+  },
+  "show_report": "显示报表",
+  "tab": {
+    "asset_type": "资产类型",
+    "entity": "机构",
+    "user": "用户",
+    "budget_source": "资金来源",
+    "manufacturer": "生产商",
+    "model_asset_management": "资产型号",
+    "asset_vendor": "资产供应商"
+  },
+  "dropdown_setting": {
+    "view_profile": "查看个人资料",
+    "global_settings": "全局设置",
+    "logout": "退出登录",
+    "back_to_smile": "返回SMILE"
+  },
+  "file": {
+    "title": "选择文件",
+    "placeholder": "未选择文件",
+    "file_size": "文件大小不能超过{{size}} MB",
+    "cannot_file_type": "不支持此文件类型"
+  },
+  "error": {
+    "403": {
+      "title": "禁止访问此页面",
+      "description": "您没有访问此页面的权限<strong>（403错误）。</strong>",
+      "list": {
+        "title": "请尝试以下操作：",
+        "description": "",
+        "content": [
+          "确认您输入的URL正确。",
+          "如果您认为这是系统错误，请联系系统管理员。"
+        ]
+      },
+      "button": "返回首页"
+    },
+    "500": {
+      "title": "系统发生内部服务器错误",
+      "description": "系统目前无法正常运行<strong>（500错误）。</strong>我们的团队正在全力修复。",
+      "list": {
+        "title": "在此期间，您可以尝试：",
+        "description": "感谢您的理解与耐心等待。",
+        "content": [
+          "多次<strong>重新加载页面</strong>。",
+          "稍后<strong>重试</strong>。"
+        ]
+      },
+      "button": "重新加载"
+    },
+    "502": {
+      "title": "系统发生网关错误",
+      "description": "目前服务器之间的通信出现问题<strong>（502错误）。</strong>我们的团队正在全力修复。",
+      "list": {
+        "title": "在此期间，您可以尝试：",
+        "description": "感谢您的理解与耐心等待。",
+        "content": [
+          "多次<strong>重新加载页面</strong>。",
+          "稍后<strong>重试</strong>。"
+        ]
+      },
+      "button": "重新加载"
+    },
+    "504": {
+      "title": "系统已达到容量上限",
+      "description": "目前系统访问量激增，获取数据所需时间比平时更长<strong>（504错误）。</strong>我们的团队正在全力修复。",
+      "list": {
+        "title": "在此期间，您可以尝试：",
+        "description": "感谢您的理解与耐心等待。",
+        "content": [
+          "多次<strong>重新加载页面</strong>。",
+          "稍后<strong>重试</strong>。",
+          "使用其他功能。"
+        ]
+      },
+      "button": "重新加载"
+    },
+    "404_pages": {
+      "title": "此页面不存在",
+      "description": "您查找的页面可能已被移除、重命名或暂时不可用<strong>（404错误）。</strong>",
+      "list": {
+        "title": "请尝试以下操作：",
+        "description": "",
+        "content": [
+          "确认您输入的URL正确。",
+          "使用导航菜单返回您熟悉的页面。"
+        ]
+      },
+      "button": "返回首页"
+    },
+    "404_data": {
+      "title": "此数据不存在",
+      "description": "您查找的数据可能已被移除或暂时不可用<strong>（404错误）。</strong>",
+      "list": {
+        "title": "请尝试以下操作：",
+        "description": "",
+        "content": [
+          "确认您输入的URL正确。",
+          "使用导航菜单返回您熟悉的页面。"
+        ]
+      },
+      "button": "返回首页"
+    },
+    "connection": {
+      "title": "无网络连接",
+      "description": "您当前似乎处于离线状态。",
+      "list": {
+        "title": "请尝试以下操作：",
+        "description": "",
+        "content": [
+          "请检查网络连接后重试。",
+          "请检查设备的网络设置。"
+        ]
+      },
+      "button": "重新加载"
+    }
+  },
+  "modal_import_error": {
+    "title": "{{total}}行导入失败",
+    "description": "修正错误后，请重新导入该文件。",
+    "list": {
+      "title": "第{{row}}行"
+    }
+  },
+  "loading_popup": {
+    "title": "请稍候！",
+    "description": "正在处理您的请求"
+  },
+  "download_async_popup": {
+    "title": "正在处理您的请求",
+    "description": "请留意通知铃铛",
+    "action": "查看导出历史"
+  },
+  "modal_export_async_popup": {
+    "title": "正在处理您的请求",
+    "description": "请留意导出历史",
+    "action": "查看导出历史"
+  },
+  "up_to_abbr": "至",
+  "programs": "项目",
+  "item_selected": "项已选择",
+  "order": {
+    "type": {
+      "order": "订单",
+      "distribution": "分发",
+      "return": "退回",
+      "central_distribution": "中央分发",
+      "relocation": "调拨"
+    }
+  },
+  "date": {
+    "preset": {
+      "today": "今天",
+      "this": {
+        "week": "本周",
+        "month": "本月",
+        "year": "今年"
+      },
+      "last": {
+        "days": "最近{{day}}天",
+        "month": "上个月",
+        "months": "最近{{month}}个月",
+        "year": "去年"
+      }
+    }
+  },
+  "menu": {
+    "dashboard": {
+      "title": "仪表板",
+      "item": {
+        "inventory_overview": "库存概览",
+        "in_transit": "在途",
+        "stock_taking": "库存盘点",
+        "asset_ownership": "资产清单",
+        "download": "下载报告",
+        "storage_capacity": "冷藏容量",
+        "monitoring": "出入库监测",
+        "planning": "计划",
+        "stock": "库存",
+        "compliance_transaction_input": "出入库录入合规情况",
+        "transaction": {
+          "title": "出入库",
+          "item": {
+            "general": "常规出入库",
+            "detail": "出入库明细"
+          }
+        },
+        "consumed": {
+          "item": {
+            "asik": "SMILE与ASIK对比仪表板"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "title": "库存",
+      "item": {
+        "transaction": "出入库记录",
+        "reconciliation": "核对",
+        "stock": {
+          "view": "查看库存",
+          "opname": "库存盘点"
+        }
+      }
+    },
+    "order": {
+      "title": "订单",
+      "item": {
+        "list": "订单列表",
+        "ticketing": "事件报告"
+      }
+    },
+    "disposal": {
+      "title": "销毁",
+      "item": {
+        "view": "查看报废总数",
+        "distribution": "销毁运送",
+        "self": "自行销毁"
+      }
+    },
+    "report": {
+      "title": "报告",
+      "item": {
+        "monthly": "月度报告",
+        "yearly": "年度报告",
+        "stock_book": "库存账簿报表",
+        "activity": {
+          "title": "活动",
+          "item": {
+            "user": "用户活动",
+            "immunization": "免疫接种点活动",
+            "count_transaction": "出入库次数统计",
+            "adjust_stock": "增加/减少库存",
+            "reconciliation": "核对活动"
+          }
+        },
+        "inventory": {
+          "title": "库存",
+          "item": {
+            "supply_consumption": "供应与消耗",
+            "discard": "报废",
+            "stock": {
+              "abnormal": "异常库存",
+              "zero": "零库存",
+              "filling": "库存补充",
+              "availability": "库存可用情况"
+            }
+          }
+        },
+        "order": {
+          "title": "订单",
+          "item": {
+            "time": "订单响应时间",
+            "difference": "订单差异"
+          }
+        },
+        "asset": {
+          "title": "资产",
+          "item": {
+            "excursion": "温度异常"
+          }
+        },
+        "planning": {
+          "title": "计划",
+          "item": {
+            "annual": "年度计划"
+          }
+        }
+      }
+    },
+    "asset": {
+      "title": "资产清单",
+      "item": {
+        "temperature": "温度",
+        "inventory": "资产清单",
+        "storage_capacity_dashboard": "查看疫苗冷藏容量仪表板",
+        "capacity_annual_planning": "年度计划容量",
+        "healthcare": "医疗卫生机构",
+        "healthcare_hf": "医疗卫生机构",
+        "manufacture": "生产商"
+      }
+    },
+    "setting": {
+      "title": "设置",
+      "item": {
+        "about": "关于",
+        "user": "用户",
+        "activity": "活动",
+        "entity": "机构",
+        "material_volume": "物资体积",
+        "manufacturer": "生产商",
+        "communication_provider": "通信运营商",
+        "temperature_device": "远程温度监测设备（RTMD）",
+        "budget_source": "资金来源",
+        "stocktacking_period": "库存盘点周期",
+        "freeze_transaction": "冻结出入库",
+        "import_material_entity": "导入机构物资",
+        "asset": {
+          "model": "资产型号",
+          "vendor": "资产供应商",
+          "type": "资产类型"
+        },
+        "annual_planning": {
+          "title": "年度计划",
+          "item": {
+            "pusdatin_target": "Pusdatin目标主数据",
+            "national_ip": "国家使用指数（IP）主数据",
+            "group_target": "目标人群主数据",
+            "amount_of_giving": "接种剂次主数据"
+          }
+        },
+        "distance": "交接距离限制",
+        "waste_source_group": "废物来源组",
+        "partnership": "合作",
+        "healthcare_storage_location": "废物贮存位置",
+        "treatment_location": "处理位置",
+        "healthcare_partner": "医疗卫生机构合作方",
+        "third_party_partner": "第三方合作方",
+        "transport_vehicle": "运输车辆",
+        "user_operator": "操作员",
+        "user_setting": "用户",
+        "asset_dongle": "废物电子秤"
+      }
+    },
+    "home": {
+      "title": "仪表板"
+    },
+    "logistic_kesling": {
+      "title": "环境卫生物流"
+    },
+    "reporting": {
+      "title": "报告与分析",
+      "item": {
+        "transaction": "废物出入库",
+        "tracking": "废物追踪",
+        "waste_disposal": "废物运出跟踪",
+        "logbook": "台账",
+        "user_activity": "用户活动",
+        "transaction_monitoring": "废物产生量监测仪表板"
+      }
+    },
+    "waste": {
+      "title": "废物管理",
+      "item": {
+        "waste_hierarchy": "废物层级",
+        "waste_specification": "废物分类",
+        "waste_source": "废物来源",
+        "print_label": "打印标签",
+        "manual_scale": "手动称重审批",
+        "bast": "交接单（BAST）"
+      }
+    }
+  },
+  "notification": {
+    "title": "通知",
+    "no_data": "暂无通知",
+    "more": "查看更多",
+    "mark_all_as_read": "全部标记为已读",
+    "loading": "加载中…",
+    "error": "发生错误",
+    "refreshing": "刷新中…"
+  },
+  "titleHeader": "废物管理",
+  "waste_status": {
+    "IN_TEMPORARY_STORAGE": "暂存中",
+    "IN_COLD_STORAGE": "冷藏中",
+    "INTERNAL_LANDFILLED": "已内部填埋",
+    "INCINERATED": "已内部焚烧处理",
+    "INCINERATION_IN_PROCESS": "焚烧进行中",
+    "STERILISED": "已灭菌",
+    "STERILIZATION_IN_PROCESS": "灭菌中",
+    "IN_TRANSIT": "在途",
+    "HANDOVER_TO_TREATMENT": "已移交处理方",
+    "READY_FOR_TRANSPORT": "待运输",
+    "TRANSPORTATION_REQUEST_CREATED": "已创建运输申请",
+    "READY_FOR_TREATMENT": "待处理方处理",
+    "RECYCLED": "{{recycledEn}}",
+    "LANDFILLED": "{{landfilledEn}}",
+    "COLLECTED": "已收运",
+    "DISPOSED": "已处置",
+    "IN_THIRD_PARTY_STORAGE": "第三方贮存中"
+  },
+  "asset_type": {
+    "COLD_STORAGE": "冷藏设备",
+    "INCINERATOR": "焚烧炉",
+    "AUTOCLAVE": "高压灭菌器",
+    "SCALE": "电子秤"
+  },
+  "excel_filename": {
+    "logbook": "台账",
+    "recap_characteristics": "废物特性汇总",
+    "recap_waste_source": "废物来源汇总",
+    "recap_waste_bag": "废物袋汇总",
+    "waste_tracking_all": "废物追踪",
+    "waste_disposal": "废物出库追踪",
+    "user_activity": "用户活动",
+    "wastebag_monitoring_dashboard": "废物袋监测仪表板-{{typeInfo}}",
+    "partnership_vehicle": "运输车辆",
+    "params": {
+      "bag": "袋",
+      "weight": "重量"
+    }
+  },
+  "setting_latlong": {
+    "title": "经纬度确定教程"
+  },
+  "text_direction": {
+    "label": "文字方向",
+    "auto": "自动",
+    "ltr": "从左到右",
+    "rtl": "从右到左"
+  }
+}

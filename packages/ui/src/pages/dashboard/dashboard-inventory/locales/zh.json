@@ -1,0 +1,117 @@
+{
+  "title": {
+    "abnormal": "异常库存",
+    "availability": "库存可用情况",
+    "count": "增加/减少库存",
+    "filling": "库存补充",
+    "tabs": {
+      "all": "总览",
+      "entity": "机构",
+      "entity-material": "机构物资",
+      "location": "地区",
+      "material": "物资"
+    },
+    "all_reason": "全部",
+    "availability_duration": "可用时长百分比"
+  },
+  "description": {
+    "abnormal": "异常库存报告显示物资库存不正常的情况。异常情况（异常类型）分为三种：<br/>“<lt/> 最低库存”：该机构的可用库存数量低于最低库存限值。<br/>“<gt/> 最高库存”：该机构的可用库存数量高于最高库存限值。<br/>“缺货”：该机构的库存数量为0或已用完。",
+    "availability": "库存可用情况报告说明某一机构在特定时间段内可用物资的百分比。",
+    "count": "库存盘点报告说明库存盘点、增加库存和减少库存的出入库情况。库存盘点功能已停用，由增加库存和减少库存取代。\n报告中仍会显示库存盘点记录，以反映以往已发生的出入库。",
+    "filling": "库存补充报告显示库存从缺货恢复到正常水平所用的时长。正常库存是指当月库存高于最低限值且低于最高限值。"
+  },
+  "information": {
+    "abnormal": [
+      "<b>频次：</b>每项出入库发生异常的次数。",
+      "<b>时长：</b>特定时间段内异常情况的累计总时长，计算至出现使该异常状态改变的出入库为止。"
+    ],
+    "count": [
+      "<b>出入库类型：</b>共有3种：库存盘点、增加库存和减少库存（必选）。",
+      "<b>原因：</b>要显示/计算的原因选项；如未选择，则显示所有原因。"
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "期间"
+    },
+    "range": {
+      "label": "日期范围"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "level": {
+        "label": "KFA物资级别",
+        "placeholder": "请选择KFA物资级别"
+      },
+      "name": {
+        "label": "物资",
+        "placeholder": "请选择物资"
+      }
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "transaction_type": {
+      "label": "出入库类型",
+      "placeholder": "请选择出入库类型"
+    },
+    "reason": {
+      "label": "原因",
+      "placeholder": "请选择原因"
+    },
+    "information_type": {
+      "label": "信息类型",
+      "placeholder": "请选择信息类型"
+    }
+  },
+  "columns": {
+    "type": "类型",
+    "period": "期间",
+    "entity": "机构",
+    "location": "位置",
+    "no": "序号",
+    "material": "物资"
+  },
+  "data": {
+    "dayly": "每日",
+    "weekly": "每周",
+    "montly": "每月",
+    "frequency": "频次",
+    "duration": "时长（天）",
+    "material_level": {
+      "active_subtance": "产品模板"
+    },
+    "stock": {
+      "add": "增加库存",
+      "empty": "缺货"
+    },
+    "percent": {
+      "availability": "可用百分比",
+      "entity": "物资可用百分比",
+      "material": "机构可用百分比"
+    }
+  },
+  "stock": "库存",
+  "from_to": "从{{from}}至{{to}}",
+  "last_updated_at": "最后更新时间"
+}

@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "废物运出跟踪",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索废物组编号"
+      },
+      "date_range": {
+        "label": "日期范围",
+        "placeholder": "请选择日期范围"
+      },
+      "healthcare_facility_name": {
+        "label": "医疗卫生机构名称",
+        "placeholder": "请选择医疗卫生机构名称"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "waste_group_number": "废物组编号",
+      "healthcare_facility": "医疗卫生机构",
+      "weight": "废物重量（{{ unit }}）",
+      "third_party": "第三方",
+      "transport_officer": "运输人员",
+      "vehicle_number": "车牌号",
+      "pickup_time": "收运时间",
+      "drop_time": "运出时间",
+      "process_time": "处理时间",
+      "landfill_time": "填埋时间",
+      "recycle_time": "回收时间",
+      "action": "操作"
+    },
+    "column_detail": {
+      "waste_bag": "废物袋编号",
+      "waste_group": "废物组编号",
+      "waste_characteristic": "废物类型/类别/特性",
+      "weight": "废物重量（{{ unit }}）"
+    }
+  },
+  "modal": {
+    "title": "废物类别"
+  }
+}

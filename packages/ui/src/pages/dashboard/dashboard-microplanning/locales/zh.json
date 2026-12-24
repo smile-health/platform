@@ -1,0 +1,109 @@
+{
+  "title": {
+    "page": "微计划仪表板",
+    "tabs": {
+      "province": "省",
+      "regency": "市/县",
+      "subdistrict": "区",
+      "village": "村"
+    },
+    "dashboard": {
+      "chart": {
+        "chart": "图表",
+        "target": "目标",
+        "consumption": "消耗"
+      },
+      "table": "表格",
+      "appearance": "显示方式",
+      "target-consumption-age": "目标与消耗对比",
+      "target-consumption-vaccination": "目标与实际对比",
+      "distribution-coverage-achievement": "接种率完成情况分布",
+      "proportion-of-aefi": "AEFI（疑似预防接种异常反应）占比",
+      "total-target": "目标总数"
+    }
+  },
+  "subtitle": {
+    "dashboard": {
+      "target-consumption-age": "所显示的数据频次按年龄累计",
+      "target-consumption-vaccination": "所显示的数据频次按疫苗接种累计",
+      "distribution-coverage-achievement": "消耗除以目标的百分比",
+      "proportion-of-aefi": "所显示的数据频次按性别累计",
+      "total-target": "所显示的数据按目标人群和疫苗物资累计"
+    }
+  },
+  "data": {
+    "region": "地区",
+    "receipts": "接收",
+    "target": "目标",
+    "consumption": "消耗"
+  },
+  "column": {
+    "age": "年龄",
+    "vaccine": "疫苗",
+    "region": "地区",
+    "Bayi Baru Lahir": "新生儿",
+    "Bayi Baru Lahir/Surviving Infant": "新生儿/存活婴儿",
+    "Surviving Infant": "存活婴儿",
+    "Baduta": "2岁以下儿童",
+    "BIAS": "学校免疫接种月（BIAS）",
+    "group": {
+      "< 24 hours": "< 24小时",
+      "1 month old": "1月龄",
+      "0-1 month old": "0-1月龄",
+      "2 months old": "2月龄",
+      "3 months old": "3月龄",
+      "4 months old": "4月龄",
+      "9 months old": "9月龄",
+      "10 months old": "10月龄",
+      "12 months old": "12月龄",
+      "18 months old": "18月龄",
+      "Usia 7 tahun (Kelas 1)": "7岁（1年级）",
+      "Usia 8 tahun (Kelas 2)": "8岁（2年级）",
+      "Usia 11 tahun (Kelas 5)": "11岁（5年级）"
+    }
+  },
+  "form": {
+    "period": {
+      "label": "期间"
+    },
+    "target": {
+      "group": {
+        "label": "目标人群",
+        "placeholder": "请选择目标人群"
+      }
+    },
+    "gender": {
+      "label": "性别",
+      "placeholder": "请选择性别",
+      "options": {
+        "male": "男",
+        "female": "女"
+      }
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "city": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "sub-district": {
+      "label": "区",
+      "placeholder": "请选择区"
+    },
+    "village": {
+      "label": "村",
+      "placeholder": "请选择村"
+    },
+    "material": {
+      "label": "物资",
+      "placeholder": "请选择物资"
+    },
+    "batch": {
+      "label": "组别",
+      "placeholder": "请选择组别"
+    }
+  },
+  "close": "关闭"
+}

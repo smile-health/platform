@@ -1,0 +1,349 @@
+{
+  "list": {
+    "title": "物资设置",
+    "tab": {
+      "list": "机构列表",
+      "create": "添加机构"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索物资"
+      },
+      "activity": {
+        "label": "活动",
+        "placeholder": "请选择活动"
+      },
+      "hierarchical": {
+        "label": "层级"
+      },
+      "material_type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "material_level": {
+        "label": "物资级别",
+        "placeholder": "请选择物资级别",
+        "radio": {
+          "all": "全部",
+          "active_substance": "产品模板",
+          "trademark": "商品名物资",
+          "non_hierarchy": "无层级"
+        }
+      },
+      "program": {
+        "label": "项目",
+        "placeholder": "请选择项目"
+      },
+      "without_program": "无项目",
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "material_name": "物资名称",
+      "material_type": "物资类型",
+      "material_subtype": "物资子类型",
+      "updated_by": "更新人",
+      "managed_by_batch": "是否按批次管理？",
+      "activity_name": "活动名称",
+      "min_temperature": "最低温度",
+      "max_temperature": "最高温度",
+      "action": "操作",
+      "material_level": {
+        "label": "物资级别",
+        "kfa_93": "商品名物资",
+        "kfa_92": "产品模板",
+        "non_hierarchy": "无层级"
+      }
+    },
+    "options": {
+      "tag": "请选择标签",
+      "type": "请选择类型"
+    },
+    "action": {
+      "activate": {
+        "title": "启用"
+      },
+      "deactivate": {
+        "title": "停用"
+      }
+    },
+    "button": {
+      "add": "添加物资"
+    }
+  },
+  "title": {
+    "material": "物资",
+    "list": "物资列表",
+    "create": "添加物资",
+    "edit": "编辑物资"
+  },
+  "detail": {
+    "title": "物资详情",
+    "active_substance": "产品模板",
+    "active_substance_and_strength": "产品模板",
+    "trademark": "商品名物资",
+    "packaging": "包装",
+    "name": "物资名称",
+    "level": "物资级别",
+    "description": "描述",
+    "code": "物资代码",
+    "kfa_92_code": "产品模板KFA代码",
+    "kfa_93_code": "产品变体KFA代码",
+    "unit": {
+      "consumption": "使用单位",
+      "distribution": "分发单位",
+      "distribution_pieces": "每分发单位所含使用单位数量"
+    },
+    "retail": {
+      "price_min": "最低零售价",
+      "price_max": "最高零售价",
+      "validation": {
+        "max_greater_min": "最高零售价不能低于最低零售价",
+        "min_greater_max": "最低零售价不能高于最高零售价"
+      }
+    },
+    "temperature": {
+      "sensitive": "温度敏感",
+      "min": "最低温度",
+      "max": "最高温度",
+      "validation": {
+        "max_greater_min": "最高温度不能低于最低温度",
+        "min_greater_max": "最低温度不能高于最高温度"
+      }
+    },
+    "batch": "按批次管理",
+    "manufacture": "生产商",
+    "manufactured": "生产商",
+    "activity": "活动",
+    "material": {
+      "type": "物资类型",
+      "subtype": "物资子类型",
+      "companion": "配套物资",
+      "vaccine": "疫苗物资",
+      "sequence": "需要接种剂次"
+    },
+    "patient": "患者",
+    "stock": {
+      "adjust": "可增加/减少库存",
+      "entity": "可增加/减少库存的机构",
+      "role": "可增加/减少库存的角色"
+    },
+    "so_required": "必须进行库存盘点"
+  },
+  "action": {
+    "activate": {
+      "button": "启用",
+      "confirmation": "确定要启用此产品吗？"
+    },
+    "deactivate": {
+      "button": "停用",
+      "confirmation": "确定要停用此产品吗？"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "产品模板",
+    "trademark": "商品名物资",
+    "non_hierarchy": "无层级"
+  },
+  "form": {
+    "title": "物资信息",
+    "global_info": "全局信息",
+    "material_name": {
+      "label": "物资名称",
+      "placeholder": "物资名称",
+      "validation": {
+        "required": "物资名称为必填项"
+      }
+    },
+    "hierarchical": {
+      "label": "分类方法",
+      "placeholder": "分类方法",
+      "option": {
+        "yes": "KFA",
+        "no": "无分类"
+      },
+      "validation": {
+        "required": "分类方法为必填项"
+      }
+    },
+    "material_level": {
+      "label": "物资级别",
+      "placeholder": "物资级别",
+      "validation": {
+        "required": "物资级别为必填项"
+      },
+      "radio": {
+        "active_substance": "产品模板",
+        "trademark": "商品名物资"
+      }
+    },
+    "material_active_substance": {
+      "label": "物资产品模板",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "物资产品模板为必填项"
+      }
+    },
+    "kfa_93_code": {
+      "label": "产品变体KFA代码",
+      "placeholder": "例如：93766587",
+      "validation": {
+        "required": "产品变体KFA代码为必填项"
+      }
+    },
+    "kfa_92_code": {
+      "label": "产品模板KFA代码",
+      "placeholder": "例如：92766587",
+      "validation": {
+        "required": "产品模板KFA代码为必填项"
+      }
+    },
+    "material_code": {
+      "label": "物资代码",
+      "placeholder": "例如：123ABC",
+      "validation": {
+        "required": "物资代码为必填项"
+      }
+    },
+    "unit_of_consumption": {
+      "label": "使用单位",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "使用单位为必填项"
+      }
+    },
+    "unit_of_distribution": {
+      "label": "分发单位",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "分发单位为必填项"
+      }
+    },
+    "number_of_unit_consumption_per_unit_distribution": {
+      "label": "每分发单位所含使用单位数量",
+      "placeholder": "例如：1",
+      "validation": {
+        "required": "每分发单位所含使用单位数量为必填项"
+      }
+    },
+    "minimum_retail_price": {
+      "label": "最低零售价",
+      "placeholder": "例如：1000",
+      "validation": {
+        "required": "最低零售价为必填项"
+      }
+    },
+    "maximum_retail_price": {
+      "label": "最高零售价",
+      "placeholder": "例如：5000",
+      "validation": {
+        "required": "最高零售价为必填项"
+      }
+    },
+    "temperature_sensitive": {
+      "label": "温度敏感",
+      "placeholder": "温度敏感",
+      "validation": {
+        "required": "温度敏感为必填项"
+      }
+    },
+    "minimum_temperature": {
+      "label": "最低温度",
+      "placeholder": "例如：5",
+      "validation": {
+        "numeric": "最低温度只能为数字"
+      }
+    },
+    "maximum_temperature": {
+      "label": "最高温度",
+      "placeholder": "例如：15",
+      "validation": {
+        "numeric": "最高温度只能为数字",
+        "diff": "最高温度必须高于最低温度"
+      }
+    },
+    "material_type": {
+      "label": "物资类型",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "物资类型为必填项"
+      }
+    },
+    "material_subtype": {
+      "label": "物资子类型",
+      "placeholder": "请选择物资子类型"
+    },
+    "managed_by_batch": {
+      "label": "是否按批次管理？",
+      "placeholder": "按批次管理"
+    },
+    "description": {
+      "label": "描述",
+      "placeholder": "描述",
+      "validation": {
+        "required": "物资描述为必填项"
+      }
+    },
+    "manufacture": {
+      "label": "生产商",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "生产商为必填项"
+      }
+    },
+    "activity": {
+      "label": "活动",
+      "description": "需要患者数据的活动将显示“剂次”选项",
+      "placeholder": "搜索活动",
+      "is_sequence": "顺序",
+      "requires_patient_data": "需要患者数据",
+      "validation": {
+        "required": "活动为必填项"
+      },
+      "error": {
+        "not_found": "未找到活动"
+      }
+    },
+    "companion_material": {
+      "label": "配套物资",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "配套物资为必填项"
+      }
+    },
+    "add_remove_stock": {
+      "label": "增加/减少库存",
+      "validation": {
+        "required": "增加/减少库存为必填项"
+      }
+    },
+    "entity_type": {
+      "label": "机构类型",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "机构类型为必填项"
+      }
+    },
+    "role": {
+      "label": "请选择角色",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "角色为必填项"
+      }
+    },
+    "so_required": {
+      "label": "必须进行库存盘点"
+    }
+  },
+  "scroll_list": {
+    "title": "物资",
+    "description": "请先选择机构和出入库类型",
+    "column": {
+      "material_name": "物资名称",
+      "available_stock": "可用库存",
+      "current_stock": "当前库存"
+    }
+  }
+}

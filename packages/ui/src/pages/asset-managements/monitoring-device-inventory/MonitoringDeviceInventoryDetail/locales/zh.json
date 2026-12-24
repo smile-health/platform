@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "监测设备详情"
+  },
+  "section": {
+    "device_info": {
+      "title": "设备信息"
+    },
+    "operational_details": {
+      "title": "运行详情"
+    },
+    "entity": {
+      "title": "机构"
+    },
+    "budget": {
+      "title": "预算"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "运行资产与监测设备关联"
+    }
+  },
+  "button": {
+    "more_details": "更多详情"
+  },
+  "modal": {
+    "delete_confirmation": "确定要删除此设备吗？"
+  },
+  "data": {
+    "asset_name": "资产名称",
+    "serial_number": "序列号",
+    "device_status": "设备状态",
+    "operational_status": "运行状态",
+    "updated_by": "更新人",
+    "updated_at": "更新时间",
+    "created_by": "创建人",
+    "created_at": "创建时间"
+  }
+}

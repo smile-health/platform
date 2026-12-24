@@ -1,0 +1,118 @@
+{
+  "title": {
+    "page": "库存仪表板",
+    "expired_date": "有效期",
+    "month": "月份",
+    "province": "省",
+    "regency": "市/县",
+    "sort_by": "按{{type}}ID排序",
+    "stock": {
+      "number": "库存数量",
+      "by": "按{{title}}统计的库存",
+      "month": "各批次期末库存"
+    },
+    "entity": {
+      "main": "机构",
+      "tag": "机构标签",
+      "material": "物资机构",
+      "stock": "库存机构"
+    },
+    "material": "物资",
+    "kfa_material_level": "KFA物资级别：{{level}}"
+  },
+  "description": {
+    "stock": {
+      "remaining": "所显示的剩余库存数据按{{title}}累计",
+      "in_transit": "所显示的在途库存数据按{{title}}累计"
+    },
+    "information_month": "按各物资批次最后一次出入库的月份显示其期末库存数量。图表上的每个点代表该批次在所选时间范围内最后一次出入库当月的期末库存。"
+  },
+  "form": {
+    "date": {
+      "periode": {
+        "start": {
+          "label": "开始日期"
+        },
+        "end": {
+          "label": "结束日期"
+        }
+      },
+      "expired": {
+        "label": "有效期"
+      }
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "level": {
+        "label": "KFA物资级别",
+        "placeholder": "请选择KFA物资级别"
+      },
+      "name": {
+        "label": "物资名称",
+        "placeholder": "请选择物资名称"
+      }
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "information_type": {
+      "label": "信息类型"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "商品名物资"
+    },
+    "information_type": {
+      "remaining_stock": "剩余库存",
+      "in_transit_stock": "在途库存"
+    },
+    "default_activity": {
+      "routine": "常规免疫",
+      "ori": "疫情应对接种（ORI）"
+    }
+  },
+  "column": {
+    "province": "省",
+    "regency": "市/县",
+    "activity": "活动",
+    "material": "物资名称",
+    "unit": "单位",
+    "entity": {
+      "name": "机构名称",
+      "tag": "机构标签"
+    },
+    "batch": {
+      "code": "批号",
+      "expired": "批次有效期"
+    },
+    "stock": {
+      "remaining": "剩余库存总数",
+      "in_transit": "在途库存总数",
+      "min": "最低库存",
+      "max": "最高库存"
+    },
+    "no": "序号",
+    "kfa_level": "KFA级别"
+  }
+}

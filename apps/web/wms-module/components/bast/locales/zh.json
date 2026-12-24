@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "交接单（BAST）",
+    "filter": {
+      "handover_document": {
+        "search": {
+          "label": "搜索",
+          "placeholder": "搜索交接单（BAST）"
+        }
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "no_handover_document": "交接单（BAST）编号",
+      "entity_name": "机构名称",
+      "created_by": "创建人",
+      "handover_document": "交接单（BAST）",
+      "description": "描述",
+      "status": "状态",
+      "created_at": "提交日期",
+      "material_name": "物资名称",
+      "qty": "数量",
+      "material_id": "物资ID",
+      "action": "操作"
+    },
+    "action": {
+      "approve": "批准",
+      "reject": "拒绝",
+      "description": "确定要批准交接单（BAST）{{bast}}吗？"
+    }
+  },
+  "title": {
+    "handover_document": "交接单（BAST）",
+    "handover_document_list": "交接单（BAST）列表",
+    "handover_document_detail": "交接单（BAST）详情",
+    "handover_document_approval": "交接单（BAST）审批"
+  },
+  "bast_status": {
+    "PENDING": "待批准",
+    "APPROVED": "已批准",
+    "REJECTED": "已拒绝"
+  }
+}

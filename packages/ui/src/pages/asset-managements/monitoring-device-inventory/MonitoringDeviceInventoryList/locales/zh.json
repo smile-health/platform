@@ -1,0 +1,44 @@
+{
+  "page": {
+    "title": "监测设备列表"
+  },
+  "filter": {
+    "serial_number": {
+      "label": "序列号",
+      "placeholder": "按序列号搜索"
+    },
+    "manufacturer": {
+      "label": "生产商",
+      "placeholder": "请选择生产商"
+    },
+    "operational_status": {
+      "label": "设备运行状态",
+      "placeholder": "请选择设备运行状态"
+    },
+    "asset_relation": {
+      "label": "资产关联",
+      "placeholder": "请选择资产关联"
+    },
+    "device_status": {
+      "label": "设备状态",
+      "placeholder": "请选择设备状态"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "asset_model": {
+      "label": "资产型号",
+      "placeholder": "请选择资产型号"
+    }
+  },
+  "table": {
+    "title": "监测设备列表"
+  },
+  "button": {
+    "create": "添加监测设备"
+  },
+  "message": {
+    "import_success": "监测设备数据已导入"
+  }
+}

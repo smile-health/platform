@@ -3,6 +3,7 @@ import { createMiddleware } from "hono/factory";
 import momentTZ from "moment-timezone";
 import { ValidationError } from "../error.js";
 import i18n from "../i18n.js";
+import { SUPPORTED_LANGUAGES } from "../language.js";
 import { Event } from "../rabbitmq/type.js";
 
 declare module "hono" {
@@ -18,8 +19,7 @@ export class RequestMiddleware {
   async #setLanguage(c: Context) {
     let language: string =
       c.req.header("accept-language")?.toLowerCase() ?? "en";
-    const allowedLanguage: Array<string> = ["en", "id", "ar", "ru"];
-    const isAllowed = allowedLanguage.some((lang) => lang === language);
+    const isAllowed = SUPPORTED_LANGUAGES.some((lang) => lang === language);
     if (!isAllowed) {
       language = "en";
     }

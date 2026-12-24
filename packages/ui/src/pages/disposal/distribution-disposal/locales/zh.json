@@ -1,0 +1,213 @@
+{
+  "meta": "SMILE | 销毁运送",
+  "title": "销毁运送",
+  "sectionTitle": "销毁运送列表",
+  "create": "新建",
+  "tab": {
+    "all": "全部",
+    "vendor": "供货方",
+    "customer": "收货方"
+  },
+  "filter": {
+    "label": {
+      "activity": "活动",
+      "shipment_date": "运送日期",
+      "primary_vendor": "主要供货方",
+      "primary_health_care": "社区卫生中心（Puskesmas）",
+      "entity_tag": "机构标签",
+      "province": "省",
+      "city": "市/县",
+      "search": "销毁运送编号"
+    },
+    "placeholder": {
+      "activity": "请选择活动",
+      "shipment_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "primary_vendor": "请选择主要供货方",
+      "primary_health_care": "请选择社区卫生中心（Puskesmas）",
+      "entity_tag": "请选择机构标签",
+      "province": "请选择省",
+      "city": "请选择市/县",
+      "search": "搜索销毁运送编号",
+      "status": "全部"
+    },
+    "value": {
+      "status": [
+        "已发货",
+        "已完成",
+        "已取消"
+      ]
+    },
+    "status": {
+      "shipped": "已发货",
+      "fulfilled": "已完成",
+      "cancelled": "已取消"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "销毁运送编号",
+      "activity": "活动",
+      "total": "项目数",
+      "sender": "供货方",
+      "created_by": "创建人",
+      "receiver": "收货方",
+      "device_user": "用户设备",
+      "device_type": "设备类型",
+      "expired_date": "有效期",
+      "production_date": "生产日期",
+      "distribution_discard": "来自报废库存的运送",
+      "distribution_received": "来自接收库存的运送",
+      "shipped": "已发货",
+      "received": "已接收",
+      "quantity": "数量",
+      "material": "物资名称",
+      "stock_disposal": "报废总数",
+      "selection": "选择",
+      "material_info": "物资信息",
+      "batch_info": "批次信息",
+      "batch": {
+        "batch_code": "批号：{{value}}",
+        "stock_from_activity": "来源活动库存：{{value}}",
+        "production_date": "生产日期：{{value}}",
+        "manufacturer": "生产商：{{value}}",
+        "expired_date": "有效期：{{value}}",
+        "qty": "数量：{{value}}"
+      },
+      "stock_discard": "内部报废",
+      "stock_received": "外部报废",
+      "quantity_from_discard": "内部报废",
+      "quantity_from_received": "外部报废",
+      "total_discard": "报废总数"
+    }
+  },
+  "detail": {
+    "title": "销毁运送详情",
+    "meta": "SMILE | 销毁运送详情",
+    "disposal_shipment_status": "销毁运送状态",
+    "action": {
+      "download_memorandum": "下载记录单",
+      "received": "接收",
+      "cancel": "取消订单",
+      "receive_shipment": "接收运送",
+      "cancel_shipment": "取消运送",
+      "proceed_shipment": "继续运送",
+      "submit_comment": "提交评论",
+      "back_to_detail": "返回详情",
+      "batch_quantity": "批次数量",
+      "quantity": "数量",
+      "update_batch_quantity": "更新批次数量",
+      "update_quantity": "更新数量"
+    },
+    "info": {
+      "no": "销毁运送编号{{no}}",
+      "created": "由{{name}}于{{date}}创建",
+      "created_at": "创建时间",
+      "no_memorandum": "记录单编号"
+    },
+    "status_confirmation": {
+      "title": "取消销毁运送？",
+      "subtitle": "确定要将此销毁运送标记为已取消吗？取消后将无法继续处理。",
+      "submit": "发送",
+      "success_cancel": "销毁运送已取消"
+    },
+    "status_confirmation_receive": {
+      "title": "接收销毁运送？",
+      "subtitle": "将此销毁运送标记为已接收，即表示您确认实物数量和批号与应用中的记录一致。",
+      "submit": "发送",
+      "success_receive": "销毁运送接收已完成"
+    },
+    "customer_vendor": {
+      "customer": {
+        "title": "收货方",
+        "name": "收货方名称"
+      },
+      "vendor": {
+        "title": "供货方",
+        "name": "供货方名称"
+      }
+    },
+    "material": {
+      "title_detail": "物资详情",
+      "view_detail": "查看详情"
+    },
+    "comment": {
+      "title": "备注",
+      "placeholder": "请输入评论…",
+      "success_submit": "评论已提交",
+      "status_at_posting": "发布时的状态"
+    },
+    "receive_placeholder": "请输入接收数量",
+    "address": "地址",
+    "process_warning": "如果物品数量和批号不一致，请勿点击“接收运送”，并请向服务台报告",
+    "proceed_shipment": "继续运送",
+    "cancel_shipment": "取消运送",
+    "receive_shipment": "接收运送",
+    "back_to_detail": "返回详情"
+  },
+  "receive": {
+    "title": "接收确认",
+    "meta": "SMILE | 接收确认",
+    "description": "如果物品数量与批号不符，请勿点击接收，并向服务台报告",
+    "validation": {
+      "not_same": "数量必须与发送数量一致"
+    },
+    "success": "销毁运送已接收"
+  },
+  "form": {
+    "meta": "SMILE | 创建销毁运送",
+    "title": {
+      "detail": "运送详情",
+      "create": "创建销毁运送",
+      "batch_from": "来自{{activity}}的批次",
+      "detail_from": "来自{{activity}}的明细"
+    },
+    "label": {
+      "entity_receiver": "收货方",
+      "entity_sender": "供货方",
+      "activity": "选择活动",
+      "no_document": "销毁报告编号"
+    },
+    "placeholder": {
+      "entity_receiver": "请选择收货方",
+      "entity_sender": "请选择供货方",
+      "activity": "请选择活动",
+      "no_document": "请输入销毁报告编号"
+    },
+    "material": {
+      "title": "{{sender}}的物资",
+      "description": "点击复选框选择物资。所选物资将显示在下方的运送表格中",
+      "table_title": "运送表格",
+      "empty_detail": "请先填写完整运送详情",
+      "search": "搜索物资"
+    },
+    "validation": {
+      "qty": {
+        "unit": "数量必须是{{amount}}的倍数",
+        "amount": "数量必须大于0",
+        "max": "数量不能超过最大可退回数量",
+        "cannot_more_than": "数量不能超过{{amount}}",
+        "has_to_be_equal": "数量必须等于{{amount}}"
+      }
+    },
+    "add_other_activities": "从其他活动添加：",
+    "modal": {
+      "warning_item": "没有可保存的项目。请检查已添加的物资，并点击批次中的保存按钮以保存更改。"
+    },
+    "success": "销毁运送已创建",
+    "table": {
+      "column": {
+        "stock_discard": "内部报废",
+        "quantity_from_discard": "内部销毁运送数量",
+        "stock_received": "外部报废",
+        "quantity_from_received": "外部销毁运送数量"
+      }
+    }
+  },
+  "table_material": {
+    "column": {
+      "material": "物资名称",
+      "stock_disposal": "{{activity}}的库存",
+      "selection": "选择"
+    }
+  }
+}

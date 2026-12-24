@@ -1,0 +1,132 @@
+{
+  "list": {
+    "title": "资产类型",
+    "list": "资产类型设置",
+    "add": "添加资产类型",
+    "status": "资产类型状态",
+    "tab": {
+      "list": "资产类型列表",
+      "create": "添加资产类型"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索资产类型"
+      },
+      "program": {
+        "label": "项目",
+        "placeholder": "请选择项目"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "name": "资产类型名称",
+      "workspace": "项目",
+      "update_at": "更新时间",
+      "update_by": "更新人",
+      "action": "操作"
+    },
+    "import": {
+      "asset_type_cce": "冷链设备",
+      "asset_type_warehouse": "仓库"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "添加资产类型",
+      "detail": "资产类型详情",
+      "edit": "编辑资产类型"
+    },
+    "detail": {
+      "header": {
+        "asset_utilization": "资产用途",
+        "warning": "不允许更改。此资产类型已与资产型号关联。",
+        "detail": "详情"
+      },
+      "label": {
+        "name": "资产类型名称",
+        "description": "描述",
+        "last_updated_at": "最后更新时间",
+        "last_updated_by": "最后更新人",
+        "is_cce_equipment": "是否为冷链设备（CCE）？",
+        "is_warehouse": "是否为仓库？",
+        "temperature_threshold": "温度阈值",
+        "is_adjustable": "温度阈值是否可调整？",
+        "humidity_threshold": {
+          "label": "湿度阈值",
+          "min_humidity": "最低湿度",
+          "max_humidity": "最高湿度"
+        }
+      },
+      "placeholder": {
+        "name": "资产类型名称",
+        "description": "描述",
+        "temp_treshold_min": "例如：10",
+        "temp_treshold_max": "例如：20"
+      },
+      "validation": {
+        "max_greater_min": "最高温度必须大于或等于最低温度",
+        "min_greater_max": "最低温度必须小于或等于最高温度"
+      },
+      "is_warehouse": {
+        "label": "是否为仓库？",
+        "radio": {
+          "yes": "是",
+          "no": "否"
+        }
+      },
+      "is_cce_equipment": {
+        "label": "是否为冷链设备（CCE）？",
+        "radio": {
+          "yes": "是",
+          "no": "否"
+        }
+      },
+      "temperature_threshold": {
+        "label": "温度阈值",
+        "warning": "所选温度阈值提交后将无法取消勾选",
+        "column": {
+          "min_temperature": "最低温度",
+          "max_temperature": "最高温度"
+        }
+      },
+      "humidity_threshold": {
+        "label": "湿度阈值",
+        "warning": "所选湿度阈值提交后将无法取消勾选",
+        "column": {
+          "min_humidity": "最低湿度",
+          "max_humidity": "最高湿度"
+        }
+      },
+      "is_adjustable": {
+        "label": "温度阈值是否可调整？",
+        "radio": {
+          "yes": "是",
+          "no": "否"
+        }
+      }
+    },
+    "program": {
+      "title": "项目",
+      "without_program": "无项目"
+    }
+  },
+  "detail": {
+    "title": "资产类型详情"
+  },
+  "action": {
+    "delete": {
+      "button": "删除",
+      "confirmation": "确定要删除此资产类型吗？",
+      "description": "删除后无法恢复"
+    },
+    "activate": {
+      "confirmation": "确定要启用此资产类型吗？"
+    },
+    "deactivate": {
+      "confirmation": "确定要停用此资产类型吗？"
+    }
+  }
+}

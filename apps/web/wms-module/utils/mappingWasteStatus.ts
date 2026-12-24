@@ -1,5 +1,17 @@
 import i18n from '@/locales/i18n';
 
+const EN_TERMS = {
+  residue: 'Residue',
+  landfilled: 'Landfilled',
+  recycled: 'Recycled',
+};
+
+/** Isian `{{landfilledEn}}` dan `{{recycledEn}}`; bahasa lain memakai Inggris. */
+const STATUS_TERMS: Record<string, typeof EN_TERMS> = {
+  ru: { residue: 'Остаток', landfilled: 'Захоронено', recycled: 'Переработано' },
+  zh: { residue: '残余物', landfilled: '已填埋', recycled: '已回收利用' },
+};
+
 export const mapWasteStatus = (
   status: string,
   providerType?: string
@@ -10,10 +22,9 @@ export const mapWasteStatus = (
   let displayLandfilled = 'Ditimbus';
   let displayRecycled = 'Diterima Pemanfaat';
   let displayDisposed = 'Diterima Pembuangan Akhir';
-  const isRu = i18n.language === 'ru';
-  const residue = isRu ? 'Остаток' : 'Residue';
-  let displayLandfilledEn = isRu ? 'Захоронено' : 'Landfilled';
-  let displayRecycledEn = isRu ? 'Переработано' : 'Recycled';
+  const terms = STATUS_TERMS[i18n.language] ?? EN_TERMS;
+  let displayLandfilledEn = terms.landfilled;
+  let displayRecycledEn = terms.recycled;
 
   if (providerType) {
     switch (providerType) {
@@ -26,8 +37,8 @@ export const mapWasteStatus = (
       case 'TRANSPORTER_TREATMENT':
         displayLandfilled = 'Residu';
         displayRecycled = 'Residu';
-        displayLandfilledEn = residue;
-        displayRecycledEn = residue;
+        displayLandfilledEn = terms.residue;
+        displayRecycledEn = terms.residue;
         break;
       case 'TRANSPORTER_GOVERNMENT_WASTE_BANK':
         displayDisposed = 'Diolah Bank Sampah';

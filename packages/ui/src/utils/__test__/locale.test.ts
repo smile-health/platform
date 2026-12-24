@@ -1,4 +1,4 @@
-import { defaultPickerLocale, toIntlLocale } from '../locale'
+import { dashboardIntlLocale, defaultPickerLocale, isLanguageCode, toIntlLocale } from '../locale'
 
 describe('toIntlLocale', () => {
   it('forces Latin digits for Arabic', () => {
@@ -18,9 +18,31 @@ describe('defaultPickerLocale', () => {
   it('follows Arabic, keeps the old en-UK default otherwise', () => {
     expect(defaultPickerLocale('ar')).toBe('ar')
     expect(defaultPickerLocale('ru')).toBe('ru')
+    expect(defaultPickerLocale('zh-CN')).toBe('zh-CN')
+    expect(defaultPickerLocale('ja')).toBe('en-UK')
     expect(defaultPickerLocale('ar-SA')).toBe('ar-SA')
     expect(defaultPickerLocale('id')).toBe('en-UK')
     expect(defaultPickerLocale('en')).toBe('en-UK')
     expect(defaultPickerLocale(undefined)).toBe('en-UK')
+  })
+})
+
+describe('dashboardIntlLocale', () => {
+  it('uses the active language only when it is supported', () => {
+    expect(dashboardIntlLocale('id')).toBe('id-ID')
+    expect(dashboardIntlLocale('en')).toBe('en-US')
+    expect(dashboardIntlLocale('ar')).toBe('ar-u-nu-latn')
+    expect(dashboardIntlLocale('ru')).toBe('ru')
+    expect(dashboardIntlLocale('zh')).toBe('zh')
+    expect(dashboardIntlLocale('ja')).toBe('en-US')
+    expect(dashboardIntlLocale(undefined)).toBe('en-US')
+  })
+})
+
+describe('isLanguageCode', () => {
+  it('only accepts languages shown in the language menu', () => {
+    expect(['id', 'en', 'ar', 'ru', 'zh'].every(isLanguageCode)).toBe(true)
+    expect(isLanguageCode('ja')).toBe(false)
+    expect(isLanguageCode(null)).toBe(false)
   })
 })

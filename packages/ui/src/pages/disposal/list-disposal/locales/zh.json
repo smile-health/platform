@@ -1,0 +1,104 @@
+{
+  "meta": "SMILE | 报废总量",
+  "title": "报废总数",
+  "filter": {
+    "label": {
+      "activity": "活动",
+      "material_type": "物资类型",
+      "material_hirearchy": "产品模板",
+      "expired_date": "有效期",
+      "expired_from": "有效期从",
+      "expired_to": "有效期至",
+      "entity": "机构",
+      "entity_tag": "机构标签",
+      "province": "省",
+      "city": "市/县",
+      "primary_health_care": "社区卫生中心（Puskesmas）",
+      "primary_vendor": "主要供货方"
+    },
+    "placeholder": {
+      "activity": "搜索活动",
+      "material_type": "请选择物资类型",
+      "material": "请选择物资",
+      "expired_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "expired_from": "dd/mm/yyyy",
+      "expired_to": "dd/mm/yyyy",
+      "entity": "搜索机构名称",
+      "entity_tag": "请选择机构标签",
+      "province": "请选择省",
+      "city": "请选择市/县",
+      "primary_health_care": "请选择社区卫生中心（Puskesmas）",
+      "primary_vendor": "请选择主要供货方",
+      "batch": "请选择批次"
+    },
+    "button": {
+      "close_all_filters": "收起所有筛选"
+    },
+    "value": {
+      "material_type": [
+        "疫苗",
+        "耗材（BHP）"
+      ]
+    }
+  },
+  "table": {
+    "column": {
+      "si_no": "序号",
+      "enitity_name": "机构名称",
+      "stock_from_discard": "内部报废",
+      "stock_from_received": "外部报废",
+      "action": "操作",
+      "updated_at": "最后更新",
+      "activity_name": "活动",
+      "production_date": "生产日期",
+      "expired_date": "有效期",
+      "manufacture_name": "生产商名称"
+    },
+    "action": {
+      "detail": "详情",
+      "reason": "查看原因"
+    }
+  },
+  "modal": {
+    "batch_detail_title": "查看批次详情",
+    "batch_disposal_history": "报废历史",
+    "batch_total_shipment": "销毁运送总数",
+    "batch_total_self_disposal": "自行销毁总数"
+  },
+  "detail": {
+    "title": "报废详情",
+    "meta": "SMILE | 报废详情",
+    "entity": {
+      "title": "机构",
+      "name": "机构名称",
+      "address": "地址",
+      "updated_at": "更新时间"
+    },
+    "material": {
+      "title": "物资",
+      "active_ingredient": "产品模板物资",
+      "total_stock_disposal": "报废总数",
+      "stock_from_discard_transaction": "内部报废",
+      "stock_from_received_disposal": "外部报废",
+      "stock_from_discard": "内部报废",
+      "stock_from_received": "外部报废"
+    },
+    "trademark": {
+      "title": "商品名物资",
+      "table": {
+        "column": {
+          "sl_no": "序号",
+          "material": "物资",
+          "stock_from_discard": "内部报废",
+          "stock_from_received": "外部报废",
+          "updated_at": "更新时间",
+          "action": "操作",
+          "batch_info": "批次信息"
+        },
+        "action": {
+          "view_detail": "查看详情"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "title": {
+    "page": "用户活动",
+    "tab": {
+      "overview": "概览",
+      "entity": "按机构"
+    },
+    "type": {
+      "active": "活跃",
+      "inactive": "不活跃"
+    }
+  },
+  "export": "导出为{{type}}",
+  "empty": "暂无可显示的数据",
+  "percentage": "{b}：{d}%（{{total}}个机构中的{c}个）",
+  "form": {
+    "period": {
+      "label": "期间",
+      "placeholder": "请选择年月期间"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "name": {
+        "label": "物资",
+        "placeholder": "请选择物资"
+      }
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "show_customer_activity": {
+      "label": "显示收货方活动"
+    },
+    "customer_tag": {
+      "label": "收货方标签",
+      "placeholder": "请选择收货方标签"
+    }
+  },
+  "information": {
+    "title": "用户活动报表",
+    "description": "用户活动报表说明各机构在特定物资上的活跃程度。活跃程度依据机构在特定月份内的出库记录计算。",
+    "item": {
+      "chart": {
+        "title": "饼图数据",
+        "description": "活跃度根据筛选条件中所选物资的出库记录计算。机构在当月至少有一次出库，即计为活跃机构。图中绿色部分表示活跃机构，红色部分表示不活跃机构。"
+      },
+      "table": {
+        "title": "数据表",
+        "description": [
+          "每一行显示一个拥有筛选条件中所选物资的机构。",
+          "每个月份列显示该月的日期，所示数值为当天的出库次数。",
+          "活跃总天数是指至少有一次出库的天数。",
+          "不活跃总天数是指没有任何出库的天数。",
+          "总频次是指当月出库的累计次数。",
+          "平均频次等于总频次除以活跃天数，表示每个活跃日的平均出库次数。"
+        ]
+      }
+    }
+  },
+  "column": {
+    "entity": "机构",
+    "customer": "收货方机构",
+    "active": "活跃天数合计",
+    "inactive": "非活跃天数合计",
+    "frequency": {
+      "total": "总频次",
+      "average": "平均频次"
+    }
+  },
+  "yes": "是",
+  "no": "否",
+  "community_health_post": "社区卫生服务站（Posyandu）"
+}

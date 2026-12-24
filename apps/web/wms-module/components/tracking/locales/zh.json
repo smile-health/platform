@@ -1,0 +1,72 @@
+{
+  "list": {
+    "list": "废物追踪",
+    "waste_source": "按废物来源汇总",
+    "waste_bag": "按废物袋汇总",
+    "waste_characteristic": "按废物特性汇总",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索废物袋代码"
+      },
+      "date_range": {
+        "label": "日期范围",
+        "placeholder": "请选择日期范围"
+      },
+      "healthcare_facility_name": {
+        "label": "医疗卫生机构名称",
+        "placeholder": "请选择医疗卫生机构名称"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column_waste_source": {
+      "source_type": "废物来源类型",
+      "waste_source_name": "废物来源名称",
+      "total_waste_bag": "废物袋总数",
+      "total_weight_in_kgs": "总重量（{{ unit }}）"
+    },
+    "column_waste_bag": {
+      "waste_bag_code": "废物袋编码",
+      "healthcare_facility": "医疗卫生机构",
+      "carrier": "运输方",
+      "waste_treatment_facilitator": "废物处理方",
+      "waste_characteristic": "废物类型/类别/特性",
+      "waste_source": "废物来源",
+      "waste_in_date": "入库日期",
+      "storage_date_limit": "最长贮存期限（天）",
+      "status": "状态",
+      "weight_kg": "重量（{{ unit }}）",
+      "healthcare_facility_operator": "医疗卫生机构操作员",
+      "action": "操作"
+    },
+    "column_waste_characteristics": {
+      "healthcare_facility": "医疗卫生机构",
+      "waste_characteristic": "废物类型/类别/特性",
+      "waste_action": "后续处理",
+      "total_weight": "总重量（{{ unit }}）",
+      "average_weight": "日均重量（{{ unit }}）",
+      "total_bag": "废物袋总数（袋）",
+      "average_bag": "日均废物袋数（袋）"
+    },
+    "emptyDescription": "请选择废物追踪的日期范围"
+  },
+  "modal": {
+    "title": "历史记录",
+    "info": {
+      "transaction_code": "追踪代码",
+      "healthcare_facility": "医疗卫生机构名称",
+      "waste_characteristic": "废物特性"
+    },
+    "column": {
+      "updated_status": "状态更新日期",
+      "waste_action": "废物操作",
+      "waste_status": "废物状态"
+    }
+  },
+  "information": {
+    "title": "废物跟踪",
+    "description": "废物追踪用于监测和记录废物来源数据，包括废物袋总数和废物总重量。"
+  }
+}

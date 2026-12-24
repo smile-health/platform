@@ -1,0 +1,91 @@
+{
+  "title": "任务列表",
+  "add": "添加任务",
+  "list": {
+    "columns": {
+      "task_id": "任务ID",
+      "material_name": "物资名称",
+      "activity": "活动",
+      "national_ip": "国家使用指数（IP）",
+      "monthly_distribution": "每月分发",
+      "group_target": "目标人群",
+      "number_of_doses": "接种剂次",
+      "target_coverage": "目标覆盖率"
+    },
+    "all_province": "所有省",
+    "all_month": "所有月份"
+  },
+  "import": {
+    "description": "上传.xls或.xlsx文件（最大10MB）",
+    "success": "任务已导入",
+    "error": "导入任务失败"
+  },
+  "delete": {
+    "description": "确定要删除该任务吗？",
+    "success": "任务已删除",
+    "error": "删除任务失败"
+  },
+  "create": {
+    "success": "任务已添加",
+    "error": "添加任务失败"
+  },
+  "edit": {
+    "title": "编辑任务",
+    "success": "任务已编辑",
+    "error": "编辑任务失败"
+  },
+  "coverage": {
+    "title": "覆盖率详情",
+    "province": {
+      "list": "省列表",
+      "placeholder": "搜索省",
+      "name": "省名称"
+    }
+  },
+  "form": {
+    "material_util_index": "物资使用指数",
+    "amount_of_giving": {
+      "title": "接种剂次",
+      "add": "添加接种剂次",
+      "edit": "编辑接种剂次",
+      "invalid": "接种剂次不能小于1",
+      "confirmation": {
+        "cancel": {
+          "title": "确定要取消该接种剂次吗？",
+          "description": "接种剂次将不会保存"
+        }
+      }
+    },
+    "national_ip": {
+      "label": "国家使用指数（IP）",
+      "placeholder": "例如：1.00",
+      "invalid": "国家使用指数（IP）必须为小数，且最多保留3位小数",
+      "should_not_exceed_sku": "国家使用指数（IP）不能超过SKU",
+      "not_negative": "国家使用指数（IP）不能为负数"
+    },
+    "monthly_distribution": {
+      "invalid": "每月分发至少须选择1个月"
+    },
+    "select_all_month": "选择所有月份",
+    "group_target": {
+      "add": "添加目标人群",
+      "placeholder": "请选择目标人群",
+      "edit": "编辑目标人群"
+    },
+    "number_of_doses": {
+      "placeholder": "请输入接种剂次",
+      "edit": "编辑接种剂次"
+    },
+    "coverage": {
+      "label": "覆盖率",
+      "update": "更新覆盖率",
+      "add": "添加覆盖率",
+      "edit": "编辑覆盖率",
+      "placeholder": "请输入数量",
+      "saved": "已保存{{coverage}}/{{total}}个省",
+      "target": {
+        "invalid": "请输入1至100之间的百分比"
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "title": {
+    "page": "出入库监测仪表板",
+    "month": "月份",
+    "province": "省",
+    "regency": "市/县",
+    "receipts_by": "按{{title}}统计的接收",
+    "accept_return_by": "按{{title}}统计的退回接收",
+    "issues_by": "按{{title}}统计的分发",
+    "return_by": "按{{title}}统计的退回",
+    "consumption_by": "按{{title}}统计的消耗",
+    "discards_by": "按{{title}}统计的报废",
+    "number": "{{type}}数量",
+    "by": "按{{title}}统计的{{type}}",
+    "reason": "原因",
+    "transaction_reason": "出入库原因",
+    "transaction_by": "按{{section}}统计的出入库",
+    "transaction_by_type": "按{{section}}统计的{{type}}出入库",
+    "endpoint_transactions": "分发终端的出入库",
+    "order_transactions": "订单相关出入库",
+    "total_transactions": "出入库{{type}}合计",
+    "sort": {
+      "id": "按{{type}}ID排序",
+      "name": "按{{type}}名称排序",
+      "title": "按{{type}}标题排序"
+    },
+    "entity": {
+      "main": "机构",
+      "tag": "机构标签",
+      "complete": "全部机构"
+    },
+    "total": "合计",
+    "material": "物资"
+  },
+  "description": {
+    "page": [
+      {
+        "title": "分发",
+        "description": "上级机构根据订单编号向下级机构发送物资。"
+      },
+      {
+        "title": "分发接收",
+        "description": "根据订单编号确认已收到分发的物资。"
+      },
+      {
+        "title": "退回",
+        "description": "下级机构根据订单编号将物资退回上级机构。"
+      },
+      {
+        "title": "退回接收",
+        "description": "根据订单编号确认已收到退回的物资。"
+      },
+      {
+        "title": "末端分发",
+        "description": "为提供服务而向收货方机构分发的物资净额（末端分发总数减去退回）。"
+      },
+      {
+        "title": "报废",
+        "description": "报废是将已过期、损坏或破碎等不可使用的物资分离出来，并从有效库存中移除的出入库操作。"
+      },
+      {
+        "title": "增加库存",
+        "description": "增加库存是指将中央（APBN，国家预算）分发以外的物资计入库存的出入库操作，例如来自APBD（地方预算）或自行采购的物资，使库存记录与实际情况一致。"
+      },
+      {
+        "title": "减少库存",
+        "description": "减少库存是指因更正记录而减少库存物资数量的出入库操作。该操作须出示有效证明方可进行。"
+      }
+    ],
+    "information": "所显示的{{type}}数据按{{title}}累计"
+  },
+  "form": {
+    "period": {
+      "label": "期间"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "level": {
+        "label": "KFA物资级别",
+        "placeholder": "请选择KFA物资级别"
+      },
+      "name": {
+        "label": "物资名称",
+        "placeholder": "请选择物资名称"
+      }
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "transaction_type": {
+      "label": "出入库类型",
+      "placeholder": "请选择出入库类型"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "information_type": {
+      "label": "信息类型"
+    }
+  },
+  "data": {
+    "material_level": {
+      "active_subtance": "产品模板"
+    },
+    "information_type": {
+      "frequency": "频次",
+      "quantity": "数量"
+    },
+    "transaction_type": {
+      "receipts": "接收",
+      "accept_return": "接收退回",
+      "issues": "分发",
+      "return": "退回",
+      "consumption": "末端分发",
+      "discards": "报废",
+      "stock": {
+        "add": "增加库存",
+        "reduce": "减少库存"
+      }
+    }
+  },
+  "column": {
+    "province": "省",
+    "regency": "市/县",
+    "activity": "活动",
+    "material": "物资名称",
+    "manufacturer": "生产商名称",
+    "vendor": "供货方",
+    "customer": "收货方",
+    "created_at": "创建时间",
+    "transaction_type": "出入库类型",
+    "unit": "单位",
+    "total": "{{type}}总数",
+    "entity": {
+      "tag": "机构标签",
+      "id": "机构ID",
+      "name": "机构名称"
+    },
+    "batch": {
+      "code": "批号",
+      "expired": "批次有效期"
+    },
+    "no": "序号",
+    "material_level": "物资{{level}}"
+  }
+}

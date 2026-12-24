@@ -1,0 +1,123 @@
+{
+  "page": {
+    "title_create": "创建监测设备",
+    "title_edit": "编辑监测设备"
+  },
+  "section": {
+    "asset_specification": {
+      "title": "资产规格"
+    },
+    "operational_status": {
+      "title": "运行状态"
+    },
+    "entity": {
+      "title": "机构"
+    },
+    "budget": {
+      "title": "预算"
+    }
+  },
+  "field": {
+    "asset_type": {
+      "label": "资产类型",
+      "placeholder": "远程温度监测",
+      "validation": {
+        "required": "资产类型为必填项"
+      }
+    },
+    "asset_model": {
+      "label": "资产型号",
+      "placeholder": "请选择资产型号",
+      "validation": {
+        "required": "资产型号为必填项"
+      }
+    },
+    "manufacturer": {
+      "label": "生产商",
+      "placeholder": "请选择生产商",
+      "validation": {
+        "required": "生产商为必填项"
+      }
+    },
+    "vendor": {
+      "label": "供应商",
+      "placeholder": "请选择供应商",
+      "validation": {
+        "required": "供应商为必填项"
+      }
+    },
+    "communication_provider": {
+      "label": "通信运营商",
+      "placeholder": "请选择通信运营商",
+      "validation": {
+        "required": "通信运营商为必填项"
+      }
+    },
+    "serial_number": {
+      "label": "序列号",
+      "placeholder": "序列号",
+      "validation": {
+        "required": "序列号为必填项",
+        "max": "序列号不能超过255个字符"
+      }
+    },
+    "production_year": {
+      "label": "生产年份",
+      "placeholder": "请选择生产年份",
+      "validation": {
+        "required": "生产年份为必填项",
+        "max": "生产年份不能晚于当前年份",
+        "production_year_must_be_less_than_budget_year": "生产年份必须早于预算年度"
+      }
+    },
+    "operational_status": {
+      "label": "运行状态",
+      "placeholder": "请选择运行状态",
+      "validation": {
+        "required": "运行状态为必填项"
+      }
+    },
+    "entity": {
+      "label": "机构",
+      "placeholder": "请选择机构",
+      "validation": {
+        "required": "机构为必填项"
+      }
+    },
+    "contact_person": {
+      "label": "负责人{{number}}",
+      "placeholder": "请选择负责人",
+      "validation": {
+        "required": "负责人为必填项"
+      }
+    },
+    "phone_number": {
+      "label": "电话号码{{number}}",
+      "placeholder": "请输入电话号码",
+      "validation": {
+        "required": "电话号码为必填项"
+      }
+    },
+    "budget_year": {
+      "label": "预算年度",
+      "placeholder": "请选择预算年度",
+      "validation": {
+        "required": "预算年度为必填项",
+        "budget_year_must_be_greater_than_production_year": "预算年度必须晚于生产年份"
+      }
+    },
+    "budget_source": {
+      "label": "资金来源",
+      "placeholder": "请选择资金来源",
+      "validation": {
+        "required": "资金来源为必填项"
+      }
+    }
+  },
+  "api": {
+    "create_success": "监测设备已创建",
+    "update_success": "监测设备已更新",
+    "create_failed": "创建监测设备失败",
+    "update_failed": "更新监测设备失败"
+  }
+}

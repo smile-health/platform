@@ -1,0 +1,168 @@
+{
+  "title": {
+    "page": "资产权属清单仪表板",
+    "sub_title": "高效监测相关机构所拥有资产的数量、功能状况等信息。",
+    "expired_date": "有效期",
+    "month": "月份",
+    "province": "省",
+    "regency": "市/县",
+    "sort_by": "按{{type}}ID排序",
+    "total_asset": "资产总数",
+    "asset_ownership_by_entity": {
+      "total": "按{{type}}统计的资产权属总数",
+      "detail": "按{{type}}统计的资产权属详情"
+    },
+    "entity": {
+      "level": "机构级别",
+      "tag": "机构标签"
+    },
+    "tabs": {
+      "all": "全部",
+      "kemenkes": "卫生部",
+      "warehouse": "疫苗仓库",
+      "province": "省卫生厅",
+      "regency": "市/县卫生局",
+      "entity": "社区卫生中心（Puskesmas）",
+      "hospital": "医院/口岸卫生办公室/军队/警察"
+    },
+    "summary": {
+      "vaccine_refrigerator": "疫苗冰箱总数",
+      "freezer": "冷冻柜总数",
+      "cold_room": "冷藏库总数",
+      "freezer_room": "冷冻库总数",
+      "ultra_low_temperature": "超低温设备总数",
+      "total_asset": "资产总数"
+    }
+  },
+  "description": {
+    "stock": {
+      "remaining": "所显示的剩余库存数据按{{title}}累计",
+      "in_transit": "所显示的在途库存数据按{{title}}累计"
+    },
+    "information_month": "按各物资批次最后一次出入库的月份显示其期末库存数量。图表上的每个点代表该批次在所选时间范围内最后一次出入库当月的期末库存。"
+  },
+  "form": {
+    "status": {
+      "label": "是否已删除？",
+      "yes": "是",
+      "no": "否"
+    },
+    "ownership_status": {
+      "label": "权属状态",
+      "placeholder": "请选择权属状态",
+      "option": {
+        "owned": "自有",
+        "borrowed": "借用"
+      }
+    },
+    "power_availability": {
+      "label": "供电时长（每天）",
+      "placeholder": "请选择供电时长（每天）"
+    },
+    "communication_provider": {
+      "label": "通信运营商",
+      "placeholder": "请选择通信运营商"
+    },
+    "vendor": {
+      "label": "供应商",
+      "placeholder": "请选择供应商"
+    },
+    "capacity_data": {
+      "label": "容量数据",
+      "placeholder": "请选择容量数据",
+      "option": {
+        "exist": "有",
+        "not_exist": "无",
+        "need_clarification": "需要核实"
+      }
+    },
+    "budget_year": {
+      "label": "预算年度",
+      "placeholder": "请选择预算年度"
+    },
+    "asset_model": {
+      "label": "资产型号",
+      "placeholder": "请选择资产型号"
+    },
+    "asset_type": {
+      "label": "资产类型",
+      "placeholder": "请选择资产类型"
+    },
+    "working_status": {
+      "label": "运行状态",
+      "placeholder": "请选择运行状态"
+    },
+    "manufacture": {
+      "label": "生产商",
+      "placeholder": "请选择生产商"
+    },
+    "production_year": {
+      "label": "生产年份",
+      "placeholder": "请选择生产年份"
+    },
+    "date": {
+      "periode": {
+        "start": {
+          "label": "录入开始日期"
+        },
+        "end": {
+          "label": "录入结束日期"
+        }
+      },
+      "expired": {
+        "label": "有效期"
+      }
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "社区卫生中心（Puskesmas）",
+      "placeholder": "请选择社区卫生中心（Puskesmas）"
+    },
+    "information_type": {
+      "label": "信息类型"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "商品名物资"
+    },
+    "information_type": {
+      "remaining_stock": "剩余库存",
+      "in_transit_stock": "在途库存"
+    }
+  },
+  "column": {
+    "province": "省",
+    "regency": "市/县",
+    "activity": "活动",
+    "material": "物资名称",
+    "unit": "单位",
+    "entity": {
+      "name": "机构名称",
+      "tag": "机构标签"
+    },
+    "batch": {
+      "code": "批号",
+      "expired": "批次有效期"
+    },
+    "stock": {
+      "remaining": "剩余库存总数",
+      "in_transit": "在途库存总数",
+      "min": "最低库存",
+      "max": "最高库存"
+    },
+    "no": "序号",
+    "total": "合计"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "list": {
+    "list": "打印标签",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索废物来源/废物特性"
+      },
+      "activity": {
+        "label": "活动",
+        "placeholder": "请选择活动"
+      },
+      "hierarchical": {
+        "label": "层级"
+      },
+      "source_type": {
+        "label": "来源类型",
+        "placeholder": "请选择来源类型"
+      },
+      "material_type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "material_level": {
+        "label": "物资级别",
+        "placeholder": "请选择物资层级",
+        "radio": {
+          "all": "全部",
+          "active_substance": "产品模板",
+          "trademark": "商品名物资",
+          "non_hierarchy": "无层级"
+        }
+      },
+      "program": {
+        "label": "项目",
+        "placeholder": "请选择项目"
+      },
+      "without_program": "无项目",
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "select": "选择",
+      "source_type": "来源类型",
+      "waste_source_group": "废物来源组",
+      "waste_source": "废物来源",
+      "waste_classification": "废物分类",
+      "waste_characteristic": "废物特性",
+      "total_label": "标签数量",
+      "updated_at": "更新时间",
+      "updated_by": "更新人",
+      "print": "打印",
+      "action": "操作"
+    },
+    "options": {
+      "tag": "请选择标签",
+      "type": "请选择类型"
+    },
+    "action": {
+      "activate": {
+        "title": "启用"
+      },
+      "deactivate": {
+        "title": "停用"
+      }
+    },
+    "button": {
+      "add": "添加标签打印"
+    }
+  },
+  "title": {
+    "master_waste": "打印标签",
+    "list": "标签打印列表",
+    "create": "添加标签打印",
+    "edit": "编辑标签打印"
+  },
+  "detail": {
+    "title": "废物特性详情",
+    "waste_code": "废物代码",
+    "waste_characteristic": "废物特性",
+    "waste_bag_color": "废物袋颜色",
+    "use_cold_storage": "使用冷藏贮存",
+    "cold_storage_max_processing": "冷藏贮存最长时限",
+    "temporary_storage_min_processing": "暂存最短时限",
+    "temporary_storage_max_processing": "暂存最长时限",
+    "internal_treatment": "内部处理",
+    "third_party_treatment": "第三方处理",
+    "vehicle_type": "车辆类型",
+    "storage_rule": "贮存规则",
+    "created_at": "创建时间",
+    "created_by": "创建人",
+    "updated_at": "更新时间",
+    "updated_by": "更新人"
+  },
+  "action": {
+    "activate": {
+      "button": "启用",
+      "confirmation": "确定要启用此产品吗？"
+    },
+    "deactivate": {
+      "button": "停用",
+      "confirmation": "确定要停用此产品吗？"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "产品模板",
+    "trademark": "商品名物资",
+    "non_hierarchy": "无层级",
+    "print": "打印标签",
+    "explain_waste_classification": "废物分类说明"
+  },
+  "form": {
+    "source_type": {
+      "label": "来源类型",
+      "placeholder": "请选择来源类型",
+      "validation": {
+        "required": "来源类型为必填项"
+      }
+    },
+    "waste_source": {
+      "label": "废物来源",
+      "placeholder": "请选择废物来源",
+      "validation": {
+        "required": "废物来源为必填项"
+      }
+    },
+    "waste_type": {
+      "label": "废物类型",
+      "placeholder": "请选择废物类型",
+      "validation": {
+        "required": "废物类型为必填项"
+      }
+    },
+    "waste_group": {
+      "label": "废物类别",
+      "placeholder": "请选择废物类别",
+      "validation": {
+        "required": "废物类别为必填项"
+      }
+    },
+    "waste_characteristic": {
+      "label": "废物特性",
+      "placeholder": "请选择废物特性",
+      "validation": {
+        "required": "废物特性为必填项"
+      }
+    },
+    "total_number": {
+      "label": "打印总数",
+      "placeholder": "请输入打印总数",
+      "validation": {
+        "required": "总数为必填项"
+      }
+    }
+  },
+  "scroll_list": {
+    "title": "物资",
+    "description": "请先选择机构和出入库类型",
+    "column": {
+      "material_name": "物资名称",
+      "available_stock": "可用库存",
+      "current_stock": "当前库存"
+    }
+  },
+  "modal": {
+    "confirmation": "确认",
+    "description": "标签即将打印，请贴在显眼的位置",
+    "copies": "打印份数"
+  },
+  "message": {
+    "max_characteristics": "每次最多只能打印{{max}}种废物特性。"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "title": "新建中央分发",
+  "section": {
+    "detail": "订单详情",
+    "material": "{{form}}的物资",
+    "distribution_table": "中央分发表",
+    "batch": {
+      "list": "批次列表",
+      "add": "添加新批次",
+      "edit": "编辑批次"
+    }
+  },
+  "info": {
+    "confirmation": {
+      "reset": "确定要删除已填写的数据吗？",
+      "submit": "确定要保存这些数据吗？"
+    },
+    "material": {
+      "empty": "请先填写订单详情",
+      "available": "点击复选框以选择物资。所选物资将显示在下方的中央分发表中"
+    },
+    "empty": {
+      "title": "暂无数据",
+      "description": {
+        "material": "列表目前为空。请选择物资。",
+        "batch": "列表目前为空。请添加新批次"
+      }
+    },
+    "message": {
+      "new_distribution": "新中央分发"
+    }
+  },
+  "action": {
+    "save": "保存",
+    "remove": "移除",
+    "cancel": "取消",
+    "edit": "编辑",
+    "new_batch": "新批次",
+    "quantity": {
+      "batch": {
+        "add": "批次",
+        "update": "更新批次"
+      },
+      "non_batch": {
+        "add": "数量",
+        "update": "更新数量"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "供货方",
+      "placeholder": "请选择供货方",
+      "validation": {
+        "required": "供货方为必填项"
+      }
+    },
+    "customer": {
+      "label": "收货方",
+      "placeholder": "请选择收货方",
+      "validation": {
+        "required": "收货方为必填项"
+      }
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动",
+      "info": "仅显示该机构中仍处于启用状态的活动",
+      "validation": {
+        "required": "活动为必填项"
+      }
+    },
+    "delivery": {
+      "label": "交付类型",
+      "placeholder": "输入以搜索",
+      "validation": {
+        "required": "交付类型为必填项"
+      }
+    },
+    "date": {
+      "required": {
+        "label": "需求日期",
+        "validation": {
+          "invalid": "日期不能早于今天"
+        }
+      },
+      "expired": {
+        "label": "有效期",
+        "validation": {
+          "required": "有效期为必填项",
+          "expired_date_can_not_be_in_past": "有效期不能早于今天"
+        }
+      },
+      "production": {
+        "label": "生产日期",
+        "validation": {
+          "required": "生产日期为必填项"
+        }
+      }
+    },
+    "do": {
+      "label": "交货单（DO）编号",
+      "placeholder": "请输入交货单（DO）编号",
+      "validation": {
+        "required": "交货单（DO）编号为必填项"
+      }
+    },
+    "po": {
+      "label": "合同编号",
+      "placeholder": "请输入或从列表中选择",
+      "validation": {
+        "required": "合同编号为必填项"
+      }
+    },
+    "comment": {
+      "label": "备注",
+      "placeholder": "请输入备注"
+    },
+    "material": {
+      "search": {
+        "placeholder": "搜索物资"
+      },
+      "add": {
+        "placeholder": "添加物资"
+      }
+    },
+    "order_items": {
+      "validation": {
+        "required": "您尚未选择任何物资"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "批次数据不能为空"
+      },
+      "id": {
+        "label": "批号",
+        "placeholder": "请输入批号",
+        "validation": {
+          "required": "批号为必填项"
+        }
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "请输入数量",
+      "validation": {
+        "required": "数量为必填项",
+        "min": "数量不能小于0",
+        "pieces": "数量必须是{{value}}的倍数"
+      }
+    },
+    "price": {
+      "total": {
+        "placeholder": "请输入总价"
+      },
+      "unit": {
+        "placeholder": "单价/{{unit}}"
+      }
+    },
+    "manufacturer": {
+      "label": "生产商",
+      "placeholder": "请选择生产商",
+      "validation": {
+        "required": "生产商为必填项"
+      }
+    },
+    "plan": {
+      "year": {
+        "label": "预算年度",
+        "placeholder": "请选择预算年度",
+        "validation": {
+          "required": "预算年度为必填项"
+        }
+      },
+      "source": {
+        "label": "资金来源",
+        "placeholder": "请选择资金来源",
+        "validation": {
+          "required": "资金来源为必填项"
+        }
+      }
+    }
+  },
+  "column": {
+    "material_name": "物资名称",
+    "selection": "选择",
+    "batch_info": "批次信息",
+    "quantity": "数量",
+    "quantity_unit": "数量（单位：{{unit}}）",
+    "plan": {
+      "year": "预算年度",
+      "source": "资金来源"
+    },
+    "price": {
+      "total": "总价",
+      "unit": "单价/{{unit}}"
+    },
+    "action": "操作"
+  },
+  "label": {
+    "batch_code": "批号",
+    "manufacturer": "生产商",
+    "allocated": "已分配",
+    "plan": {
+      "year": "预算年度",
+      "source": "资金来源"
+    },
+    "date": {
+      "expired": "有效期",
+      "production": "生产日期"
+    },
+    "option": {
+      "create": "创建{{ value }}"
+    }
+  },
+  "validation": {
+    "batch_code_alread_exist": "该生产商下已存在相同批号",
+    "manufacturer_alread_exist": "无法添加相同生产商的新批次"
+  }
+}

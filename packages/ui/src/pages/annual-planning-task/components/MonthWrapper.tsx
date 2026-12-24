@@ -46,7 +46,13 @@ const MONTHS_RU = [
   'ДЕК',
 ]
 
-const MONTHS: Record<string, string[]> = { id: MONTHS_IN, ru: MONTHS_RU }
+const MONTHS_ZH = Array.from({ length: 12 }, (_, index) => `${index + 1}月`)
+
+const MONTHS: Record<string, string[]> = {
+  id: MONTHS_IN,
+  ru: MONTHS_RU,
+  zh: MONTHS_ZH,
+}
 
 type MonthlyWrapperProps = {
   values: number[]

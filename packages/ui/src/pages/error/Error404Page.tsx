@@ -1,9 +1,8 @@
 import React, { useEffect } from 'react'
 import CustomError from '#components/modules/CustomError'
+import { isLanguageCode } from '#utils/locale'
 import { useLoadingPopupStore } from '#store/loading.store'
 import { useTranslation } from 'react-i18next'
-
-const SUPPORTED_LANGUAGES = ['en', 'id', 'ar', 'ru']
 
 const Error404Page: React.FC = () => {
   const { loadingPopup, setLoadingPopup } = useLoadingPopupStore()
@@ -22,7 +21,7 @@ const Error404Page: React.FC = () => {
     // an unmatched URL (e.g. a stale link with a non-locale first segment) would
     // otherwise call changeLanguage with a code that has no translation bundle,
     // leaving every t() call below unable to resolve.
-    if (languageUrl && SUPPORTED_LANGUAGES.includes(languageUrl)) {
+    if (languageUrl && isLanguageCode(languageUrl)) {
       changeLanguage(languageUrl)
     }
   }, [language, languageUrl])

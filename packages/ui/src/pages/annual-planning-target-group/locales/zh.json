@@ -1,0 +1,57 @@
+{
+  "title": "目标人群",
+  "add": "添加目标人群",
+  "edit": "编辑目标人群",
+  "target_group": "目标人群",
+  "search_by_keyword": "按关键词搜索",
+  "message": {
+    "import_success": "目标人群数据已导入"
+  },
+  "toast": {
+    "create_and_activate_success": "目标人群已创建并启用",
+    "create_success": "目标人群已创建",
+    "update_and_activate_success": "目标人群已更新并启用",
+    "update_success": "目标人群已更新",
+    "activate_success": "目标人群已启用",
+    "deactivate_success": "目标人群已停用",
+    "change_status_failed": "更改目标人群状态失败",
+    "delete_success": "目标人群已删除"
+  },
+  "table": {
+    "target_group_name": "目标人群名称",
+    "group_name": "人群名称",
+    "year": "年份",
+    "type": "类型",
+    "age": "年龄",
+    "status": "数据状态",
+    "active": "启用",
+    "inactive": "停用",
+    "activate": "启用",
+    "deactivate": "停用"
+  },
+  "add_target_group": "添加目标人群",
+  "select_target_group": "请选择目标人群",
+  "age": "年龄",
+  "years": "岁",
+  "months": "个月",
+  "days": "天",
+  "from": "从",
+  "to": "至",
+  "from_to_age": "{{fromYear}}岁{{fromMonth}}个月{{fromDay}}天 - {{toYear}}岁{{toMonth}}个月{{toDay}}天",
+  "from_to_forever_age": "{{fromYear}}岁{{fromMonth}}个月{{fromDay}}天 - 无上限",
+  "validation": {
+    "month_max": "月数不能超过11；如需输入12，请直接填写1岁。",
+    "day_max": "天数不能超过29；如需输入30或31，请直接填写1个月。",
+    "cannot_greater_than_to": "起始年龄不能大于截止年龄"
+  },
+  "confirmation_activation": {
+    "description": "确定要{{status}}吗？",
+    "subdescription_activate": "此目标人群将会显示并可供使用。",
+    "description_deactivate": "此目标人群将不再显示，也无法使用。"
+  },
+  "confirmation_deletion": {
+    "description": "确定要删除此目标人群吗？",
+    "subdescription": "此操作无法撤销。"
+  },
+  "programs": "项目"
+}

@@ -1,0 +1,96 @@
+{
+  "last_login_info": "上次登录时间：{{info}}",
+  "via": "通过{{device}}",
+  "information_updated": "信息已更新",
+  "see_changes": "查看更改",
+  "title": {
+    "edit_profile": "编辑个人资料",
+    "edit_password": "修改密码",
+    "profile_detail": "用户信息",
+    "info_login_device": "用户活动信息",
+    "entity": "机构",
+    "history_change_data": "变更历史",
+    "workspace_entity_info": "项目和机构信息",
+    "profile_title": "我的账户",
+    "main_info": "主要信息",
+    "additional_info": "附加信息"
+  },
+  "button": {
+    "edit_profile": "编辑个人资料",
+    "edit_password": "修改密码"
+  },
+  "change_history": {
+    "firstname": "名字",
+    "lastname": "姓氏",
+    "gender": "性别",
+    "phone_number": "电话号码",
+    "password": {
+      "label": "密码",
+      "changed": "您的密码已于{{date}}更新"
+    }
+  },
+  "form": {
+    "label": {
+      "mobile_phone": "电话号码",
+      "email": "电子邮箱",
+      "password": "旧密码",
+      "new_password": "新密码",
+      "password_confirmation": "确认新密码",
+      "firstname": "名字",
+      "lastname": "姓氏",
+      "gender": "性别",
+      "date_of_birth": "出生日期",
+      "address": "地址"
+    },
+    "placeholder": {
+      "mobile_phone": "电话号码",
+      "email": "电子邮箱",
+      "password": "旧密码",
+      "new_password": "新密码",
+      "password_confirmation": "确认新密码",
+      "firstname": "名字",
+      "lastname": "姓氏",
+      "gender": "性别",
+      "address": "请输入地址"
+    },
+    "validation": {
+      "empty_field": "所有字段均为必填项。请填写当前密码、新密码和确认密码",
+      "empty_old_password": "旧密码为必填项",
+      "empty_new_password": "新密码为必填项",
+      "empty_confirmation_password": "确认密码为必填项",
+      "password_validation_text": "密码：至少8个字符，包含A-Z、a-z、0-9和符号，不含空格。",
+      "password_confirmation_validation": "新密码与确认密码不一致。",
+      "old_password_same_with_new": "新密码不能与当前密码相同",
+      "first_name_required": "名字为必填项",
+      "email_required": "电子邮箱为必填项",
+      "email": "电子邮箱格式无效",
+      "phone_number": "电话号码至少10位，且必须以08或628开头"
+    },
+    "message": {
+      "change_profile_success": "个人资料已更新"
+    }
+  },
+  "field": {
+    "firstname": "名字",
+    "lastname": "姓氏",
+    "username": "用户名",
+    "name": "名称",
+    "role": "角色",
+    "gender": "性别",
+    "birth_date": "出生日期",
+    "phone_number": "电话号码",
+    "address": "地址",
+    "last_login": "上次登录",
+    "last_device_access": "上次登录设备",
+    "entity": {
+      "name": "名称",
+      "address": "地址",
+      "type": "类型"
+    },
+    "workspace": {
+      "entity_name": "机构",
+      "entity_address": "机构地址",
+      "entity_type": "类型"
+    }
+  }
+}

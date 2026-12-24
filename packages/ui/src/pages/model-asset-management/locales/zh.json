@@ -1,0 +1,130 @@
+{
+  "list": {
+    "title": "资产型号设置",
+    "list": "资产型号设置",
+    "add": "添加资产型号",
+    "status": "资产型号状态",
+    "tab": {
+      "list": "资产型号列表",
+      "create": "添加资产型号"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索资产型号"
+      },
+      "asset_type": {
+        "label": "资产类型",
+        "placeholder": "请选择资产类型"
+      },
+      "manufacturer": {
+        "label": "生产商",
+        "placeholder": "请选择生产商"
+      },
+      "program": {
+        "label": "项目",
+        "placeholder": "请选择项目"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "name": "资产型号名称",
+      "type": "类型：{{ type }}",
+      "manufacturer": "生产商：{{ manufacturer }}",
+      "workspace": "项目",
+      "update_at": "更新时间",
+      "update_by": "更新人",
+      "action": "操作",
+      "asset_gross_capacity": "资产总容量（升）",
+      "asset_netto_capacity": "资产净容量（升）",
+      "capacity": "{{ 1st_value }}容量{{ 2nd_value }} "
+    },
+    "import": {
+      "model_asset_cce_with_pqs": "有PQS的资产型号",
+      "model_asset_cce_without_pqs": "无PQS的资产型号",
+      "model_asset_non_cce": "非冷链设备（CCE）资产型号",
+      "model_asset_warehouse": "仓库资产型号"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "添加资产型号",
+      "detail": "资产型号详情",
+      "edit": "编辑资产型号",
+      "capacity": "资产型号容量"
+    },
+    "detail": {
+      "capacity": {
+        "header": "容量",
+        "warning": "无法更改。该资产型号已与资产关联。",
+        "header_pqs": "WHO PQS容量",
+        "column": {
+          "gross_capacity": "总容量",
+          "net_capacity": "净容量",
+          "category": "类别"
+        }
+      },
+      "label": {
+        "name": "资产型号名称",
+        "type": "资产类型",
+        "manufacturer": "生产商",
+        "gross_capacity": "总容量（升）",
+        "netto_capacity": "净容量（升）",
+        "last_updated_at": "最后更新时间",
+        "last_updated_by": "最后更新人",
+        "pqs_code": "PQS代码",
+        "is_capacity_required": "是否需要容量数据？",
+        "add_more": "添加更多容量",
+        "asset_utilization": {
+          "label": "资产用途",
+          "is_warehouse": "仓库",
+          "is_cce": "冷链设备",
+          "other": "通用资产"
+        }
+      },
+      "placeholder": {
+        "name": "例如：检测仪器",
+        "type": "请选择类型",
+        "manufacturer": "请选择生产商",
+        "gross_capacity": "例如：3.14",
+        "netto_capacity": "例如：3.14",
+        "pqs_code": "请选择PQS代码"
+      },
+      "validation": {
+        "gross_capacity": {
+          "greater_than": "总容量必须大于净容量",
+          "min": "总容量必须大于{{ min }}"
+        },
+        "net_capacity": {
+          "less_than": "净容量必须小于总容量",
+          "min": "净容量必须大于{{ min }}"
+        },
+        "name": {
+          "duplicate": "资产型号名称已存在。如需继续保存，请选择其他资产类型和生产商。"
+        }
+      }
+    },
+    "program": {
+      "title": "项目",
+      "without_program": "无项目"
+    }
+  },
+  "detail": {
+    "title": "资产型号详情"
+  },
+  "action": {
+    "delete": {
+      "button": "删除",
+      "confirmation": "确定要删除该资产型号吗？",
+      "description": "删除后无法恢复"
+    },
+    "activate": {
+      "confirmation": "确定要启用该资产型号吗？"
+    },
+    "deactivate": {
+      "confirmation": "确定要停用该资产型号吗？"
+    }
+  }
+}

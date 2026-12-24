@@ -1,0 +1,78 @@
+{
+  "list": {
+    "title": "资产供应商设置",
+    "list": "资产供应商设置",
+    "add": "添加资产供应商",
+    "status": "资产供应商状态",
+    "tab": {
+      "list": "资产供应商列表",
+      "create": "添加资产供应商"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索资产供应商"
+      },
+      "program": {
+        "label": "项目",
+        "placeholder": "请选择项目"
+      },
+      "type": {
+        "label": "资产供应商类型",
+        "placeholder": "请选择类型"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "name": "资产供应商名称",
+      "type": "资产供应商类型",
+      "workspace": "项目",
+      "last_updated_at": "最后更新时间",
+      "last_updated_by": "最后更新人",
+      "action": "操作"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "添加资产供应商",
+      "detail": "资产供应商详情",
+      "edit": "编辑资产供应商"
+    },
+    "detail": {
+      "label": {
+        "name": "资产供应商名称",
+        "type": "资产供应商类型",
+        "description": "描述",
+        "last_updated_at": "最后更新时间",
+        "last_updated_by": "最后更新人"
+      },
+      "placeholder": {
+        "name": "资产供应商名称",
+        "type": "输入以搜索",
+        "description": "描述"
+      }
+    },
+    "program": {
+      "title": "项目",
+      "without_program": "无项目"
+    }
+  },
+  "detail": {
+    "title": "资产供应商详情"
+  },
+  "action": {
+    "delete": {
+      "button": "删除",
+      "confirmation": "确定要删除此资产供应商吗？",
+      "description": "删除后无法恢复"
+    },
+    "activate": {
+      "confirmation": "确定要启用此资产供应商吗？"
+    },
+    "deactivate": {
+      "confirmation": "确定要停用此资产供应商吗？"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "年度承诺与执行情况仪表板",
+  "information": {
+    "title": "年度承诺与执行情况",
+    "description": "承诺与执行情况用于监测卫生部为各省确定的物资分配承诺和缓冲库存在整个预算年度内的数量完成情况。"
+  },
+  "filter": {
+    "label": {
+      "year": "年份",
+      "material_type": "物资类型",
+      "material": "物资",
+      "contract_number": "合同编号"
+    },
+    "placeholder": {
+      "year": "请选择年份",
+      "material_type": "请选择物资类型",
+      "material": "请选择物资",
+      "contract_number": "请选择合同编号"
+    },
+    "default_value": {
+      "vaccine": "疫苗"
+    }
+  },
+  "box_title": {
+    "total_annual_needs": "年度需求总数",
+    "total_annual_commitment": "年度承诺总数",
+    "annual_requirements_and_remaining_stock": "年度需求与剩余库存",
+    "annual_commitment_vs_realization_national": "年度承诺与执行情况 - 国家级",
+    "realization_and_target": "执行情况与目标",
+    "annual_commitment_vs_realization_province": "年度承诺与执行情况 - 省级"
+  },
+  "box_description": {
+    "total_annual_needs": "根据年度计划数据得出的物资需求总数，综合考虑目标人群数量、每个目标的接种剂数、覆盖目标和使用指数。",
+    "total_annual_commitment": "所选年份内与供货方签订的所有合同的承诺总数。承诺数量为合同中规定的分配量与缓冲量之和。",
+    "annual_requirements_and_remaining_stock": "根据总需求、现有库存和消耗支出，显示物资需求的总体满足进度。",
+    "annual_commitment_vs_realization_national": "根据合同中载明的承诺数量，按分配和缓冲显示物资采购的总体执行进度。物资采购承诺数量以已批准的年度合同为依据，合同承诺数量按分配和缓冲显示。完成/执行数量是合同承诺中已发货的数量。未发货数量是合同载明的承诺数量与已执行的承诺数量之差。",
+    "realization_and_target": "按已发货的分配量和已发货的缓冲量显示物资采购的总体执行进度。未发货的承诺是指合同分配量中尚未发货的采购。",
+    "annual_commitment_vs_realization_province": "根据合同中载明的承诺数量，按分配和缓冲显示各省物资采购的执行进度。"
+  },
+  "label": {
+    "last_updated": "最后更新",
+    "regency_city": "市/县",
+    "stage": "阶段"
+  },
+  "columns": {
+    "province": "省",
+    "total_commitment": "承诺总数",
+    "central_buffer_receipt": "中央缓冲库存接收",
+    "allocation_shipped": "已发货分配量",
+    "allocation_not_shipped_yet": "未发货分配量",
+    "total_needs": "需求总数",
+    "no": "序号"
+  }
+}

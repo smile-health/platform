@@ -1,0 +1,121 @@
+{
+  "title": {
+    "response_time": "订单响应时间",
+    "order_difference": "订单差异",
+    "consumption_supply": "接收与分发",
+    "tabs": {
+      "all": "总览",
+      "entity": "机构",
+      "location": "地区",
+      "material": "物资"
+    },
+    "response_time_axis": "天"
+  },
+  "description": {
+    "response_time": "订单响应时间报告显示从收到订单到处理、发货和收货所需的时间（时长）。所需时间按<b>同一订单中从一个阶段到下一阶段</b>的平均值计算。",
+    "order_difference": "订单差异报告<b>对比</b>订单流程各阶段的数量/剂数。订单流程的阶段包括：<b>下单、建议、分配、发货和接收</b>。",
+    "consumption_supply": "<b>接收与分发对比</b>机构<b>收到的数量（接收）与发出的剂数（分发）</b>。"
+  },
+  "information": {
+    "response_time": [
+      "从下单到给出建议数量的平均时间：从收货方<b>创建</b>订单到供货方给出建议数量的平均时长。",
+      "从给出建议数量到分配的平均时间：从订单<b>给出建议数量</b>到供货方完成分配的平均时长。",
+      "从分配到发货的平均时间：<b>从订单</b>完成分配到供货方发货的平均时长。",
+      "从发货到接收的平均时间：<b>从订单</b>由供货方发货到收货方接收的平均时长。"
+    ],
+    "order_difference": [
+      "新订单：<b>对比</b>收货方订购的数量/剂数与系统建议的数量（使库存恢复到最高水平所需的数量）。",
+      "<b>建议数量：对比收货方订购的数量与供货方建议的数量。</b>",
+      "发货：<b>对比</b>收货方订购的数量与供货方发货的数量。",
+      "接收：<b>对比</b>供货方发货的数量与收货方接收的数量。"
+    ],
+    "consumption_supply": [
+      "<b>接收</b>包括所有类型的接收，例如分发接收、<b>从其他机构转入</b>以及<b>收货方退回</b>。",
+      "<b>分发</b>包括所有类型的发放，例如分发、<b>转移至其他机构、退回供货方</b>以及消耗。"
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "期间"
+    },
+    "range": {
+      "label": "日期范围"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "level": {
+        "label": "KFA物资级别",
+        "placeholder": "请选择KFA物资级别"
+      },
+      "name": {
+        "label": "物资",
+        "placeholder": "请选择物资"
+      }
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "information_type": {
+      "label": "信息类型",
+      "placeholder": "请选择信息类型"
+    },
+    "reason": {
+      "label": "原因",
+      "placeholder": "请选择原因"
+    }
+  },
+  "columns": {
+    "type": "类型",
+    "period": "期间",
+    "entity": "机构",
+    "location": "位置",
+    "no": "序号",
+    "material": "物资"
+  },
+  "data": {
+    "dayly": "每日",
+    "weekly": "每周",
+    "montly": "每月",
+    "material_level": {
+      "active_subtance": "产品模板"
+    },
+    "information_type": {
+      "shipping": "发货",
+      "receptions": "接收",
+      "new_order": "新订单",
+      "supply": "接收",
+      "issue": "发放"
+    },
+    "reason": {
+      "population_growth": "人口增长",
+      "plague": "疫情暴发",
+      "others": "其他",
+      "stock": {
+        "low": "库存不足",
+        "sufficient": "库存充足"
+      }
+    }
+  },
+  "from_to": "从{{from}}至{{to}}",
+  "last_updated_at": "最后更新时间"
+}

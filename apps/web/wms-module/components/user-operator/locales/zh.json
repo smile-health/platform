@@ -1,0 +1,36 @@
+{
+  "list": {
+    "list": "操作员用户",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索操作员"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "username": "用户名",
+      "healthcare_facility_consumer": "医疗卫生机构",
+      "action": "操作"
+    },
+    "button": {
+      "add": "添加操作员"
+    }
+  },
+  "title": {
+    "create": "创建操作员用户",
+    "edit": "编辑操作员用户"
+  },
+  "form": {
+    "operator": {
+      "label": "选择操作员用户名",
+      "placeholder": "请选择操作员"
+    },
+    "healthcare_facility": {
+      "label": "请选择医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    }
+  }
+}

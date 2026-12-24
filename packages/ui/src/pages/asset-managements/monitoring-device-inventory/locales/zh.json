@@ -1,0 +1,44 @@
+{
+  "monitoring_device": "监测设备",
+  "text": {
+    "online": "在线",
+    "offline": "离线"
+  },
+  "data": {
+    "asset_type": "资产类型",
+    "temperature_threshold": "温度阈值",
+    "asset_model_name": "资产型号名称",
+    "capacity": "容量",
+    "manufacturer": "生产商",
+    "vendor": "供应商",
+    "serial_number": "序列号",
+    "production_year": "生产年份",
+    "operational_status": "运行状态",
+    "entity": "机构",
+    "person_in_charge": "负责人",
+    "budget_year": "预算年度",
+    "budget_source": "资金来源",
+    "communication_provider": "通信运营商",
+    "device_status": "设备状态"
+  },
+  "table": {
+    "column": {
+      "no": "序号",
+      "asset_name": "资产名称",
+      "device_status": "设备状态",
+      "operational_status": "运行状态",
+      "updated_by": "更新人",
+      "action": "操作",
+      "operational_asset_name": "运行资产名称",
+      "sensor": "传感器",
+      "asset_temperature": "资产温度"
+    }
+  },
+  "field": {
+    "serial_number": {
+      "label": "序列号",
+      "placeholder": "请输入序列号",
+      "maxLength": 255
+    }
+  }
+}

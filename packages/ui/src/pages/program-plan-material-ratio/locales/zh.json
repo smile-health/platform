@@ -1,0 +1,32 @@
+{
+  "title": "比例",
+  "add": "添加配比",
+  "add_material_ratio": "添加物资配比",
+  "edit_material_ratio": "编辑物资配比",
+  "material_a": "物资A",
+  "material_b": "物资B",
+  "source_material": "来源物资",
+  "affected_material": "受影响物资",
+  "subtype": "子类型",
+  "select_subtype": "请选择子类型",
+  "select_material": "请选择物资",
+  "material": "物资",
+  "ratio_number": "配比数值",
+  "example_1": "例如：1",
+  "toast": {
+    "create_success": "物资配比已创建",
+    "update_success": "物资配比已更新",
+    "delete_success": "物资配比已删除"
+  },
+  "material_ratio": "物资配比",
+  "import": {
+    "description": "上传.xls或.xlsx文件（最大10MB）",
+    "success": "物资配比已导入",
+    "error": "导入物资配比失败"
+  },
+  "delete": {
+    "description": "确定要删除此物资配比吗？",
+    "success": "物资配比已删除",
+    "error": "删除物资配比失败"
+  }
+}

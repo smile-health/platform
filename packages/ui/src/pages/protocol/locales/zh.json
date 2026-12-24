@@ -1,0 +1,62 @@
+{
+  "title": {
+    "settings": "方案",
+    "search": "搜索方案"
+  },
+  "column": {
+    "name": "方案名称"
+  },
+  "action": {
+    "configure": {
+      "button": "详情与配置"
+    },
+    "deactivate": {
+      "button": "停用",
+      "success": "方案已停用"
+    },
+    "activate": {
+      "button": "启用",
+      "success": "方案已启用"
+    }
+  },
+  "detail": {
+    "title": "方案详情",
+    "material_activity": {
+      "title": "物资活动管理",
+      "search": "物资名称",
+      "relation": {
+        "add": {
+          "button": "添加关联",
+          "success": "关联已添加"
+        },
+        "material": {
+          "label": "物资",
+          "placeholder": "请选择物资"
+        },
+        "activity": {
+          "label": "活动",
+          "placeholder": "请选择活动"
+        },
+        "confirmation": {
+          "cancel": {
+            "title": "确定要取消此物资活动关联吗？",
+            "description": "取消后，您所做的更改将会丢失。是否继续？"
+          },
+          "delete": {
+            "title": "确认操作？",
+            "description": "确定要删除此物资吗？",
+            "success": "物资已删除"
+          },
+          "deactivate": {
+            "title": "确认操作？",
+            "description": "确定要停用此方案吗？"
+          },
+          "activate": {
+            "title": "确认操作？",
+            "description": "确定要启用此方案吗？"
+          }
+        }
+      }
+    }
+  }
+}

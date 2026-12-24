@@ -1,0 +1,198 @@
+{
+  "title": "出入库",
+  "transaction_list": "出入库记录",
+  "transaction_detail": "出入库详情",
+  "transaction_create": "新建出入库",
+  "filter": {
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material_type": {
+      "label": "物资类型",
+      "placeholder": "请选择物资类型"
+    },
+    "material": {
+      "label": "物资",
+      "placeholder": "请选择物资"
+    },
+    "transaction_type": {
+      "label": "出入库类型",
+      "placeholder": "请选择出入库类型"
+    },
+    "reason": {
+      "label": "原因",
+      "placeholder": "请选择原因"
+    },
+    "has_order": {
+      "label": "有订单",
+      "placeholder": "请选择是否有订单"
+    },
+    "order_type": {
+      "label": "订单类型",
+      "placeholder": "请选择订单类型"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "primary_vendor": {
+      "label": "主要供货方",
+      "placeholder": "请选择主要供货方"
+    },
+    "integrated_healthcare": {
+      "label": "社区卫生中心（Puskesmas）",
+      "placeholder": "请选择社区卫生中心（Puskesmas）"
+    },
+    "consumption_customer_tag": {
+      "label": "末端分发收货方标签",
+      "placeholder": "请选择末端分发收货方标签"
+    },
+    "consumption_customer": {
+      "label": "末端分发收货方",
+      "placeholder": "请选择末端分发收货方"
+    },
+    "material_kfa_level": {
+      "label": "KFA物资级别",
+      "placeholder": "请选择KFA物资级别"
+    }
+  },
+  "order_number": "订单编号",
+  "others": {
+    "active_substance_and_strength": "产品模板"
+  },
+  "has_order_options": {
+    "yes": "有订单",
+    "no": "无订单"
+  },
+  "order_type_options": {
+    "order": "订单",
+    "allocation": "分配",
+    "return": "退回",
+    "routine_allocation": "常规分配"
+  },
+  "columns": {
+    "si_no": "序号",
+    "entity_name": "机构名称",
+    "material": "物资信息",
+    "activity": "活动",
+    "opening_stock": "期初（剂/件）",
+    "transaction_type": "出入库类型",
+    "order_number": "订单编号",
+    "quantity": "数量（剂/件）",
+    "closing_stock": "期末（剂/件）",
+    "action": "操作",
+    "device_type": "设备",
+    "mobile_phone": "手机",
+    "web": "网页端",
+    "created_by": "创建人",
+    "view_batch": "查看批次",
+    "open_vial": "已开瓶",
+    "close_vial": "未开瓶",
+    "stock_history": "库存历史",
+    "created_at": "创建时间"
+  },
+  "batch_columns": {
+    "material_name": "物资名称",
+    "batch_from": "批次来自",
+    "patient": "患者",
+    "taken_from_activity_stock": "取自活动库存",
+    "batch_code": "批号",
+    "expired_date": "有效期",
+    "production_date": "生产日期",
+    "manufacturer": "生产商",
+    "actual_tranasction_date": "实际出入库日期",
+    "source_of_fund": "资金来源",
+    "budget_year": "预算年度",
+    "price": "价格",
+    "total_price": "总价",
+    "view_patient": "查看患者"
+  },
+  "patient_columns": {
+    "patient_from": "患者所属批号",
+    "identity_type": "证件类型",
+    "patient_id": "患者ID",
+    "nik": "NIK",
+    "passport": "护照",
+    "vaccination_method": "疫苗接种方法",
+    "vaccination_sequence": "疫苗接种剂次"
+  },
+  "list_transaction_create": {
+    "dispatching": "发放",
+    "discard": "报废",
+    "return_health_facilities": "退回",
+    "add_stock": "增加库存",
+    "reduce_stock": "减少库存",
+    "cancellation_of_discard": "取消报废",
+    "general_transaction": "常规出入库"
+  },
+  "detail": {
+    "vaccination": {
+      "title": "疫苗接种",
+      "alert_updated_by": "此出入库记录已由{{entityName}}于{{transactionDate}}更新",
+      "sequence": "接种剂次",
+      "age_at_vaccination": "接种时年龄",
+      "material_status": "物资状态",
+      "disease_history": "疾病史",
+      "type": "类型",
+      "method": "方法"
+    },
+    "side_effect": {
+      "title": "疑似预防接种异常反应（KIPI）历史",
+      "reaction": "反应",
+      "at": "时间",
+      "add": {
+        "title": "添加疑似预防接种异常反应（KIPI）报告",
+        "button_add": "添加疑似预防接种异常反应（KIPI）",
+        "reaction_type": {
+          "label": "接种后反应",
+          "placeholder": "请选择反应",
+          "error": "接种后反应为必填项"
+        },
+        "other_reaction": {
+          "label": "其他反应",
+          "placeholder": "请输入其他反应",
+          "error": "其他反应为必填项"
+        },
+        "actual_reaction_date": {
+          "label": "实际反应日期",
+          "placeholder": "请选择实际反应日期",
+          "error": {
+            "required": "实际反应日期为必填项",
+            "invalid": "实际反应日期必须在接种日期至接种后30天之间"
+          }
+        },
+        "success": "疑似预防接种异常反应（KIPI）报告已添加"
+      }
+    },
+    "patient_identity": {
+      "title": "患者身份信息",
+      "number": "证件号码",
+      "nik": "NIK",
+      "passport": "护照",
+      "fullname": "姓名",
+      "gender": "性别",
+      "date_of_birth": "出生日期",
+      "current_age": "当前年龄",
+      "status": "婚姻状况",
+      "province": "省",
+      "regency": "市/县",
+      "district": "村/区",
+      "last_education": "最高学历",
+      "occupation": "职业",
+      "religion": "宗教",
+      "ethnicity": "民族",
+      "phone_number": "电话号码",
+      "residential_address": "居住地址",
+      "registered_address": "户籍地址"
+    },
+    "disease_history": {
+      "title": "疾病史和预防",
+      "dengue": {
+        "has_dengue_question": "患者以前是否患过登革热？",
+        "last_time_dengue_question": "患者最近一次患登革热是什么时候？",
+        "has_vaccination_question": "患者是否曾自愿接种过预防该疾病的疫苗？"
+      }
+    }
+  }
+}

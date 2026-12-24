@@ -1,0 +1,123 @@
+{
+  "list": {
+    "list": "生产商资产管理",
+    "tab": {
+      "list": "机构列表",
+      "create": "添加机构"
+    },
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索资产型号"
+      },
+      "asset_type": {
+        "label": "资产类型",
+        "placeholder": "请选择资产类型"
+      },
+      "manufacture": {
+        "label": "生产商",
+        "placeholder": "请选择生产商"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "asset_type": "资产类型",
+      "manufacture": "生产商",
+      "asset_model": "资产型号",
+      "description": "备注",
+      "updated_at": "更新时间",
+      "updated_by": "更新人",
+      "action": "操作"
+    },
+    "options": {
+      "tag": "请选择标签",
+      "type": "请选择类型"
+    },
+    "action": {
+      "activate": {
+        "title": "启用"
+      },
+      "deactivate": {
+        "title": "停用"
+      }
+    },
+    "button": {
+      "add": "添加生产商资产"
+    }
+  },
+  "title": {
+    "manufacture": "生产商资产",
+    "list": "生产商资产列表",
+    "create": "生产商资产",
+    "edit": "编辑生产商资产"
+  },
+  "detail": {
+    "title": "废物特性详情",
+    "waste_code": "废物代码",
+    "waste_characteristic": "废物特性",
+    "waste_bag_color": "废物袋颜色",
+    "use_cold_storage": "使用冷藏贮存",
+    "cold_storage_max_processing": "最长冷藏时间",
+    "temporary_storage_min_processing": "最短暂存时间",
+    "temporary_storage_max_processing": "最长暂存时间",
+    "internal_treatment": "内部处理",
+    "third_party_treatment": "第三方处理",
+    "vehicle_type": "车辆类型",
+    "storage_rule": "贮存规则",
+    "created_at": "创建时间",
+    "created_by": "创建人",
+    "updated_at": "更新时间",
+    "updated_by": "更新人"
+  },
+  "action": {
+    "activate": {
+      "button": "启用",
+      "confirmation": "确定要启用此产品吗？"
+    },
+    "deactivate": {
+      "button": "停用",
+      "confirmation": "确定要停用此产品吗？"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "产品模板",
+    "trademark": "商品名物资",
+    "non_hierarchy": "无层级"
+  },
+  "form": {
+    "asset_type": {
+      "label": "资产类型",
+      "placeholder": "请选择资产类型",
+      "validation": {
+        "required": "资产类型为必填项"
+      }
+    },
+    "manufacture": {
+      "label": "生产商名称",
+      "placeholder": "请选择生产商名称",
+      "validation": {
+        "required": "生产商为必填项"
+      },
+      "description": "您可以选择已有的生产商，也可以新建。请先输入公司名称，如果未找到，将出现创建“所输入名称”的选项。"
+    },
+    "model": {
+      "label": "型号",
+      "placeholder": "请输入型号"
+    },
+    "description": {
+      "label": "描述",
+      "placeholder": "请输入描述"
+    }
+  },
+  "scroll_list": {
+    "title": "物资",
+    "description": "请先选择机构和出入库类型",
+    "column": {
+      "material_name": "物资名称",
+      "available_stock": "可用库存",
+      "current_stock": "当前库存"
+    }
+  }
+}

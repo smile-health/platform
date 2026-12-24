@@ -1,0 +1,75 @@
+{
+  "title": {
+    "index": "用户设置",
+    "add": "添加用户",
+    "edit": "编辑用户",
+    "list": {
+      "index": "用户列表",
+      "management": "用户管理"
+    },
+    "user": "用户",
+    "detail": "用户详情",
+    "details": "详情",
+    "status": "用户状态"
+  },
+  "column": {
+    "username": "用户名",
+    "fullname": "姓名",
+    "role": "角色",
+    "firstname": "名字",
+    "lastname": "姓氏",
+    "location": "位置",
+    "email": "电子邮箱",
+    "entity": {
+      "index": "机构",
+      "name": "机构名称",
+      "address": "机构地址",
+      "type": "类型",
+      "tag": "标签"
+    },
+    "mobile_phone": "电话号码",
+    "birthdate": "出生日期",
+    "gender": "性别",
+    "view_only": "仅查看",
+    "last": {
+      "login": "上次登录",
+      "device": "上次登录设备"
+    },
+    "status": "状态",
+    "action": "操作"
+  },
+  "filter": {
+    "search": {
+      "label": "搜索",
+      "placeholder": "搜索用户名"
+    },
+    "type": {
+      "label": "类型",
+      "placeholder": "请选择类型"
+    },
+    "role": {
+      "label": "角色",
+      "placeholder": "请选择角色"
+    },
+    "status": {
+      "label": "状态",
+      "placeholder": "请选择状态",
+      "active": "启用",
+      "inactive": "停用"
+    },
+    "button": {
+      "search": "搜索"
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "button": "启用",
+      "question": "确定要启用此项吗？"
+    },
+    "deactivate": {
+      "button": "停用",
+      "question": "确定要停用此项吗？",
+      "description": "该用户将无法再访问SMILE。"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "创建销毁指令"
+  },
+  "section": {
+    "detail_form": {
+      "title": "销毁详情"
+    },
+    "select_material": {
+      "title": "物资",
+      "title_in_entity": "{{entity}}的物资",
+      "instruction": "请先填写销毁详情",
+      "description": "点击复选框以选择物资。所选物资将显示在下方的销毁表中"
+    },
+    "disposal_table": {
+      "title": "销毁表"
+    },
+    "batch_qty_drawer": {
+      "title": "批次数量"
+    },
+    "add_batch_qty": {
+      "title": "添加批次数量"
+    }
+  },
+  "table": {
+    "column": {
+      "activity": "活动",
+      "si_no": "序号",
+      "material_name": "物资名称",
+      "material_info": "物资信息",
+      "stock_qty_on": "{{activity}}的库存",
+      "selection": "选择",
+      "total_discard": "报废总数",
+      "quantity": "数量",
+      "action": "操作",
+      "batch_info": "批次信息",
+      "production_date": "生产日期",
+      "manufacturer": "生产商",
+      "expired_date": "有效期",
+      "discard_from_internal": "内部报废",
+      "disposal_instruction_qty_from_internal": "内部销毁指令数量",
+      "discard_from_external": "外部报废",
+      "disposal_instruction_qty_from_external": "外部销毁指令数量"
+    }
+  },
+  "field": {
+    "discard_qty": {
+      "validation": {
+        "max_qty": "数量不能超过最大可退回数量"
+      }
+    },
+    "received_qty": {
+      "validation": {
+        "max_qty": "数量不能超过最大可退回数量"
+      }
+    },
+    "bast_no": {
+      "label": "交接单编号",
+      "placeholder": "请输入交接单编号"
+    },
+    "comment": {
+      "label": "备注",
+      "placeholder": "请输入评论…"
+    }
+  },
+  "form": {
+    "activity": {
+      "info": "仅显示该机构中仍处于启用状态的活动"
+    },
+    "validation": {
+      "stock_at_least_one_qty": "没有可保存的项目。请检查已添加的物资，并点击批次中的保存按钮以保存更改。",
+      "qty_unit": "数量必须是{{amount}}的倍数"
+    }
+  },
+  "button": {
+    "add_batch_quantity": "批次数量",
+    "add_quantity": "数量",
+    "update_batch_quantity": "更新批次数量",
+    "update_quantity": "更新数量",
+    "submit_confirmation": "提交"
+  },
+  "api": {
+    "create_success": "销毁指令已创建"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "title": {
+    "page": "温度监测仪表板",
+    "sub_title": "温度监测仪表板最多可显示1个月的数据。",
+    "number_of_cold_storages": "冷藏设备数量",
+    "number_of_rtmds": "RTMD数量"
+  },
+  "form": {
+    "date": {
+      "label": "日期",
+      "placeholder": "请选择日期范围"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "city": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "entity": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "asset_model": {
+      "label": "资产型号",
+      "placeholder": "请选择资产型号"
+    }
+  },
+  "summary": {
+    "total": "合计",
+    "relation_to_rtmd": "已关联RTMD",
+    "online": "在线",
+    "last_updated_at": "最后更新时间：{{time}}",
+    "cold_storages_info": {
+      "total": "在SMILE应用中登记的冷藏设备数量。该数字不包括被动式冷藏设备（冷藏箱和疫苗携带箱）。",
+      "relation_to_rtmd": "在SMILE应用中登记，并按用户更新的设置与远程温度监测设备（RTMD）相连的主动式冷藏设备（冰箱、冰箱和冷冻柜、冰箱/冷冻柜、冷冻柜和冷冻库）数量。"
+    },
+    "rtmds_info": {
+      "total": "在SMILE应用中登记的RTMD数量。",
+      "online": "温度记录已成功发送至SMILE应用的RTMD数量。"
+    }
+  },
+  "filter": {
+    "active": {
+      "start_date": "开始日期",
+      "end_date": "结束日期"
+    }
+  },
+  "rtmd_status": {
+    "title": "RTMD状态",
+    "info": "根据所选时间段内是否有温度记录发送至SMILE应用，将RTMD状态分为在线/离线。如果RTMD在该时间段内没有任何温度记录，则视为离线。",
+    "online": "在线",
+    "offline": "离线"
+  },
+  "offline_duration": {
+    "title": "日均离线时长",
+    "info": "在线RTMD的平均离线时长（无温度记录）。",
+    "less_than_one_hour": "< 1小时",
+    "one_to_ten_hours": "1-10小时",
+    "more_than_ten_hours": "> 10小时",
+    "x_axis": "数据发送日期",
+    "y_axis": "日均离线时长（小时）",
+    "number_of_rtmd": "RTMD数量",
+    "hours_unit": "小时"
+  },
+  "temperature_excursion": {
+    "title": "温度异常",
+    "info": "温度异常是指温度偏离疫苗贮存推荐温度范围的事件，推荐范围分为2°C至8°C和-25°C至-15°C。温度异常根据RTMD发送的温度读数记录与各类贮存设备的理想/推荐温度比较得出。\n\n温度异常分为：\n高于范围：温度高于8°C，或冷冻温度高于-15°C。冷冻温度进一步分为：\n• 高于-15°C至-0.5°C；\n• 高于-0.5°C。\n低于范围：温度低于2°C，或低于-15°C。2°C至8°C温度范围进一步分为：\n• -0.5°C至低于2°C；\n• 低于-0.5°C",
+    "filter": {
+      "duration": {
+        "label": "温度异常时长",
+        "less_than_one_hour": "< 1小时",
+        "one_to_ten_hours": "1-10小时",
+        "more_than_ten_hours": "> 10小时"
+      },
+      "temperature_range": {
+        "label": "温度范围",
+        "placeholder": "请选择温度范围",
+        "2_to_8": "2°C至8°C",
+        "minus_25_to_minus_15": "-25°C至-15°C"
+      },
+      "certification_status": {
+        "label": "冷藏设备认证状态"
+      },
+      "who_pqs": {
+        "who_pqs": "WHO PQS",
+        "non_who_pqs": "非WHO PQS"
+      },
+      "reset": "重置",
+      "hint": "点击下方图表中的任一颜色类别，可查看详细数据。"
+    },
+    "charts": {
+      "excursion_episodes": {
+        "title": "温度异常事件数",
+        "subtitle": "按异常类别和年度周次",
+        "info": "按类别和年度周次统计的温度异常事件数或频次。",
+        "y_axis": "事件数"
+      },
+      "cold_storages_excursion": {
+        "title": "发生温度异常的冷藏设备数量",
+        "subtitle": "按异常类别和年度周次",
+        "info": "按类别和年度周次统计的发生温度异常的冷藏设备数量。",
+        "y_axis": "冷藏设备数量"
+      },
+      "excursion_by_type": {
+        "title": "温度异常事件数",
+        "subtitle": "按冷藏设备类型",
+        "info": "按冷藏设备类型统计的各类温度异常事件数或频次。"
+      },
+      "entities_excursion": {
+        "title": "机构数量",
+        "subtitle": "冷藏设备发生温度异常的机构",
+        "info": "按温度异常类别统计的冷藏设备发生温度异常的机构数量。"
+      },
+      "readings_distribution": {
+        "title": "温度读数状态分布",
+        "subtitle": "按省",
+        "info": "RTMD发送的温度读数各状态的平均时长分布。根据温度读数记录，状态分为正常和异常（按各推荐温度范围的温度异常类别细分）。离线状态是指RTMD没有温度读数记录的时长。",
+        "tooltip": {
+          "cold_storages_count": "冷藏设备数量：{{count}}",
+          "facilities_count": "机构数量：{{count}}"
+        }
+      },
+      "legend": {
+        "below": "低于-0.5°C",
+        "between": "-0.5°C至2°C",
+        "above": "高于8°C",
+        "above_minus_half": "高于-0.5°C",
+        "normal": "正常（2°C至8°C）",
+        "offline": "离线"
+      }
+    }
+  },
+  "charts": {
+    "week": "第{{week}}周",
+    "temp_range": "{{min}}°C至{{max}}°C"
+  }
+}

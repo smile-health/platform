@@ -2,10 +2,10 @@
 // Dorong terjemahan dari repo ke Tolgee. Tanpa --apply hanya menampilkan rencana.
 //
 //   TOLGEE_URL=https://translation.badr.co.id TOLGEE_PROJECT_ID=... TOLGEE_API_KEY=... \
-//   node scripts/i18n-push.mjs --target web|backend --lang ru|en --backup <dir> [--apply]
+//   node scripts/i18n-push.mjs --target web|backend --lang ru|zh|en --backup <dir> [--apply]
 //
 //   web      isi dari berkas locale repo (namespace sama dengan i18n-pull.mjs)
-//   backend  ru: i18n-import/backend-ru.json (semua key project backend)
+//   backend  ru, zh: i18n-import/backend-<lang>.json (semua key project backend)
 //            en: i18n-import/backend-en-fixes.json (hanya perbaikan terpilih; teks en
 //            backend di Tolgee lebih baru daripada packages/lib/lang/en.json)
 //
@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url'
 import { findEnFiles, flatten, namespaceFor } from './i18n-pull.mjs'
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const WRITABLE = ['ru', 'en']
+const WRITABLE = ['ru', 'zh', 'en']
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(repoRoot, file), 'utf8'))
 const idOf = (ns, key) => `${ns ?? ''}\u0001${key}`
 
@@ -55,7 +55,7 @@ const main = async () => {
   const backupDir = opt('--backup')
   const { TOLGEE_URL, TOLGEE_PROJECT_ID, TOLGEE_API_KEY } = process.env
   if (!['web', 'backend'].includes(target) || !WRITABLE.includes(lang) || !backupDir)
-    throw new Error('Pakai: --target web|backend --lang ru|en --backup <dir> [--apply]')
+    throw new Error('Pakai: --target web|backend --lang ru|zh|en --backup <dir> [--apply]')
   if (!TOLGEE_URL || !TOLGEE_PROJECT_ID || !TOLGEE_API_KEY)
     throw new Error('Set TOLGEE_URL, TOLGEE_PROJECT_ID dan TOLGEE_API_KEY')
 
@@ -104,12 +104,28 @@ const main = async () => {
   fs.writeFileSync(backup, JSON.stringify([...before.values()]))
   console.log(`cadangan: ${backup}`)
 
-  for (const c of changes)
-    await api('/translations', 'PUT', {
-      key: c.key,
-      ...(c.namespace ? { namespace: c.namespace } : {}),
-      translations: { [lang]: c.text },
-    })
+  // Tolgee membatasi laju dengan memutus koneksi (HTTP 444): jeda kecil per key,
+  // lalu coba lagi dengan jeda yang makin panjang. Menulis ulang teks yang sama aman.
+  const delay = Number(opt('--delay') ?? 60)
+  const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+  const put = async (c, attempt = 0) => {
+    try {
+      await api('/translations', 'PUT', {
+        key: c.key,
+        ...(c.namespace ? { namespace: c.namespace } : {}),
+        translations: { [lang]: c.text },
+      })
+    } catch (err) {
+      if (attempt >= 5) throw err
+      await sleep(5000 * (attempt + 1))
+      await put(c, attempt + 1)
+    }
+  }
+  for (const [i, c] of changes.entries()) {
+    await put(c)
+    if ((i + 1) % 500 === 0) console.log(`${i + 1}/${changes.length}`)
+    await sleep(delay)
+  }
 
   const after = await dump()
   const left = plan(wantedTexts(target, lang), after, lang).changes.length

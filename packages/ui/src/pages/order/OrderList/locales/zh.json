@@ -1,0 +1,76 @@
+{
+  "title": "订单列表",
+  "tab": {
+    "all": "全部",
+    "vendor": "供货方",
+    "customer": "收货方"
+  },
+  "create": {
+    "title": "新建",
+    "order": "订单",
+    "distribution": "分发",
+    "return": "退回",
+    "central": "中央分发",
+    "relocation": "调拨"
+  },
+  "form": {
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "date_range": {
+      "label": "日期范围"
+    },
+    "order_number": {
+      "label": "订单编号",
+      "placeholder": "请输入订单编号"
+    },
+    "status": {
+      "label": "状态",
+      "placeholder": "请选择状态"
+    },
+    "delivery": {
+      "label": "交付类型",
+      "placeholder": "请选择交付类型"
+    },
+    "type": {
+      "label": "订单类型",
+      "placeholder": "请选择订单类型"
+    },
+    "integration_type": {
+      "label": "集成类型",
+      "placeholder": "请选择集成类型"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "district": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "primary": {
+      "vendor": {
+        "label": "主要供货方",
+        "placeholder": "请选择主要供货方"
+      },
+      "health_care": {
+        "label": "社区卫生中心（Puskesmas）",
+        "placeholder": "请选择社区卫生中心（Puskesmas）"
+      }
+    }
+  },
+  "column": {
+    "order_number": "订单编号",
+    "activity": "活动",
+    "vendor": "供货方",
+    "created": "创建人",
+    "customer": "收货方",
+    "device": "设备类型",
+    "action": "操作"
+  }
+}

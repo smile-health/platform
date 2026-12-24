@@ -1,0 +1,24 @@
+{
+  "show_report": "显示报表",
+  "all_regions": "所有地区",
+  "export_as": "导出为{{format}}",
+  "empty": "暂无可显示的数据",
+  "close": "关闭",
+  "last_updated_at": "最后更新时间",
+  "sort": {
+    "asc": "升序",
+    "desc": "降序"
+  },
+  "data": {
+    "entity_tag": {
+      "province": "省卫生厅",
+      "regency": "市/县卫生局",
+      "primary_health_care": "社区卫生中心（Puskesmas）",
+      "hospital": "医院"
+    },
+    "activity": {
+      "routine": "常规免疫"
+    }
+  },
+  "info": "信息"
+}

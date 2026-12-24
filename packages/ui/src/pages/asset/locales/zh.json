@@ -1,0 +1,55 @@
+{
+  "asset_temperature": "资产温度",
+  "asset_temperature_list": "资产温度列表",
+  "columns": {
+    "asset_name": "资产名称",
+    "asset_type": "资产类型",
+    "show_logger_temperature": "显示温度记录仪数据",
+    "manufacture": "生产商",
+    "relation": "关联",
+    "working_status": "运行状态",
+    "entity_tag": "机构标签",
+    "temperature_filter": "温度筛选",
+    "asset_model": "资产型号",
+    "temperature": "温度",
+    "view_temperature": "查看温度",
+    "device_status": "设备状态",
+    "online": "在线",
+    "offline": "离线",
+    "connected": "已连接",
+    "disconnected": "已断开"
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "疫苗冰箱",
+    "cold_room": "冷藏库",
+    "freezer": "冷冻柜"
+  },
+  "relationship": {
+    "with_relation": "有关联",
+    "without_relation": "无关联"
+  },
+  "temperature_logger": {
+    "normal": "正常",
+    "above_maximum": "高于最大值",
+    "below_minimum": "低于最小值"
+  },
+  "asset_temperature_detail": "资产温度详情",
+  "detail": {
+    "asset_type": "资产类型",
+    "production_year": "生产年份",
+    "maintainer": "维护方",
+    "asset_status": "资产状态",
+    "temperature_threshold": "温度阈值",
+    "asset_temperature": "资产温度",
+    "change_status": "更改状态",
+    "asset_logger_name": "资产/记录仪名称",
+    "asset_logger_relation": "资产与记录仪关联",
+    "sensor": "传感器",
+    "logger": "记录仪",
+    "from_date": "开始日期",
+    "to_date": "结束日期",
+    "date": "日期",
+    "status": "状态",
+    "cold_chain_equipment_status": "冷链设备状态"
+  }
+}

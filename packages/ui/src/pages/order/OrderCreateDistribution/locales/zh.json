@@ -1,0 +1,150 @@
+{
+  "title": "新建分发",
+  "section": {
+    "detail": "订单详情",
+    "material": "{{form}}的物资",
+    "distribution_table": "分发表",
+    "batch": "批次列表"
+  },
+  "info": {
+    "confirmation": {
+      "reset": "确定要删除已填写的数据吗？",
+      "submit": "确定要保存这些数据吗？"
+    },
+    "material": {
+      "empty": "请先填写订单详情",
+      "available": "点击复选框以选择物资。所选物资将显示在下方的分发表中"
+    },
+    "empty": {
+      "title": "暂无数据",
+      "description": {
+        "material": "列表目前为空。请选择物资。",
+        "stock": "列表目前为空。请从其他活动调取库存"
+      }
+    },
+    "message": {
+      "new_distribution": "新分发"
+    }
+  },
+  "action": {
+    "save": "保存",
+    "remove": "移除",
+    "quantity": {
+      "batch": {
+        "add": "批次数量",
+        "update": "更新批次数量"
+      },
+      "non_batch": {
+        "add": "数量",
+        "update": "更新数量"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "供货方",
+      "placeholder": "请选择供货方",
+      "validation": {
+        "required": "供货方为必填项"
+      }
+    },
+    "customer": {
+      "label": "收货方",
+      "placeholder": "请选择收货方",
+      "validation": {
+        "required": "收货方为必填项"
+      }
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动",
+      "info": "仅显示该机构中仍处于启用状态的活动",
+      "other": "从其他活动调取库存",
+      "validation": {
+        "required": "活动为必填项"
+      }
+    },
+    "date": {
+      "label": "需求日期",
+      "validation": {
+        "invalid": "日期不能早于今天"
+      }
+    },
+    "comment": {
+      "label": "备注",
+      "placeholder": "请输入备注"
+    },
+    "material": {
+      "search": {
+        "placeholder": "搜索物资"
+      },
+      "add": {
+        "placeholder": "添加物资"
+      }
+    },
+    "status": {
+      "placeholder": "请选择状态"
+    },
+    "order_items": {
+      "validation": {
+        "required": "您尚未选择任何物资"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "批次数据不能为空",
+        "empty": "数量不能为空"
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "请输入数量",
+      "validation": {
+        "required": "数量为必填项",
+        "min": "数量不能小于0",
+        "multiple": "数量必须是{{value}}的倍数",
+        "max": "输入数量不能超过可用库存"
+      }
+    },
+    "order_stock_status": {
+      "validation": {
+        "required": "物资状态为必填项"
+      }
+    }
+  },
+  "column": {
+    "material": {
+      "name": "物资名称",
+      "info": "物资信息",
+      "status": "物资状态"
+    },
+    "selection": "选择",
+    "stock": {
+      "activity": "{{activity}}的库存",
+      "available": "可用库存总数",
+      "info": "库存信息"
+    },
+    "batch_info": "批次信息",
+    "activity": "活动",
+    "quantity": "数量",
+    "action": "操作"
+  },
+  "label": {
+    "activity": "活动",
+    "stock": {
+      "on_hand": "现有库存",
+      "available": "可用库存",
+      "from_activity": "库存来源活动"
+    },
+    "batch_code": "批号",
+    "manufacturer": "生产商",
+    "allocated": "已分配",
+    "date": {
+      "expired": "有效期",
+      "production": "生产日期"
+    },
+    "material_batch": {
+      "valid": "物资批次",
+      "expired": "已过期物资批次"
+    }
+  }
+}

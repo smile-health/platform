@@ -1,5 +1,5 @@
 import { numberFormatter } from '#utils/formatter'
-import { toIntlLocale } from '#utils/locale'
+import { dashboardIntlLocale } from '#utils/locale'
 import { useTranslation } from 'react-i18next'
 
 import DashboardColdStorageCapacityBox from '../../components/DashboardColdStorageCapacityBox'
@@ -13,13 +13,7 @@ export default function StockOfMaterials() {
     i18n: { language },
   } = useTranslation('dashboardColdStorageCapacity')
 
-  // Arab (angka Latin) dan Rusia ikut bahasa aktif; selain itu perilaku lama.
-  const intlLocale =
-    language === 'id'
-      ? 'id-ID'
-      : /^(ar|ru)/.test(language ?? '')
-        ? toIntlLocale(language)
-        : 'en-US'
+  const intlLocale = dashboardIntlLocale(language)
 
   const { detail } = useDashboardColdStorageCapacity()
 

@@ -1,0 +1,136 @@
+{
+  "title": {
+    "reconciliation": "核对",
+    "tab": {
+      "list": "列表",
+      "report": "报告"
+    },
+    "list": "核对列表",
+    "report": {
+      "reconciliation_activity": "核对报告"
+    },
+    "create": {
+      "reconciliation": "添加核对"
+    },
+    "history": {
+      "reconciliation": "查看历史"
+    }
+  },
+  "filter": {
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "label": "物资",
+      "placeholder": "请选择物资"
+    },
+    "material_type": {
+      "label": "物资类型",
+      "placeholder": "请选择物资类型"
+    },
+    "period": {
+      "label": "期间"
+    },
+    "created_date": {
+      "label": "创建日期"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "city": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "primary_health_care": {
+      "label": "社区卫生中心（Puskesmas）",
+      "placeholder": "请选择社区卫生中心（Puskesmas）"
+    },
+    "material_kfa_level": {
+      "label": "KFA物资级别",
+      "placeholder": "请选择KFA物资级别"
+    },
+    "search": "搜索",
+    "export": "导出"
+  },
+  "list": {
+    "table": {
+      "column": {
+        "no": "序号",
+        "entity": "机构",
+        "entity_name": "机构名称",
+        "material_info": "物资信息",
+        "activity": "活动",
+        "period": "期间",
+        "remaining_stock": "剩余库存",
+        "created_by": "创建人",
+        "action": "操作"
+      },
+      "view_history": "查看历史",
+      "from": "从",
+      "to": "至",
+      "real": "实际",
+      "at": "于",
+      "close": "关闭",
+      "description": "描述",
+      "reason_action": "原因和措施",
+      "reason": "原因",
+      "action": "操作",
+      "add_reconciliation": "添加核对"
+    }
+  },
+  "create": {
+    "title_material_select": "{{entity_name}}的物资",
+    "caption_choose_material": "点击单选按钮选择物资。所选物资将显示在下方的核对表中",
+    "search_material": "搜索物资",
+    "material_name": "物资名称",
+    "selection": "选择",
+    "reconciliation_detail": "核对详情",
+    "entity": {
+      "label": "机构",
+      "placeholder": "请选择机构"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "table": {
+      "title": "核对表",
+      "material_selected": "已选物资"
+    },
+    "reset": "重置",
+    "send": "发送",
+    "real_placeholder": "请输入数量",
+    "add": "添加",
+    "reason": {
+      "label": "原因",
+      "placeholder": "请选择原因"
+    },
+    "action": {
+      "label": "操作",
+      "placeholder": "请选择操作"
+    },
+    "add_new_reason": "添加新原因",
+    "cancel": "取消",
+    "save": "保存",
+    "validation": {
+      "required": "必填",
+      "error_combination": "原因和措施不能重复",
+      "numeric_only": "仅限数字"
+    },
+    "reset_dialog": {
+      "title": "确认",
+      "description": "确定要删除所有已填写的数据吗？"
+    },
+    "change_dialog": {
+      "question_material": "确定要更改物资吗？",
+      "question_detail": "确定要更改吗？",
+      "description": "您在该物资中输入的所有信息都将丢失。"
+    }
+  }
+}

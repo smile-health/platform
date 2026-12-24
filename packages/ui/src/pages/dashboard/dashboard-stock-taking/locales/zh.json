@@ -1,0 +1,100 @@
+{
+  "title": {
+    "page": "库存盘点仪表板"
+  },
+  "tab": {
+    "entity": "机构合规情况",
+    "result": "库存盘点结果",
+    "material": "按产品模板物资统计的库存盘点结果"
+  },
+  "information": {
+    "title": "库存盘点仪表板",
+    "description": "库存盘点仪表板报告说明特定时间段内各机构执行库存盘点的合规情况和库存结果。",
+    "item": {
+      "title": "表格",
+      "description": [
+        "<bold>SMILE中已盘点的库存：</bold>SMILE系统中记录的库存数量。",
+        "<bold>SMILE中的过期库存：</bold>库存盘点时已过期的库存数量。",
+        "<bold>在途库存：</bold>库存盘点时尚未接收的分发库存数量+库存盘点时尚未接收的退回库存数量。",
+        "<bold>盘点实际库存：</bold>库存盘点时实际存在的物资库存数量。",
+        "<bold>差异：</bold>SMILE中的库存与盘点时实际库存之间的数量差异。"
+      ]
+    }
+  },
+  "form": {
+    "period": {
+      "label": "库存盘点周期",
+      "placeholder": "请选择库存盘点周期"
+    },
+    "activity": {
+      "label": "活动",
+      "placeholder": "请选择活动"
+    },
+    "material": {
+      "type": {
+        "label": "物资类型",
+        "placeholder": "请选择物资类型"
+      },
+      "name": {
+        "label": "物资名称",
+        "placeholder": "请选择物资名称"
+      },
+      "level": {
+        "label": "KFA物资级别",
+        "placeholder": "请选择KFA物资级别"
+      }
+    },
+    "expired": {
+      "label": "有效期"
+    },
+    "entity_tag": {
+      "label": "机构标签",
+      "placeholder": "请选择机构标签"
+    },
+    "province": {
+      "label": "省",
+      "placeholder": "请选择省"
+    },
+    "regency": {
+      "label": "市/县",
+      "placeholder": "请选择市/县"
+    },
+    "health_facilities": {
+      "label": "医疗卫生机构",
+      "placeholder": "请选择医疗卫生机构"
+    },
+    "information_type": {
+      "label": "信息类型"
+    },
+    "batch": {
+      "label": "批次",
+      "placeholder": "批次"
+    }
+  },
+  "column": {
+    "entity": {
+      "main": "机构",
+      "condition": "机构情况",
+      "have_transaction": "有出入库记录",
+      "not_yet": "未完成库存盘点",
+      "done": "已完成库存盘点",
+      "total": "机构总数"
+    },
+    "result": {
+      "difference": "差异",
+      "stock": {
+        "taking": "SMILE中已盘点的库存",
+        "expired": "SMILE中的过期库存",
+        "in_transit": "在途库存",
+        "real": "盘点实际库存"
+      }
+    },
+    "material": {
+      "real": "实际"
+    },
+    "opname_recap": "必盘物资进度",
+    "display_in_dashboard": "在仪表板中显示",
+    "no": "序号"
+  },
+  "last_updated_at": "最后更新时间"
+}

@@ -1,0 +1,49 @@
+{
+  "list": {
+    "list": "资产类型管理",
+    "filter": {
+      "search": {
+        "label": "搜索",
+        "placeholder": "搜索资产类型"
+      },
+      "button": {
+        "search": "搜索"
+      }
+    },
+    "column": {
+      "name": "资产类型名称",
+      "description": "备注",
+      "max_temperature": "温度阈值上限（°C）",
+      "min_temperature": "温度阈值下限（°C）",
+      "updated_by": "更新人",
+      "action": "操作"
+    },
+    "button": {
+      "add": "添加资产类型"
+    }
+  },
+  "title": {
+    "asset_type": "资产类型",
+    "list": "资产类型列表",
+    "create": "资产类型",
+    "edit": "编辑资产类型"
+  },
+  "form": {
+    "asset_type": {
+      "label": "资产类型",
+      "placeholder": "请输入资产类型名称"
+    },
+    "description": {
+      "label": "描述",
+      "placeholder": "请输入描述"
+    },
+    "min_temperature": {
+      "label": "温度阈值下限（°C）",
+      "placeholder": "例如：10"
+    },
+    "max_temperature": {
+      "label": "温度阈值上限（°C）",
+      "placeholder": "例如：20"
+    }
+  }
+}
