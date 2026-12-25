@@ -1,0 +1,34 @@
+{
+  "back": "Retour à la liste",
+  "close": "Fermer",
+  "status": {
+    "draft": "Brouillon",
+    "pending": "En attente",
+    "confirmed": "Confirmé",
+    "allocated": "Alloué",
+    "shipped": "Expédié",
+    "fulfilled": "Reçu",
+    "cancelled": "Annulé"
+  },
+  "reason": {
+    "dwindling_supplies": "Stock en baisse",
+    "population_increase": "Augmentation de la population",
+    "plague": "Flambée épidémique",
+    "supplies_sufficient": "Stock suffisant",
+    "others": "Autres"
+  },
+  "batch_warning": {
+    "title": "Confirmer",
+    "description": "Aucun article sélectionné. Veuillez vérifier les articles ajoutés et appuyer sur le bouton Enregistrer du lot pour enregistrer les modifications."
+  },
+  "modal_companion": {
+    "title": "Continuer sans article associé ?",
+    "description": "En cliquant sur <bold>Oui</bold>, vous confirmez traiter cet article sans les articles associés suivants ?",
+    "button": {
+      "order": "Oui, continuer"
+    }
+  },
+  "placeholder": {
+    "search_material": "Rechercher un article"
+  }
+}

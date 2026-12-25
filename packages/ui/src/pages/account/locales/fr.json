@@ -1,0 +1,96 @@
+{
+  "last_login_info": "Dernière connexion le {{info}}",
+  "via": "via {{device}}",
+  "information_updated": "Informations mises à jour",
+  "see_changes": "Voir les modifications",
+  "title": {
+    "edit_profile": "Modifier le profil",
+    "edit_password": "Modifier le mot de passe",
+    "profile_detail": "Infos utilisateur",
+    "info_login_device": "Activité de l’utilisateur",
+    "entity": "Entité",
+    "history_change_data": "Historique des modifications",
+    "workspace_entity_info": "Programme et entité",
+    "profile_title": "Mon compte",
+    "main_info": "Informations principales",
+    "additional_info": "Informations complémentaires"
+  },
+  "button": {
+    "edit_profile": "Modifier le profil",
+    "edit_password": "Modifier le mot de passe"
+  },
+  "change_history": {
+    "firstname": "Prénom",
+    "lastname": "Nom de famille",
+    "gender": "Sexe",
+    "phone_number": "Numéro de téléphone",
+    "password": {
+      "label": "Mot de passe",
+      "changed": "Votre mot de passe a été mis à jour le {{date}}"
+    }
+  },
+  "form": {
+    "label": {
+      "mobile_phone": "Numéro de téléphone",
+      "email": "E-mail",
+      "password": "Ancien mot de passe",
+      "new_password": "Nouveau mot de passe",
+      "password_confirmation": "Confirmation du nouveau mot de passe",
+      "firstname": "Prénom",
+      "lastname": "Nom de famille",
+      "gender": "Sexe",
+      "date_of_birth": "Date de naissance",
+      "address": "Adresse"
+    },
+    "placeholder": {
+      "mobile_phone": "Numéro de téléphone",
+      "email": "E-mail",
+      "password": "Ancien mot de passe",
+      "new_password": "Nouveau mot de passe",
+      "password_confirmation": "Confirmation du nouveau mot de passe",
+      "firstname": "Prénom",
+      "lastname": "Nom de famille",
+      "gender": "Sexe",
+      "address": "Saisir l’adresse"
+    },
+    "validation": {
+      "empty_field": "Tous les champs sont obligatoires. Veuillez saisir votre mot de passe actuel, le nouveau mot de passe et sa confirmation",
+      "empty_old_password": "L’ancien mot de passe est obligatoire",
+      "empty_new_password": "Le nouveau mot de passe est obligatoire",
+      "empty_confirmation_password": "La confirmation du mot de passe est obligatoire",
+      "password_validation_text": "Mot de passe : 8 caractères ou plus, A-Z, a-z, 0-9, symbole, sans espace.",
+      "password_confirmation_validation": "Le nouveau mot de passe et sa confirmation ne correspondent pas.",
+      "old_password_same_with_new": "Le nouveau mot de passe doit être différent du mot de passe actuel",
+      "first_name_required": "Le prénom est obligatoire",
+      "email_required": "L’e-mail est obligatoire",
+      "email": "L’e-mail n’est pas valide",
+      "phone_number": "Le numéro de téléphone doit comporter au moins 10 caractères et commencer par 08 ou 628"
+    },
+    "message": {
+      "change_profile_success": "Les données du profil ont été mises à jour"
+    }
+  },
+  "field": {
+    "firstname": "Prénom",
+    "lastname": "Nom de famille",
+    "username": "Nom d’utilisateur",
+    "name": "Nom",
+    "role": "Rôle",
+    "gender": "Sexe",
+    "birth_date": "Date de naissance",
+    "phone_number": "Numéro de téléphone",
+    "address": "Adresse",
+    "last_login": "Dernière connexion",
+    "last_device_access": "Dernier appareil utilisé",
+    "entity": {
+      "name": "Nom",
+      "address": "Adresse",
+      "type": "Type"
+    },
+    "workspace": {
+      "entity_name": "Entité",
+      "entity_address": "Adresse de l’entité",
+      "entity_type": "Type"
+    }
+  }
+}

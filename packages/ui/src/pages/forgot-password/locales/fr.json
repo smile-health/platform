@@ -1,0 +1,10 @@
+{
+  "title": "Mot de passe oublié",
+  "success": {
+    "description": [
+      "La demande de changement de mot de passe a été envoyée à votre adresse e-mail",
+      "Veuillez consulter vos e-mails pour réinitialiser votre mot de passe",
+      "Vous n’avez pas reçu d’e-mail ?"
+    ]
+  }
+}

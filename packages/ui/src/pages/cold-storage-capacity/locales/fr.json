@@ -1,0 +1,130 @@
+{
+  "title": "Capacité de stockage frigorifique",
+  "info": {
+    "colorCoding": "Le taux d’utilisation de la capacité de stockage frigorifique est indiqué par des couleurs : jaune pour <20 %, vert pour 20 %-80 % et rouge pour >80 %."
+  },
+  "detail": {
+    "title": "Détails de la capacité de stockage frigorifique",
+    "program": {
+      "label": "Programme",
+      "placeholder": "Sélectionner un programme"
+    },
+    "headerInfo": {
+      "entityName": "Nom de l’entité",
+      "program": "Programme"
+    },
+    "realCapacity": {
+      "title": "Capacité totale réelle",
+      "totalVolumeStock": "Volume total du stock (litres)",
+      "assetNetoCapacity": "Capacité nette de l’équipement (litres)",
+      "usedPercentage": "Pourcentage utilisé"
+    },
+    "projectedCapacity": {
+      "title": "Capacité totale projetée selon la valeur maximale",
+      "totalStockVolume": "Projection du volume total du stock (litres)",
+      "assetNettoCapacity": "Projection de la capacité nette de l’équipement (litres)",
+      "percentageUsed": "Projection du pourcentage utilisé (litres)"
+    },
+    "warning": {
+      "message": "Si le pourcentage utilisé dépasse 100 %, veuillez le vérifier auprès de l’entité concernée."
+    },
+    "material": {
+      "title": "Article",
+      "subtitle": "Conservé au réfrigérateur"
+    },
+    "temperatureStorage": {
+      "assetName": "Nom de l’équipement",
+      "capacity": "Capacité",
+      "temperature": "Température",
+      "totalVolumeStock": "Volume total du stock (litres)",
+      "assetNetoCapacity": "Capacité nette de l’équipement (litres)",
+      "usedPercentage": "Pourcentage utilisé",
+      "table": {
+        "no": "N°",
+        "material": "Article",
+        "stockDose": "Stock (dose)",
+        "stockVial": "Stock (flacon)",
+        "stockBox": "Stock (boîte)",
+        "stockVolume": "Volume du stock (L)",
+        "maxFillBox": "Peut contenir au maximum un des articles (boîte)",
+        "maxDose": "Dose max.",
+        "orderRecommendation": "Recommandations de commande selon le max. (dose)",
+        "stockQuantityProjection": "Projection de la quantité en stock",
+        "tooltip": "Cet article est fourni par plusieurs fabricants. Chaque fabricant peut utiliser des types de conditionnement, des volumes de dose et des calculs de capacité différents. Le système applique le calcul correspondant au lot actuellement enregistré dans l’inventaire."
+      },
+      "emptyState": {
+        "title": "Aucun équipement de stockage à température contrôlée trouvé",
+        "description": "Aucun équipement de stockage à température contrôlée n’est disponible pour cette entité."
+      }
+    }
+  },
+  "table": {
+    "title": "Liste des capacités de stockage frigorifique",
+    "column": {
+      "no": "N°",
+      "entityName": "Nom de l’entité",
+      "totalUtilizationVolume": "Volume total utilisé (litres)",
+      "coldStorageNetCapacity": "Capacité nette de stockage frigorifique (litres)",
+      "capacityUtilization": "Utilisation de la capacité (%)",
+      "action": "Action"
+    }
+  },
+  "field": {
+    "capacityStatus": {
+      "label": "État de la capacité",
+      "placeholder": "Sélectionner un état de capacité"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "cityDistrict": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "healthFacility": {
+      "label": "Établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé"
+    },
+    "entityTag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "period": {
+      "label": "Période",
+      "placeholder": "Sélectionner une période"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "materialType": {
+      "label": "Type d’article",
+      "placeholder": "Sélectionner un type d’article"
+    },
+    "materialName": {
+      "label": "Nom de l’article",
+      "placeholder": "Sélectionner un nom d’article"
+    },
+    "batch": {
+      "label": "Lot",
+      "placeholder": "Sélectionner un lot"
+    },
+    "expiredDate": {
+      "label": "Date de péremption",
+      "placeholder": "Sélectionner une date de péremption"
+    }
+  },
+  "button": {
+    "export": "Exporter",
+    "reset": "Réinitialiser",
+    "showReport": "Afficher le rapport",
+    "detail": "Détails"
+  },
+  "tooltip": {
+    "capacityWarning": "Si le pourcentage utilisé dépasse 100 %, veuillez le vérifier auprès de l’entité concernée."
+  },
+  "activeFilter": {
+    "filteredAt": "Filtré le"
+  }
+}

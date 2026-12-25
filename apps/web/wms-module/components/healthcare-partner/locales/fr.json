@@ -1,0 +1,95 @@
+{
+  "list": {
+    "list": "Établissement de santé partenaire",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un statut de partenariat"
+      },
+      "healthcare_partner": {
+        "label": "Établissement de santé",
+        "placeholder": "Sélectionner un établissement de santé"
+      },
+      "partnership_status": {
+        "label": "Statut du partenariat",
+        "placeholder": "Sélectionner un statut de partenariat"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "partnership_type": "Type de partenariat",
+      "healthcare_facility": "Établissement de santé",
+      "company_name": "Nom de l’entreprise",
+      "entity_name": "Nom de l’entité",
+      "contract_start_date": "Date de début du contrat",
+      "contract_end_date": "Date de fin du contrat",
+      "partnership_status": "Statut du partenariat",
+      "pic_name": "Nom du responsable",
+      "phone_number": "Numéro de téléphone",
+      "position": "Fonction",
+      "price_kg": "Prix/kg",
+      "province": "Province",
+      "city": "District/Ville",
+      "address": "Adresse",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "last_updated": "Dernière mise à jour",
+      "waste_characteristic": "Caractéristique de déchets",
+      "action": "Action"
+    }
+  },
+  "title": {
+    "partnership": "Établissement de santé partenaire",
+    "list": "Liste des partenaires de santé"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "S’agit-il de la même entreprise ?"
+    },
+    "partnership_type": {
+      "label": "Type de partenariat",
+      "placeholder": "Sélectionner un type de partenariat"
+    },
+    "company_name": {
+      "label": "Nom de l’entreprise",
+      "placeholder": "Sélectionner une entreprise"
+    },
+    "healthcare_partner": {
+      "label": "Établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé"
+    },
+    "pic_name": {
+      "label": "Nom du responsable",
+      "placeholder": "Saisir le nom du responsable"
+    },
+    "phone_number": {
+      "label": "Numéro de téléphone",
+      "placeholder": "Saisir le numéro de téléphone"
+    },
+    "position": {
+      "label": "Fonction",
+      "placeholder": "Saisir la fonction"
+    },
+    "price_kg": {
+      "label": "Prix/kg",
+      "placeholder": "Saisir le prix/kg"
+    },
+    "contract_start_date": {
+      "label": "Date de début du contrat",
+      "placeholder": "Saisir la date de début du contrat"
+    },
+    "contract_end_date": {
+      "label": "Date de fin du contrat",
+      "placeholder": "Saisir la date de fin du contrat"
+    },
+    "partnership_status": {
+      "label": "Statut du partenariat",
+      "placeholder": "Sélectionner un statut de partenariat"
+    }
+  },
+  "detail": {
+    "healthcare_partner_info": "Informations sur le partenariat"
+  }
+}

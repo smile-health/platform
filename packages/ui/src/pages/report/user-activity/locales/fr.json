@@ -1,0 +1,93 @@
+{
+  "title": {
+    "page": "Activité des utilisateurs",
+    "tab": {
+      "overview": "Vue d’ensemble",
+      "entity": "Par entité"
+    },
+    "type": {
+      "active": "Actif",
+      "inactive": "Inactif"
+    }
+  },
+  "export": "Exporter en {{type}}",
+  "empty": "Aucune donnée à afficher",
+  "percentage": "{b} : {d} % ({c} sur {{total}} entités)",
+  "form": {
+    "period": {
+      "label": "Période",
+      "placeholder": "Sélectionner le mois et l’année"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "name": {
+        "label": "Article",
+        "placeholder": "Sélectionner un article"
+      }
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "show_customer_activity": {
+      "label": "Afficher l’activité des destinataires"
+    },
+    "customer_tag": {
+      "label": "Étiquette du destinataire",
+      "placeholder": "Sélectionner une étiquette de destinataire"
+    }
+  },
+  "information": {
+    "title": "Rapport d’activité des utilisateurs",
+    "description": "Le rapport d’activité des utilisateurs présente le niveau d’activité des entités pour un article donné. Le niveau d’activité est basé sur les transactions de sortie effectuées par l’entité au cours d’un mois donné.",
+    "item": {
+      "chart": {
+        "title": "Données du diagramme circulaire",
+        "description": "L’activité est mesurée à partir des transactions de sortie de l’article sélectionné dans le filtre. Une entité qui effectue au moins une transaction de sortie au cours du mois est comptée comme active. La partie verte du diagramme représente les entités actives et la partie rouge les entités inactives."
+      },
+      "table": {
+        "title": "Tableau de données",
+        "description": [
+          "Chaque ligne représente une entité qui possède l’article sélectionné dans le filtre.",
+          "Chaque colonne du mois correspond à une date de ce mois, et la valeur affichée est le nombre de transactions de sortie de ce jour.",
+          "Le total des jours actifs est le nombre de jours avec au moins une transaction de sortie.",
+          "Le total des jours inactifs est le nombre de jours sans transaction de sortie.",
+          "La fréquence totale est le nombre cumulé de transactions de sortie au cours du mois.",
+          "La fréquence moyenne est la fréquence totale divisée par le nombre de jours actifs. Elle indique le nombre moyen de transactions par jour actif."
+        ]
+      }
+    }
+  },
+  "column": {
+    "entity": "Entité",
+    "customer": "Entité destinataire",
+    "active": "Total de jours actifs",
+    "inactive": "Total de jours inactifs",
+    "frequency": {
+      "total": "Fréquence totale",
+      "average": "Fréquence moyenne"
+    }
+  },
+  "yes": "Oui",
+  "no": "Non",
+  "community_health_post": "Poste de santé communautaire (Posyandu)"
+}

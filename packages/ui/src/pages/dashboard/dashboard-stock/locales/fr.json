@@ -1,0 +1,118 @@
+{
+  "title": {
+    "page": "Tableau de bord des stocks",
+    "expired_date": "Date de péremption",
+    "month": "Mois",
+    "province": "Province",
+    "regency": "District/Ville",
+    "sort_by": "Trier par ID ({{type}})",
+    "stock": {
+      "number": "Quantité de stock",
+      "by": "Stock par {{title}}",
+      "month": "Stock final par lot"
+    },
+    "entity": {
+      "main": "Entité",
+      "tag": "Étiquette d’entité",
+      "material": "Article de l’entité",
+      "stock": "Stock de l’entité"
+    },
+    "material": "Article",
+    "kfa_material_level": "Niveau d’article KFA : {{level}}"
+  },
+  "description": {
+    "stock": {
+      "remaining": "Les données de stock restant affichées sont cumulées selon {{title}}",
+      "in_transit": "Les données de stock en transit affichées sont cumulées selon {{title}}"
+    },
+    "information_month": "Affiche la quantité de stock final de chaque lot d’articles selon le mois de la dernière transaction du lot. Chaque point du graphique représente le stock final du lot au cours du mois de sa dernière transaction dans la période sélectionnée."
+  },
+  "form": {
+    "date": {
+      "periode": {
+        "start": {
+          "label": "Début de période"
+        },
+        "end": {
+          "label": "Fin de période"
+        }
+      },
+      "expired": {
+        "label": "Date de péremption"
+      }
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "level": {
+        "label": "Niveau d’article KFA",
+        "placeholder": "Sélectionner le niveau d’article KFA"
+      },
+      "name": {
+        "label": "Nom de l’article",
+        "placeholder": "Sélectionner un nom d’article"
+      }
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "information_type": {
+      "label": "Type d’information"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "Variante de produit"
+    },
+    "information_type": {
+      "remaining_stock": "Stock restant",
+      "in_transit_stock": "Stock en transit"
+    },
+    "default_activity": {
+      "routine": "Routine",
+      "ori": "ORI"
+    }
+  },
+  "column": {
+    "province": "Province",
+    "regency": "District/Ville",
+    "activity": "Activité",
+    "material": "Nom de l’article",
+    "unit": "Unité",
+    "entity": {
+      "name": "Nom de l’entité",
+      "tag": "Étiquette d’entité"
+    },
+    "batch": {
+      "code": "N° de lot",
+      "expired": "Date de péremption du lot"
+    },
+    "stock": {
+      "remaining": "Total du stock restant",
+      "in_transit": "Total du stock en transit",
+      "min": "Stock min.",
+      "max": "Stock max."
+    },
+    "no": "N°",
+    "kfa_level": "Niveau KFA"
+  }
+}

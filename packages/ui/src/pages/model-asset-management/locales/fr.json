@@ -1,0 +1,130 @@
+{
+  "list": {
+    "title": "Paramètres des modèles d’équipement",
+    "list": "Paramètres des modèles d’équipement",
+    "add": "Ajouter un modèle d’équipement",
+    "status": "Statut du modèle d’équipement",
+    "tab": {
+      "list": "Liste des modèles d’équipement",
+      "create": "Ajouter un modèle d’équipement"
+    },
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un modèle d’équipement"
+      },
+      "asset_type": {
+        "label": "Type d’équipement",
+        "placeholder": "Sélectionner un type d’équipement"
+      },
+      "manufacturer": {
+        "label": "Fabricant",
+        "placeholder": "Sélectionner un fabricant"
+      },
+      "program": {
+        "label": "Programme",
+        "placeholder": "Sélectionner un programme"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "name": "Nom du modèle d’équipement",
+      "type": "Type : {{ type }}",
+      "manufacturer": "Fabricant : {{ manufacturer }}",
+      "workspace": "Programme",
+      "update_at": "Mis à jour le",
+      "update_by": "Mis à jour par",
+      "action": "Action",
+      "asset_gross_capacity": "Capacité brute de l’équipement (litres)",
+      "asset_netto_capacity": "Capacité nette de l’équipement (litres)",
+      "capacity": "Capacité {{ 1st_value }} {{ 2nd_value }} "
+    },
+    "import": {
+      "model_asset_cce_with_pqs": "Modèle d’équipement avec PQS",
+      "model_asset_cce_without_pqs": "Modèle d’équipement sans PQS",
+      "model_asset_non_cce": "Modèle d’équipement hors CCE",
+      "model_asset_warehouse": "Modèle d’équipement d’entrepôt"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ajouter un modèle d’équipement",
+      "detail": "Détails du modèle d’équipement",
+      "edit": "Modifier le modèle d’équipement",
+      "capacity": "Capacité du modèle d’équipement"
+    },
+    "detail": {
+      "capacity": {
+        "header": "Capacité",
+        "warning": "Modification non autorisée. Ce modèle est déjà lié à un équipement.",
+        "header_pqs": "Capacité PQS de l’OMS",
+        "column": {
+          "gross_capacity": "Capacité brute",
+          "net_capacity": "Capacité nette",
+          "category": "Catégorie"
+        }
+      },
+      "label": {
+        "name": "Nom du modèle d’équipement",
+        "type": "Type d’équipement",
+        "manufacturer": "Fabricant",
+        "gross_capacity": "Capacité brute (litres)",
+        "netto_capacity": "Capacité nette (litres)",
+        "last_updated_at": "Dernière mise à jour le",
+        "last_updated_by": "Dernière mise à jour par",
+        "pqs_code": "Code PQS",
+        "is_capacity_required": "Données de capacité obligatoires ?",
+        "add_more": "Ajouter une capacité",
+        "asset_utilization": {
+          "label": "Utilisation de l’équipement",
+          "is_warehouse": "Entrepôt",
+          "is_cce": "Équipement de la chaîne du froid",
+          "other": "Équipement général"
+        }
+      },
+      "placeholder": {
+        "name": "ex. : Machine de test",
+        "type": "Sélectionner un type",
+        "manufacturer": "Sélectionner un fabricant",
+        "gross_capacity": "ex. : 3.14",
+        "netto_capacity": "ex. : 3.14",
+        "pqs_code": "Sélectionner un code PQS"
+      },
+      "validation": {
+        "gross_capacity": {
+          "greater_than": "La capacité brute doit être supérieure à la capacité nette",
+          "min": "La capacité brute doit être supérieure à {{ min }}"
+        },
+        "net_capacity": {
+          "less_than": "La capacité nette doit être inférieure à la capacité brute",
+          "min": "La capacité nette doit être supérieure à {{ min }}"
+        },
+        "name": {
+          "duplicate": "Ce nom de modèle d’équipement existe déjà. Pour continuer l’enregistrement, veuillez sélectionner un type d’équipement et un fabricant différents."
+        }
+      }
+    },
+    "program": {
+      "title": "Programmes",
+      "without_program": "Aucun programme"
+    }
+  },
+  "detail": {
+    "title": "Détails du modèle d’équipement"
+  },
+  "action": {
+    "delete": {
+      "button": "Supprimer",
+      "confirmation": "Voulez-vous vraiment supprimer ce modèle d’équipement ?",
+      "description": "Un élément supprimé ne peut pas être récupéré"
+    },
+    "activate": {
+      "confirmation": "Voulez-vous vraiment activer ce modèle d’équipement ?"
+    },
+    "deactivate": {
+      "confirmation": "Voulez-vous vraiment désactiver ce modèle d’équipement ?"
+    }
+  }
+}

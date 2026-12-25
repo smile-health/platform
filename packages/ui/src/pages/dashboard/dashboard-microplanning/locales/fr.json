@@ -1,0 +1,109 @@
+{
+  "title": {
+    "page": "Tableau de bord de la microplanification",
+    "tabs": {
+      "province": "Province",
+      "regency": "District/Ville",
+      "subdistrict": "Sous-district",
+      "village": "Village"
+    },
+    "dashboard": {
+      "chart": {
+        "chart": "Graphique",
+        "target": "Cible",
+        "consumption": "Consommation"
+      },
+      "table": "Tableau",
+      "appearance": "Affichage",
+      "target-consumption-age": "Cible et consommation",
+      "target-consumption-vaccination": "Cible et réalisation",
+      "distribution-coverage-achievement": "Répartition de l’atteinte de la couverture",
+      "proportion-of-aefi": "Proportion de MAPI",
+      "total-target": "Cible totale"
+    }
+  },
+  "subtitle": {
+    "dashboard": {
+      "target-consumption-age": "La fréquence des données affichées est cumulée selon l’âge",
+      "target-consumption-vaccination": "La fréquence des données affichées est cumulée selon la vaccination",
+      "distribution-coverage-achievement": "Pourcentage de la consommation divisée par la cible",
+      "proportion-of-aefi": "La fréquence des données affichées est cumulée selon le sexe",
+      "total-target": "Les données affichées sont cumulées selon le groupe cible et le vaccin"
+    }
+  },
+  "data": {
+    "region": "Région",
+    "receipts": "Réceptions",
+    "target": "Cible",
+    "consumption": "Consommation"
+  },
+  "column": {
+    "age": "Âge",
+    "vaccine": "Vaccin",
+    "region": "Région",
+    "Bayi Baru Lahir": "Nouveau-né",
+    "Bayi Baru Lahir/Surviving Infant": "Nouveau-né/Nourrisson survivant",
+    "Surviving Infant": "Nourrisson survivant",
+    "Baduta": "Enfants de moins de 2 ans",
+    "BIAS": "BIAS",
+    "group": {
+      "< 24 hours": "< 24 heures",
+      "1 month old": "1 mois",
+      "0-1 month old": "0-1 mois",
+      "2 months old": "2 mois",
+      "3 months old": "3 mois",
+      "4 months old": "4 mois",
+      "9 months old": "9 mois",
+      "10 months old": "10 mois",
+      "12 months old": "12 mois",
+      "18 months old": "18 mois",
+      "Usia 7 tahun (Kelas 1)": "7 ans (1re année)",
+      "Usia 8 tahun (Kelas 2)": "8 ans (2e année)",
+      "Usia 11 tahun (Kelas 5)": "11 ans (5e année)"
+    }
+  },
+  "form": {
+    "period": {
+      "label": "Période"
+    },
+    "target": {
+      "group": {
+        "label": "Groupe cible",
+        "placeholder": "Sélectionner le groupe cible"
+      }
+    },
+    "gender": {
+      "label": "Sexe",
+      "placeholder": "Sélectionner le sexe",
+      "options": {
+        "male": "Homme",
+        "female": "Femme"
+      }
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "city": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner le district/la ville"
+    },
+    "sub-district": {
+      "label": "Sous-district",
+      "placeholder": "Sélectionner un sous-district"
+    },
+    "village": {
+      "label": "Village",
+      "placeholder": "Sélectionner le village"
+    },
+    "material": {
+      "label": "Article",
+      "placeholder": "Sélectionner un article"
+    },
+    "batch": {
+      "label": "Groupe",
+      "placeholder": "Sélectionner un groupe"
+    }
+  },
+  "close": "Fermer"
+}

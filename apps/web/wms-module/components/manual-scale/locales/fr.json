@@ -1,0 +1,41 @@
+{
+  "list": {
+    "list": "Approbation des pesées manuelles",
+    "by": "Par",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher une pesée manuelle"
+      },
+      "healthcare_facility_name": {
+        "label": "Établissement de santé",
+        "placeholder": "Sélectionner un établissement de santé"
+      },
+      "date_range": {
+        "label": "Plage de dates",
+        "placeholder": "Sélectionner une période"
+      },
+      "status": {
+        "label": "Statut",
+        "placeholder": "Sélectionner un statut"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "title": "Pesée manuelle"
+    }
+  },
+  "manual_scale_status": {
+    "APPROVED": "Approuvé",
+    "REJECTED": "Rejeté",
+    "PENDING": "En attente",
+    "WAITING_FOR_APPROVAL": "En attente d’approbation",
+    "EXPIRED": "Expiré"
+  },
+  "information": {
+    "title": "Approbation des pesées manuelles",
+    "description": "L’approbation des pesées manuelles permet d’examiner et de valider les résultats de pesée des déchets."
+  }
+}

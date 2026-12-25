@@ -1,0 +1,12 @@
+{
+  "index": {
+    "title": "Distance limite"
+  },
+  "form": {
+    "distance": {
+      "label": "Distance maximale (mètres)",
+      "placeholder": "Mètres",
+      "helper_text": "Rayon maximal autour du lieu défini dans lequel la remise des déchets peut être effectuée. La distance indiquée correspond à la limite de la zone autorisée."
+    }
+  }
+}

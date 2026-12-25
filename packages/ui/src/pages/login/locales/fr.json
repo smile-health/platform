@@ -1,0 +1,64 @@
+{
+  "policy": "Politique de confidentialité",
+  "password": "Mot de passe",
+  "forgot": "Mot de passe oublié",
+  "login": "Se connecter",
+  "help": "Besoin d’aide ?",
+  "processing": "Traitement en cours",
+  "about": "À propos",
+  "success_login": "Connexion réussie. Redirection vers la page d’accueil",
+  "invalid_login": "Nom d’utilisateur ou mot de passe incorrect",
+  "success_logout": "Déconnexion réussie. Merci de votre visite",
+  "disclaimer": {
+    "title": "Avertissement",
+    "desc": "SMILE (système électronique de suivi des stocks de la logistique de santé) est une application intégrée conçue par le ministère de la Santé pour gérer en temps réel la chaîne d’approvisionnement médicale et la chaîne du froid. SMILE est utilisé par les agents de santé et de santé environnementale, les gestionnaires logistiques et les décideurs des politiques et programmes de santé en Indonésie, afin d’offrir des services de santé plus efficaces, transparents et abordables.<br /> Le PNUD Indonésie aide le pays à construire avec SMILE une solution numérique plus inclusive, éthique et durable."
+  },
+  "close": "Fermer",
+  "privacy_policy": {
+    "title": "Politique de confidentialité",
+    "sub_title_one": "Politique de confidentialité de SMILE",
+    "effective_date": "Date d’entrée en vigueur : 12-09-2023",
+    "desc_one": "La présente politique de confidentialité décrit comment nous exploitons l’application mobile SMILE (l'« Application »), quelles données nous consultons et collectons, et comment elles sont utilisées, conservées et supprimées.",
+    "sub_title_two": "Données que nous collectons",
+    "desc_two": "Pour fournir des services de gestion des soins de santé au moyen de l’Application, nous consultons et collectons les données suivantes :",
+    "desc_two_list": [
+      "Données de santé : notamment, mais sans s’y limiter, les dossiers médicaux, les diagnostics, l’historique des visites, les résultats d’examens et les autres informations de santé saisies dans l’Application par vous ou par le personnel médical.",
+      "Données d’identité : nom, date de naissance, numéro d’identification du patient et autres informations démographiques.",
+      "Données d’utilisation de l’Application : informations non personnelles telles que le type d’appareil, la version du système d’exploitation et les journaux d’utilisation des fonctionnalités, utilisées uniquement pour améliorer les performances de l’Application."
+    ],
+    "sub_title_three": "Finalités de l’utilisation des données",
+    "desc_three": "Les données que nous collectons sont utilisées aux fins suivantes :",
+    "desc_three_list": [
+      "Fournir des services de gestion des soins de santé au moyen de l’Application.",
+      "Aider le personnel médical à dispenser des soins aux patients.",
+      "Améliorer les fonctionnalités de l’Application et l’expérience d’utilisation.",
+      "Respecter les obligations légales et réglementaires applicables dans le secteur de la santé."
+    ],
+    "sub_title_four": "Conservation des données",
+    "desc_four": "Les données des utilisateurs sont stockées sur des serveurs sécurisés tant que votre compte reste actif et aussi longtemps que nécessaire aux finalités du service. Les données de santé sont conservées conformément aux lois et réglementations indonésiennes applicables, y compris aux exigences relatives aux dossiers médicaux, qui imposent une durée minimale de conservation de 5 (cinq) ans à compter de la date de la dernière visite du patient. Les données d’utilisation non personnelles sont conservées pendant 2 (deux) ans au maximum.",
+    "sub_title_five": "Suppression des données",
+    "desc_five": "Vous avez le droit de demander la suppression de vos données personnelles de l’Application. Pour déposer une demande de suppression, veuillez nous contacter à l’aide des coordonnées indiquées ci-dessous. Nous traiterons votre demande dans un délai de 30 (trente) jours ouvrables, sauf si une obligation légale nous impose de conserver les données plus longtemps. La suppression des données de santé est soumise à la réglementation applicable aux dossiers médicaux.",
+    "sub_title_six": "Services tiers",
+    "desc_six": "L’Application peut utiliser des services ou des bibliothèques tiers disposant de leur propre politique de confidentialité. Nous veillons à ce que tous les tiers avec lesquels nous travaillons s’engagent à préserver la sécurité et la confidentialité des données des utilisateurs. Veuillez consulter les politiques de confidentialité des tiers concernés, le cas échéant.",
+    "sub_title_seven": "Vie privée des enfants",
+    "desc_seven": "L’Application n’est pas destinée aux enfants de moins de 13 ans. Nous ne collectons ni ne demandons sciemment d’informations personnelles auprès d’enfants. Si vous pensez que nous avons collecté des informations personnelles concernant un enfant de moins de 13 ans, veuillez nous contacter immédiatement.",
+    "sub_title_eight": "Modifications de la présente politique de confidentialité",
+    "desc_eight": "Nous pouvons mettre à jour la présente politique de confidentialité de temps à autre. Nous vous informerons de toute modification importante en publiant la politique de confidentialité mise à jour dans l’Application. Les modifications prennent effet à la date de mise à jour indiquée.",
+    "sub_title_nine": "Nous contacter",
+    "desc_nine": "Pour toute question ou préoccupation concernant la présente politique de confidentialité, ou pour demander la suppression de vos données, veuillez nous contacter à l’adresse"
+  },
+  "help_center": {
+    "title": "Centre d’aide",
+    "send_email": "Envoyer un e-mail",
+    "no_handphone": "N° de téléphone mobile",
+    "whatsapp": "WhatsApp",
+    "smile_help_desk": "Assistance SMILE",
+    "desc": "Scannez ce code pour contacter l’assistance"
+  },
+  "username": {
+    "validation": {
+      "invalid": "Le nom d’utilisateur ne peut contenir que des lettres, des chiffres, des points et des tirets bas."
+    }
+  },
+  "required": "Champ obligatoire"
+}

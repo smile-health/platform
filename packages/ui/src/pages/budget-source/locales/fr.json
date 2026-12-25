@@ -1,0 +1,73 @@
+{
+  "list": {
+    "title": "Source de financement",
+    "list": "Paramètres des sources de financement",
+    "add": "Ajouter une source de financement",
+    "status": "Statut de la source de financement",
+    "tab": {
+      "list": "Liste des sources de financement",
+      "create": "Ajouter une source de financement"
+    },
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher une source de financement"
+      },
+      "program": {
+        "label": "Programme",
+        "placeholder": "Sélectionner un programme"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "name": "Nom de la source de financement",
+      "workspace": "Programme",
+      "update_at": "Mis à jour le",
+      "update_by": "Mis à jour par",
+      "action": "Action"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ajouter une source de financement",
+      "detail": "Détails de la source de financement",
+      "edit": "Modifier la source de financement"
+    },
+    "detail": {
+      "label": {
+        "name": "Nom de la source de financement",
+        "description": "Description",
+        "restricted_usage": "Utilisation restreinte"
+      },
+      "placeholder": {
+        "name": "Nom de la source de financement",
+        "description": "Description",
+        "restricted_usage": "Le lot associé ne pourra faire l’objet d’aucun ajout ni retrait de stock"
+      }
+    },
+    "program": {
+      "title": "Programmes",
+      "without_program": "Aucun programme"
+    }
+  },
+  "detail": {
+    "title": "Détails de la source de financement"
+  },
+  "action": {
+    "delete": {
+      "button": "Supprimer",
+      "confirmation": "Voulez-vous vraiment supprimer cette source de financement ?",
+      "description": "Un élément supprimé ne peut pas être récupéré"
+    },
+    "activate": {
+      "confirmation": "Voulez-vous vraiment activer cette source de financement ?"
+    },
+    "deactivate": {
+      "confirmation": "Voulez-vous vraiment désactiver cette source de financement ?"
+    }
+  },
+  "yes": "Oui",
+  "no": "Non"
+}

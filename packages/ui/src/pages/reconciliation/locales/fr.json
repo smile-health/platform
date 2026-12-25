@@ -1,0 +1,136 @@
+{
+  "title": {
+    "reconciliation": "Rapprochement",
+    "tab": {
+      "list": "Liste",
+      "report": "Rapport"
+    },
+    "list": "Liste des rapprochements",
+    "report": {
+      "reconciliation_activity": "Rapport de rapprochement"
+    },
+    "create": {
+      "reconciliation": "Ajouter un rapprochement"
+    },
+    "history": {
+      "reconciliation": "Voir l’historique"
+    }
+  },
+  "filter": {
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "label": "Article",
+      "placeholder": "Sélectionner un article"
+    },
+    "material_type": {
+      "label": "Type d’article",
+      "placeholder": "Sélectionner un type d’article"
+    },
+    "period": {
+      "label": "Période"
+    },
+    "created_date": {
+      "label": "Date de création"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "city": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "primary_health_care": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner un centre de santé (Puskesmas)"
+    },
+    "material_kfa_level": {
+      "label": "Niveau d’article KFA",
+      "placeholder": "Sélectionner le niveau d’article KFA"
+    },
+    "search": "Rechercher",
+    "export": "Exporter"
+  },
+  "list": {
+    "table": {
+      "column": {
+        "no": "N°",
+        "entity": "Entité",
+        "entity_name": "Nom de l’entité",
+        "material_info": "Infos article",
+        "activity": "Activité",
+        "period": "Période",
+        "remaining_stock": "Stock restant",
+        "created_by": "Créé par",
+        "action": "Action"
+      },
+      "view_history": "Voir l’historique",
+      "from": "Du",
+      "to": "Au",
+      "real": "Réel",
+      "at": "le",
+      "close": "Fermer",
+      "description": "Description",
+      "reason_action": "Motif et action",
+      "reason": "Motif",
+      "action": "Action",
+      "add_reconciliation": "Ajouter un rapprochement"
+    }
+  },
+  "create": {
+    "title_material_select": "Articles dans l’entité {{entity_name}}",
+    "caption_choose_material": "Cliquez sur le bouton radio pour sélectionner l’article. L’article sélectionné apparaîtra dans le tableau de rapprochement ci-dessous",
+    "search_material": "Rechercher un article",
+    "material_name": "Nom de l’article",
+    "selection": "Sélection",
+    "reconciliation_detail": "Détails du rapprochement",
+    "entity": {
+      "label": "Entité",
+      "placeholder": "Sélectionner une entité"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "table": {
+      "title": "Tableau de rapprochement",
+      "material_selected": "Article sélectionné"
+    },
+    "reset": "Réinitialiser",
+    "send": "Envoyer",
+    "real_placeholder": "Saisir la quantité",
+    "add": "Ajouter",
+    "reason": {
+      "label": "Motif",
+      "placeholder": "Sélectionner un motif"
+    },
+    "action": {
+      "label": "Action",
+      "placeholder": "Sélectionner l’action"
+    },
+    "add_new_reason": "Ajouter un motif",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "validation": {
+      "required": "Champ obligatoire",
+      "error_combination": "La combinaison motif-action ne doit pas être en double",
+      "numeric_only": "Chiffres uniquement"
+    },
+    "reset_dialog": {
+      "title": "Confirmation",
+      "description": "Voulez-vous vraiment supprimer toutes les données saisies ?"
+    },
+    "change_dialog": {
+      "question_material": "Voulez-vous vraiment changer d’article ?",
+      "question_detail": "Voulez-vous vraiment effectuer cette modification ?",
+      "description": "Toutes les informations saisies pour cet article seront perdues."
+    }
+  }
+}

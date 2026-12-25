@@ -1,0 +1,97 @@
+{
+  "title": {
+    "page": "Tableau de bord de vue d’ensemble des stocks",
+    "ema": "Article-Entité-Activité par statut de stock",
+    "temperature": "Réfrigérateurs à vaccins par statut de température",
+    "activity": "Entités par statut d’activité des utilisateurs",
+    "location": "Emplacement",
+    "material": "Activité de l’article"
+  },
+  "information": {
+    "ema": {
+      "description": "<b>Diagramme circulaire</b> présentant la situation des articles dans les différentes entités et activités, selon le statut de stock actuel :",
+      "detail": [
+        "<b>Normal</b> : le stock se situe entre les seuils minimal et maximal",
+        "<b>Inférieur au min.</b> : le stock est inférieur au seuil minimal, mais supérieur à zéro",
+        "<b>Supérieur au max.</b> : le stock dépasse le seuil maximal",
+        "<b>Rupture de stock</b> : le stock est nul"
+      ]
+    },
+    "temperature": {
+      "description": "<b>Diagramme circulaire</b> présentant la situation des réfrigérateurs à vaccins, selon le dernier statut de température :",
+      "detail": [
+        "<b>Normal</b> : la température se situe entre les limites inférieure et supérieure définies",
+        "<b>Basse</b> : la température est inférieure à la limite inférieure",
+        "<b>Élevée</b> : la température est supérieure à la limite supérieure",
+        "<b>Inconnue</b> : aucune donnée de température reçue de l’enregistreur"
+      ]
+    },
+    "activity": {
+      "description": "<b>Diagramme à barres horizontales empilées</b> présentant la répartition des entités selon le statut d’activité des utilisateurs au cours des 7 derniers jours précédant la « Date de référence » sélectionnée :",
+      "detail": [
+        "<b>Vert</b> : nombre d’entités actives",
+        "<b>Rouge</b> : nombre d’entités inactives"
+      ]
+    }
+  },
+  "form": {
+    "date": {
+      "period": {
+        "start": {
+          "label": "Début de période"
+        },
+        "end": {
+          "label": "Fin de période"
+        }
+      }
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "name": {
+        "label": "Nom de l’article",
+        "placeholder": "Sélectionner un nom d’article"
+      }
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "operational_status": {
+      "label": "État opérationnel",
+      "placeholder": "Sélectionner l’état opérationnel"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "information_type": {
+      "label": "Type d’information"
+    }
+  },
+  "all": "Tous",
+  "last_updated": "Dernière mise à jour",
+  "last_updated_at": "Dernière mise à jour le",
+  "entity_tooltip": "{{value}}, {{count}} sur 1",
+  "functional": "Fonctionnel",
+  "with_relation": "Avec relation",
+  "no_access_asset_management": "Vous n’avez pas accès à cette page",
+  "temperature": {
+    "above": "Au-dessus du seuil",
+    "below": "Au-dessous du seuil"
+  }
+}

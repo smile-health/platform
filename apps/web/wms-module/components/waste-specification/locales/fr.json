@@ -1,0 +1,208 @@
+{
+  "list": {
+    "list": "Spécification des déchets",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Saisir un mot-clé"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "waste_code": "Code de déchets",
+      "waste_type": "Type de déchets",
+      "waste_group": "Groupe de déchets",
+      "waste_characteristic": "Caractéristique de déchets",
+      "multiple_transporters": "Plusieurs prestataires tiers",
+      "use_cold_storage": "Utiliser le stockage frigorifique",
+      "internal_treatment": "Traitement interne",
+      "external_treatment": "Traitement externe",
+      "vehicle_type": "Type de véhicule",
+      "updated_at": "Mis à jour le",
+      "updated_by": "Mis à jour par",
+      "action": "Action"
+    },
+    "options": {
+      "tag": "Sélectionner une étiquette",
+      "type": "Sélectionner un type"
+    },
+    "action": {
+      "activate": {
+        "title": "Activer"
+      },
+      "deactivate": {
+        "title": "Désactiver"
+      }
+    }
+  },
+  "title": {
+    "waste_specification": "Spécification des déchets",
+    "list": "Liste des spécifications des déchets",
+    "create": "Classification des déchets",
+    "edit": "Modifier la spécification des déchets"
+  },
+  "detail": {
+    "title": "Détail de la spécification des déchets",
+    "waste_code": "Code de déchets",
+    "waste_type": "Type de déchets",
+    "waste_group": "Groupe de déchets",
+    "waste_characteristic": "Caractéristique de déchets",
+    "waste_bag_color": "Couleur du sac de déchets",
+    "minimum_decay_time_process": "Durée minimale de décroissance",
+    "multiple_transporters": "Plusieurs prestataires tiers",
+    "use_cold_storage": "Utiliser le stockage frigorifique",
+    "cold_storage_max_processing": "Durée max. de stockage frigorifique",
+    "temporary_storage_max_processing": "Durée max. de stockage temporaire",
+    "internal_treatment": "Traitement interne",
+    "external_treatment": "Traitement par un tiers",
+    "vehicle_type": "Type de véhicule",
+    "created_at": "Créé le",
+    "created_by": "Créé par",
+    "updated_at": "Mis à jour le",
+    "updated_by": "Mis à jour par"
+  },
+  "action": {
+    "activate": {
+      "button": "Activer",
+      "confirmation": "Voulez-vous vraiment activer ce produit ?"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "confirmation": "Voulez-vous vraiment désactiver ce produit ?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Modèle de produit",
+    "trademark": "Variante de produit",
+    "non_hierarchy": "Non hiérarchique"
+  },
+  "form": {
+    "waste_type": {
+      "label": "Type de déchets",
+      "placeholder": "Sélectionner un type de déchets",
+      "validation": {
+        "required": "Le type de déchets est obligatoire"
+      }
+    },
+    "waste_group": {
+      "label": "Groupe de déchets",
+      "placeholder": "Sélectionner un groupe de déchets",
+      "validation": {
+        "required": "Le groupe de déchets est obligatoire"
+      }
+    },
+    "waste_characteristic": {
+      "label": "Caractéristique de déchets",
+      "placeholder": "Sélectionner une caractéristique",
+      "validation": {
+        "required": "La caractéristique de déchets est obligatoire"
+      }
+    },
+    "waste_code": {
+      "label": "Code de déchets",
+      "placeholder": "Saisir le code déchet"
+    },
+    "waste_bag_color": {
+      "label": "Couleur du sac de déchets",
+      "placeholder": "Sélectionner la couleur du sac de déchets",
+      "validation": {
+        "required": "Le sac de déchets est obligatoire"
+      }
+    },
+    "use_cold_storage": {
+      "label": "Utiliser le stockage frigorifique",
+      "validation": {
+        "required": "Veuillez indiquer si le stockage frigorifique est utilisé"
+      }
+    },
+    "multiple_transporters": {
+      "label": "Plusieurs prestataires tiers"
+    },
+    "storage_rule": {
+      "label": "Règle de stockage",
+      "placeholder": "Saisir la règle de stockage"
+    },
+    "cold_storage_max_processing_type": {
+      "label": "Durée max. de stockage frigorifique (jours)"
+    },
+    "cold_storage_max_processing_time": {
+      "placeholder": "Saisir la durée max. de stockage frigorifique"
+    },
+    "temporary_storage_min_processing_type": {
+      "label": "Durée min. de stockage temporaire"
+    },
+    "temporary_storage_min_processing_time": {
+      "placeholder": "Saisir la durée min. de stockage temporaire"
+    },
+    "temporary_storage_max_processing_type": {
+      "label": "Durée max. de stockage temporaire (jours)"
+    },
+    "minimum_decay_time_process": {
+      "label": "Durée minimale de décroissance (jours)",
+      "placeholder": "Saisir la durée minimale de décroissance"
+    },
+    "temporary_storage_max_processing_time": {
+      "placeholder": "Saisir la durée max. de stockage temporaire"
+    },
+    "waste_internal_treatment": {
+      "label": "Traitement interne des déchets",
+      "placeholder": "Sélectionner le traitement interne"
+    },
+    "waste_external_treatment": {
+      "label": "Traitement externe des déchets",
+      "placeholder": "Sélectionner le traitement externe",
+      "transport_auto_selected": "Le transport est automatiquement sélectionné lorsque le traitement, le recyclage ou l’enfouissement est choisi",
+      "validation": {
+        "required": "Le traitement externe des déchets est obligatoire"
+      }
+    },
+    "vehicle_type": {
+      "label": "Type de véhicule",
+      "placeholder": "Sélectionner le type de véhicule",
+      "validation": {
+        "required": "Le type de véhicule est obligatoire"
+      }
+    }
+  },
+  "master_waste_create": "Ajouter une classification des déchets",
+  "internal_treatment": {
+    "PYROLYSIS": "Incinération/Pyrolyse",
+    "DISINFECTION": "Stérilisation/Désinfection",
+    "INTERNAL_LANDFILL": "Enfouissement"
+  },
+  "external_treatment": {
+    "TRANSPORTER_TREATMENT": "Transport - Traitement",
+    "TRANSPORTER_LANDFILL": "Transport - Enfouissement",
+    "TRANSPORTER_RECYCLER": "Transport - Recyclage",
+    "SPECIALIZED_TREATMENT_PROVIDER": "Traitement spécialisé",
+    "TRANSPORTER_GOVERNMENT": "Transport public - Décharge",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Transport public - Banque de déchets"
+  },
+  "waste_bag_color": {
+    "BLACK": "Noir",
+    "GRAY": "Gris",
+    "PURPLE": "Violet",
+    "BROWN": "Marron",
+    "RED": "Rouge",
+    "YELLOW": "Jaune",
+    "NONE": "Aucune"
+  },
+  "vehicle_type": {
+    "BOX_TRUCK": "Camion fourgon",
+    "REFRIGERATED_BOX_TRUCK": "Camion frigorifique",
+    "OPEN_BODY_TRUCK": "Camion à benne ouverte",
+    "TANKER": "Camion-citerne",
+    "HAZARDOUS_MATERIAL_TRUCK": "Camion pour matières dangereuses",
+    "RADIOACTIVE_MATERIAL_TRUCK": "Camion pour matières radioactives",
+    "FLATBED_TRUCK": "Camion plateau",
+    "LOADER_TRUCK": "Camion chargeur",
+    "TRAILER": "Remorque",
+    "VAN": "Fourgonnette"
+  },
+  "information": {
+    "title": "Spécification des déchets",
+    "description": "Les spécifications des déchets permettent d’enregistrer, de suivre et de gérer les données de classification et de spécification des déchets selon leur type, leur groupe, leurs caractéristiques ainsi que leurs méthodes de stockage et de traitement."
+  }
+}

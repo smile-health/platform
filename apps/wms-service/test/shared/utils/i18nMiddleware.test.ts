@@ -49,7 +49,7 @@ test('i18n membaca Accept-Language id', async () => {
 });
 
 test('i18n fallback ke en untuk bahasa tak dikenal dan tanpa header', async () => {
-  for (const header of ['fr', undefined]) {
+  for (const header of ['xx', undefined]) {
     const body = await get(header);
     assert.equal(body.plain, 'Internal Server Error');
   }

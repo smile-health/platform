@@ -1,0 +1,44 @@
+{
+  "monitoring_device": "dispositif de surveillance",
+  "text": {
+    "online": "En ligne",
+    "offline": "Hors ligne"
+  },
+  "data": {
+    "asset_type": "Type d’équipement",
+    "temperature_threshold": "Seuil de température",
+    "asset_model_name": "Nom du modèle d’équipement",
+    "capacity": "Capacité",
+    "manufacturer": "Fabricant",
+    "vendor": "Fournisseur",
+    "serial_number": "Numéro de série",
+    "production_year": "Année de production",
+    "operational_status": "État opérationnel",
+    "entity": "Entité",
+    "person_in_charge": "Responsable",
+    "budget_year": "Exercice budgétaire",
+    "budget_source": "Source de financement",
+    "communication_provider": "Opérateur de télécommunications",
+    "device_status": "Statut de l’appareil"
+  },
+  "table": {
+    "column": {
+      "no": "N°",
+      "asset_name": "Nom de l’équipement",
+      "device_status": "Statut de l’appareil",
+      "operational_status": "État opérationnel",
+      "updated_by": "Mis à jour par",
+      "action": "Action",
+      "operational_asset_name": "Nom de l’équipement opérationnel",
+      "sensor": "Capteurs",
+      "asset_temperature": "Température de l’équipement"
+    }
+  },
+  "field": {
+    "serial_number": {
+      "label": "Numéro de série",
+      "placeholder": "Saisir le numéro de série",
+      "maxLength": 255
+    }
+  }
+}
