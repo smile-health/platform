@@ -1,0 +1,63 @@
+{
+  "title": {
+    "notification": "Arifa"
+  },
+  "button": {
+    "mark_all_as_read": "Weka alama zote zimesomwa",
+    "contact_patient": "Wasiliana na mgonjwa",
+    "mark_as_finished": "Weka alama ya imekamilika",
+    "action": "Kitendo",
+    "download": "Pakua"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "Aina ya arifa",
+      "placeholder": "Chagua aina ya arifa"
+    },
+    "program": {
+      "label": "Programu",
+      "placeholder": "Chagua programu",
+      "without_program": "Bila programu"
+    },
+    "health_center": {
+      "label": "Kituo cha afya ya msingi",
+      "placeholder": "Chagua kituo cha afya ya msingi"
+    },
+    "receive_date": {
+      "label": "Tarehe ya kupokea arifa"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "Weka alama zote zimesomwa?"
+    },
+    "description": {
+      "mark_all": "Kwa kubofya ndiyo, unakubali kwamba arifa zote zitawekwa alama ya zimesomwa."
+    }
+  },
+  "information": {
+    "title": "Taarifa",
+    "description": "Ukizuia arifa hutapokea arifa za papo hapo kwa wakati halisi. Ukitaka kuwasha arifa, tafadhali ziwashe mwenyewe kupitia mipangilio ya kivinjari chako.",
+    "button": {
+      "understand": "Ndiyo, nimeelewa"
+    }
+  },
+  "finishedVaccine": {
+    "description": "Kikumbusho cha chanjo cha mgonjwa {{identityNumber}} kitawekwa alama ya kimekamilika katika tarehe inayofuata ya ratiba. Tafadhali zingatia kwamba kitendo hiki kitasimamisha kikumbusho.",
+    "description_with_next_schedule": "Kikumbusho cha chanjo cha mgonjwa {{identityNumber}} kitawekwa alama ya kimekamilika katika ratiba inayofuata <strong>({{nextSchedule}})</strong>. Tafadhali zingatia kwamba kitendo hiki kitasimamisha kikumbusho.",
+    "form": {
+      "reason": {
+        "label": "Sababu",
+        "placeholder": "Chagua sababu",
+        "error": "Tafadhali weka sababu"
+      }
+    },
+    "success": "Utoaji wa chanjo kwa mgonjwa huyu umekamilika",
+    "error": "Imeshindikana kuweka alama kwamba mgonjwa amekamilisha chanjo",
+    "finished": "Imekamilika"
+  }
+}

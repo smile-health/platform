@@ -1,0 +1,51 @@
+{
+  "title": {
+    "page": "Shughuli za ulinganisho",
+    "tab": {
+      "all": "Zote",
+      "entity": "Kwa kila taasisi"
+    },
+    "chart": "Ripoti ya shughuli za ulinganisho",
+    "yLabel": "Jumla ya shughuli",
+    "xLabel": "Mwezi"
+  },
+  "export": "Hamisha data",
+  "export_as": "Hamisha kama {{type}}",
+  "form": {
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "period": {
+      "label": "Kipindi",
+      "placeholder": "Chagua kipindi cha mwezi na mwaka"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "created_data": {
+      "label": "Tarehe ya kuundwa",
+      "placeholder": "Chagua tarehe ya kuundwa"
+    }
+  },
+  "columns": {
+    "entity": "Taasisi",
+    "frequency": {
+      "total": "Jumla ya marudio",
+      "average": "Wastani wa marudio"
+    }
+  }
+}

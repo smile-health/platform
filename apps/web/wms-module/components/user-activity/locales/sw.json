@@ -1,0 +1,99 @@
+{
+  "title": {
+    "page": "Shughuli za mtumiaji",
+    "tab": {
+      "overview": "Muhtasari",
+      "entity": "Kwa kila taasisi"
+    },
+    "type": {
+      "active": "Inatumika",
+      "inactive": "Haitumiki"
+    },
+    "type_processing": {
+      "internal": "Ndani",
+      "external": "Nje"
+    }
+  },
+  "export": "Hamisha kama {{type}}",
+  "empty": "Hakuna data ya kuonyesha",
+  "percentage": "{b}: {d}% (taasisi {c} kati ya {{total}})",
+  "form": {
+    "period": {
+      "label": "Kipindi",
+      "placeholder": "Chagua kipindi cha mwezi na mwaka"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    }
+  },
+  "information": {
+    "title": "Ripoti ya shughuli za watumiaji",
+    "close": "Funga",
+    "description": "Shughuli za watumiaji huonyesha ripoti ya kiwango cha ushiriki wa taasisi katika upimaji uzito wa taka katika kipindi mahususi cha mwezi mmoja. Rangi ya manjano inaonyesha upimaji uzito wa mkono.",
+    "item": {
+      "chart": {
+        "title": "Data ya chati duara",
+        "description": "Shughuli hupimwa kwa miamala ya utoaji inayohusu bidhaa iliyochaguliwa kwenye kichujio. Taasisi ikifanya angalau muamala mmoja wa utoaji katika mwezi huo, inahesabiwa kuwa taasisi yenye shughuli. Sehemu ya kijani kwenye chati inaonyesha taasisi zenye shughuli, na sehemu nyekundu inaonyesha zisizo na shughuli."
+      },
+      "table": {
+        "title": "Jedwali la data",
+        "description": [
+          "Kila safu mlalo inaonyesha taasisi yenye bidhaa iliyochaguliwa kwenye kichujio.",
+          "Kila safu wima ya mwezi inaonyesha tarehe za mwezi huo, na thamani inayoonyeshwa ni idadi ya miamala ya utoaji ya siku hiyo.",
+          "Jumla ya siku zenye shughuli ni idadi ya siku zenye angalau muamala mmoja wa utoaji.",
+          "Jumla ya siku zisizo na shughuli ni idadi ya siku zisizo na miamala ya utoaji.",
+          "Jumla ya marudio ni idadi yote ya miamala ya utoaji katika mwezi huo.",
+          "Wastani wa marudio ni jumla ya marudio ikigawanywa kwa idadi ya siku zenye shughuli, na unaonyesha miamala ilifanyika mara ngapi kwa wastani katika kila siku yenye shughuli."
+        ]
+      }
+    }
+  },
+  "column": {
+    "no": "Na.",
+    "healthcare_facility": "Kituo cha huduma za afya",
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "active": "Jumla ya siku za matumizi",
+    "inactive": "Jumla ya siku bila matumizi",
+    "manual_scale": "Jumla ya siku za upimaji uzito wa mkono",
+    "frequency": {
+      "total": "Jumla ya marudio",
+      "average": "Wastani wa marudio"
+    }
+  },
+  "filter": {
+    "waste_type": {
+      "label": "Aina ya taka",
+      "placeholder": "Chagua aina ya taka"
+    },
+    "waste_group": {
+      "label": "Kundi la taka",
+      "placeholder": "Chagua kundi la taka"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "type_processing": {
+      "label": "Aina ya uchakataji",
+      "placeholder": "Chagua aina ya uchakataji"
+    }
+  },
+  "tag": {
+    "hospital": "Hospitali",
+    "clinic": "Kliniki",
+    "health_center": "Kituo cha afya (Puskesmas)",
+    "health_post": "Kituo cha afya ya jamii (Posyandu)",
+    "pharmacy": "Chumba cha dawa",
+    "laboratory": "Maabara"
+  }
+}

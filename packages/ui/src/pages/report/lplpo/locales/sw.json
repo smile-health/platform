@@ -1,0 +1,46 @@
+{
+  "title": "Ripoti ya matumizi na fomu ya maombi ya dawa (LPLPO)",
+  "form": {
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "subdistrict": {
+      "label": "Tarafa",
+      "placeholder": "Chagua tarafa"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "entity": {
+      "label": "Taasisi",
+      "placeholder": "Chagua taasisi"
+    },
+    "month-year": {
+      "label": "Kipindi",
+      "placeholder": "Chagua kipindi"
+    },
+    "year": {
+      "label": "Mwaka",
+      "placeholder": "Chagua mwaka"
+    }
+  },
+  "export_all_entities": "Hamisha data ya taasisi zote",
+  "export_with_filter": "Hamisha data kwa kichujio",
+  "column": {
+    "material": "Taarifa za bidhaa",
+    "unit": "Kipimo",
+    "opening_stock": "Akiba ya mwanzo",
+    "closing_stock": "Akiba ya mwisho",
+    "receive": "Upokeaji",
+    "usage": "Matumizi",
+    "budget_source": "Chanzo cha bajeti",
+    "description": "Ufafanuzi"
+  },
+  "yes": "Ndiyo"
+}

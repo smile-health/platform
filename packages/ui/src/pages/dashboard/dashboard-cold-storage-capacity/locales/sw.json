@@ -1,0 +1,141 @@
+{
+  "title": {
+    "page": "Uchambuzi wa dashibodi ya uwezo wa mnyororo baridi"
+  },
+  "filter": {
+    "period": {
+      "label": "Kipindi",
+      "placeholder": "Chagua kipindi"
+    },
+    "entity": {
+      "label": "Kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya"
+    }
+  },
+  "section": {
+    "last_updated_at": "Imesasishwa mwisho tarehe",
+    "capacity_status": {
+      "title": "Hali ya uwezo wa hifadhi baridi",
+      "info": "Hali ya uwezo wa hifadhi baridi zinazotumika kuhifadhi chanjo kulingana na ujazo uliochukuliwa na bidhaa.",
+      "legend_label": "Uwezo"
+    },
+    "number_of_entity": {
+      "title": "Idadi ya taasisi",
+      "title_by": "kwa hali ya uwezo wa hifadhi baridi",
+      "info": "Mgawanyo wa taasisi kulingana na ujazo wa hifadhi baridi uliochukuliwa na bidhaa. Umegawanywa katika makundi matatu: 0%-15%, >15%-85%, >85%-100%.",
+      "entities": "taasisi",
+      "category": {
+        "low": "Uwezo uliojazwa 0% - 15%",
+        "medium": "Uwezo uliojazwa >15% - 85%",
+        "high": "Uwezo uliojazwa >85% - 100%"
+      }
+    },
+    "avg_order_lead_time": {
+      "title": "Wastani wa muda wa kusubiri agizo",
+      "subtitle": "Data ya miezi 12 iliyopita",
+      "info": "Muda wa kusubiri agizo ni muda unaohitajika kushughulikia agizo lililowekwa na taasisi inayopokea hadi litumwe na taasisi inayosambaza na kupokelewa na taasisi inayopokea.<br/><br/>Wastani wa muda wa kusubiri agizo ni wastani wa muda wa kusubiri wa maagizo yote.<br/><br/>Muda wa juu ni muda mrefu zaidi uliorekodiwa wa kukamilisha mchakato wa agizo.",
+      "ideal_time": "Muda unaofaa",
+      "actual_time": "Muda halisi",
+      "longest_time": "Muda mrefu zaidi",
+      "days": "siku"
+    },
+    "avg_monthly_consumption": {
+      "title": "Wastani wa matumizi ya kila mwezi",
+      "subtitle": "Data ya miezi 12 iliyopita",
+      "info": "Wastani wa idadi ya akiba iliyotumika au kusambazwa katika kipindi cha miezi 12.",
+      "unit": "dozi"
+    },
+    "day_of_supply": {
+      "title": "Siku za akiba",
+      "subtitle": "Data ya leo",
+      "info": "Makadirio ya muda ambao akiba itadumu kulingana na kiwango cha matumizi (utoaji/usambazaji) kilichokokotolewa.",
+      "unit": "siku"
+    },
+    "details": {
+      "title": "Maelezo ya hifadhi baridi",
+      "subtitle": "Bofya mojawapo ya rangi za kategoria kwenye grafu au safu mlalo za jedwali hapa chini ili kuona data ya kina.",
+      "reset": "Weka upya",
+      "certification_status": {
+        "label": "Hali ya uidhinishaji wa hifadhi baridi",
+        "who_pqs": "WHO PQS",
+        "non_who_pqs": "Si WHO PQS"
+      }
+    },
+    "functional_status": {
+      "title": "Hali ya utendaji",
+      "info": "Mgawanyo wa vifaa vya hifadhi baridi kulingana na hali yake ya sasa ya utendaji.",
+      "category": {
+        "standby": "Tayari kutumika",
+        "well_functioning": "Inafanya kazi vizuri",
+        "need_repair": "Inahitaji ukarabati",
+        "broken": "Imeharibika",
+        "under_repair": "Inatengenezwa"
+      },
+      "entities": "taasisi",
+      "assets": "mali",
+      "temp_not_set_info": "Alama ya '–' inaonyesha kuwa halijoto inayotumika haijachaguliwa. Tafadhali chagua halijoto inayotumika kwenye menyu ya Maelezo ya ufuatiliaji wa halijoto."
+    },
+    "remaining_capacity": {
+      "title": "Uwezo uliobaki kwa kikomo cha halijoto",
+      "subtitle": "Hali ya utendaji: Inafanya kazi vizuri",
+      "info": "Mgawanyo wa hali ya uwezo wa hifadhi baridi kulingana na aina ya hifadhi baridi na kategoria za ujazo uliochukuliwa na bidhaa. Ujazo uliobaki ni ujazo wa hifadhi baridi ambao hautumiki kuhifadhi chanjo.",
+      "category": {
+        "volume_used": "Ujazo uliotumika",
+        "remaining_volume": "Ujazo uliobaki"
+      },
+      "entities": "taasisi",
+      "to": "hadi"
+    },
+    "stored_materials": {
+      "title": "Bidhaa zilizohifadhiwa",
+      "info": "Aina za bidhaa zilizohifadhiwa kwenye hifadhi baridi kulingana na ujazo uliochukuliwa na bidhaa hizo. Taarifa zinaonyeshwa kwa ujazo wa lita (L) na asilimia (%).",
+      "has_volume": "Bidhaa ambazo tayari zina taarifa za ujazo",
+      "no_volume": "Bidhaa ambazo bado hazina taarifa za ujazo"
+    },
+    "stock_of_materials": {
+      "title": "Akiba ya bidhaa",
+      "info": "Taarifa za idadi ya akiba iliyohifadhiwa kwenye hifadhi baridi, zinazoonyeshwa kwa idadi ya dozi na ujazo.",
+      "column": {
+        "no": "Na.",
+        "material_name": "Jina la bidhaa",
+        "stock_doses": "Akiba (dozi)",
+        "volume_litre": "Ujazo (lita)"
+      },
+      "total": "Jumla"
+    },
+    "annual_capacity": {
+      "title": "Uwezo wa mwaka wa hifadhi baridi",
+      "subtitle": "Mwaka: {{year}}"
+    },
+    "facilities_by_capacity_status_dist_interval": {
+      "title": "Idadi ya vituo kwa hali ya uwezo",
+      "subtitle": "Kwa muda kati ya usambazaji",
+      "info": "Uwezo wa hifadhi baridi katika kila kituo ukilinganishwa na muda wa kawaida kati ya usambazaji uliowekwa kwa ngazi ya kituo.<br/><br/>Kulingana na hesabu, vituo vimegawanywa katika: chini ya muda, unaofaa, na juu ya muda.",
+      "entities": "taasisi",
+      "category": {
+        "below_interval": "Unatosha",
+        "above_interval": "Hautoshi"
+      }
+    },
+    "facilities_by_capacity_status_temp": {
+      "title": "Idadi ya vituo kwa hali ya uwezo",
+      "subtitle": "Kwa muda kati ya usambazaji na halijoto ya hifadhi",
+      "info": "Uwezo uliobaki kwa kikomo cha halijoto unaonyesha jumla ya uwezo uliotumika kwenye hifadhi baridi, uliokokotolewa kulingana na kikomo cha halijoto. Ujazo uliotumika hukokotolewa kulingana na bidhaa zenye kikomo cha halijoto kilichowekwa, bila kuugawanya kwa aina za hifadhi baridi.",
+      "entities": "taasisi",
+      "to": "hadi",
+      "category": {
+        "below_interval": "Unatosha",
+        "above_interval": "Hautoshi"
+      }
+    },
+    "annual_target_coverage": {
+      "title": "Ufikiaji wa lengo la mwaka",
+      "info": "Idadi ya malengo iliyobadilishwa kuwa uwezo wa ujazo (kwa lita). <br/><br/>Ufikiaji ni jumla ya uwezo uliotumika tangu mwanzo wa mwaka hadi sasa.",
+      "unit": "L",
+      "category": {
+        "achievement": "Mafanikio",
+        "annual_target": "Lengo la mwaka"
+      }
+    }
+  }
+}

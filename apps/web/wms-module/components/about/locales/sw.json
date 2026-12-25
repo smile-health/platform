@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "Kuhusu"
+  },
+  "title": {
+    "list": "Taarifa",
+    "edit": "Hariri taarifa za taasisi"
+  },
+  "info": {
+    "title": "Fomu hii ni ya kubadilisha tu data ya ziada inayohusu taasisi zinazozalisha taka",
+    "body": "Ili kubadilisha data ya akaunti, tafadhali fungua menyu ya “Angalia wasifu” kupitia ukurasa wa mwanzo wa SMILE"
+  },
+  "button": {
+    "edit": "Hariri"
+  },
+  "detail": {
+    "registration_code": "Msimbo wa usajili wa WMS",
+    "satu_sehat_code": "Msimbo wa SATUSEHAT",
+    "entity_name": "Jina la taasisi",
+    "entity_tag": "Lebo ya taasisi",
+    "head_name": "Jina la mkuu",
+    "gender": "Jinsia",
+    "email": "Anwani ya barua pepe",
+    "phone": "Namba ya simu",
+    "province": "Mkoa",
+    "city": "Wilaya/Jiji",
+    "address": "Anwani",
+    "latitude": "Latitudo",
+    "longitude": "Longitudo",
+    "nib": "NIB",
+    "last_updated": "Imesasishwa mwisho",
+    "total_bad_room": "Idadi ya vitanda",
+    "percentage_bad_room": "Asilimia ya matumizi ya vitanda (%)"
+  },
+  "form": {
+    "nib": {
+      "label": "NIB",
+      "placeholder": "Weka NIB"
+    },
+    "head_name": {
+      "label": "Jina la mkuu",
+      "placeholder": "Weka jina la mkuu"
+    },
+    "gender": {
+      "label": "Jinsia",
+      "placeholder": "Weka jinsia"
+    },
+    "email": {
+      "label": "Anwani ya barua pepe",
+      "placeholder": "Weka anwani ya barua pepe"
+    },
+    "phone": {
+      "label": "Namba ya simu",
+      "placeholder": "Weka namba ya simu"
+    },
+    "total_bad_room": {
+      "label": "Idadi ya vitanda",
+      "placeholder": "Weka idadi ya vitanda"
+    },
+    "percentage_bad_room": {
+      "label": "Asilimia ya matumizi ya vitanda (%)",
+      "placeholder": "Weka asilimia ya matumizi ya vitanda"
+    }
+  }
+}

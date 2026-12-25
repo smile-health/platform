@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "Mahali pa uchakataji",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta jina la mahali"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "location_name": "Jina la mahali",
+      "latitude": "Latitudo",
+      "longitude": "Longitudo",
+      "address": "Anwani",
+      "province": "Mkoa",
+      "city": "Jiji",
+      "action": "Kitendo"
+    },
+    "button": {
+      "add": "Ongeza mahali",
+      "distance_limit": "Weka kikomo cha umbali"
+    }
+  },
+  "title": {
+    "create": "Unda mahali pa uchakataji",
+    "edit": "Hariri mahali pa uchakataji"
+  },
+  "form": {
+    "location_name": {
+      "label": "Jina la mahali",
+      "placeholder": "Weka jina la mahali"
+    },
+    "latitude": {
+      "label": "Latitudo",
+      "placeholder": "Weka latitudo"
+    },
+    "longitude": {
+      "label": "Longitudo",
+      "placeholder": "Weka longitudo"
+    },
+    "address": {
+      "label": "Anwani",
+      "placeholder": "Weka anwani"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "city": {
+      "label": "Jiji",
+      "placeholder": "Chagua jiji"
+    },
+    "distance_limit": {
+      "label": "Kikomo cha umbali",
+      "placeholder": "Weka kikomo cha umbali (kwa mita)"
+    }
+  },
+  "information": {
+    "title": "Mahali pa uchakataji",
+    "description": "Mahali pa uchakataji hufuatilia na kusimamia data ya usimamizi wa taka, ikiwemo hali ya ushirikiano."
+  }
+}

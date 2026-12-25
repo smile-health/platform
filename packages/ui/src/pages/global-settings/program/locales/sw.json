@@ -1,0 +1,79 @@
+{
+  "title": {
+    "list": "Mipangilio ya programu",
+    "create": "Ongeza programu",
+    "edit": "Hariri programu",
+    "detail": "Maelezo ya programu"
+  },
+  "create": "Ongeza programu",
+  "column": {
+    "name": "Jina",
+    "classification_material": "Uainishaji wa bidhaa",
+    "updated_by": "Imesasishwa na",
+    "updated_at": "Imesasishwa tarehe",
+    "activity_name": "Jina la shughuli",
+    "activity_process": "Mchakato wa shughuli",
+    "protocol": "Itifaki"
+  },
+  "filter": {
+    "search": {
+      "label": "Tafuta",
+      "placeholder": "Weka jina la programu"
+    },
+    "classification_material": {
+      "label": "Uainishaji wa bidhaa",
+      "placeholder": "Chagua uainishaji wa bidhaa"
+    }
+  },
+  "form": {
+    "success": {
+      "create": "Programu imeundwa",
+      "update": "Programu imesasishwa"
+    },
+    "label": {
+      "key": "Ufunguo wa programu",
+      "name": "Jina la programu",
+      "description": "Ufafanuzi",
+      "classification_material": "Uainishaji wa bidhaa",
+      "color": "Rangi ya programu",
+      "protocol": "Itifaki"
+    },
+    "placeholder": {
+      "classification_material": "Chagua uainishaji wa bidhaa",
+      "description": "Weka ufafanuzi...",
+      "protocol": "Tafuta itifaki"
+    },
+    "error": {
+      "protocol": "Tafadhali chagua angalau itifaki moja"
+    },
+    "options": {
+      "classification_material": {
+        "hierarchy": "Uainishaji wa KFA (wenye ngazi)",
+        "non_hierarchy": "Bila uainishaji (bila ngazi)"
+      },
+      "activity_process": {
+        "bottom_up": "Chini kwenda juu",
+        "top_down": "Juu kwenda chini"
+      },
+      "protocol": {
+        "default": "Chaguomsingi",
+        "custom": "Kichaa cha mbwa",
+        "dengue": "Dengue"
+      }
+    }
+  },
+  "details": {
+    "title": {
+      "detail": "Maelezo",
+      "activity": "Orodha ya shughuli"
+    },
+    "button": {
+      "activate": "Washa",
+      "deactivate": "Zima"
+    },
+    "tabs_title": {
+      "detail": "Maelezo",
+      "activity": "Shughuli"
+    }
+  }
+}

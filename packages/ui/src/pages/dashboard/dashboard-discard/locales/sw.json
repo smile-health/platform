@@ -1,0 +1,75 @@
+{
+  "title": "Dashibodi ya utupaji",
+  "description": "Dashibodi ya utupaji ni ripoti inayoonyesha miamala ya utupaji iliyotofautishwa kulingana na sababu ya utupaji. Thamani inayoonyeshwa ni jumla ya idadi/kiasi cha dozi kwa kila sababu katika kipindi fulani.",
+  "information": [
+    "<b>Sababu:</b> sababu ya utupaji, si lazima kuichagua ikiwa unataka kuona sababu zote."
+  ],
+  "tabs": {
+    "all": "Kwa ujumla",
+    "entity": "Taasisi",
+    "location": "Eneo",
+    "material": "Bidhaa"
+  },
+  "form": {
+    "period": {
+      "label": "Kipindi"
+    },
+    "range": {
+      "label": "Kipindi cha tarehe"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "level": {
+        "label": "Ngazi ya bidhaa ya KFA",
+        "placeholder": "Chagua ngazi ya bidhaa ya KFA"
+      },
+      "name": {
+        "label": "Bidhaa",
+        "placeholder": "Chagua bidhaa"
+      }
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "reason": {
+      "label": "Sababu",
+      "placeholder": "Chagua sababu"
+    }
+  },
+  "columns": {
+    "type": "Aina",
+    "entity": "Taasisi",
+    "location": "Mahali",
+    "no": "Na.",
+    "material": "Bidhaa"
+  },
+  "data": {
+    "dayly": "Kila siku",
+    "montly": "Kila mwezi",
+    "material_level": {
+      "active_subtance": "Kiolezo cha bidhaa"
+    }
+  },
+  "from_to": "Kuanzia {{from}} hadi {{to}}",
+  "last_updated_at": "Ilisasishwa mwisho tarehe"
+}

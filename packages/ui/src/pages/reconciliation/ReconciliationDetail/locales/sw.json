@@ -1,0 +1,17 @@
+{
+  "reconciliation_period": {
+    "title": "Kipindi cha ulinganisho",
+    "from": "Kuanzia",
+    "to": "Hadi"
+  },
+  "list": {
+    "title": "Maelezo ya ulinganisho",
+    "column": {
+      "description": "Ufafanuzi",
+      "smile_qty": "SMILE",
+      "real_qty": "Halisi",
+      "reason": "Sababu ya muamala",
+      "action": "Kitendo"
+    }
+  }
+}

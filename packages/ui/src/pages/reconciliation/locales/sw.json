@@ -1,0 +1,136 @@
+{
+  "title": {
+    "reconciliation": "Ulinganisho",
+    "tab": {
+      "list": "Orodha",
+      "report": "Ripoti"
+    },
+    "list": "Orodha ya ulinganisho",
+    "report": {
+      "reconciliation_activity": "Ripoti ya ulinganisho"
+    },
+    "create": {
+      "reconciliation": "Ongeza ulinganisho"
+    },
+    "history": {
+      "reconciliation": "Angalia historia"
+    }
+  },
+  "filter": {
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "label": "Bidhaa",
+      "placeholder": "Chagua bidhaa"
+    },
+    "material_type": {
+      "label": "Aina ya bidhaa",
+      "placeholder": "Chagua aina ya bidhaa"
+    },
+    "period": {
+      "label": "Kipindi"
+    },
+    "created_date": {
+      "label": "Tarehe ya kuundwa"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "city": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "primary_health_care": {
+      "label": "Kituo cha afya (Puskesmas)",
+      "placeholder": "Chagua kituo cha afya (Puskesmas)"
+    },
+    "material_kfa_level": {
+      "label": "Ngazi ya bidhaa ya KFA",
+      "placeholder": "Chagua ngazi ya bidhaa ya KFA"
+    },
+    "search": "Tafuta",
+    "export": "Hamisha data"
+  },
+  "list": {
+    "table": {
+      "column": {
+        "no": "Na.",
+        "entity": "Taasisi",
+        "entity_name": "Jina la taasisi",
+        "material_info": "Taarifa za bidhaa",
+        "activity": "Shughuli",
+        "period": "Kipindi",
+        "remaining_stock": "Akiba iliyobaki",
+        "created_by": "Imeundwa na",
+        "action": "Kitendo"
+      },
+      "view_history": "Angalia historia",
+      "from": "Kuanzia",
+      "to": "Hadi",
+      "real": "Halisi",
+      "at": "tarehe",
+      "close": "Funga",
+      "description": "Ufafanuzi",
+      "reason_action": "Sababu na hatua",
+      "reason": "Sababu",
+      "action": "Kitendo",
+      "add_reconciliation": "Ongeza ulinganisho"
+    }
+  },
+  "create": {
+    "title_material_select": "Bidhaa katika {{entity_name}}",
+    "caption_choose_material": "Bofya kitufe cha redio ili kuchagua bidhaa. Bidhaa iliyochaguliwa itaonekana kwenye jedwali la ulinganisho hapa chini",
+    "search_material": "Tafuta bidhaa",
+    "material_name": "Jina la bidhaa",
+    "selection": "Uteuzi",
+    "reconciliation_detail": "Maelezo ya ulinganisho",
+    "entity": {
+      "label": "Taasisi",
+      "placeholder": "Chagua taasisi"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "table": {
+      "title": "Jedwali la ulinganisho",
+      "material_selected": "Bidhaa iliyochaguliwa"
+    },
+    "reset": "Weka upya",
+    "send": "Tuma",
+    "real_placeholder": "Weka idadi",
+    "add": "Ongeza",
+    "reason": {
+      "label": "Sababu",
+      "placeholder": "Chagua sababu"
+    },
+    "action": {
+      "label": "Kitendo",
+      "placeholder": "Chagua kitendo"
+    },
+    "add_new_reason": "Ongeza sababu mpya",
+    "cancel": "Ghairi",
+    "save": "Hifadhi",
+    "validation": {
+      "required": "Lazima ijazwe",
+      "error_combination": "Sababu na hatua hazipaswi kurudiwa",
+      "numeric_only": "Namba pekee"
+    },
+    "reset_dialog": {
+      "title": "Uthibitisho",
+      "description": "Ungependa kufuta data yote iliyojazwa?"
+    },
+    "change_dialog": {
+      "question_material": "Ungependa kubadilisha bidhaa?",
+      "question_detail": "Ungependa kubadilisha maelezo haya?",
+      "description": "Taarifa zote ulizoweka kwenye bidhaa hii zitapotea."
+    }
+  }
+}

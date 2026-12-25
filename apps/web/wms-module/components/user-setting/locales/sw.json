@@ -1,0 +1,75 @@
+{
+  "title": {
+    "index": "Mipangilio ya watumiaji",
+    "add": "Ongeza mtumiaji",
+    "edit": "Hariri mtumiaji",
+    "list": {
+      "index": "Orodha ya watumiaji",
+      "management": "Usimamizi wa watumiaji"
+    },
+    "user": "Mtumiaji",
+    "detail": "Maelezo ya mtumiaji",
+    "details": "Maelezo",
+    "status": "Hali ya mtumiaji"
+  },
+  "column": {
+    "username": "Jina la mtumiaji",
+    "fullname": "Jina kamili",
+    "role": "Jukumu",
+    "firstname": "Jina la kwanza",
+    "lastname": "Jina la mwisho",
+    "location": "Mahali",
+    "email": "Barua pepe",
+    "entity": {
+      "index": "Taasisi",
+      "name": "Jina la taasisi",
+      "address": "Anwani ya taasisi",
+      "type": "Aina",
+      "tag": "Lebo"
+    },
+    "mobile_phone": "Namba ya simu",
+    "birthdate": "Tarehe ya kuzaliwa",
+    "gender": "Jinsia",
+    "view_only": "Kuangalia tu",
+    "last": {
+      "login": "Mara ya mwisho kuingia",
+      "device": "Kifaa cha mwisho kutumika"
+    },
+    "status": "Hali",
+    "action": "Kitendo"
+  },
+  "filter": {
+    "search": {
+      "label": "Tafuta",
+      "placeholder": "Tafuta jina la mtumiaji"
+    },
+    "type": {
+      "label": "Aina",
+      "placeholder": "Chagua aina"
+    },
+    "role": {
+      "label": "Jukumu",
+      "placeholder": "Chagua jukumu"
+    },
+    "status": {
+      "label": "Hali",
+      "placeholder": "Chagua hali",
+      "active": "Inatumika",
+      "inactive": "Haitumiki"
+    },
+    "button": {
+      "search": "Tafuta"
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "button": "Washa",
+      "question": "Una uhakika unataka kuwasha hii?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "question": "Ungependa kuizima?",
+      "description": "Mtumiaji huyu atapoteza ufikiaji wa SMILE."
+    }
+  }
+}

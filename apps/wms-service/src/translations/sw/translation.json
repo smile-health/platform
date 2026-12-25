@@ -1,0 +1,429 @@
+{
+  "common": {
+    "user-info-not-found": "Taarifa za mtumiaji hazijapatikana",
+    "missing-token": "Tokeni ya uidhinishaji inahitajika",
+    "entity-invalid": "Taasisi si sahihi",
+    "server-error": "Hitilafu ya ndani ya seva",
+    "limit": "Kikomo cha maombi kimepitwa",
+    "validate-token": "Imeshindikana kuhakiki tokeni",
+    "not-found": "Data haikupatikana",
+    "invalid-boolean-param": "Thamani ya {{params}} lazima iwe true au false"
+  },
+  "region": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthfacility": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste": {
+    "error": {
+      "QR_CODE_CANCELLED": "Msimbo huu wa QR umeghairiwa. Tafadhali tumia msimbo mpya wa QR.",
+      "QR_CODE_NOT_FOUND": "Msimbo wa QR wa mfuko wa taka haujapatikana",
+      "ALREADY_REGISTERED": "Msimbo wa QR tayari umesajiliwa kwenye mfuko wa taka",
+      "WASTE_WEIGHT_UNCHANGED": "Uzito wa taka haujabadilika. Tafadhali angalia uzito mpya.",
+      "WASTE_CHARACTERISTIC_UNCHANGED": "Sifa ya taka haijabadilika. Tafadhali angalia sifa mpya.",
+      "WASTE_TRANSPORTATION_GROUP_NOT_FOUND": "ID za makundi ya nje ya usafirishaji wa taka na ID za misimbo ya QR haziwezi kuwa tupu",
+      "TRANSPORTATION_GROUP_NOT_FOUND": "Kundi la nje la usafirishaji wa taka halijapatikana",
+      "GROUP_ID_NOT_FOUND": "ID ya kundi haijapatikana",
+      "VEHICLE_NOT_FOUND": "Namba ya usajili wa gari haijapatikana",
+      "UNSUCCESS_HANDOVER_TREATMENT_WG": "Imeshindikana kuunda kundi la uchakataji wa mifuko ya taka kwa ajili ya makabidhiano",
+      "INVALID_ARRAY_WBQC": "ID ya msimbo wa QR wa mfuko wa taka ni ya lazima na inapaswa kuwa katika muundo wa orodha (array)",
+      "DUPLICATE_WASTE_BAG_QR_CODE": "Imeshindikana kuwasilisha. Msimbo wa QR wa mfuko wa taka uliojirudia umegunduliwa.",
+      "WG_TRANSPORTATION_EXTERNAL_NOT_FOUND": "ID ya kundi la nje la usafirishaji wa taka haijapatikana",
+      "MISSING_FIELD": "Sehemu za lazima za kuunda mfuko wa taka hazijakamilika",
+      "MANUAL_REQUEST_REJECT": "Ombi la upimaji uzito wa mkono halijawasilishwa au limekataliwa",
+      "INVALID_BIN": "Namba ya pipa si sahihi",
+      "INVALID_ACTION_TYPE": "Aina ya hatua iliyowekwa si sahihi",
+      "UNCOMPLETED_ACTION_TYPE": "Hatua ya ufuatiliaji haijakamilika",
+      "WASTE_CLASSIFICATION_NOT_FOUND": "Uainishaji wa taka haujapatikana.",
+      "MIXED_CLASSIFICATION_NOT_ALLOWED": "Mifuko yote ya taka katika bechi moja lazima iwe na uainishaji sawa wa taka",
+      "MAX_STORAGE_TIME_NOT_FOUND": "Saa za juu zaidi za hifadhi ya muda hazijabainishwa",
+      "MAX_COLD_STORAGE_TIME_NOT_FOUND": "Saa za juu zaidi za hifadhi baridi hazijabainishwa",
+      "NOT_USE_COLD_STORAGE": "Uainishaji huu wa taka hautumii hifadhi baridi",
+      "FACILITY_COLD_STORAGE_NOT_FOUND": "Hifadhi baridi haipatikani katika kituo cha huduma za afya",
+      "UNSUCCESS_CREATE_COLD_STORAGE_WG": "Imeshindikana kuunda kundi la uchakataji wa mifuko ya taka kwa ajili ya hifadhi baridi",
+      "UNSUCCESS_CREATE_STERILISE_WG": "Imeshindikana kuunda kundi la uchakataji wa mifuko ya taka kwa ajili ya utakasaji",
+      "UNSUCCESS_CREATE_INCINERATION_WG": "Imeshindikana kuunda kundi la uchakataji wa mifuko ya taka kwa ajili ya uchomaji",
+      "UNSUCCESS_CREATE_INTERNAL_LANDFILL_WG": "Imeshindikana kuunda kundi la uchakataji wa mifuko ya taka kwa ajili ya ufukiaji wa ndani",
+      "UNSUCCESS_CREATE_TP1_WG": "Imeshindikana kuunda kundi la uchakataji wa mifuko ya taka kwa ajili ya kundi la usafirishaji 1",
+      "UNSUCCESS_CREATE_TP2_WG": "Imeshindikana kuunda kundi la uchakataji wa mifuko ya taka kwa ajili ya kundi la usafirishaji 2",
+      "PARTNERSHIP_TRANSPORTER_NOT_FOUND": "Hakuna ushirikiano na msafirishaji uliopatikana kwa sifa za taka: {{waste_characteristic_en}}",
+      "PARTNERSHIP_THIRD_PARTY_NOT_FOUND": "Hakuna ushirikiano na mtoa huduma wa nje uliopatikana kwa sifa za taka: {{waste_characteristic_en}}",
+      "NOT_FOUND_WG": "Kundi la taka halijapatikana",
+      "MUST_BE_NUMBER": "Thamani ya {{data}} lazima iwe namba",
+      "ALREADY_REQUESTED": "Mfuko wa taka {{waste_bag_qr_code_id}} tayari umejumuishwa katika kundi la taka lenye msimbo {{group_id}} na hauwezi kuwekwa kwenye kundi tena.",
+      "NOT_FOUND": "Mfuko wa taka haujapatikana"
+    },
+    "success": {
+      "DETAIL": "Maelezo ya mfuko wa taka yamepatikana",
+      "RETRIEVED": "Mifuko ya taka imepatikana",
+      "FOLLOW_UP_COMPLETED": "Hatua ya ufuatiliaji imekamilika",
+      "NOT_FOUND": "Mfuko wa taka haujapatikana"
+    }
+  },
+  "asset": {
+    "error": {
+      "NOT_FOUND_MANUFACTURER": "Mtengenezaji wa mali hajapatikana",
+      "NOT_FOUND": "Mali haijapatikana"
+    },
+    "success": ""
+  },
+  "asset-model": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "asset-dongle": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_ASSET_ID": "ID ya mali tayari ipo."
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-asset": {
+    "error": {
+      "NOT_FOUND": "",
+      "ERROR_DONGLE_ID": "ID ya IoT haijathibitishwa. Tafadhali omba idhini kutoka Wizara ya Afya.",
+      "ALREADY_EXIST_IN_ASSET_ID": "ID ya mali tayari inatumiwa na mali nyingine."
+    },
+    "success": ""
+  },
+  "healthcare-facility-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_WASTE_BAG": "Data ya ushirikiano haiwezi kufutwa kwa sababu ina miamala inayohusiana nayo."
+    },
+    "success": "",
+    "partnership_created": "Ushirikiano mpya umeundwa",
+    "partnership_expired": "Muda wa ushirikiano unakaribia kuisha",
+    "partnership_expired_exceed": "Muda wa ushirikiano umeisha",
+    "partnership_updated": "Data ya ushirikiano imesasishwa"
+  },
+  "partnership-operator-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership-vehicle-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-hierarchy": {
+    "error": {
+      "ALREADY_EXIST_IN_HIERARCHY": "Huwezi kufuta aina ya taka ambayo bado ina makundi ya taka yanayohusiana nayo. Tafadhali wasiliana na dawati la msaada.",
+      "ALREADY_EXIST_IN_CLASSIFICATION": "Huwezi kufuta aina ya taka ambayo bado ina uainishaji wa taka unaohusiana nayo. Tafadhali wasiliana na dawati la msaada.",
+      "NOT_VALID": "Ombi si sahihi.",
+      "NOT_FOUND": "Ngazi za taka hazijapatikana."
+    },
+    "success": "Ngazi za taka zimechakatwa."
+  },
+  "waste-classification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "qr-code-config": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "scale-data": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "transporter-operator-coordinates": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partner-vehicle": {
+    "error": {
+      "NOT_FOUND": "",
+      "DUPLICATE_VEHICLE_NUMBER": "Namba ya gari {{vehicle_number}} tayari imesajiliwa kwa vituo vifuatavyo vya huduma za afya: {{entity_names}}"
+    },
+    "success": ""
+  },
+  "waste-bag-qrcode": {
+    "error": {
+      "CANCELLED": "Msimbo huu wa QR umeghairiwa. Tafadhali tumia msimbo mpya wa QR.",
+      "NOT_IN_REWEIGH_LIST": "Msimbo huu wa QR haumo kwenye orodha ya kupima uzito upya.",
+      "CANCELLED_WRONG_CHARACTERISTIC": "Mfuko huu ulighairiwa kwa sababu ya sifa isiyo sahihi. Upime uzito upya kwa kuchanganua lebo mpya.",
+      "CANCELLED_REPLACED": "Msimbo huu wa QR umeghairiwa.",
+      "RADIOACTIVE_STILL_IN_STORAGE": "Taka za mionzi bado ziko katika kipindi cha hifadhi na haziwezi kuchakatwa kwa sasa",
+      "ALREADY_REGISTERED": "Msimbo wa QR tayari umesajiliwa kwenye mfuko wa taka",
+      "NOT_FOUND_WS": "Chanzo cha taka hakijapatikana",
+      "NOT_FOUND_CLASSIFICATION": "Uainishaji wa taka haujapatikana",
+      "NOT_FOUND": "Msimbo wa QR wa mfuko wa taka haujapatikana"
+    },
+    "success": ""
+  },
+  "waste-transportation-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transportation-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset-activity": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-location": {
+    "error": {
+      "ENTITY_TAG_MISSING": "Lebo ya taasisi haipo",
+      "ALREADY_EXIST": "Data tayari ipo",
+      "NOT_FOUND": "Mahali pa taasisi hapajapatikana"
+    },
+    "success": ""
+  },
+  "global-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "roles": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "audit-trail": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "manual-scale": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-treatment-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transport-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dashboard": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "notification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": "",
+    "inactive_entity": {
+      "title": "Taasisi isiyotumika",
+      "message": "Taasisi {{entity_name}} {{regency_name}} haijatumika kwa siku {{age_days}}. Tafadhali pima uzito wa taka mara moja."
+    },
+    "maximum_temporary_storage": {
+      "title": "Taka zimehifadhiwa kupita muda wa juu wa hifadhi ya muda (siku 2)",
+      "message": "Mfuko wa taka {{waste_bag_qr_code_id}} kutoka taasisi ya {{healthcare_facility_name}} umepita muda wa juu wa hifadhi ya muda (siku 2). Tafadhali chukua hatua mara moja."
+    },
+    "waste_generartion_below_monthly_projection": {
+      "title": "Uzalishaji wa taka uko chini ya makadirio ya mwezi",
+      "message": "Uzalishaji wa taka za {{waste_characteristic}} katika taasisi ya {{entity_name}} hadi tarehe 15 ya mwezi huu ni kilo {{total_weight}}, chini ya makadirio ya kilo {{projection_weight}} (wastani wa miezi 3 iliyopita: kilo {{avg_weight}} kwa mwezi)."
+    },
+    "waste_bag_cancelled": {
+      "title": "Mfuko wa taka umeghairiwa",
+      "message": "Ombi la kughairi mfuko wa taka {{waste_bag_id}} limewasilishwa na {{cancelled_by_name}}"
+    },
+    "waste_bag_cancellation_acknowledged": {
+      "title": "Kughairiwa kwa mfuko wa taka kumetambuliwa",
+      "message": "Kughairiwa kwa mfuko wa taka {{waste_bag_id}} kumetambuliwa na {{acknowledged_by_name}}."
+    },
+    "update_status_manual_weighing_approval": {
+      "title": "Muda wa ombi la upimaji uzito wa mkono umeisha",
+      "message": "Muda wa ombi la upimaji uzito wa mkono umeisha kwa sababu idhini haikushughulikiwa ndani ya saa 24."
+    }
+  },
+  "bast": {
+    "create_request": "Namba ya BAST imeombwa"
+  },
+  "manual_request": {
+    "manual_request_approved": "Ombi la upimaji uzito wa mkono limeidhinishwa",
+    "manual_request_created": "Ombi la upimaji uzito wa mkono limewasilishwa",
+    "manual_request_rejected": "Ombi la upimaji uzito wa mkono limekataliwa"
+  },
+  "waste_bag": {
+    "waste_bag_in_external_temporary_storage": "Taka zimehamishiwa kwenye hifadhi ya muda ya nje",
+    "waste_bag_cancelled": "Mfuko wa taka umeghairiwa"
+  },
+  "waste_bag_group": {
+    "waste_bag_group_in_cold_storage": "Kundi la taka limeingia kwenye hifadhi baridi"
+  },
+  "waste_bag_group_transport": {
+    "waste_bag_group_handover_to_treatment": "Taka zimekabidhiwa kwa kituo cha uchakataji cha nje",
+    "waste_bag_group_transport_follow_up": "Usafirishaji wa taka unahitaji ufuatiliaji",
+    "waste_bag_group_transport_handover": "Makabidhiano ya taka yamekamilika",
+    "waste_bag_group_transport_pickup": "Uchukuaji wa taka umepangwa"
+  },
+  "waste_bag_group_treatment": {
+    "waste_bag_group_treatment_receivment": "Taka zimepokelewa na kituo cha uchakataji"
+  },
+  "waste_bag_treatment_group": {
+    "waste_bag_treatment_group_end_status": "Uchakataji wa taka umefikia hali ya mwisho",
+    "waste_bag_treatment_group_incinerated": "Uchomaji wa taka umekamilika",
+    "waste_bag_treatment_group_incinerate_in_process": "Uchomaji wa taka unaendelea",
+    "waste_bag_treatment_group_sterilised": "Utakasaji umekamilika",
+    "waste_bag_treatment_group_sterilise_in_process": "Utakasaji unaendelea"
+  },
+  "fcm-token": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dispose": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-status": {
+    "INTERNAL_LANDFILL_IN_PROCESS": "Ufukiaji wa ndani unaendelea",
+    "INTERNAL_LANDFILLED": "Imefukiwa ndani ya kituo",
+    "IN_TEMPORARY_STORAGE": "Katika hifadhi ya muda",
+    "IN_COLD_STORAGE": "Katika hifadhi baridi",
+    "INCINERATION_IN_PROCESS": "Uchomaji unaendelea",
+    "STERILIZATION_IN_PROCESS": "Utakasaji unaendelea",
+    "INCINERATED": "Imechomwa ndani ya kituo",
+    "STERILISED": "Imetakaswa",
+    "READY_FOR_TRANSPORT": "Tayari kusafirishwa",
+    "TRANSPORTATION_REQUEST_CREATED": "Ombi la usafirishaji limeundwa",
+    "IN_TRANSIT": "Njiani",
+    "HANDOVER_TO_TREATMENT": "Imekabidhiwa kwa uchakataji",
+    "STORED_FOR_TREATMENT": "Imehifadhiwa kwa uchakataji",
+    "READY_FOR_TREATMENT": "Tayari kwa uchakataji",
+    "IN_THIRD_PARTY_STORAGE": "Katika hifadhi ya mtoa huduma wa nje",
+    "RECYCLED": "Imerejelezwa",
+    "LANDFILLED": "Imefukiwa",
+    "COLLECTED": "Imechukuliwa",
+    "DISPOSED": "Imechakatwa na benki ya taka"
+  },
+  "waste-bag-cancellation": {
+    "error": {
+      "WASTE_BAG_NOT_FOUND": "Mfuko wa taka haujapatikana",
+      "FORBIDDEN_ENTITY_MISMATCH": "Mfuko wa taka si wa kituo chako cha huduma za afya",
+      "FORBIDDEN_ROLE": "Jukumu lako haliruhusiwi kufanya kitendo hiki",
+      "INVALID_WASTE_BAG_STATUS": "Ni mifuko ya taka iliyohifadhiwa pekee inayoweza kughairiwa",
+      "WASTE_BAG_ALREADY_GROUPED": "Mfuko wa taka tayari umewekwa kwenye kundi na hauwezi kughairiwa",
+      "CANCELLATION_NOT_FOUND": "Data ya kughairi mfuko wa taka haijapatikana",
+      "ACKNOWLEDGE_EXPIRED": "Muda wa kutambua umeisha, kughairiwa kumetambuliwa na mfumo",
+      "PREVIOUS_WASTE_BAG_NOT_CANCELLED": "Mfuko wa taka wa awali haukughairiwa kwa sababu ya sifa isiyo sahihi",
+      "PREVIOUS_WASTE_BAG_ALREADY_CORRECTED": "Mfuko wa taka wa awali tayari umeingizwa upya",
+      "PREVIOUS_WASTE_BAG_REPLACED": "Msimbo huu wa QR umeghairiwa."
+    }
+  },
+  "entity_tag": {
+    "label": {
+      "central_health_crisis_center": "Kitaifa - Kituo cha dharura za afya",
+      "central_pharmacy_installation": "Kitaifa - Ghala la dawa",
+      "central_vaccine_warehouse": "Kitaifa - Ghala la chanjo",
+      "city_district_health_office": "Ofisi ya Afya ya Wilaya/Jiji",
+      "clinic": "Kliniki",
+      "clinic_hiv": "Kliniki ya VVU",
+      "community_health_center": "Kituo cha afya (Puskesmas)",
+      "community_health_post": "Kituo cha afya ya jamii (Posyandu)",
+      "emergency_department": "Idara ya dharura (ER)",
+      "government_waste_transporter": "Msafirishaji wa taka wa serikali",
+      "hospital": "Hospitali",
+      "in_building": "Ndani ya jengo",
+      "independent_midwife": "Mkunga binafsi",
+      "intelligence_agency": "Shirika la ujasusi (BIN)",
+      "laboratory": "Maabara",
+      "landfill": "Mfukiaji",
+      "main_supplier": "Msambazaji mkuu",
+      "mass_vaccination": "Utoaji wa chanjo kwa umma",
+      "military": "Jeshi (TNI)",
+      "ministry_of_health": "Wizara ya Afya",
+      "pharmacy_room": "Chumba cha dawa",
+      "police": "Polisi",
+      "port_health_services": "Huduma za afya bandarini",
+      "producer": "Mzalishaji",
+      "provincial_health_office": "Ofisi ya Afya ya Mkoa",
+      "recycle": "Urejelezaji",
+      "school": "Shule",
+      "specialized_transporter": "Msafirishaji maalumu",
+      "sub_community_health_center": "Zahanati (Pustu)",
+      "transporter": "Msafirishaji wa taka",
+      "treatment": "Mchakataji wa taka",
+      "village_community_health_center": "Kituo cha afya cha kijiji"
+    }
+  }
+}

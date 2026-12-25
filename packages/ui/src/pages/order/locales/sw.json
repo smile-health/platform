@@ -1,0 +1,34 @@
+{
+  "back": "Rudi kwenye orodha",
+  "close": "Funga",
+  "status": {
+    "draft": "Rasimu",
+    "pending": "Inasubiri",
+    "confirmed": "Imethibitishwa",
+    "allocated": "Imetengwa",
+    "shipped": "Imetumwa",
+    "fulfilled": "Imekamilika",
+    "cancelled": "Imeghairiwa"
+  },
+  "reason": {
+    "dwindling_supplies": "Akiba inapungua",
+    "population_increase": "Ongezeko la idadi ya watu",
+    "plague": "Mlipuko",
+    "supplies_sufficient": "Akiba inatosha",
+    "others": "Nyingine"
+  },
+  "batch_warning": {
+    "title": "Thibitisha",
+    "description": "Hakuna bidhaa iliyochaguliwa. Tafadhali kagua bidhaa zilizoongezwa na ubonyeze kitufe cha kuhifadhi kwenye bechi ili kuhifadhi mabadiliko."
+  },
+  "modal_companion": {
+    "title": "Ungependa kuendelea bila bidhaa ambatani?",
+    "description": "Kwa kubofya <bold>Ndiyo</bold>, unakubali kwamba unashughulikia bidhaa hii bila bidhaa ambatani zifuatazo?",
+    "button": {
+      "order": "Ndiyo, endelea"
+    }
+  },
+  "placeholder": {
+    "search_material": "Tafuta bidhaa"
+  }
+}

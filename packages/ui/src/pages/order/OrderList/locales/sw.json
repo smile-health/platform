@@ -1,0 +1,76 @@
+{
+  "title": "Orodha ya maagizo",
+  "tab": {
+    "all": "Zote",
+    "vendor": "Msambazaji",
+    "customer": "Mpokeaji"
+  },
+  "create": {
+    "title": "Unda mpya",
+    "order": "Agizo",
+    "distribution": "Usambazaji",
+    "return": "Urejeshaji",
+    "central": "Usambazaji wa kitaifa",
+    "relocation": "Uhamisho"
+  },
+  "form": {
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "date_range": {
+      "label": "Kipindi cha tarehe"
+    },
+    "order_number": {
+      "label": "Namba ya agizo",
+      "placeholder": "Weka namba ya agizo"
+    },
+    "status": {
+      "label": "Hali",
+      "placeholder": "Chagua hali"
+    },
+    "delivery": {
+      "label": "Aina ya uwasilishaji",
+      "placeholder": "Chagua aina ya uwasilishaji"
+    },
+    "type": {
+      "label": "Aina ya agizo",
+      "placeholder": "Chagua aina ya agizo"
+    },
+    "integration_type": {
+      "label": "Aina ya muunganisho",
+      "placeholder": "Chagua aina ya muunganisho"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "district": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "primary": {
+      "vendor": {
+        "label": "Msambazaji mkuu",
+        "placeholder": "Chagua msambazaji mkuu"
+      },
+      "health_care": {
+        "label": "Kituo cha afya (Puskesmas)",
+        "placeholder": "Chagua kituo cha afya (Puskesmas)"
+      }
+    }
+  },
+  "column": {
+    "order_number": "Namba ya agizo",
+    "activity": "Shughuli",
+    "vendor": "Msambazaji",
+    "created": "Imeundwa na",
+    "customer": "Mpokeaji",
+    "device": "Aina ya kifaa",
+    "action": "Kitendo"
+  }
+}

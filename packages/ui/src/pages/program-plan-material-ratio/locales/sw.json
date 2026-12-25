@@ -1,0 +1,32 @@
+{
+  "title": "Uwiano",
+  "add": "Ongeza uwiano",
+  "add_material_ratio": "Ongeza uwiano wa bidhaa",
+  "edit_material_ratio": "Hariri uwiano wa bidhaa",
+  "material_a": "Bidhaa A",
+  "material_b": "Bidhaa B",
+  "source_material": "Bidhaa chanzo",
+  "affected_material": "Bidhaa inayoathiriwa",
+  "subtype": "Aina ndogo",
+  "select_subtype": "Chagua aina ndogo",
+  "select_material": "Chagua bidhaa",
+  "material": "Bidhaa",
+  "ratio_number": "Namba ya uwiano",
+  "example_1": "Mfano: 1",
+  "toast": {
+    "create_success": "Uwiano wa bidhaa umeundwa",
+    "update_success": "Uwiano wa bidhaa umesasishwa",
+    "delete_success": "Uwiano wa bidhaa umefutwa"
+  },
+  "material_ratio": "Uwiano wa bidhaa",
+  "import": {
+    "description": "Pakia faili ya .xls au .xlsx (isiyozidi 10MB)",
+    "success": "Uwiano wa bidhaa umeingizwa",
+    "error": "Imeshindikana kuingiza uwiano wa bidhaa"
+  },
+  "delete": {
+    "description": "Ungependa kufuta uwiano huu wa bidhaa?",
+    "success": "Uwiano wa bidhaa umefutwa",
+    "error": "Imeshindikana kufuta uwiano wa bidhaa"
+  }
+}

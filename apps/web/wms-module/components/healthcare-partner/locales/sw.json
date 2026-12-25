@@ -1,0 +1,95 @@
+{
+  "list": {
+    "list": "Mshirika wa kituo cha huduma za afya",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta hali ya ushirikiano"
+      },
+      "healthcare_partner": {
+        "label": "Kituo cha huduma za afya",
+        "placeholder": "Chagua kituo cha huduma za afya"
+      },
+      "partnership_status": {
+        "label": "Hali ya ushirikiano",
+        "placeholder": "Chagua hali ya ushirikiano"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "partnership_type": "Aina ya ushirikiano",
+      "healthcare_facility": "Kituo cha huduma za afya",
+      "company_name": "Jina la kampuni",
+      "entity_name": "Jina la taasisi",
+      "contract_start_date": "Tarehe ya kuanza kwa mkataba",
+      "contract_end_date": "Tarehe ya mwisho wa mkataba",
+      "partnership_status": "Hali ya ushirikiano",
+      "pic_name": "Jina la mhusika",
+      "phone_number": "Namba ya simu",
+      "position": "Cheo",
+      "price_kg": "Bei/Kg",
+      "province": "Mkoa",
+      "city": "Wilaya/Jiji",
+      "address": "Anwani ya ofisi",
+      "latitude": "Latitudo",
+      "longitude": "Longitudo",
+      "last_updated": "Imesasishwa mwisho",
+      "waste_characteristic": "Sifa ya taka",
+      "action": "Kitendo"
+    }
+  },
+  "title": {
+    "partnership": "Mshirika wa kituo cha huduma za afya",
+    "list": "Orodha ya washirika wa vituo vya huduma za afya"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "Je, ni kampuni ileile?"
+    },
+    "partnership_type": {
+      "label": "Aina ya ushirikiano",
+      "placeholder": "Chagua aina ya ushirikiano"
+    },
+    "company_name": {
+      "label": "Jina la kampuni",
+      "placeholder": "Chagua jina la kampuni"
+    },
+    "healthcare_partner": {
+      "label": "Kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya"
+    },
+    "pic_name": {
+      "label": "Jina la mhusika",
+      "placeholder": "Weka jina la mhusika"
+    },
+    "phone_number": {
+      "label": "Namba ya simu",
+      "placeholder": "Weka namba ya simu"
+    },
+    "position": {
+      "label": "Cheo",
+      "placeholder": "Weka cheo"
+    },
+    "price_kg": {
+      "label": "Bei/Kg",
+      "placeholder": "Weka bei/Kg"
+    },
+    "contract_start_date": {
+      "label": "Tarehe ya kuanza kwa mkataba",
+      "placeholder": "Weka tarehe ya kuanza kwa mkataba"
+    },
+    "contract_end_date": {
+      "label": "Tarehe ya mwisho wa mkataba",
+      "placeholder": "Weka tarehe ya mwisho wa mkataba"
+    },
+    "partnership_status": {
+      "label": "Hali ya ushirikiano",
+      "placeholder": "Chagua hali ya ushirikiano"
+    }
+  },
+  "detail": {
+    "healthcare_partner_info": "Taarifa za ushirikiano wa kituo cha huduma za afya"
+  }
+}

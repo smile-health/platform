@@ -1,0 +1,68 @@
+{
+  "list": {
+    "list": "Usimamizi wa mali za huduma za afya",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta namba ya mfululizo"
+      },
+      "working_status": {
+        "label": "Hali ya uendeshaji",
+        "placeholder": "Chagua hali ya uendeshaji"
+      },
+      "status": {
+        "label": "Hali",
+        "placeholder": "Chagua hali"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "asset_type": "Aina ya mali",
+      "manufacture": "Mtengenezaji",
+      "model": "Modeli ya mali",
+      "asset_id": "ID ya mali",
+      "serial_number": "Namba ya mfululizo",
+      "asset_status": "Hali",
+      "working_status": "Hali ya uendeshaji",
+      "ownership_status": "Hali ya umiliki",
+      "ownership_qty": "Idadi inayomilikiwa",
+      "action": "Kitendo"
+    }
+  },
+  "title": {
+    "healthcare": "Mali za huduma za afya",
+    "list": "Orodha ya mali za huduma za afya",
+    "create": "Unda mali ya huduma za afya",
+    "edit": "Hariri mali ya huduma za afya",
+    "detail": "Maelezo ya mali ya huduma za afya"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "ID ya dongle ya IoT",
+      "placeholder": "Weka ID ya dongle ya IoT"
+    },
+    "error_dongle_id": "ID ya IoT haijathibitishwa. Tafadhali omba idhini kutoka Wizara ya Afya."
+  },
+  "asset_status": {
+    "OPERATIONAL": "Inafanya kazi",
+    "UNDER_MAINTAINENCE": "Inakarabatiwa",
+    "OUT_OF_SERVICE": "Imeharibika",
+    "IDLE": "Tayari kutumika",
+    "NEED_REPAIR": "Inahitaji ukarabati",
+    "RETIRED": "Imetupwa"
+  },
+  "working_status": {
+    "function": "Inafanya kazi",
+    "standby": "Tayari kutumika",
+    "repair": "Inakarabatiwa",
+    "damaged": "Imeharibika",
+    "need_repair": "Inahitaji ukarabati",
+    "disposed": "Imetupwa"
+  },
+  "modal": {
+    "title": "Onyo",
+    "description": "Kuna kutolingana: ID {{dongleId}} hailingani au usanidi umeshindikana. Tafadhali wasiliana na muuzaji."
+  }
+}

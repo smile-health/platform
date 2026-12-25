@@ -1,0 +1,117 @@
+{
+  "title": {
+    "abnormal": "Akiba isiyo ya kawaida",
+    "availability": "Upatikanaji wa akiba",
+    "count": "Ongeza/Punguza akiba",
+    "filling": "Ujazaji wa akiba",
+    "tabs": {
+      "all": "Kwa ujumla",
+      "entity": "Taasisi",
+      "entity-material": "Bidhaa za taasisi",
+      "location": "Eneo",
+      "material": "Bidhaa"
+    },
+    "all_reason": "Zote",
+    "availability_duration": "% ya muda wa upatikanaji"
+  },
+  "description": {
+    "abnormal": "Ripoti ya akiba isiyo ya kawaida ni ripoti inayoonyesha hali zisizo za kawaida za akiba. Kuna aina tatu za hali zisizo za kawaida, ambazo ni:<br/>“<lt/> chini” hali ambapo kiasi cha akiba inayopatikana kiko chini ya kiwango cha chini cha akiba cha taasisi hiyo.<br/>“<gt/> juu” hali ambapo kiasi cha akiba inayopatikana kiko juu ya kiwango cha juu cha akiba cha taasisi hiyo.<br/>“akiba imeisha” hali ambapo akiba ni 0 au imeisha katika taasisi hiyo.",
+    "availability": "Ripoti ya upatikanaji wa akiba ni ripoti inayoeleza asilimia ya bidhaa zinazopatikana katika taasisi katika kipindi fulani.",
+    "count": "Ripoti ya hesabu ya akiba ni ripoti inayoeleza miamala ya hesabu ya akiba, kuongeza akiba na kupunguza akiba. Muamala wa hesabu ya akiba hautumiki tena; nafasi yake imechukuliwa na kuongeza akiba na kupunguza akiba.\nMuamala wa hesabu ya akiba bado unaonyeshwa kwenye ripoti ili kuonyesha miamala iliyokwisha kufanyika.",
+    "filling": "Ripoti ya ujazaji wa akiba ni ripoti inayoonyesha muda wa kujaza akiba kutoka hali ya akiba kuisha hadi kufikia akiba ya kawaida. Akiba ya kawaida ni akiba iliyo juu ya kiwango cha chini na chini ya kiwango cha juu katika mwezi husika."
+  },
+  "information": {
+    "abnormal": [
+      "<b>Marudio:</b> Idadi ya matukio yasiyo ya kawaida ya kila muamala.",
+      "<b>Muda:</b> Jumla ya muda wa matukio yasiyo ya kawaida katika kipindi fulani, unaohesabiwa hadi ufanyike muamala unaobadilisha hali hiyo isiyo ya kawaida."
+    ],
+    "count": [
+      "<b>Aina ya muamala:</b> Kuna miamala 3: hesabu ya akiba, kuongeza akiba na kupunguza akiba (ni lazima).",
+      "<b>Sababu:</b> Chaguo la sababu zitakazoonyeshwa/kuhesabiwa. Usipochagua, sababu zote zitaonekana."
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "Kipindi"
+    },
+    "range": {
+      "label": "Kipindi cha tarehe"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "level": {
+        "label": "Ngazi ya bidhaa ya KFA",
+        "placeholder": "Chagua ngazi ya bidhaa ya KFA"
+      },
+      "name": {
+        "label": "Bidhaa",
+        "placeholder": "Chagua bidhaa"
+      }
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "transaction_type": {
+      "label": "Aina ya muamala",
+      "placeholder": "Chagua aina ya muamala"
+    },
+    "reason": {
+      "label": "Sababu",
+      "placeholder": "Chagua sababu"
+    },
+    "information_type": {
+      "label": "Aina ya taarifa",
+      "placeholder": "Chagua aina ya taarifa"
+    }
+  },
+  "columns": {
+    "type": "Aina",
+    "period": "Kipindi",
+    "entity": "Taasisi",
+    "location": "Mahali",
+    "no": "Na.",
+    "material": "Bidhaa"
+  },
+  "data": {
+    "dayly": "Kila siku",
+    "weekly": "Kila wiki",
+    "montly": "Kila mwezi",
+    "frequency": "Marudio",
+    "duration": "Muda (siku)",
+    "material_level": {
+      "active_subtance": "Kiolezo cha bidhaa"
+    },
+    "stock": {
+      "add": "Ongeza akiba",
+      "empty": "Akiba imeisha"
+    },
+    "percent": {
+      "availability": "Asilimia ya upatikanaji",
+      "entity": "Asilimia ya upatikanaji kwa taasisi",
+      "material": "Asilimia ya upatikanaji wa bidhaa"
+    }
+  },
+  "stock": "Akiba",
+  "from_to": "Kuanzia {{from}} hadi {{to}}",
+  "last_updated_at": "Ilisasishwa mwisho tarehe"
+}

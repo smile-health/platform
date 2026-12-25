@@ -1,0 +1,88 @@
+{
+  "page": {
+    "title": "Maelezo ya maelekezo ya uteketezaji"
+  },
+  "item": {
+    "title": "Bidhaa"
+  },
+  "section": {
+    "handover_info": {
+      "title": "Taarifa za makabidhiano"
+    },
+    "sender": {
+      "title": "Msambazaji"
+    },
+    "receiver": {
+      "title": "Mpokeaji"
+    },
+    "details": {
+      "title": "Maelezo"
+    },
+    "comment": {
+      "title": "Maoni"
+    },
+    "view_qty_detail": {
+      "title": "Angalia maelezo ya idadi"
+    },
+    "view_wms_detail": {
+      "title": "Angalia maelezo ya WMS"
+    },
+    "opening_and_closing_of_total_discard": {
+      "title": "Mwanzo na mwisho wa jumla ya utupaji"
+    },
+    "view_wms_status_history": {
+      "title": "Angalia historia ya hali ya WMS"
+    }
+  },
+  "data": {
+    "name": "Jina",
+    "unit": "Kitengo",
+    "entity": "Taasisi",
+    "address": "Anwani",
+    "bast_no": "Namba ya hati ya makabidhiano",
+    "instruction_type": "Aina ya maelekezo ya uteketezaji",
+    "activity": "Shughuli",
+    "created_at": "Imeundwa tarehe",
+    "created_by": "Imeundwa na",
+    "batch_info": "Taarifa za bechi",
+    "disposal_instruction_from_internal": "Maelekezo ya uteketezaji kutoka ndani",
+    "disposal_instruction_from_external": "Maelekezo ya uteketezaji kutoka nje",
+    "opening_of_total_discard": "Mwanzo wa jumla ya utupaji",
+    "closing_of_total_discard": "Mwisho wa jumla ya utupaji",
+    "total_weight": "Jumla ya uzito (kg)",
+    "waste_bag_code": "Msimbo wa mfuko wa taka",
+    "waste_type": "Aina ya taka",
+    "weight_per_bag": "Uzito kwa kila mfuko (kg)",
+    "landfilled": "Imefukiwa",
+    "ready_for_treatment": "Tayari kwa uchakataji",
+    "in_transit": "Njiani",
+    "incinerated": "Imechomwa",
+    "in_temporary_storage": "Katika hifadhi ya muda",
+    "wms_status_history": "Historia ya hali ya WMS"
+  },
+  "form": {
+    "field": {
+      "comment": {
+        "label": "Maoni",
+        "placeholder": "Tafadhali weka maoni...",
+        "validation": {
+          "required": "Tafadhali weka maoni."
+        }
+      }
+    }
+  },
+  "info": {
+    "wms_not_available": "Data ya WMS bado haipatikani"
+  },
+  "button": {
+    "submit_comment": "Wasilisha maoni",
+    "view_qty_detail": "Angalia maelezo ya idadi",
+    "view_wms_detail": "Angalia maelezo ya WMS",
+    "download_handover_report_letter": "Hati ya makabidhiano",
+    "view_history": "Angalia historia"
+  },
+  "api_response": {
+    "comment_success": "Maoni yamewasilishwa.",
+    "comment_failed": "Imeshindikana kuwasilisha maoni."
+  }
+}

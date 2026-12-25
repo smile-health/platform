@@ -1,0 +1,44 @@
+{
+  "page": {
+    "title": "Orodha ya vifaa vya kufuatilia halijoto"
+  },
+  "filter": {
+    "serial_number": {
+      "label": "Namba ya mfululizo",
+      "placeholder": "Tafuta kwa namba ya mfululizo"
+    },
+    "manufacturer": {
+      "label": "Mtengenezaji",
+      "placeholder": "Chagua mtengenezaji"
+    },
+    "operational_status": {
+      "label": "Hali ya uendeshaji wa kifaa",
+      "placeholder": "Chagua hali ya uendeshaji wa kifaa"
+    },
+    "asset_relation": {
+      "label": "Uhusiano wa mali",
+      "placeholder": "Chagua uhusiano wa mali"
+    },
+    "device_status": {
+      "label": "Hali ya kifaa",
+      "placeholder": "Chagua hali ya kifaa"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "asset_model": {
+      "label": "Modeli ya mali",
+      "placeholder": "Chagua modeli ya mali"
+    }
+  },
+  "table": {
+    "title": "Orodha ya vifaa vya kufuatilia halijoto"
+  },
+  "button": {
+    "create": "Ongeza kifaa cha kufuatilia halijoto"
+  },
+  "message": {
+    "import_success": "Data ya vifaa vya kufuatilia halijoto imeingizwa."
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "asset_inventory": "Orodha ya vifaa vya kufuatilia halijoto",
+  "asset_inventory_list": "Orodha ya vifaa vya kufuatilia halijoto",
+  "disable": "Zima",
+  "enable": "Washa",
+  "create_inventory_asset": "Ongeza kifaa cha kufuatilia halijoto",
+  "create": "Unda",
+  "working_status": {
+    "unsubscribed": "Haina usajili",
+    "not_used": "Haijatumika",
+    "defrosting": "Inayeyushwa barafu",
+    "unrepairable": "Haiwezi kukarabatiwa",
+    "damaged": "Imeharibika kabisa",
+    "repair": "Inakarabatiwa",
+    "standby": "Inafanya kazi, haitumiki",
+    "function": "Inafanya kazi na inatumika",
+    "need_repair": "Inahitaji ukarabati"
+  },
+  "form": {
+    "title": {
+      "asset_specifications": "Vipimo mahususi vya mali",
+      "working_status": "Hali ya kirekodi",
+      "entity": "Taasisi",
+      "ownership": "Umiliki",
+      "budget": "Bajeti",
+      "electricity": "Umeme",
+      "warranty": "Dhamana",
+      "calibration": "Ulinganifu wa vipimo",
+      "maintenance": "Matengenezo"
+    },
+    "validation": {
+      "group_validation": "Tafadhali jaza nafasi zote katika sehemu hii.",
+      "not_same": "Thamani ya {{ field_1 }} haiwezi kuwa sawa na {{ field_2 }}.",
+      "must_be_higher_or_same": "Thamani ya {{ field_1 }} lazima iwe kubwa kuliko au sawa na {{ field_2 }}.",
+      "must_be_lower_or_same": "Thamani ya {{ field_1 }} lazima iwe ndogo kuliko au sawa na {{ field_2 }}."
+    }
+  },
+  "columns": {
+    "other_option": "({{ option }} - nyingine)",
+    "asset_name": "Jina la mali",
+    "asset_type": {
+      "label": "Aina ya mali",
+      "placeholder": "Chagua aina ya mali",
+      "other_option": "Aina nyingine ya mali"
+    },
+    "temperature_threshold": "Kikomo cha halijoto",
+    "other_asset_type": "Aina nyingine ya mali",
+    "other_temperature_threshold": "Kikomo kingine cha halijoto",
+    "production_year": "Mwaka wa kutengenezwa",
+    "manufacture": {
+      "label": "Mtengenezaji",
+      "placeholder": "Chagua mtengenezaji"
+    },
+    "other_manufacture": "Mtengenezaji mwingine",
+    "relation": "Uhusiano",
+    "working_status": {
+      "label": "Hali ya kirekodi",
+      "placeholder": "Chagua hali ya kirekodi"
+    },
+    "entity_tag": "Lebo ya taasisi",
+    "entity": "Taasisi",
+    "contact_person": {
+      "label": "Mhusika {{ number }}",
+      "placeholder": "Mfano: John Doe"
+    },
+    "phone_number": {
+      "label": "Namba ya simu {{ number }}",
+      "placeholder": "Mfano: 081234567890"
+    },
+    "temperature_filter": "Kichujio cha halijoto",
+    "vendor": "Muuzaji",
+    "communication_provider": "Mtoa huduma wa mawasiliano",
+    "asset_model": "Modeli ya mali",
+    "asset_model_name": "Jina la modeli ya mali",
+    "other_asset_model": "Modeli nyingine ya mali",
+    "temperature": "Halijoto",
+    "view_temperature": "Angalia halijoto",
+    "device_status": "Hali ya kifaa",
+    "online": "Mtandaoni",
+    "offline": "Nje ya mtandao",
+    "connected": "Imeunganishwa",
+    "disconnected": "Imekatika",
+    "done": "Tayari",
+    "not_yet": "Bado",
+    "verified": "Imehakikiwa",
+    "capacity": "Uwezo",
+    "pqs_code": "Msimbo wa PQS",
+    "netto_capacity": "Uwezo halisi {{temperature}}",
+    "serial_number": "Namba ya mfululizo",
+    "owned_amount": {
+      "label": "Idadi ({{ type }})",
+      "placeholder": "mfano: 10",
+      "type": {
+        "owned": "Inayomilikiwa",
+        "borrowed": "Iliyoazimwa"
+      }
+    },
+    "electricity": "Muda wa upatikanaji wa umeme (kwa siku)",
+    "own_status": "Hali ya umiliki",
+    "borrowed_from": "Imeazimwa kutoka",
+    "borrowed_from_others": "Imeazimwa kutoka (nyingine)",
+    "maintainers": "Watunzaji",
+    "budget_year": "Mwaka wa bajeti",
+    "budget_source": "Chanzo cha bajeti",
+    "other_budget_source": "Chanzo kingine cha bajeti",
+    "asset_temperature": "Halijoto ya mali",
+    "asset_status": "Hali ya utendaji",
+    "ownership_qty": "Idadi inayomilikiwa",
+    "electricity_available": "Upatikanaji wa umeme",
+    "status": {
+      "label": "Hali",
+      "placeholder": "Chagua hali"
+    },
+    "warranty": {
+      "start_date": "Tarehe ya kuanza kwa dhamana",
+      "end_date": "Tarehe ya mwisho wa dhamana"
+    },
+    "calibration": {
+      "last_calibration_date": "Tarehe ya mwisho ya ulinganifu wa vipimo",
+      "schedule": {
+        "label": "Ratiba ya ulinganifu wa vipimo",
+        "placeholder": "Chagua ratiba ya ulinganifu wa vipimo"
+      }
+    },
+    "maintenance": {
+      "last_maintenance_date": "Tarehe ya matengenezo ya mwisho",
+      "schedule": {
+        "label": "Ratiba ya matengenezo",
+        "placeholder": "Chagua ratiba ya matengenezo"
+      }
+    }
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "Jokofu la chanjo",
+    "cold_room": "Chumba baridi",
+    "freezer": "Friza"
+  },
+  "relationship": {
+    "with_relation": "Yenye uhusiano",
+    "without_relation": "Bila uhusiano"
+  },
+  "ownership": {
+    "owned": "Inayomilikiwa",
+    "borrowed": "Iliyoazimwa",
+    "status": "Hali"
+  },
+  "temperature_logger": {
+    "normal": "Kawaida",
+    "above_maximum": "Juu ya kiwango cha juu",
+    "below_minimum": "Chini ya kiwango cha chini",
+    "maximum": "Kiwango cha juu",
+    "minimum": "Kiwango cha chini"
+  },
+  "capacity": {
+    "netto_capacity": "Uwezo halisi",
+    "gross_capacity": "Uwezo wa jumla",
+    "litres": "Lita"
+  },
+  "deletion": {
+    "delete_confirmation": "Ungependa kufuta mali hii?",
+    "send_it": "Tuma",
+    "reason": "Sababu",
+    "reason_placeholder": "Andika sababu hapa"
+  },
+  "asset_inventory_detail": "Maelezo ya kifaa cha kufuatilia halijoto",
+  "detail": {
+    "asset_type": "Aina ya mali",
+    "production_year": "Mwaka wa kutengenezwa",
+    "maintainer": "Mtunzaji",
+    "asset_status": "Hali ya kirekodi",
+    "temperature_threshold": "Kikomo cha halijoto",
+    "asset_inventory": "Halijoto ya mali",
+    "change_status": "Badilisha hali",
+    "asset_logger_name": "Jina la mali/kirekodi",
+    "asset_logger_relation": "Uhusiano wa mali na kirekodi",
+    "sensor": "Kihisi",
+    "logger": "Kirekodi halijoto",
+    "from_date": "Kuanzia tarehe",
+    "to_date": "Hadi tarehe",
+    "date": "Tarehe",
+    "status": "Hali",
+    "cold_chain_equipment_status": "Hali ya vifaa vya mnyororo baridi",
+    "pqs_code": "Msimbo wa PQS",
+    "net_capacity": "Uwezo halisi {{ temperature }}",
+    "more_details": "Angalia maelezo zaidi"
+  },
+  "disable_confirmation": "Ungependa kuzima mali hii?",
+  "toast": {
+    "change_status_success": "Hali ya mali imebadilishwa.",
+    "change_status_failed": "Imeshindikana kubadilisha hali ya mali.",
+    "create_success": "Kifaa cha kufuatilia halijoto kimeundwa.",
+    "create_failed": "Imeshindikana kuunda kifaa cha kufuatilia halijoto.",
+    "update_success": "Kifaa cha kufuatilia halijoto kimesasishwa.",
+    "update_failed": "Imeshindikana kusasisha kifaa cha kufuatilia halijoto.",
+    "delete_success": "Kifaa cha kufuatilia halijoto kimefutwa.",
+    "delete_failed": "Imeshindikana kufuta kifaa cha kufuatilia halijoto."
+  },
+  "type_to_search": "Andika ili kutafuta",
+  "input_qty": "Weka idadi",
+  "back_to_detail": "Rudi kwenye maelezo ya mali",
+  "add_another_option": "Ongeza chaguo jingine",
+  "other_inputs": {
+    "other_asset_type": "Aina nyingine ya mali",
+    "other_manufacture": "Mtengenezaji mwingine",
+    "other_asset_model": "Modeli nyingine ya mali",
+    "other_budget_source": "Chanzo kingine cha bajeti",
+    "asset_type_name": "Jina la aina ya mali",
+    "minimum_temperature": "Kikomo cha chini cha halijoto",
+    "maximum_temperature": "Kikomo cha juu cha halijoto",
+    "manufacture_name": "Jina la mtengenezaji",
+    "asset_model_name": "Jina la modeli ya mali",
+    "gross_capacity": "Uwezo wa jumla",
+    "netto_capacity": "Uwezo halisi",
+    "budget_source_name": "Jina la chanzo cha bajeti",
+    "cannot_more_than": "Haiwezi kuzidi {{max}}.",
+    "cannot_less_than": "Haiwezi kuwa chini ya {{min}}.",
+    "must_more_than": "Lazima izidi {{min}}.",
+    "borrowed_from_entity_name": "Jina la taasisi"
+  },
+  "add_relation_asset_logger": "Ongeza uhusiano wa mali na kirekodi",
+  "input_sensor": "Weka idadi ya vihisi (1 hadi 10)",
+  "relation": {
+    "delete_relation_confirmation": "Ungependa kufuta uhusiano huu?",
+    "yes_sure": "Ndiyo, nina uhakika",
+    "toast": {
+      "success_delete": "Uhusiano umefutwa.",
+      "failed_delete": "Imeshindikana kufuta uhusiano.",
+      "success_create": "Uhusiano umeundwa.",
+      "create_failed": "Imeshindikana kuunda uhusiano."
+    },
+    "sensor_1_10": "Inaweza kujazwa kwa namba 1 hadi 10 pekee."
+  },
+  "filter": {
+    "primary_health_care": {
+      "label": "Kituo cha afya (Puskesmas)",
+      "placeholder": "Chagua kituo cha afya (Puskesmas)"
+    }
+  },
+  "device_relation": {
+    "title": {
+      "table": "Uhusiano wa mali ya uendeshaji na kifaa cha kufuatilia halijoto",
+      "form": "Ongeza uhusiano"
+    },
+    "form": {
+      "asset_type": {
+        "label": "Aina ya mali",
+        "placeholder": "Chagua aina ya mali"
+      },
+      "sensor": {
+        "label": "Kihisi",
+        "placeholder": "Chagua kihisi"
+      },
+      "monitoring_device_name": {
+        "label": "Jina la kifaa cha kufuatilia halijoto",
+        "placeholder": "Chagua kifaa cha kufuatilia halijoto"
+      }
+    },
+    "table": {
+      "no": "Na.",
+      "name": "Jina",
+      "sensor": "Kihisi",
+      "asset_type": "Aina ya mali",
+      "asset_temperature": "Halijoto ya mali",
+      "action": "Kitendo"
+    },
+    "button": {
+      "add": "Ongeza uhusiano",
+      "delete": "Futa",
+      "save_relation": "Hifadhi uhusiano"
+    }
+  }
+}

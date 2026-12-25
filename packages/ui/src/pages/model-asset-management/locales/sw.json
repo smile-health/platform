@@ -1,0 +1,130 @@
+{
+  "list": {
+    "title": "Mipangilio ya modeli za mali",
+    "list": "Mipangilio ya modeli za mali",
+    "add": "Ongeza modeli ya mali",
+    "status": "Hali ya modeli ya mali",
+    "tab": {
+      "list": "Orodha ya modeli za mali",
+      "create": "Ongeza modeli ya mali"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta modeli ya mali"
+      },
+      "asset_type": {
+        "label": "Aina ya mali",
+        "placeholder": "Chagua aina ya mali"
+      },
+      "manufacturer": {
+        "label": "Mtengenezaji",
+        "placeholder": "Chagua mtengenezaji"
+      },
+      "program": {
+        "label": "Programu",
+        "placeholder": "Chagua programu"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "name": "Jina la modeli ya mali",
+      "type": "Aina: {{ type }}",
+      "manufacturer": "Mtengenezaji: {{ manufacturer }}",
+      "workspace": "Programu",
+      "update_at": "Imesasishwa tarehe",
+      "update_by": "Imesasishwa na",
+      "action": "Kitendo",
+      "asset_gross_capacity": "Uwezo wa jumla wa mali (lita)",
+      "asset_netto_capacity": "Uwezo halisi wa mali (lita)",
+      "capacity": "Uwezo {{ 1st_value }} {{ 2nd_value }} "
+    },
+    "import": {
+      "model_asset_cce_with_pqs": "Modeli ya mali yenye PQS",
+      "model_asset_cce_without_pqs": "Modeli ya mali isiyo na PQS",
+      "model_asset_non_cce": "Modeli ya mali isiyo ya CCE",
+      "model_asset_warehouse": "Modeli ya mali ya ghala"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ongeza modeli ya mali",
+      "detail": "Maelezo ya modeli ya mali",
+      "edit": "Hariri modeli ya mali",
+      "capacity": "Uwezo wa modeli ya mali"
+    },
+    "detail": {
+      "capacity": {
+        "header": "Uwezo",
+        "warning": "Mabadiliko hayaruhusiwi. Modeli hii ya mali tayari ina uhusiano na mali.",
+        "header_pqs": "Uwezo wa WHO PQS",
+        "column": {
+          "gross_capacity": "Uwezo wa jumla",
+          "net_capacity": "Uwezo halisi",
+          "category": "Kategoria"
+        }
+      },
+      "label": {
+        "name": "Jina la modeli ya mali",
+        "type": "Aina ya mali",
+        "manufacturer": "Mtengenezaji",
+        "gross_capacity": "Uwezo wa jumla (lita)",
+        "netto_capacity": "Uwezo halisi (lita)",
+        "last_updated_at": "Imesasishwa mwisho tarehe",
+        "last_updated_by": "Imesasishwa mwisho na",
+        "pqs_code": "Msimbo wa PQS",
+        "is_capacity_required": "Je, data ya uwezo inahitajika?",
+        "add_more": "Ongeza uwezo mwingine",
+        "asset_utilization": {
+          "label": "Matumizi ya mali",
+          "is_warehouse": "Ghala",
+          "is_cce": "Vifaa vya mnyororo baridi",
+          "other": "Mali ya jumla"
+        }
+      },
+      "placeholder": {
+        "name": "mfano: Mashine ya majaribio",
+        "type": "Chagua aina",
+        "manufacturer": "Chagua mtengenezaji",
+        "gross_capacity": "mfano: 3.14",
+        "netto_capacity": "mfano: 3.14",
+        "pqs_code": "Chagua msimbo wa PQS"
+      },
+      "validation": {
+        "gross_capacity": {
+          "greater_than": "Uwezo wa jumla lazima uwe mkubwa kuliko uwezo halisi",
+          "min": "Uwezo wa jumla lazima uwe mkubwa kuliko {{ min }}"
+        },
+        "net_capacity": {
+          "less_than": "Uwezo halisi lazima uwe mdogo kuliko uwezo wa jumla",
+          "min": "Uwezo halisi lazima uwe mkubwa kuliko {{ min }}"
+        },
+        "name": {
+          "duplicate": "Jina la modeli ya mali tayari lipo. Ili kuendelea kuhifadhi, chagua aina ya mali na mtengenezaji tofauti."
+        }
+      }
+    },
+    "program": {
+      "title": "Programu",
+      "without_program": "Hakuna programu"
+    }
+  },
+  "detail": {
+    "title": "Maelezo ya modeli ya mali"
+  },
+  "action": {
+    "delete": {
+      "button": "Futa",
+      "confirmation": "Ungependa kufuta modeli hii ya mali?",
+      "description": "Kilichofutwa hakiwezi kurejeshwa."
+    },
+    "activate": {
+      "confirmation": "Ungependa kuwasha modeli hii ya mali?"
+    },
+    "deactivate": {
+      "confirmation": "Ungependa kuzima modeli hii ya mali?"
+    }
+  }
+}

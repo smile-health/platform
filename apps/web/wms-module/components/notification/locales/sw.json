@@ -1,0 +1,248 @@
+{
+  "title": {
+    "notification": "Arifa"
+  },
+  "info": {
+    "request_accepted": "Ombi limekubaliwa",
+    "request_accepted_desc": "Ombi la upimaji uzito wa mkono kutoka kwa {{name}} limekubaliwa",
+    "request_rejected": "Ombi limekataliwa",
+    "request_rejected_desc": "Ombi la upimaji uzito wa mkono kutoka kwa {{name}} limekataliwa"
+  },
+  "request": {
+    "title": "Upimaji uzito wa mkono",
+    "description": "Ombi la upimaji uzito wa mkono kutoka kwa {{name}}"
+  },
+  "button": {
+    "mark_all_as_read": "Weka alama zote zimesomwa",
+    "contact_patient": "Wasiliana na mgonjwa",
+    "mark_as_finished": "Weka alama ya imekamilika",
+    "action": "Kitendo",
+    "download": "Pakua"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "Aina ya arifa",
+      "placeholder": "Chagua aina ya arifa"
+    },
+    "program": {
+      "label": "Programu",
+      "placeholder": "Chagua programu",
+      "without_program": "Bila programu"
+    },
+    "health_center": {
+      "label": "Kituo cha afya ya msingi",
+      "placeholder": "Chagua kituo cha afya ya msingi"
+    },
+    "receive_date": {
+      "label": "Tarehe ya kupokea arifa"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "Weka alama zote zimesomwa?"
+    },
+    "description": {
+      "mark_all": "Kwa kubofya ndiyo, unakubali kwamba arifa zote zitawekwa alama ya zimesomwa."
+    }
+  },
+  "partnership.partnership_expired": {
+    "title": "Kikumbusho cha mwisho wa ushirikiano",
+    "message": "Mkataba wa ushirikiano utaisha {{dayText}} tarehe {{expiryDate}}. Tafadhali ukague na uuongeze muda ikihitajika."
+  },
+  "partnership.partnership_expired_exceed": {
+    "title": "Muda wa ushirikiano umeisha",
+    "message": "Mkataba wa ushirikiano uliisha tarehe {{expiryDate}}."
+  },
+  "partnership.partnership_created": {
+    "title": "Ushirikiano mpya umeundwa",
+    "message": "Mkataba mpya wa ushirikiano umeundwa kati ya {{healthcareFacility}} na {{thirdParty}}."
+  },
+  "partnership.partnership_updated": {
+    "title": "Ushirikiano umesasishwa",
+    "message": "Mkataba wa ushirikiano umesasishwa. Tafadhali angalia maelezo mapya."
+  },
+  "partnership.partnership_compliance_alert": {
+    "title": "Tahadhari ya uzingatiaji wa ushirikiano",
+    "message": "Mkataba una masuala ya uzingatiaji yanayohitaji kukaguliwa."
+  },
+  "waste_bag.waste_bag_residue_created": {
+    "title": "Mfuko wa taka za mabaki umeundwa",
+    "message": "Mfuko mpya wa taka za mabaki umeundwa."
+  },
+  "waste_bag.waste_bag_domestic_created": {
+    "title": "Mfuko wa taka za kawaida umeundwa",
+    "message": "Mfuko mpya wa taka za kawaida umeundwa."
+  },
+  "waste_bag.waste_bag_in_temporary_storage": {
+    "title": "Taka zimehamishiwa kwenye hifadhi ya muda",
+    "message": "Mfuko wa taka umehamishiwa kwenye hifadhi ya muda."
+  },
+  "waste_bag.waste_bag_out_temporary_storage": {
+    "title": "Taka zimeondolewa kwenye hifadhi ya muda",
+    "message": "Mfuko wa taka umeondolewa kwenye hifadhi ya muda."
+  },
+  "waste_bag.waste_bag_temporary_storage_expired": {
+    "title": "Muda wa hifadhi ya muda umeisha",
+    "message": "Mfuko wa taka umezidi muda wa juu unaoruhusiwa katika hifadhi ya muda."
+  },
+  "waste_bag.waste_bag_in_cold_storage": {
+    "title": "Taka zimehamishiwa kwenye hifadhi baridi",
+    "message": "Mfuko wa taka umehamishiwa kwenye hifadhi baridi."
+  },
+  "waste_bag.waste_bag_out_cold_storage": {
+    "title": "Taka zimeondolewa kwenye hifadhi baridi",
+    "message": "Mfuko wa taka umeondolewa kwenye hifadhi baridi."
+  },
+  "waste_bag.waste_bag_cold_storage_expired": {
+    "title": "Muda wa hifadhi baridi umeisha",
+    "message": "Mfuko wa taka umezidi muda wa juu unaoruhusiwa katika hifadhi baridi."
+  },
+  "waste_bag_group.waste_bag_group_in_temporary_storage": {
+    "title": "Kundi la taka limeingia kwenye hifadhi ya muda",
+    "message": "Kundi la taka limewekwa kwenye hifadhi ya muda."
+  },
+  "waste_bag_group.waste_bag_group_out_temporary_storage": {
+    "title": "Kundi la taka limetoka kwenye hifadhi ya muda",
+    "message": "Kundi la taka limeondolewa kwenye hifadhi ya muda."
+  },
+  "waste_bag_group.waste_bag_group_temporary_storage_expired": {
+    "title": "Muda wa kundi la taka katika hifadhi ya muda umeisha",
+    "message": "Kundi la taka limezidi muda wa juu unaoruhusiwa katika hifadhi ya muda."
+  },
+  "waste_bag_group.waste_bag_group_in_cold_storage": {
+    "title": "Kundi la taka limeingia kwenye hifadhi baridi",
+    "message": "Kundi la taka limewekwa kwenye hifadhi baridi."
+  },
+  "waste_bag_group.waste_bag_group_out_cold_storage": {
+    "title": "Kundi la taka limetoka kwenye hifadhi baridi",
+    "message": "Kundi la taka limeondolewa kwenye hifadhi baridi."
+  },
+  "waste_bag_group.waste_bag_group_cold_storage_expired": {
+    "title": "Muda wa kundi la taka katika hifadhi baridi umeisha",
+    "message": "Kundi la taka limezidi muda wa juu unaoruhusiwa katika hifadhi baridi."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfill_in_process": {
+    "title": "Ufukiaji wa ndani unaendelea",
+    "message": "Kundi la taka liko kwenye mchakato wa ufukiaji wa ndani."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfilled": {
+    "title": "Ufukiaji wa ndani umekamilika",
+    "message": "Ufukiaji wa ndani wa kundi la taka umekamilika."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerate_in_process": {
+    "title": "Uchomaji unaendelea",
+    "message": "Kundi la taka liko kwenye mchakato wa uchomaji."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerated": {
+    "title": "Uchomaji umekamilika",
+    "message": "Kundi la taka limechomwa."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilise_in_process": {
+    "title": "Utakasaji unaendelea",
+    "message": "Kundi la taka liko kwenye mchakato wa utakasaji."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilised": {
+    "title": "Utakasaji umekamilika",
+    "message": "Kundi la taka limetakaswa."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled_in_process": {
+    "title": "Ufukiaji wa nje unaendelea",
+    "message": "Kundi la taka liko kwenye mchakato wa ufukiaji wa nje."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled": {
+    "title": "Ufukiaji wa nje umekamilika",
+    "message": "Ufukiaji wa nje wa kundi la taka umekamilika."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled_in_process": {
+    "title": "Urejelezaji unaendelea",
+    "message": "Kundi la taka liko kwenye mchakato wa urejelezaji."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled": {
+    "title": "Urejelezaji umekamilika",
+    "message": "Kundi la taka limerejelezwa."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed_in_process": {
+    "title": "Utupaji unaendelea",
+    "message": "Kundi la taka liko kwenye mchakato wa utupaji."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed": {
+    "title": "Utupaji umekamilika",
+    "message": "Kundi la taka limetupwa."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_follow_up": {
+    "title": "Usafirishaji unahitaji ufuatiliaji",
+    "message": "Tafadhali fuatilia hali ya usafirishaji wa kundi la taka."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_handover": {
+    "title": "Makabidhiano ya taka yamekamilika",
+    "message": "Kundi la taka limekabidhiwa kwa {{vehicleNumber}}."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_pickup": {
+    "title": "Uchukuaji wa taka umepangwa",
+    "message": "Kundi la taka limepangwa kuchukuliwa na msafirishaji."
+  },
+  "waste_bag_group_transport.waste_bag_group_handover_to_treatment": {
+    "title": "Makabidhiano ya taka kwa mchakataji wa nje",
+    "message": "Makundi ya taka {{totalData}} yamekabidhiwa na msafirishaji kwa mtoa huduma wa nje."
+  },
+  "waste_bag_group_treatment.waste_bag_group_treatment_receivment": {
+    "title": "Taka zimepokelewa na kituo cha uchakataji",
+    "message": "Kundi la taka limepokelewa na kituo cha uchakataji."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_end_status": {
+    "title": "Mchakato wa taka umekamilika",
+    "message": "Hali ya mwisho ya kundi la taka: {{status}}."
+  },
+  "manual_request.manual_request_created": {
+    "title": "Ombi la upimaji uzito wa mkono limewasilishwa",
+    "message": "Ombi la upimaji uzito wa mkono limewasilishwa."
+  },
+  "manual_request.manual_request_approved": {
+    "title": "Ombi la upimaji uzito wa mkono limeidhinishwa",
+    "message": "Ombi la upimaji uzito wa mkono limeidhinishwa na {{name}}."
+  },
+  "manual_request.manual_request_rejected": {
+    "title": "Ombi la upimaji uzito wa mkono limekataliwa",
+    "message": "Ombi la upimaji uzito wa mkono limekataliwa na {{name}}."
+  },
+  "asset.asset_inactive": {
+    "title": "Mali isiyotumika imegunduliwa",
+    "message": "Mali {{assetName}} haitumiki kwa sasa. Tafadhali angalia hali yake."
+  },
+  "asset.asset_warranty_expired": {
+    "title": "Kikumbusho cha mwisho wa dhamana ya mali",
+    "message": "Dhamana ya mali {{assetName}} itaisha tarehe {{expiryDate}}."
+  },
+  "asset.asset_calibration_due": {
+    "title": "Muda wa ulinganifu wa vipimo vya mali umefika",
+    "message": "Mali {{assetName}} inahitaji ulinganifu wa vipimo tarehe {{calibrationDate}}."
+  },
+  "waste.waste_status_changed": {
+    "title": "Hali ya taka imesasishwa",
+    "message": "Hali ya mfuko wa taka imebadilika kutoka {{oldStatus}} kuwa {{newStatus}}."
+  },
+  "waste.waste_accumulated_update": {
+    "title": "Taarifa ya kila siku ya mkusanyiko wa taka",
+    "message": "Jumla ya taka zilizochakatwa leo: {{summaryData}}."
+  },
+  "bast.create_request": {
+    "title": "Ombi la namba ya BAST",
+    "message": "Namba ya BAST {{bastNo}} iko tayari kukaguliwa."
+  },
+  "waste_classification.deleted": {
+    "title": "Uainishaji wa taka umezimwa",
+    "message": "Uainishaji wa taka wenye ID {{id}} umezimwa"
+  },
+  "waste_hierarchy.deleted": {
+    "title": "Ngazi za taka zimezimwa",
+    "message": "Ngazi za taka zenye ID {{id}} zimezimwa"
+  },
+  "waste_bag.waste_bag_in_external_temporary_storage": {
+    "title": "Taka zimehamishiwa kwenye hifadhi ya muda ya nje",
+    "message": "Kundi la taka limehamishiwa kwenye hifadhi ya muda ya nje"
+  }
+}

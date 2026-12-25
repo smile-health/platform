@@ -1,0 +1,159 @@
+{
+  "title": {
+    "index": "Mipangilio ya watumiaji",
+    "add": "Ongeza mtumiaji",
+    "edit": "Hariri mtumiaji",
+    "list": {
+      "index": "Orodha ya watumiaji",
+      "management": "Usimamizi wa watumiaji"
+    },
+    "user": "Mtumiaji",
+    "detail": "Maelezo ya mtumiaji",
+    "main": "Taarifa kuu",
+    "additional": "Taarifa za ziada",
+    "status": "Hali ya mtumiaji",
+    "change_history": "Historia ya mabadiliko",
+    "log": "Taarifa za shughuli za mtumiaji",
+    "entity": "Taarifa za taasisi"
+  },
+  "column": {
+    "username": "Jina la mtumiaji",
+    "fullname": "Jina kamili",
+    "role": "Jukumu",
+    "firstname": "Jina la kwanza",
+    "lastname": "Jina la mwisho",
+    "location": "Mahali",
+    "entity": {
+      "index": "Taasisi",
+      "name": "Jina la taasisi",
+      "address": "Anwani ya taasisi"
+    },
+    "mobile_phone": "Namba ya simu",
+    "birthdate": "Tarehe ya kuzaliwa",
+    "gender": "Jinsia",
+    "last": {
+      "login": "Mara ya mwisho kuingia",
+      "device": "Kifaa cha mwisho kutumika"
+    },
+    "status": "Hali",
+    "action": "Kitendo"
+  },
+  "form": {
+    "name": {
+      "placeholder": "Tafuta jina la mtumiaji, jina la kwanza, jina la mwisho",
+      "label": "Tafuta"
+    },
+    "role": {
+      "label": "Jukumu",
+      "placeholder": "Chagua jukumu",
+      "validation": {
+        "required": "Tafadhali chagua jukumu"
+      }
+    },
+    "primary_vendor": {
+      "label": "Msambazaji mkuu",
+      "placeholder": "Chagua msambazaji mkuu"
+    },
+    "date": {
+      "label": "Tarehe"
+    },
+    "username": {
+      "label": "Jina la mtumiaji",
+      "placeholder": "Weka jina la mtumiaji",
+      "validation": {
+        "required": "Tafadhali weka jina la mtumiaji",
+        "invalid": "Jina la mtumiaji linaweza kuwa na herufi, namba, nukta na mistari ya chini pekee."
+      }
+    },
+    "firstname": {
+      "label": "Jina la kwanza",
+      "placeholder": "Weka jina la kwanza",
+      "validation": {
+        "required": "Tafadhali weka jina la kwanza"
+      }
+    },
+    "lastname": {
+      "label": "Jina la mwisho",
+      "placeholder": "Weka jina la mwisho"
+    },
+    "email": {
+      "placeholder": "Weka barua pepe",
+      "validation": {
+        "required": "Tafadhali weka barua pepe.",
+        "invalid": "Barua pepe si sahihi."
+      }
+    },
+    "password": {
+      "label": "Nenosiri",
+      "placeholder": "Weka nenosiri",
+      "validation": {
+        "required": "Tafadhali weka nenosiri",
+        "invalid": "Nenosiri lazima liwe na angalau herufi kubwa 1, herufi ndogo 1, namba 1 na alama maalumu 1"
+      }
+    },
+    "password_confirmation": {
+      "label": "Uthibitisho wa nenosiri",
+      "placeholder": "Weka uthibitisho wa nenosiri",
+      "validation": {
+        "required": "Tafadhali weka uthibitisho wa nenosiri",
+        "match": "Nenosiri halilingani"
+      }
+    },
+    "manufacturer": {
+      "label": "Mtengenezaji/Muuzaji wa IoT",
+      "placeholder": "Chagua mtengenezaji/muuzaji wa IoT",
+      "validation": {
+        "required": "Tafadhali chagua mtengenezaji/muuzaji wa IoT"
+      }
+    },
+    "address": {
+      "label": "Anwani",
+      "placeholder": "Weka anwani",
+      "other_label": "Mahali"
+    },
+    "mobile_phone": {
+      "label": "Namba ya simu ya mkononi",
+      "placeholder": "Weka namba ya simu ya mkononi"
+    },
+    "birthdate": {
+      "label": "Tarehe ya kuzaliwa",
+      "placeholder": "Weka tarehe ya kuzaliwa"
+    },
+    "gender": {
+      "label": "Jinsia",
+      "male": "Mwanaume",
+      "female": "Mwanamke",
+      "validation": {
+        "required": "Tafadhali chagua jinsia"
+      }
+    },
+    "view_only": {
+      "label": "Kuangalia tu"
+    },
+    "entity": {
+      "program": "Eneo la kazi litapatikana baada ya kuchagua taasisi.",
+      "validation": {
+        "required": "Tafadhali chagua taasisi."
+      }
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "question": "Una uhakika unataka kuwasha hii?"
+    },
+    "deactivate": {
+      "question": "Ungependa kuizima?",
+      "description": "Mtumiaji huyu atapoteza ufikiaji wa SMILE."
+    }
+  },
+  "action": {
+    "see_changes": "Angalia mabadiliko"
+  },
+  "history": {
+    "information": "Taarifa zilizosasishwa",
+    "add": "Ongeza",
+    "changed": "Imebadilishwa kuwa",
+    "removed": "Imeondolewa",
+    "password": "Nenosiri lako limesasishwa tarehe {{date}}"
+  }
+}

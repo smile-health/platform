@@ -1,0 +1,70 @@
+{
+  "title": "Mpango wa programu",
+  "list_program_plan": "Orodha ya mipango ya programu",
+  "add_program_plan": "Ongeza mpango wa programu",
+  "edit_program_plan": "Hariri mpango wa programu",
+  "delete_program_plan": "Futa mpango wa programu",
+  "program_plan_name": "Jina la mpango wa programu",
+  "confirm": "Thibitisha",
+  "optional": "Si lazima",
+  "message": {
+    "import_success": "Mipango ya programu imeingizwa",
+    "successfully_created": "Mpango wa programu umeundwa"
+  },
+  "table": {
+    "year": "Mwaka",
+    "year_plan": "Mwaka wa mpango",
+    "previous_year": "Mpango wa programu",
+    "select_data_to_be_copied": "Chagua data ya kunakiliwa",
+    "type": "Aina",
+    "status": "Hali",
+    "approach": "Mbinu"
+  },
+  "placeholder": {
+    "select_year": "Chagua mwaka",
+    "select_year_plan": "Chagua mwaka wa mpango",
+    "select_previous_year": "Chagua mpango wa programu"
+  },
+  "tabs": {
+    "target_group": "Kundi lengwa",
+    "population": "Idadi ya watu",
+    "task": "Kazi",
+    "ratio": "Uwiano",
+    "substitution": "Ubadilishaji",
+    "needs_calculation": "Kazi",
+    "material_ratio": "Uwiano",
+    "material_substitution": "Ubadilishaji wa bidhaa"
+  },
+  "status": {
+    "activate": "Washa",
+    "deactivate": "Zima",
+    "target_group": "Kundi lengwa",
+    "population": "Idadi ya watu",
+    "need_calculation": "Kazi",
+    "material_ratio": "Uwiano",
+    "final": "Ya mwisho",
+    "draft": "Rasimu",
+    "mark_as_final": {
+      "label": "Weka kuwa ya mwisho",
+      "confirmation": "Ungependa kuweka mpango huu kuwa wa mwisho?"
+    }
+  },
+  "mark_as_final": "Weka kuwa ya mwisho",
+  "deactivate": "Zima",
+  "activate": "Washa",
+  "detail_and_configure": "Maelezo na usanidi",
+  "cannot_modify_final_plan": "Huwezi kubadilisha mpango uliokamilishwa.",
+  "confirmation_activation": {
+    "description": "Ungependa kuweka mpango huu kuwa wa mwisho?",
+    "subdescription_top": "Tafadhali hakikisha data yote inayohitajika hapa chini imekamilika kabla ya kuendelea.",
+    "subdescription_bottom": "Huwezi kubonyeza `Ndiyo` hadi data yote inayohitajika ikamilike."
+  },
+  "use_data_from_prev_year": "Tumia data kutoka mpango mwingine wa programu",
+  "required_when_using_data_from_prev_year": "Lazima ijazwe unapotumia data kutoka mpango mwingine wa programu",
+  "toast": {
+    "activate_success": "Mpango wa programu umewashwa",
+    "deactivate_success": "Mpango wa programu umezimwa",
+    "create": "Mpango wa programu umeundwa",
+    "mark_as_final_success": "Mpango wa programu umewekwa kuwa wa mwisho"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "last_login_info": "Uliingia mara ya mwisho tarehe {{info}}",
+  "via": "kupitia {{device}}",
+  "information_updated": "Taarifa zimesasishwa",
+  "see_changes": "Angalia mabadiliko",
+  "title": {
+    "edit_profile": "Hariri wasifu",
+    "edit_password": "Badilisha nenosiri",
+    "profile_detail": "Taarifa za mtumiaji",
+    "info_login_device": "Taarifa za shughuli za mtumiaji",
+    "entity": "Taasisi",
+    "history_change_data": "Historia ya mabadiliko",
+    "workspace_entity_info": "Taarifa za programu na taasisi",
+    "profile_title": "Akaunti yangu",
+    "main_info": "Taarifa kuu",
+    "additional_info": "Taarifa za ziada"
+  },
+  "button": {
+    "edit_profile": "Hariri wasifu",
+    "edit_password": "Badilisha nenosiri"
+  },
+  "change_history": {
+    "firstname": "Jina la kwanza",
+    "lastname": "Jina la mwisho",
+    "gender": "Jinsia",
+    "phone_number": "Namba ya simu",
+    "password": {
+      "label": "Nenosiri",
+      "changed": "Nenosiri lako limesasishwa tarehe {{date}}"
+    }
+  },
+  "form": {
+    "label": {
+      "mobile_phone": "Namba ya simu",
+      "email": "Barua pepe",
+      "password": "Nenosiri la zamani",
+      "new_password": "Nenosiri jipya",
+      "password_confirmation": "Uthibitisho wa nenosiri jipya",
+      "firstname": "Jina la kwanza",
+      "lastname": "Jina la mwisho",
+      "gender": "Jinsia",
+      "date_of_birth": "Tarehe ya kuzaliwa",
+      "address": "Anwani"
+    },
+    "placeholder": {
+      "mobile_phone": "Namba ya simu",
+      "email": "Barua pepe",
+      "password": "Nenosiri la zamani",
+      "new_password": "Nenosiri jipya",
+      "password_confirmation": "Uthibitisho wa nenosiri jipya",
+      "firstname": "Jina la kwanza",
+      "lastname": "Jina la mwisho",
+      "gender": "Jinsia",
+      "address": "Weka anwani"
+    },
+    "validation": {
+      "empty_field": "Lazima ujaze sehemu zote. Tafadhali weka nenosiri lako la sasa, nenosiri jipya, na uthibitisho wa nenosiri.",
+      "empty_old_password": "Tafadhali weka nenosiri la zamani.",
+      "empty_new_password": "Tafadhali weka nenosiri jipya.",
+      "empty_confirmation_password": "Tafadhali weka uthibitisho wa nenosiri jipya.",
+      "password_validation_text": "Nenosiri: herufi 8+, A-Z, a-z, 0-9, alama, bila nafasi.",
+      "password_confirmation_validation": "Nenosiri jipya na uthibitisho wa nenosiri havilingani.",
+      "old_password_same_with_new": "Nenosiri jipya lazima liwe tofauti na nenosiri la sasa.",
+      "first_name_required": "Tafadhali weka jina la kwanza.",
+      "email_required": "Tafadhali weka barua pepe.",
+      "email": "Barua pepe si sahihi.",
+      "phone_number": "Namba ya simu lazima iwe na angalau tarakimu 10 na ianze na 08 au 628."
+    },
+    "message": {
+      "change_profile_success": "Data ya wasifu imesasishwa."
+    }
+  },
+  "field": {
+    "firstname": "Jina la kwanza",
+    "lastname": "Jina la mwisho",
+    "username": "Jina la mtumiaji",
+    "name": "Jina",
+    "role": "Jukumu",
+    "gender": "Jinsia",
+    "birth_date": "Tarehe ya kuzaliwa",
+    "phone_number": "Namba ya simu",
+    "address": "Anwani",
+    "last_login": "Mara ya mwisho kuingia",
+    "last_device_access": "Kifaa cha mwisho kutumika",
+    "entity": {
+      "name": "Jina",
+      "address": "Anwani",
+      "type": "Aina"
+    },
+    "workspace": {
+      "entity_name": "Taasisi",
+      "entity_address": "Anwani ya taasisi",
+      "entity_type": "Aina"
+    }
+  }
+}

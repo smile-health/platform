@@ -1,0 +1,198 @@
+{
+  "title": "Muamala",
+  "transaction_list": "Orodha ya miamala",
+  "transaction_detail": "Maelezo ya muamala",
+  "transaction_create": "Unda muamala mpya",
+  "filter": {
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material_type": {
+      "label": "Aina ya bidhaa",
+      "placeholder": "Chagua aina ya bidhaa"
+    },
+    "material": {
+      "label": "Bidhaa",
+      "placeholder": "Chagua bidhaa"
+    },
+    "transaction_type": {
+      "label": "Aina ya muamala",
+      "placeholder": "Chagua aina ya muamala"
+    },
+    "reason": {
+      "label": "Sababu",
+      "placeholder": "Chagua sababu"
+    },
+    "has_order": {
+      "label": "Una agizo",
+      "placeholder": "Chagua kama una agizo"
+    },
+    "order_type": {
+      "label": "Aina ya agizo",
+      "placeholder": "Chagua aina ya agizo"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "primary_vendor": {
+      "label": "Msambazaji mkuu",
+      "placeholder": "Chagua msambazaji mkuu"
+    },
+    "integrated_healthcare": {
+      "label": "Kituo cha afya (Puskesmas)",
+      "placeholder": "Chagua kituo cha afya (Puskesmas)"
+    },
+    "consumption_customer_tag": {
+      "label": "Lebo ya mpokeaji wa usambazaji wa mwisho",
+      "placeholder": "Chagua lebo ya mpokeaji wa usambazaji wa mwisho"
+    },
+    "consumption_customer": {
+      "label": "Mpokeaji wa usambazaji wa mwisho",
+      "placeholder": "Chagua mpokeaji wa usambazaji wa mwisho"
+    },
+    "material_kfa_level": {
+      "label": "Ngazi ya bidhaa ya KFA",
+      "placeholder": "Chagua ngazi ya KFA ya bidhaa"
+    }
+  },
+  "order_number": "Namba ya agizo",
+  "others": {
+    "active_substance_and_strength": "Kiolezo cha bidhaa"
+  },
+  "has_order_options": {
+    "yes": "Una agizo",
+    "no": "Hauna agizo"
+  },
+  "order_type_options": {
+    "order": "Agizo",
+    "allocation": "Utengaji",
+    "return": "Urejeshaji",
+    "routine_allocation": "Utengaji wa kawaida"
+  },
+  "columns": {
+    "si_no": "Na.",
+    "entity_name": "Jina la taasisi",
+    "material": "Taarifa za bidhaa",
+    "activity": "Shughuli",
+    "opening_stock": "Mwanzo (dozi/vipande)",
+    "transaction_type": "Aina ya muamala",
+    "order_number": "Namba ya agizo",
+    "quantity": "Idadi (dozi/vipande)",
+    "closing_stock": "Mwisho (dozi/vipande)",
+    "action": "Kitendo",
+    "device_type": "Kifaa",
+    "mobile_phone": "Simu ya mkononi",
+    "web": "Wavuti",
+    "created_by": "Imeundwa na",
+    "view_batch": "Angalia bechi",
+    "open_vial": "Kichupa kilichofunguliwa",
+    "close_vial": "Kichupa kisichofunguliwa",
+    "stock_history": "Historia ya akiba",
+    "created_at": "Imeundwa tarehe"
+  },
+  "batch_columns": {
+    "material_name": "Jina la bidhaa",
+    "batch_from": "Bechi kutoka",
+    "patient": "Mgonjwa",
+    "taken_from_activity_stock": "Imechukuliwa kutoka akiba ya shughuli",
+    "batch_code": "Namba ya bechi",
+    "expired_date": "Mwisho wa matumizi",
+    "production_date": "Tarehe ya kutengenezwa",
+    "manufacturer": "Mtengenezaji",
+    "actual_tranasction_date": "Tarehe halisi ya muamala",
+    "source_of_fund": "Chanzo cha bajeti",
+    "budget_year": "Mwaka wa bajeti",
+    "price": "Bei",
+    "total_price": "Jumla ya bei",
+    "view_patient": "Angalia mgonjwa"
+  },
+  "patient_columns": {
+    "patient_from": "Mgonjwa kutoka msimbo wa bechi",
+    "identity_type": "Aina ya kitambulisho",
+    "patient_id": "ID ya mgonjwa",
+    "nik": "NIK",
+    "passport": "Pasipoti",
+    "vaccination_method": "Njia ya chanjo",
+    "vaccination_sequence": "Mfuatano wa chanjo"
+  },
+  "list_transaction_create": {
+    "dispatching": "Utoaji",
+    "discard": "Utupaji",
+    "return_health_facilities": "Urejeshaji",
+    "add_stock": "Ongeza akiba",
+    "reduce_stock": "Punguza akiba",
+    "cancellation_of_discard": "Kughairi utupaji",
+    "general_transaction": "Miamala ya jumla"
+  },
+  "detail": {
+    "vaccination": {
+      "title": "Chanjo",
+      "alert_updated_by": "Muamala huu ulisasishwa na {{entityName}} tarehe {{transactionDate}}",
+      "sequence": "Mfuatano wa chanjo",
+      "age_at_vaccination": "Umri wakati wa chanjo",
+      "material_status": "Hali ya bidhaa",
+      "disease_history": "Historia ya ugonjwa",
+      "type": "Aina",
+      "method": "Njia"
+    },
+    "side_effect": {
+      "title": "Historia ya AEFI",
+      "reaction": "Athari",
+      "at": "saa",
+      "add": {
+        "title": "Ongeza ripoti ya AEFI",
+        "button_add": "Ongeza AEFI",
+        "reaction_type": {
+          "label": "Athari baada ya chanjo",
+          "placeholder": "Chagua athari",
+          "error": "Tafadhali chagua athari baada ya chanjo"
+        },
+        "other_reaction": {
+          "label": "Athari nyingine",
+          "placeholder": "Weka athari nyingine",
+          "error": "Tafadhali weka athari nyingine"
+        },
+        "actual_reaction_date": {
+          "label": "Tarehe halisi ya athari",
+          "placeholder": "Chagua tarehe",
+          "error": {
+            "required": "Tafadhali weka tarehe halisi ya athari",
+            "invalid": "Tarehe halisi ya athari lazima iwe kati ya tarehe ya chanjo na siku 30 baada ya tarehe ya chanjo"
+          }
+        },
+        "success": "Ripoti ya AEFI imeongezwa."
+      }
+    },
+    "patient_identity": {
+      "title": "Utambulisho wa mgonjwa",
+      "number": "Namba ya kitambulisho",
+      "nik": "NIK",
+      "passport": "Pasipoti",
+      "fullname": "Jina kamili",
+      "gender": "Jinsia",
+      "date_of_birth": "Tarehe ya kuzaliwa",
+      "current_age": "Umri wa sasa",
+      "status": "Hali ya ndoa",
+      "province": "Mkoa",
+      "regency": "Wilaya/Jiji",
+      "district": "Kijiji/Tarafa",
+      "last_education": "Kiwango cha elimu",
+      "occupation": "Kazi",
+      "religion": "Dini",
+      "ethnicity": "Kabila",
+      "phone_number": "Namba ya simu",
+      "residential_address": "Anwani ya makazi",
+      "registered_address": "Anwani iliyosajiliwa"
+    },
+    "disease_history": {
+      "title": "Historia ya ugonjwa na kinga",
+      "dengue": {
+        "has_dengue_question": "Je, mgonjwa amewahi kuugua dengue?",
+        "last_time_dengue_question": "Mara ya mwisho mgonjwa kuugua dengue ilikuwa lini?",
+        "has_vaccination_question": "Je, mgonjwa amewahi kupata chanjo ya ugonjwa huu kwa hiari?"
+      }
+    }
+  }
+}

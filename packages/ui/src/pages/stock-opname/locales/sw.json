@@ -1,0 +1,80 @@
+{
+  "stock_opname": "Hesabu ya akiba",
+  "stock_opname_list": "Orodha ya hesabu za akiba",
+  "stock_opname_create": "Unda hesabu ya akiba",
+  "form": {
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material_type": {
+      "label": "Aina ya bidhaa",
+      "placeholder": "Chagua aina ya bidhaa"
+    },
+    "material": {
+      "label": "Bidhaa",
+      "placeholder": "Chagua bidhaa"
+    },
+    "batch": {
+      "label": "Bechi",
+      "placeholder": "Tafuta kwa bechi"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "stock_taking_period": {
+      "label": "Kipindi cha hesabu ya akiba",
+      "placeholder": "Chagua kipindi cha hesabu ya akiba",
+      "required": "Tafadhali chagua kipindi cha hesabu ya akiba"
+    },
+    "expired_date": {
+      "label": "Mwisho wa matumizi",
+      "start": "Mwisho wa matumizi kuanzia",
+      "end": "Mwisho wa matumizi hadi"
+    },
+    "do_from": {
+      "label": "Imefanyika kuanzia",
+      "start": "Imefanyika kuanzia",
+      "end": "Imefanyika hadi"
+    },
+    "show_stock_zero": {
+      "label": "Onyesha akiba sifuri"
+    },
+    "integrated_healthcare": {
+      "label": "Kituo cha afya (Puskesmas)",
+      "placeholder": "Chagua kituo cha afya (Puskesmas)"
+    },
+    "material_kfa_level": {
+      "label": "Ngazi ya bidhaa ya KFA",
+      "placeholder": "Chagua ngazi ya bidhaa ya KFA",
+      "required": "Tafadhali chagua ngazi ya KFA ya bidhaa"
+    },
+    "created_at": {
+      "label": "Tarehe ya kuundwa"
+    }
+  },
+  "columns": {
+    "entity_name": "Jina la taasisi",
+    "material_name": "Jina la bidhaa",
+    "material_info": "Taarifa za bidhaa",
+    "activity": "Shughuli",
+    "batch": "Bechi",
+    "expired_date": "Mwisho wa matumizi",
+    "remaining_stock_in_smile": "Akiba iliyobaki kwenye SMILE",
+    "stock_in_transit": "Akiba iliyo njiani",
+    "remaining_stock_real": "Akiba halisi iliyobaki",
+    "stock_taking_period": "Kipindi",
+    "compliance": "Uzingatiaji",
+    "stock_opname_new_has_opnamed": "Hesabu imekamilika",
+    "stock_opname_new_has_not_opnamed": "Bado",
+    "do_at": "Tarehe ya kufanyika",
+    "created_by": "Imeundwa na",
+    "last_stocktaken_by": "Hesabu ya mwisho ya akiba na"
+  },
+  "others": {
+    "active_substance_and_strength": "Kiolezo cha bidhaa",
+    "trademark": "Aina mahususi ya bidhaa"
+  },
+  "cut_off_time": "Muda wa kikomo wa akiba"
+}

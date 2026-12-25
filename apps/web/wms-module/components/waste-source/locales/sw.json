@@ -1,0 +1,89 @@
+{
+  "list": {
+    "list": "Chanzo cha taka",
+    "filter": {
+      "waste_source": {
+        "search": {
+          "label": "Tafuta",
+          "placeholder": "Tafuta chanzo cha taka"
+        },
+        "source_type": {
+          "label": "Aina ya chanzo",
+          "placeholder": "Chagua aina ya chanzo"
+        }
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "source_type": "Aina ya chanzo",
+      "waste_source": "Chanzo cha taka",
+      "updated_at": "Imesasishwa tarehe",
+      "updated_by": "Imesasishwa",
+      "action": "Kitendo"
+    },
+    "action": {
+      "activate": {
+        "title": "Washa"
+      },
+      "deactivate": {
+        "title": "Zima"
+      }
+    },
+    "button": {
+      "add_waste_source": "Ongeza chanzo cha taka"
+    }
+  },
+  "title": {
+    "waste_source": "Chanzo cha taka",
+    "list_waste_source": "Orodha ya vyanzo vya taka",
+    "create_waste_source": "Chanzo cha taka"
+  },
+  "action": {
+    "activate": {
+      "button": "Washa",
+      "confirmation": "Ungependa kuwasha bidhaa hii?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "confirmation": "Ungependa kuzima bidhaa hii?"
+    }
+  },
+  "button": {},
+  "form": {
+    "source_type": {
+      "label": "Aina ya chanzo",
+      "placeholder": "Chagua aina ya chanzo"
+    },
+    "internal_waste_source": {
+      "label": "Chanzo cha taka",
+      "placeholder": "Weka chanzo cha taka"
+    },
+    "external_waste_source": {
+      "label": "Jina la kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya",
+      "placeholder_input": "Weka jina la kituo cha huduma za afya"
+    },
+    "internal_treatment_waste_source": {
+      "label": "Chanzo cha taka",
+      "placeholder": "Chagua chanzo cha taka"
+    },
+    "select_healthcare_facility": {
+      "label": "Chagua kituo cha huduma za afya"
+    },
+    "input_healthcare_facility": {
+      "label": "Weka jina la kituo cha huduma za afya"
+    }
+  },
+  "scroll_list": {},
+  "source_type": {
+    "INTERNAL": "Ndani",
+    "EXTERNAL": "Nje",
+    "INTERNAL_TREATMENT": "Uchakataji wa ndani"
+  },
+  "waste_source_treatment": {
+    "PYROLYSIS": "Uchomaji/Pirolisisi",
+    "DISINFECTION": "Utakasaji/Uuaji wa vijidudu"
+  }
+}

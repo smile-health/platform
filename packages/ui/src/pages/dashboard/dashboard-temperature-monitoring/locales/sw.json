@@ -1,0 +1,143 @@
+{
+  "title": {
+    "page": "Dashibodi ya ufuatiliaji wa halijoto",
+    "sub_title": "Muda wa juu wa data inayoonyeshwa kwenye dashibodi ya ufuatiliaji wa halijoto ni mwezi 1.",
+    "number_of_cold_storages": "Idadi ya hifadhi baridi",
+    "number_of_rtmds": "Idadi ya RTMD"
+  },
+  "form": {
+    "date": {
+      "label": "Tarehe",
+      "placeholder": "Chagua kipindi cha tarehe"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "city": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "entity": {
+      "label": "Kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "asset_model": {
+      "label": "Modeli ya mali",
+      "placeholder": "Chagua modeli ya mali"
+    }
+  },
+  "summary": {
+    "total": "Jumla",
+    "relation_to_rtmd": "RTMD imewekwa",
+    "online": "Mtandaoni",
+    "last_updated_at": "Imesasishwa mwisho {{time}}",
+    "cold_storages_info": {
+      "total": "Idadi ya hifadhi baridi zilizosajiliwa kwenye programu ya SMILE. Idadi hii haijumuishi hifadhi baridi tulivu (sanduku baridi na kibebeo cha chanjo).",
+      "relation_to_rtmd": "Idadi ya hifadhi baridi zinazotumika (jokofu, jokofu na friza, jokofu/friza, friza na chumba cha kugandisha) zilizosajiliwa kwenye programu ya SMILE na kuunganishwa na vifaa vya kufuatilia halijoto kwa mbali (RTMD) kulingana na mipangilio iliyosasishwa na watumiaji."
+    },
+    "rtmds_info": {
+      "total": "Idadi ya RTMD zilizosajiliwa kwenye programu ya SMILE.",
+      "online": "Idadi ya RTMD ambazo rekodi zake za halijoto zimetumwa kikamilifu kwenye programu ya SMILE."
+    }
+  },
+  "filter": {
+    "active": {
+      "start_date": "Tarehe ya kuanza",
+      "end_date": "Tarehe ya mwisho"
+    }
+  },
+  "rtmd_status": {
+    "title": "Hali ya RTMD",
+    "info": "Hali ya RTMD zilizoainishwa kuwa mtandaoni/nje ya mtandao kulingana na kuwepo kwa rekodi za halijoto zilizotumwa kwenye programu ya SMILE ndani ya kipindi kilichochaguliwa. Ikiwa RTMD haina rekodi yoyote ya halijoto ndani ya kipindi hicho, inahesabiwa kuwa nje ya mtandao.",
+    "online": "Mtandaoni",
+    "offline": "Nje ya mtandao"
+  },
+  "offline_duration": {
+    "title": "Wastani wa muda wa kila siku wa kuwa nje ya mtandao",
+    "info": "Wastani wa muda wa kuwa nje ya mtandao (bila rekodi za halijoto) wa RTMD zilizo mtandaoni.",
+    "less_than_one_hour": "< saa 1",
+    "one_to_ten_hours": "Saa 1-10",
+    "more_than_ten_hours": "> saa 10",
+    "x_axis": "Tarehe ya kutumwa kwa data",
+    "y_axis": "Wastani wa muda wa kila siku wa kuwa nje ya mtandao (saa)",
+    "number_of_rtmd": "Idadi ya RTMD",
+    "hours_unit": "saa"
+  },
+  "temperature_excursion": {
+    "title": "Ukiukaji wa halijoto",
+    "info": "Tukio ambapo halijoto inatoka nje ya viwango vinavyopendekezwa vya kuhifadhi chanjo, ambavyo vimegawanywa kuwa 2°C hadi 8°C na -25°C hadi -15°C. Ukiukaji wa halijoto hubainishwa kwa kulinganisha rekodi za vipimo vya halijoto zilizotumwa na RTMD na halijoto inayofaa/inayopendekezwa kwa kila aina ya hifadhi.\n\nUkiukaji umegawanywa katika:\nHalijoto juu ya kiwango: halijoto inapokuwa juu ya 8°C AU juu ya -15°C kwa halijoto ya kugandisha. Kwa halijoto ya kugandisha, umeainishwa zaidi kuwa:\n• Juu ya -15°C hadi -0.5°C, na\n• Juu ya -0.5°C.\nHalijoto chini ya kiwango: halijoto inapokuwa chini ya 2°C AU chini ya -15°C. Kwa viwango vya halijoto vya 2°C hadi 8°C, umeainishwa zaidi kuwa:\n• -0.5°C hadi chini ya 2°C, na\n• Chini ya -0.5°C",
+    "filter": {
+      "duration": {
+        "label": "Muda wa ukiukaji wa halijoto",
+        "less_than_one_hour": "< saa 1",
+        "one_to_ten_hours": "Saa 1-10",
+        "more_than_ten_hours": "> saa 10"
+      },
+      "temperature_range": {
+        "label": "Kiwango cha halijoto",
+        "placeholder": "Chagua kiwango cha halijoto",
+        "2_to_8": "2°C hadi 8°C",
+        "minus_25_to_minus_15": "-25°C hadi -15°C"
+      },
+      "certification_status": {
+        "label": "Hali ya uidhinishaji wa hifadhi baridi"
+      },
+      "who_pqs": {
+        "who_pqs": "WHO PQS",
+        "non_who_pqs": "Si WHO PQS"
+      },
+      "reset": "Weka upya",
+      "hint": "Bofya rangi yoyote ya kategoria kwenye chati hapa chini ili kuona data ya kina."
+    },
+    "charts": {
+      "excursion_episodes": {
+        "title": "Idadi ya matukio ya ukiukaji",
+        "subtitle": "Kwa kategoria ya ukiukaji na wiki ya mwaka",
+        "info": "Idadi ya matukio au marudio ya ukiukaji wa halijoto kwa kategoria na kipindi cha wiki ya mwaka.",
+        "y_axis": "Idadi ya matukio"
+      },
+      "cold_storages_excursion": {
+        "title": "Idadi ya hifadhi baridi zilizopata ukiukaji wa halijoto",
+        "subtitle": "Kwa kategoria ya ukiukaji na wiki ya mwaka",
+        "info": "Idadi ya hifadhi baridi zilizopata ukiukaji wa halijoto kwa kategoria na kipindi cha wiki ya mwaka.",
+        "y_axis": "Idadi ya hifadhi baridi"
+      },
+      "excursion_by_type": {
+        "title": "Idadi ya matukio ya ukiukaji wa halijoto",
+        "subtitle": "Kwa aina za hifadhi baridi",
+        "info": "Idadi ya matukio au marudio ya ukiukaji wa halijoto kwa kila kategoria ya ukiukaji, kulingana na aina za hifadhi baridi."
+      },
+      "entities_excursion": {
+        "title": "Idadi ya taasisi",
+        "subtitle": "Zenye hifadhi baridi zilizopata ukiukaji wa halijoto",
+        "info": "Idadi ya taasisi ambazo hifadhi baridi zake zilipata ukiukaji wa halijoto, kwa kila kategoria ya ukiukaji wa halijoto."
+      },
+      "readings_distribution": {
+        "title": "Mgawanyo wa hali za vipimo vya halijoto",
+        "subtitle": "Kwa mkoa",
+        "info": "Mgawanyo wa wastani wa muda wa hali za vipimo vya halijoto vilivyotumwa na RTMD. Kutokana na rekodi za vipimo vya halijoto, hali zimegawanywa kuwa: kawaida na ukiukaji (mahususi kwa kila kategoria ya ukiukaji wa halijoto kwa kila kiwango cha halijoto kinachopendekezwa). Hali ya nje ya mtandao ni muda ambao RTMD haina rekodi za vipimo vya halijoto.",
+        "tooltip": {
+          "cold_storages_count": "Idadi ya hifadhi baridi: {{count}}",
+          "facilities_count": "Idadi ya vituo: {{count}}"
+        }
+      },
+      "legend": {
+        "below": "Chini ya -0.5°C",
+        "between": "-0.5°C hadi 2°C",
+        "above": "Juu ya 8°C",
+        "above_minus_half": "Juu ya -0.5°C",
+        "normal": "Kawaida (2°C hadi 8°C)",
+        "offline": "Nje ya mtandao"
+      }
+    }
+  },
+  "charts": {
+    "week": "Wiki ya {{week}}",
+    "temp_range": "{{min}}°C hadi {{max}}°C"
+  }
+}
