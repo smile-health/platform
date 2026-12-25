@@ -1,5 +1,6 @@
 import dayjs, { type PluginFunc } from 'dayjs'
 import arLocale from 'dayjs/locale/ar'
+import esLocale from 'dayjs/locale/es'
 import jaLocale from 'dayjs/locale/ja'
 import ruLocale from 'dayjs/locale/ru'
 import zhLocale from 'dayjs/locale/zh-cn'
@@ -45,6 +46,7 @@ export function registerDayjsLocales() {
   dayjs.locale({ ...arLatinDigits, name: 'ar' }, undefined, true)
   dayjs.locale(ruLocale, undefined, true)
   dayjs.locale(jaLocale, undefined, true)
+  dayjs.locale(esLocale, undefined, true)
   // Bernama `zh-cn` di dayjs, sedangkan kode bahasa aplikasi `zh`.
   dayjs.locale({ ...zhLocale, name: 'zh' }, undefined, true)
 }

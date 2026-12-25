@@ -13,10 +13,11 @@ i18next
             ru: { translation: require('../../../translations/ru/translation.json') },
             zh: { translation: require('../../../translations/zh/translation.json') },
             ja: { translation: require('../../../translations/ja/translation.json') },
+            es: { translation: require('../../../translations/es/translation.json') },
         },
         fallbackLng: 'en',
         returnEmptyString: true, // i18next 26+ default false; terjemahan kosong dulu mengembalikan string kosong
-        preload: ['en', 'id', 'ru', 'zh', 'ja'], // bahasa yang aktif
+        preload: ['en', 'id', 'ru', 'zh', 'ja', 'es'], // bahasa yang aktif
         backend: {
             loadPath: path.resolve(process.cwd(), 'dist/translations/{{lng}}/translation.json'),
         },

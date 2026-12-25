@@ -345,3 +345,19 @@ describe('Japanese names', () => {
     )
   })
 })
+
+describe('Spanish names', () => {
+  it('translates names from Indonesian or English labels', () => {
+    expect(
+      getLocalizedProgramName({ key: 'immunization', name: 'IMUNISASI' }, 'es')
+    ).toBe('Inmunización')
+    expect(getLocalizedRoleName('Operator Pengangkut', 'es')).toBe('Operador de transporte')
+    expect(getLocalizedActivityName('Rutin', 'es-ES')).toBe('Inmunización sistemática')
+    expect(getLocalizedMasterName('Pembuangan', 'es')).toBe('Descarte')
+    expect(getLocalizedMasterName('Last Mile', 'es')).toBe('Última milla')
+    expect(getLocalizedStaticLabel('Select regency', 'es')).toBe('Seleccione ciudad/distrito')
+    expect(getLocalizedCompositeName('Domestic - Inorganic - Metal', 'es')).toBe(
+      'Doméstico - Inorgánico - Metal'
+    )
+  })
+})

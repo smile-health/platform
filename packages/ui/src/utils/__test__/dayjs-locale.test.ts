@@ -49,6 +49,7 @@ describe('dayjs year-first locales', () => {
   it('leaves other languages day first', () => {
     const date = dayjs('2026-11-05')
     expect(date.locale('ru').format('DD MMMM YYYY')).toBe('05 ноября 2026')
+    expect(date.locale('es').format('DD MMMM YYYY')).toBe('05 noviembre 2026')
     expect(date.locale('en').format('DD MMM YYYY')).toBe('05 Nov 2026')
   })
 })
