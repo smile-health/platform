@@ -1,62 +1,62 @@
-import i18next from 'i18next'
-import { getLocalizedActivityName } from '#utils/localized-name'
-import { useState } from 'react'
-import { numberFormatter } from '#utils/formatter'
-import dayjs from 'dayjs'
-import { useTranslation } from 'react-i18next'
+import i18next from "i18next";
+import { getLocalizedActivityName } from "#utils/localized-name";
+import { useState } from "react";
+import { numberFormatter } from "#utils/formatter";
+import { parseDateTime } from "#utils/date";
+import { useTranslation } from "react-i18next";
 
-import i18n from '../../../../../locales/i18n'
-import { orderStatusType, OrderTypeEnum } from '../../../order.constant'
-import useOrderDetailStore from '../../order-detail.store'
-import { OrderDetailChildren, OrderDetailStock } from '../../order-detail.type'
-import { OrderDetailModal } from '../OrderDetailModal'
+import i18n from "../../../../../locales/i18n";
+import { orderStatusType, OrderTypeEnum } from "../../../order.constant";
+import useOrderDetailStore from "../../order-detail.store";
+import { OrderDetailChildren, OrderDetailStock } from "../../order-detail.type";
+import { OrderDetailModal } from "../OrderDetailModal";
 
 type OrderDetailQuantityDetailModalProps = {
-  isHierarchyEnabled?: boolean
-}
+  isHierarchyEnabled?: boolean;
+};
 
 export const OrderDetailQuantityDetailModal = ({
   isHierarchyEnabled = false,
 }: OrderDetailQuantityDetailModalProps) => {
-  const { t } = useTranslation(['common', 'orderDetail'])
+  const { t } = useTranslation(["common", "orderDetail"]);
   const {
     data: orderDetailData,
     selectedOrderItemData: orderItemData,
     isOpenQuantityDetailModal,
     setOpenQuantityDetailModal,
     isOrderDetailHierarchy,
-  } = useOrderDetailStore()
+  } = useOrderDetailStore();
   const [isBatchOpened, setIsBatchOpened] = useState<number | undefined>(
-    undefined
-  )
-  const handleClose = () => setOpenQuantityDetailModal(false)
+    undefined,
+  );
+  const handleClose = () => setOpenQuantityDetailModal(false);
   const handleOpenBatch = (id?: number) => {
-    setIsBatchOpened((prev) => (prev === id ? undefined : id))
-  }
+    setIsBatchOpened((prev) => (prev === id ? undefined : id));
+  };
 
   return (
     <OrderDetailModal
       size="xl"
       title={t(
         isHierarchyEnabled && isOrderDetailHierarchy
-          ? 'orderDetail:modal.quantity_detail.title_hierarchy'
-          : 'orderDetail:modal.quantity_detail.title'
+          ? "orderDetail:modal.quantity_detail.title_hierarchy"
+          : "orderDetail:modal.quantity_detail.title",
       )}
       open={isOpenQuantityDetailModal}
       onClose={handleClose}
       cancelButton={{
-        label: t('common:close'),
-        className: 'ui:w-full',
+        label: t("common:close"),
+        className: "ui:w-full",
       }}
     >
       <div className="ui:space-y-4 ui:text-dark-blue">
         {orderItemData?.[
           isHierarchyEnabled && isOrderDetailHierarchy
-            ? 'children'
-            : 'order_stocks'
+            ? "children"
+            : "order_stocks"
         ]?.map((data) => {
-          const children = data as OrderDetailChildren
-          const stock = data as OrderDetailStock
+          const children = data as OrderDetailChildren;
+          const stock = data as OrderDetailStock;
           return (
             <div
               key={
@@ -67,19 +67,20 @@ export const OrderDetailQuantityDetailModal = ({
             >
               {!isHierarchyEnabled &&
                 isOrderDetailHierarchy &&
-                'batch' in stock &&
+                "batch" in stock &&
                 stock?.batch && (
                   <>
                     <div>
-                      {t('orderDetail:data.batch_code')}: {stock?.batch?.code}
+                      {t("orderDetail:data.batch_code")}: {stock?.batch?.code}
                     </div>
                     <div>
-                      {t('orderDetail:data.expired_date')}:{' '}
+                      {t("orderDetail:data.expired_date")}:{" "}
                       {stock?.batch?.expired_date
-                        ? dayjs(stock?.batch?.expired_date)
-                            .format('DD MMM YYYY')
-                            .toUpperCase()
-                        : '-'}
+                        ? parseDateTime(
+                            stock?.batch?.expired_date,
+                            "DD MMM YYYY",
+                          ).toUpperCase()
+                        : "-"}
                     </div>
                   </>
                 )}
@@ -87,40 +88,44 @@ export const OrderDetailQuantityDetailModal = ({
                 <div>
                   <p>{children?.material?.name}</p>
                   <div className="ui:font-semibold">
-                    Qty:{' '}
+                    Qty:{" "}
                     {numberFormatter(
                       (children as any)?.[
-                        `${orderStatusType('children', isOrderDetailHierarchy)?.[(orderDetailData?.status ?? 1) - 1]}_qty` as unknown as any
+                        `${orderStatusType("children", isOrderDetailHierarchy)?.[(orderDetailData?.status ?? 1) - 1]}_qty` as unknown as any
                       ],
-                      i18n.language
+                      i18n.language,
                     )}
                   </div>
                 </div>
               ) : (
                 <div key={stock?.batch_id}>
                   <div>
-                    {t('orderDetail:data.batch_code')}:{' '}
-                    {stock?.batch?.code ?? '-'}
+                    {t("orderDetail:data.batch_code")}:{" "}
+                    {stock?.batch?.code ?? "-"}
                   </div>
                   <div>
-                    {t('orderDetail:data.expired_date')}:{' '}
+                    {t("orderDetail:data.expired_date")}:{" "}
                     {stock?.batch?.expired_date
-                      ? dayjs(stock?.batch?.expired_date)
-                          .format('DD MMM YYYY')
-                          .toUpperCase()
-                      : '-'}
+                      ? parseDateTime(
+                          stock?.batch?.expired_date,
+                          "DD MMM YYYY",
+                        ).toUpperCase()
+                      : "-"}
                   </div>
                   <div>
-                    {t('orderDetail:data.stock_from_activity')}:{' '}
-                    {getLocalizedActivityName(stock?.activity_name, i18next.language) ?? '-'}
+                    {t("orderDetail:data.stock_from_activity")}:{" "}
+                    {getLocalizedActivityName(
+                      stock?.activity_name,
+                      i18next.language,
+                    ) ?? "-"}
                   </div>
                   <div className="ui:font-semibold">
-                    Qty:{' '}
+                    Qty:{" "}
                     {numberFormatter(
                       (stock as any)?.[
-                        `${orderStatusType('batch', isOrderDetailHierarchy)?.[(orderDetailData?.status ?? 1) - 1]}_qty` as unknown as any
+                        `${orderStatusType("batch", isOrderDetailHierarchy)?.[(orderDetailData?.status ?? 1) - 1]}_qty` as unknown as any
                       ],
-                      i18n.language
+                      i18n.language,
                     )}
                   </div>
                 </div>
@@ -128,7 +133,7 @@ export const OrderDetailQuantityDetailModal = ({
               {Boolean(
                 (children?.order_stocks?.length ||
                   orderItemData?.order_stocks?.length) &&
-                  isOrderDetailHierarchy
+                isOrderDetailHierarchy,
               ) && (
                 <div>
                   <button
@@ -136,8 +141,8 @@ export const OrderDetailQuantityDetailModal = ({
                     onClick={() => handleOpenBatch(data?.id)}
                   >
                     {data?.id === isBatchOpened
-                      ? t('orderDetail:modal.hierarchy.button.hide')
-                      : t('orderDetail:modal.hierarchy.button.show')}
+                      ? t("orderDetail:modal.hierarchy.button.hide")
+                      : t("orderDetail:modal.hierarchy.button.show")}
                   </button>
                   {isBatchOpened === data?.id && (
                     <div className="ui:w-full!">
@@ -152,41 +157,45 @@ export const OrderDetailQuantityDetailModal = ({
                             key={stock?.batch_id}
                           >
                             <div>
-                              {t('orderDetail:data.batch_code')}:{' '}
-                              {stock?.batch?.code ?? '-'}
+                              {t("orderDetail:data.batch_code")}:{" "}
+                              {stock?.batch?.code ?? "-"}
                             </div>
                             <div>
-                              {t('orderDetail:data.expired_date')}:{' '}
+                              {t("orderDetail:data.expired_date")}:{" "}
                               {stock?.batch?.expired_date
-                                ? dayjs(stock?.batch?.expired_date)
-                                    .format('DD MMM YYYY')
-                                    .toUpperCase()
-                                : '-'}
+                                ? parseDateTime(
+                                    stock?.batch?.expired_date,
+                                    "DD MMM YYYY",
+                                  ).toUpperCase()
+                                : "-"}
                             </div>
                             <div>
-                              {t('orderDetail:data.stock_from_activity')}:{' '}
-                              {getLocalizedActivityName(stock?.activity_name, i18next.language) ?? '-'}
+                              {t("orderDetail:data.stock_from_activity")}:{" "}
+                              {getLocalizedActivityName(
+                                stock?.activity_name,
+                                i18next.language,
+                              ) ?? "-"}
                             </div>
                             <div className="ui:font-semibold">
-                              Qty:{' '}
+                              Qty:{" "}
                               {numberFormatter(
                                 (stock as any)?.[
-                                  `${orderStatusType('batch', isOrderDetailHierarchy)?.[(orderDetailData?.status ?? 1) - 1]}_qty` as unknown as any
+                                  `${orderStatusType("batch", isOrderDetailHierarchy)?.[(orderDetailData?.status ?? 1) - 1]}_qty` as unknown as any
                                 ],
-                                i18n.language
+                                i18n.language,
                               )}
                             </div>
                           </div>
-                        )
+                        );
                       })}
                     </div>
                   )}
                 </div>
               )}
             </div>
-          )
+          );
         })}
       </div>
     </OrderDetailModal>
-  )
-}
+  );
+};
