@@ -6,7 +6,7 @@ import { DataTable } from '#components/data-table'
 import { FormErrorMessage } from '#components/form-control'
 import { Stock } from '#types/stock'
 import { numberFormatter } from '#utils/formatter'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { FieldErrors } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
 
@@ -95,10 +95,10 @@ export const OrderDetailAllocateDrawerForm = ({
                       </div>
                       <div>
                         {t('orderDetail:data.expired_date')}:{' '}
-                        {dayjs(
-                          value._stock_of_detail_stock?.batch?.expired_date
+                        {parseDateTime(
+                          value._stock_of_detail_stock?.batch?.expired_date,
+                          'DD MMM YYYY'
                         )
-                          .format('DD MMM YYYY')
                           .toUpperCase()}
                       </div>
                     </>

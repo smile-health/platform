@@ -112,7 +112,7 @@
     },
     "disposal_batch_table": {
       "title": "Idadi",
-      "title_batch": "Idadi ya bechi",
+      "title_batch": "Idadi kwa kila bechi",
       "batch_info": "Taarifa za bechi",
       "batch_id": "ID ya bechi",
       "production_date": "Tarehe ya kutengenezwa",
@@ -146,7 +146,7 @@
     "save": "Hifadhi",
     "add": "Ongeza",
     "action": {
-      "add_batch_quantity": "Idadi ya bechi",
+      "add_batch_quantity": "Idadi kwa kila bechi",
       "update_batch_quantity": "Sasisha idadi ya bechi",
       "add_detail_quantity": "Maelezo",
       "update_detail_quantity": "Sasisha maelezo"

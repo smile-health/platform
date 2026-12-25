@@ -4,7 +4,7 @@ import MobileV2 from '#components/icons/MobileV2'
 import WebV2 from '#components/icons/WebV2'
 import { ButtonActionTable } from '#components/modules/ButtonActionTable'
 import { getFullName } from '#utils/strings'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { parseAsInteger, useQueryStates } from 'nuqs'
 import { useTranslation } from 'react-i18next'
 
@@ -105,8 +105,7 @@ const useDisposalInstructionListTable = () => {
                 )}
               </div>
               <div className="ui:text-gray-500">
-                {dayjs(row.original.created_at)
-                  .format('DD MMM YYYY HH:mm')
+                {parseDateTime(row.original.created_at, 'DD MMM YYYY HH:mm')
                   .toUpperCase()}
               </div>
             </div>

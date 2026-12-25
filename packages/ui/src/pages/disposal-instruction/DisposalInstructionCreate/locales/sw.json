@@ -16,7 +16,7 @@
       "title": "Jedwali la uteketezaji"
     },
     "batch_qty_drawer": {
-      "title": "Idadi ya bechi"
+      "title": "Idadi kwa kila bechi"
     },
     "add_batch_qty": {
       "title": "Ongeza idadi ya bechi"
@@ -73,7 +73,7 @@
     }
   },
   "button": {
-    "add_batch_quantity": "Idadi ya bechi",
+    "add_batch_quantity": "Idadi kwa kila bechi",
     "add_quantity": "Idadi",
     "update_batch_quantity": "Sasisha idadi ya bechi",
     "update_quantity": "Sasisha idadi",

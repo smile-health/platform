@@ -8,7 +8,7 @@ import { DataTable } from '#components/data-table'
 import { FormErrorMessage } from '#components/form-control'
 import cx from '#lib/cx'
 import { numberFormatter } from '#utils/formatter'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { FieldErrors, UseFormClearErrors } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
 
@@ -79,8 +79,10 @@ export const ReceiveOrderItemsTable = ({
                       </div>
                       <div>
                         {t('orderDetail:data.expired_date')}:{' '}
-                        {dayjs(item._order_item_stock?.batch?.expired_date)
-                          .format('DD MMM YYYY')
+                        {parseDateTime(
+                          item._order_item_stock?.batch?.expired_date,
+                          'DD MMM YYYY'
+                        )
                           .toUpperCase()}
                       </div>
                     </>

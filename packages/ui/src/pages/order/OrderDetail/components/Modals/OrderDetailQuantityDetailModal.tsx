@@ -2,7 +2,7 @@ import i18next from 'i18next'
 import { getLocalizedActivityName } from '#utils/localized-name'
 import { useState } from 'react'
 import { numberFormatter } from '#utils/formatter'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import i18n from '../../../../../locales/i18n'
@@ -76,8 +76,10 @@ export const OrderDetailQuantityDetailModal = ({
                     <div>
                       {t('orderDetail:data.expired_date')}:{' '}
                       {stock?.batch?.expired_date
-                        ? dayjs(stock?.batch?.expired_date)
-                            .format('DD MMM YYYY')
+                        ? parseDateTime(
+                          stock?.batch?.expired_date,
+                          'DD MMM YYYY'
+                        )
                             .toUpperCase()
                         : '-'}
                     </div>
@@ -105,8 +107,10 @@ export const OrderDetailQuantityDetailModal = ({
                   <div>
                     {t('orderDetail:data.expired_date')}:{' '}
                     {stock?.batch?.expired_date
-                      ? dayjs(stock?.batch?.expired_date)
-                          .format('DD MMM YYYY')
+                      ? parseDateTime(
+                        stock?.batch?.expired_date,
+                        'DD MMM YYYY'
+                      )
                           .toUpperCase()
                       : '-'}
                   </div>
@@ -158,8 +162,10 @@ export const OrderDetailQuantityDetailModal = ({
                             <div>
                               {t('orderDetail:data.expired_date')}:{' '}
                               {stock?.batch?.expired_date
-                                ? dayjs(stock?.batch?.expired_date)
-                                    .format('DD MMM YYYY')
+                                ? parseDateTime(
+                                  stock?.batch?.expired_date,
+                                  'DD MMM YYYY'
+                                )
                                     .toUpperCase()
                                 : '-'}
                             </div>

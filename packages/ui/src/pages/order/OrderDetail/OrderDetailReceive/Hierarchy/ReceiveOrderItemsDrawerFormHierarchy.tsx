@@ -13,7 +13,7 @@ import {
 import { OptionType, ReactSelectAsync } from '#components/react-select'
 import { Stock } from '#types/stock'
 import { numberFormatter } from '#utils/formatter'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { Controller, useForm } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
 
@@ -222,8 +222,10 @@ export const ReceiveOrderItemsDrawerFormHierarchy = ({
                         </div>
                         <div>
                           {t('orderDetail:data.expired_date')}:{' '}
-                          {dayjs(item._order_stock?.batch?.expired_date)
-                            .format('DD MMM YYYY')
+                          {parseDateTime(
+                            item._order_stock?.batch?.expired_date,
+                            'DD MMM YYYY'
+                          )
                             .toUpperCase()}
                         </div>
                       </>

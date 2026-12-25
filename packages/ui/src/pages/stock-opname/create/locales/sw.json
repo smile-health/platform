@@ -61,7 +61,7 @@
     "transaction": {
       "title": "Jedwali la hesabu ya akiba",
       "action": {
-        "add_batch_quantity": "Idadi ya bechi",
+        "add_batch_quantity": "Idadi kwa kila bechi",
         "update_batch_quantity": "Sasisha idadi ya bechi",
         "add_detail_quantity": "Maelezo",
         "update_detail_quantity": "Sasisha maelezo"

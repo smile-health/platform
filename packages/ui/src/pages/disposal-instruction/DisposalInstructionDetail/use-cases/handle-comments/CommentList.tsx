@@ -1,6 +1,6 @@
 import { UserIcon } from '@heroicons/react/24/solid'
 import { getFullName } from '#utils/strings'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 
 import { useDisposalInstructionDetail } from '../../DisposalInstructionDetailContext'
 
@@ -21,8 +21,7 @@ export const CommentList = () => {
                 {getFullName(comment.user?.firstname, comment.user?.lastname)}
               </span>
               <span className="ui:text-gray-500">
-                {dayjs(comment.created_at)
-                  .format('DD MMM YYYY HH:mm')
+                {parseDateTime(comment.created_at, 'DD MMM YYYY HH:mm')
                   .toUpperCase()}{' '}
               </span>
             </div>

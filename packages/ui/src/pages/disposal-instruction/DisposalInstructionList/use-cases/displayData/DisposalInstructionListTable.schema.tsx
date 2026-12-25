@@ -4,7 +4,7 @@ import WebV2 from '#components/icons/WebV2'
 import { ButtonActionTable } from '#components/modules/ButtonActionTable'
 import { Pagination } from '#types/common'
 import { getFullName } from '#utils/strings'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { TFunction } from 'i18next'
 
 import { DEVICE_TYPE } from '../../../../transaction/TransactionList/helpers/transaction-list.constant'
@@ -78,8 +78,7 @@ const disposalInstructionListTableSchema = (
               )}
             </div>
             <div className="ui:text-gray-500">
-              {dayjs(row.original.created_at)
-                .format('DD MMM YYYY HH:mm')
+              {parseDateTime(row.original.created_at, 'DD MMM YYYY HH:mm')
                 .toUpperCase()}
             </div>
           </div>

@@ -7,7 +7,7 @@ import {
 import cx from '#lib/cx'
 import { DisposalInstructionBox } from '#pages/disposal-instruction/components/DisposalInstructionBox'
 import { getFullName } from '#utils/strings'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import { useDisposalInstructionDetail } from '../../DisposalInstructionDetailContext'
@@ -36,9 +36,10 @@ export const DisposalDetails = () => {
     {
       label: t('disposalInstructionDetail:data.created_at'),
       value: disposalInstructionDetail.data?.created_at
-        ? dayjs(disposalInstructionDetail.data?.created_at).format(
-            'DD MMM YYYY'
-          )
+        ? parseDateTime(
+          disposalInstructionDetail.data?.created_at,
+          'DD MMM YYYY'
+        )
         : '-',
     },
     {

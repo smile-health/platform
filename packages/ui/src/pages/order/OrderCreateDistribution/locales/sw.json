@@ -31,7 +31,7 @@
     "remove": "Ondoa",
     "quantity": {
       "batch": {
-        "add": "Idadi ya bechi",
+        "add": "Idadi kwa kila bechi",
         "update": "Sasisha idadi ya bechi"
       },
       "non_batch": {
