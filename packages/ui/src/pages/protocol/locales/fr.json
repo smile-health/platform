@@ -1,0 +1,62 @@
+{
+  "title": {
+    "settings": "Protocole",
+    "search": "Rechercher un protocole"
+  },
+  "column": {
+    "name": "Nom du protocole"
+  },
+  "action": {
+    "configure": {
+      "button": "Détails et configuration"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "success": "Le protocole a été désactivé"
+    },
+    "activate": {
+      "button": "Activer",
+      "success": "Le protocole a été activé"
+    }
+  },
+  "detail": {
+    "title": "Détails du protocole",
+    "material_activity": {
+      "title": "Gestion des activités des articles",
+      "search": "Nom de l’article",
+      "relation": {
+        "add": {
+          "button": "Ajouter une relation",
+          "success": "La relation a été ajoutée"
+        },
+        "material": {
+          "label": "Article",
+          "placeholder": "Sélectionner un article"
+        },
+        "activity": {
+          "label": "Activité",
+          "placeholder": "Sélectionner une activité"
+        },
+        "confirmation": {
+          "cancel": {
+            "title": "Voulez-vous vraiment annuler la relation entre l’activité et l’article ?",
+            "description": "Vos modifications seront perdues si vous annulez. Voulez-vous continuer ?"
+          },
+          "delete": {
+            "title": "Confirmer ?",
+            "description": "Voulez-vous vraiment supprimer cet article ?",
+            "success": "L’article a été supprimé"
+          },
+          "deactivate": {
+            "title": "Confirmer ?",
+            "description": "Voulez-vous vraiment désactiver ce protocole ?"
+          },
+          "activate": {
+            "title": "Confirmer ?",
+            "description": "Voulez-vous vraiment activer ce protocole ?"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "show_report": "Afficher le rapport",
+  "all_regions": "Toutes les régions",
+  "export_as": "Exporter au format {{format}}",
+  "empty": "Aucune donnée à afficher",
+  "close": "Fermer",
+  "last_updated_at": "Dernière mise à jour le",
+  "sort": {
+    "asc": "Ordre croissant",
+    "desc": "Ordre décroissant"
+  },
+  "data": {
+    "entity_tag": {
+      "province": "Direction provinciale de la santé",
+      "regency": "Direction de la santé du district/de la ville",
+      "primary_health_care": "Centre de santé (Puskesmas)",
+      "hospital": "Hôpital"
+    },
+    "activity": {
+      "routine": "Routine"
+    }
+  },
+  "info": "Infos"
+}

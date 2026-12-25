@@ -1,0 +1,130 @@
+{
+  "list": {
+    "list": "Partenaire tiers",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un numéro de contrat"
+      },
+      "healthcare_partner": {
+        "label": "Établissement de santé partenaire",
+        "placeholder": "Sélectionner un établissement de santé partenaire"
+      },
+      "third_party_patner": {
+        "label": "Partenaire tiers",
+        "placeholder": "Sélectionner un partenaire tiers"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "partnership_type": "Type de partenariat",
+      "third_party_name": "Partenaire tiers",
+      "healthcare_partner": "Établissement de santé partenaire",
+      "company_name": "Nom de l’entreprise",
+      "healthcare_facility": "Nom de l’établissement de santé",
+      "entity_name": "Nom de l’entité",
+      "contract_date": "Date du contrat",
+      "contract_start_date": "Date de début du contrat",
+      "contract_end_date": "Date de fin du contrat",
+      "contract_id": "Numéro de contrat",
+      "partnership_status": "Statut du partenariat",
+      "pic_name": "Nom du responsable",
+      "phone_number": "Numéro de téléphone",
+      "position": "Fonction",
+      "price_kg": "Prix/kg",
+      "province": "Province",
+      "city": "District/Ville",
+      "address": "Adresse",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "last_updated": "Dernière mise à jour",
+      "waste_characteristic": "Caractéristique de déchets",
+      "nib": "NIB",
+      "action": "Action"
+    },
+    "column_operator": {
+      "username ": "Nom d’utilisateur",
+      "name": "Nom",
+      "role": "Rôle",
+      "company_name": "Nom de l’entreprise",
+      "email": "E-mail",
+      "phone": "Téléphone"
+    },
+    "button": {
+      "add": "Ajouter un partenariat",
+      "add_characteristic": "Ajouter une caractéristique de déchets",
+      "edit_characteristic": "Modifier la caractéristique de déchets"
+    }
+  },
+  "title": {
+    "partnership": "Partenaire tiers",
+    "list": "Liste des partenaires tiers",
+    "create": "Créer un partenaire tiers",
+    "edit": "Modifier le partenaire tiers"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "S’agit-il de la même entreprise ?"
+    },
+    "partnership_type": {
+      "label": "Type de partenariat",
+      "placeholder": "Sélectionner un type de partenariat"
+    },
+    "company_name": {
+      "label": "Nom de l’entreprise",
+      "placeholder": "Sélectionner une entreprise"
+    },
+    "healthcare_partner": {
+      "label": "Établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé"
+    },
+    "pic_name": {
+      "label": "Nom du responsable",
+      "placeholder": "Saisir le nom du responsable"
+    },
+    "phone_number": {
+      "label": "Numéro de téléphone",
+      "placeholder": "Saisir le numéro de téléphone"
+    },
+    "position": {
+      "label": "Fonction",
+      "placeholder": "Saisir la fonction"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "price_kg": {
+      "label": "Prix/kg",
+      "placeholder": "Saisir le prix/kg"
+    },
+    "contract_date": {
+      "label": "Date du contrat",
+      "placeholder": "Saisir la date du contrat"
+    },
+    "contract_id": {
+      "label": "Numéro de contrat",
+      "placeholder": "Saisir le numéro de contrat"
+    },
+    "partnership_status": {
+      "label": "Statut du partenariat",
+      "placeholder": "Sélectionner un statut de partenariat"
+    },
+    "waste_characteristic": {
+      "label": "Caractéristique de déchets",
+      "placeholder": "Sélectionner une caractéristique"
+    }
+  },
+  "detail": {
+    "third_party_info": "Informations sur le partenariat avec le tiers",
+    "operator_info": "Informations sur l’opérateur partenaire"
+  },
+  "classification_info": "Les caractéristiques de déchets ne s’affichent pas si le type de partenariat est transporteur - opérateur de traitement, transporteur - opérateur d’enfouissement ou transporteur - recycleur",
+  "provider_type": {
+    "LANDFILLER": "Enfouissement",
+    "TREATMENT": "Traitement",
+    "RECYCLER": "Recyclage"
+  }
+}

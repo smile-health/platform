@@ -1,0 +1,31 @@
+{
+  "data": {
+    "bast_no": "N° du procès-verbal d’élimination",
+    "item": "Article",
+    "activity": "Activité",
+    "type": "Type",
+    "created_by": "Créé par",
+    "device_type": "Type d’appareil"
+  },
+  "field": {
+    "disposal_report_number": {
+      "label": "N° du procès-verbal d’élimination",
+      "placeholder": "Rechercher par n° de procès-verbal"
+    },
+    "disposal_instruction_type": {
+      "label": "Type d’instruction d’élimination",
+      "placeholder": "Sélectionner un type d’instruction"
+    },
+    "created_date": {
+      "label": "Date de création"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Rechercher une activité"
+    },
+    "search_material": {
+      "label": "Rechercher un article",
+      "placeholder": "Rechercher un article"
+    }
+  }
+}

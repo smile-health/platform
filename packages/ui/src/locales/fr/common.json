@@ -1,0 +1,621 @@
+{
+  "item": "Élément(s)",
+  "action": "Action",
+  "all": "Tous",
+  "name": "Nom",
+  "address": "Adresse",
+  "at": "Le",
+  "on_for_date": "le",
+  "at_for_time": "à",
+  "attach_file": "Joindre un fichier",
+  "back": "Retour",
+  "back_to_list": "Retour à la liste",
+  "by": "Par",
+  "cancel": "Annuler",
+  "confirmation": "Confirmation",
+  "contact_name": "Nom du contact",
+  "delete": "Supprimer",
+  "remove": "Retirer",
+  "description": "Description",
+  "detail": "Détails",
+  "details": "Détails",
+  "download_template": "Télécharger le modèle",
+  "edit": "Modifier",
+  "update": "Mettre à jour",
+  "add": "Ajouter",
+  "view": "Voir",
+  "empty": "Vide",
+  "delete_all_selected": "Supprimer la sélection",
+  "data_has_been_selected": "Données sélectionnées : {{selectedRows}}",
+  "created_at": "Créé le",
+  "updated_at": "Mis à jour le",
+  "created_by": "Créé par",
+  "updated_by": "Mis à jour par",
+  "see_detail": "Voir les détails",
+  "see_more": "Voir plus",
+  "see_less": "Voir moins",
+  "submit": "Envoyer",
+  "example": "Exemple",
+  "send": "Envoyer",
+  "add_item": "Ajouter un article",
+  "view_detail": "Voir les détails",
+  "finish": "Terminer",
+  "form": {
+    "location_levels": [
+      "province",
+      "ville",
+      "sous-district",
+      "village"
+    ],
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "city": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "subdistrict": {
+      "label": "Sous-district",
+      "placeholder": "Sélectionner un sous-district"
+    },
+    "primary_health_care": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner un centre de santé (Puskesmas)"
+    },
+    "village": {
+      "label": "Village",
+      "placeholder": "Sélectionner le village"
+    },
+    "entity": {
+      "label": "Entité",
+      "placeholder": "Sélectionner une entité"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "label": "Article",
+      "placeholder": "Sélectionner un article"
+    },
+    "material_type": {
+      "label": "Type d’article",
+      "placeholder": "Sélectionner un type d’article"
+    },
+    "entity_type": {
+      "label": "Type d’entité",
+      "placeholder": "Sélectionner un type d’entité"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "integrated_healthcare": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner un centre de santé"
+    },
+    "program": {
+      "title": "Programmes",
+      "information": "Les programmes sélectionnés ne peuvent plus être décochés une fois que des données y sont associées",
+      "no_program": "Aucun programme",
+      "placeholder": {
+        "name": "Rechercher un programme",
+        "select": "Sélectionner des programmes"
+      },
+      "logistics": "Logistique"
+    },
+    "date_range": {
+      "label": "Plage de dates",
+      "placeholder": "Sélectionner la plage de dates"
+    },
+    "color": {
+      "placeholder": "Choisir une couleur"
+    }
+  },
+  "validation": {
+    "min": "Minimum : {{value}} ",
+    "max": "Maximum : {{value}} ",
+    "char": {
+      "min": "{{char}} caractères minimum",
+      "max": "{{char}} caractères maximum"
+    },
+    "phone_start_with": "Doit commencer par {{local}} ou {{international}}",
+    "numeric_only": "Chiffres uniquement",
+    "required": "Champ obligatoire",
+    "numeric_cannot_negative": "Les valeurs ne peuvent pas être négatives",
+    "message_invalid_date": "Format de date non valide, veuillez saisir une date valide",
+    "satu_sehat": "Le code SATUSEHAT doit comporter 10 chiffres.",
+    "greater_or_equal_than": "La valeur de « {{first_value}} » doit être supérieure ou égale à « {{second_value}} »",
+    "lesser_or_equal_than": "La valeur de « {{first_value}} » doit être inférieure ou égale à « {{second_value}} »",
+    "greater_than_zero": "La valeur de « {{ value }} » doit être supérieure à zéro"
+  },
+  "export": "Exporter",
+  "export_all": "Tout exporter",
+  "gender": {
+    "male": "Homme",
+    "female": "Femme"
+  },
+  "import": "Importer",
+  "litre": "Litre",
+  "logistic": "Consommables (BHP)",
+  "message": {
+    "common": {
+      "error": "Une erreur s’est produite. Veuillez réessayer dans quelques instants"
+    },
+    "empty": {
+      "title": "Aucune donnée disponible",
+      "description": "Cette liste est vide pour le moment. Veuillez contacter l’assistance pour demander l’ajout de nouvelles entrées.",
+      "description_empty_list_only": "Cette liste est actuellement vide."
+    },
+    "success": {
+      "add": "Ajout réussi : {{type}}",
+      "create": "Création réussie : {{type}}",
+      "update": "Mise à jour réussie : {{type}}",
+      "update_status": "Mise à jour du statut réussie : {{type}}",
+      "delete": "Suppression réussie : {{type}}"
+    },
+    "failed": {
+      "add": "Échec de l’ajout : {{type}}",
+      "create": "Échec de la création : {{type}}",
+      "update": "Échec de la mise à jour : {{type}}",
+      "update_status": "Échec de la mise à jour du statut : {{type}}",
+      "delete": "Échec de la suppression : {{type}}"
+    },
+    "confirm": {
+      "delete": "Voulez-vous vraiment supprimer ces données ?"
+    }
+  },
+  "phone_number": "Numéro de téléphone",
+  "reference": "Référence",
+  "refrigerator": "Réfrigérateur",
+  "to": "Au",
+  "from": "Du",
+  "other": "Autre",
+  "save": "Enregistrer",
+  "reset": "Réinitialiser",
+  "search": "Rechercher",
+  "search_by": "Rechercher par",
+  "search_by_keyword": "Rechercher par mot-clé",
+  "select_activity": "Sélectionner une activité",
+  "select_type": "Sélectionner un type",
+  "status": {
+    "label": "Statut",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "activate": "Activer",
+    "deactivate": "Désactiver",
+    "success": "Réussi",
+    "failed": "Échoué"
+  },
+  "temperature": {
+    "min": "Température min.",
+    "max": "Température max."
+  },
+  "type": "Type",
+  "vaccine": "Vaccin",
+  "yes": "Oui",
+  "no": "Non",
+  "close": "Fermer",
+  "selected": "Sélectionné",
+  "updated": {
+    "by": "Mis à jour par",
+    "at": "Mis à jour le"
+  },
+  "expand_filter": {
+    "hide": "Masquer tous les filtres",
+    "show": "Voir tous les filtres"
+  },
+  "expand_active_filter": {
+    "less": "Afficher moins",
+    "show": "Tout afficher"
+  },
+  "active_filter": "Filtres actifs",
+  "filtered_at": "Filtré le",
+  "pagination": {
+    "empty": "affichage de 0 résultat sur 0",
+    "data": "affichage de {{start}} à {{end}} sur {{result}} résultats",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "first": "Début",
+    "showing": "Affichage de",
+    "items_per_page": "éléments par page"
+  },
+  "show_report": "Afficher le rapport",
+  "tab": {
+    "audit_trail": "Piste d’audit",
+    "annual_planning_target_group": "Groupe cible",
+    "population": "Population",
+    "assets": {
+      "label": "Équipements",
+      "tabs": {
+        "asset_type": "Type d’équipement",
+        "asset_model": "Modèle d’équipement",
+        "asset_vendor": "Fournisseur d’équipements",
+        "pqs_code": "Code PQS"
+      }
+    },
+    "material": {
+      "tabs": {
+        "material_data": "Données des articles",
+        "material_volume": "Volume d’emballage des articles"
+      }
+    },
+    "entity": "Entité",
+    "user": "Utilisateur",
+    "budget_source": "Source de financement",
+    "manufacturer": "Fabricant",
+    "model_asset_management": "Modèle d’équipement",
+    "asset_vendor": "Fournisseur d’équipements",
+    "global_asset_managements": {
+      "managements": {
+        "label": "Gestion",
+        "tabs": {
+          "asset_inventory": "Inventaire des équipements opérationnels",
+          "remote_temperature_monitoring_device": "Inventaire des dispositifs de surveillance",
+          "storage_temperature_monitoring": {
+            "label": "Surveillance de la température de stockage",
+            "tabs": {
+              "cold_chain_equipment": "Équipement de la chaîne du froid",
+              "warehouse": "Entrepôt"
+            }
+          }
+        }
+      },
+      "dashboards": {
+        "label": "Tableau de bord",
+        "tabs": {
+          "asset_ownership_inventory": "Tableau de bord de l’inventaire des équipements détenus",
+          "cold_storage_capacity": "Tableau de bord de la capacité de stockage frigorifique",
+          "temperature_monitoring": "Tableau de bord de surveillance de la température"
+        }
+      }
+    }
+  },
+  "dropdown_setting": {
+    "view_profile": "Voir le profil",
+    "global_settings": "Paramètres généraux",
+    "global_asset_managements": "Gestion des équipements",
+    "logout": "Se déconnecter"
+  },
+  "file": {
+    "title": "Choisir un fichier",
+    "placeholder": "Aucun fichier choisi",
+    "file_size": "La taille du fichier doit être inférieure ou égale à {{size}} Mo",
+    "cannot_file_type": "Type de fichier non autorisé"
+  },
+  "error": {
+    "403": {
+      "title": "L’accès à cette page est interdit",
+      "description": "Vous n’avez pas l’autorisation d’accéder à cette page <strong>(erreur 403).</strong>",
+      "list": {
+        "title": "Veuillez essayer ce qui suit :",
+        "description": "",
+        "content": [
+          "Vérifiez que vous avez saisi la bonne URL.",
+          "Contactez votre administrateur système si vous pensez qu’il s’agit d’une erreur."
+        ]
+      },
+      "button": "Retour à l’accueil"
+    },
+    "500": {
+      "title": "Le système rencontre une erreur interne du serveur",
+      "description": "Le système ne fonctionne pas correctement pour le moment <strong>(erreur 500).</strong> Notre équipe travaille activement à la résolution du problème.",
+      "list": {
+        "title": "En attendant, vous pouvez essayer ce qui suit :",
+        "description": "Merci de votre compréhension et de votre patience.",
+        "content": [
+          "<strong>Actualisez la page</strong> plusieurs fois.",
+          "<strong>Réessayez</strong> dans quelques instants."
+        ]
+      },
+      "button": "Actualiser"
+    },
+    "502": {
+      "title": "Le système rencontre une erreur de passerelle",
+      "description": "Un problème de communication entre serveurs est en cours <strong>(erreur 502).</strong> Notre équipe travaille activement à sa résolution.",
+      "list": {
+        "title": "En attendant, vous pouvez essayer ce qui suit :",
+        "description": "Merci de votre compréhension et de votre patience.",
+        "content": [
+          "<strong>Actualisez la page</strong> plusieurs fois.",
+          "<strong>Réessayez</strong> dans quelques instants."
+        ]
+      },
+      "button": "Actualiser"
+    },
+    "504": {
+      "title": "Le système est saturé",
+      "description": "Le système connaît actuellement un pic de demandes et la récupération des données prend plus de temps que d’habitude <strong>(erreur 504).</strong> Notre équipe travaille activement à la résolution du problème.",
+      "list": {
+        "title": "En attendant, vous pouvez essayer ce qui suit :",
+        "description": "Merci de votre compréhension et de votre patience.",
+        "content": [
+          "<strong>Actualisez la page</strong> plusieurs fois.",
+          "<strong>Réessayez</strong> dans quelques instants.",
+          "Accédez à d’autres fonctionnalités."
+        ]
+      },
+      "button": "Actualiser"
+    },
+    "404_pages": {
+      "title": "Cette page n’existe pas",
+      "description": "La page que vous recherchez a peut-être été supprimée ou renommée, ou est temporairement indisponible <strong>(erreur 404).</strong>",
+      "list": {
+        "title": "Veuillez essayer ce qui suit :",
+        "description": "",
+        "content": [
+          "Vérifiez que vous avez saisi la bonne URL.",
+          "Utilisez le menu de navigation pour revenir à une page connue."
+        ]
+      },
+      "button": "Retour à l’accueil"
+    },
+    "404_data": {
+      "title": "Ces données n’existent pas",
+      "description": "Les données que vous recherchez ont peut-être été supprimées ou sont temporairement indisponibles <strong>(erreur 404).</strong>",
+      "list": {
+        "title": "Veuillez essayer ce qui suit :",
+        "description": "",
+        "content": [
+          "Vérifiez que vous avez saisi la bonne URL.",
+          "Utilisez le menu de navigation pour revenir à une page connue."
+        ]
+      },
+      "button": "Retour à l’accueil"
+    },
+    "connection": {
+      "title": "Aucune connexion Internet",
+      "description": "Vous semblez être hors ligne.",
+      "list": {
+        "title": "Veuillez essayer ce qui suit :",
+        "description": "",
+        "content": [
+          "Vérifiez votre connexion Internet et réessayez.",
+          "Vérifiez les paramètres réseau de votre appareil."
+        ]
+      },
+      "button": "Actualiser"
+    }
+  },
+  "modal_import_error": {
+    "title": "Lignes non importées : {{total}}",
+    "description": "Après avoir corrigé l’erreur, essayez d’importer à nouveau le fichier.",
+    "list": {
+      "title": "Ligne {{row}}"
+    }
+  },
+  "loading_popup": {
+    "title": "Un instant !",
+    "description": "Votre demande est en cours de traitement"
+  },
+  "download_async_popup": {
+    "title": "Votre demande est en cours de traitement",
+    "description": "Consultez régulièrement la cloche de notification",
+    "action": "Voir l’historique des exports"
+  },
+  "modal_export_async_popup": {
+    "title": "Votre demande est en cours de traitement",
+    "description": "Consultez régulièrement l’historique des exports",
+    "action": "Voir l’historique des exports"
+  },
+  "up_to_abbr": "au",
+  "programs": "Programmes",
+  "item_selected": "élément(s) sélectionné(s)",
+  "order": {
+    "type": {
+      "order": "Commande",
+      "distribution": "Distribution",
+      "return": "Retour",
+      "central_distribution": "Distribution centrale",
+      "relocation": "Redéploiement"
+    }
+  },
+  "date": {
+    "year": "Année",
+    "preset": {
+      "today": "Aujourd’hui",
+      "this": {
+        "week": "Cette semaine",
+        "month": "Ce mois-ci",
+        "year": "Cette année"
+      },
+      "last": {
+        "days": "{{day}} derniers jours",
+        "month": "Mois dernier",
+        "months": "{{month}} derniers mois",
+        "year": "Année dernière"
+      }
+    }
+  },
+  "menu": {
+    "dashboard": {
+      "title": "Tableau de bord",
+      "item": {
+        "inventory_overview": "Aperçu des stocks",
+        "in_transit": "En transit",
+        "stock_taking": "Inventaire physique",
+        "asset_ownership": "Inventaire des équipements",
+        "download": "Télécharger le rapport",
+        "storage_capacity": "Capacité de stockage",
+        "monitoring": "Suivi des transactions",
+        "planning": "Planification",
+        "stock": "Stock",
+        "compliance_transaction_input": "Conformité de la saisie des transactions",
+        "transaction": {
+          "title": "Transaction",
+          "item": {
+            "general": "Transaction générale",
+            "detail": "Transactions détaillées"
+          }
+        },
+        "consumed": {
+          "item": {
+            "asik": "Tableau de bord SMILE vs ASIK"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "title": "Stocks",
+      "item": {
+        "transaction": "Liste des transactions",
+        "reconciliation": "Rapprochement",
+        "stock": {
+          "view": "Voir le stock",
+          "opname": "Inventaire physique"
+        }
+      }
+    },
+    "order": {
+      "title": "Commande",
+      "item": {
+        "list": "Liste des commandes",
+        "ticketing": "Signalement d’incidents"
+      }
+    },
+    "disposal": {
+      "title": "Élimination",
+      "item": {
+        "view": "Voir le total des mises au rebut",
+        "distribution": "Expédition pour élimination",
+        "self": "Auto-élimination"
+      }
+    },
+    "report": {
+      "title": "Rapport",
+      "item": {
+        "monthly": "Rapport mensuel",
+        "yearly": "Rapport annuel",
+        "stock_book": "Rapport du registre des stocks",
+        "activity": {
+          "title": "Activité",
+          "item": {
+            "user": "Activité des utilisateurs",
+            "immunization": "Activité des postes de vaccination",
+            "count_transaction": "Nombre de transactions",
+            "adjust_stock": "Ajout/Retrait de stock",
+            "reconciliation": "Activité de rapprochement"
+          }
+        },
+        "inventory": {
+          "title": "Stocks",
+          "item": {
+            "supply_consumption": "Réception et distribution",
+            "discard": "Mise au rebut",
+            "stock": {
+              "abnormal": "Stock anormal",
+              "zero": "Stock nul",
+              "filling": "Réapprovisionnement",
+              "availability": "Disponibilité du stock"
+            }
+          }
+        },
+        "order": {
+          "title": "Commande",
+          "item": {
+            "time": "Délai de réponse aux commandes",
+            "difference": "Écart de commande"
+          }
+        },
+        "asset": {
+          "title": "Équipement",
+          "item": {
+            "excursion": "Excursions de température"
+          }
+        },
+        "planning": {
+          "title": "Planification",
+          "item": {
+            "annual": "Planification annuelle"
+          }
+        }
+      }
+    },
+    "asset": {
+      "title": "Équipement",
+      "item": {
+        "temperature": "Température",
+        "inventory": "Inventaire des équipements",
+        "storage_capacity_dashboard": "Voir le tableau de bord de la capacité de stockage des vaccins",
+        "capacity_annual_planning": "Capacité pour la planification annuelle"
+      }
+    },
+    "setting": {
+      "title": "Paramètres",
+      "item": {
+        "account": "Mon compte",
+        "user": "Utilisateur",
+        "activity": "Activité",
+        "entity": "Entité",
+        "material_volume": "Volume des articles",
+        "manufacturer": "Fabricant",
+        "communication_provider": "Opérateur de télécommunications",
+        "temperature_device": "Dispositif de surveillance à distance de la température",
+        "budget_source": "Source de financement",
+        "stocktacking_period": "Période d’inventaire",
+        "freeze_transaction": "Geler les transactions",
+        "import_material_entity": "Importer les articles des entités",
+        "protocol": "Protocole",
+        "parameter_category": "Catégorie de paramètres",
+        "parameter_analysis": "Paramètre d’analyse",
+        "test_method": "Méthode de test",
+        "environmental_health_history": "Historique des dépistages"
+      }
+    },
+    "bmhp": {
+      "title": "BMHP",
+      "description": "Gestion des consommables médicaux",
+      "item": {
+        "master_pemeriksaan": "Référentiel des examens"
+      }
+    },
+    "immunization": {
+      "title": "Planification",
+      "description": "Gestion des consommables médicaux",
+      "item": {
+        "master_pemeriksaan_label": "Plan de programme",
+        "bmhp_history": "Planification annuelle",
+        "master_pemeriksaan": "Référentiel des examens",
+        "sub_kategori": "Type d’examen",
+        "master_method": "Référentiel des méthodes",
+        "master_parameter": "Référentiel des paramètres",
+        "master_material": "Référentiel des articles",
+        "master_target_group": "Référentiel des groupes cibles",
+        "master_variant": "Référentiel des variantes",
+        "annual_needs_calculation": "Calcul des besoins annuels"
+      }
+    },
+    "annual": {
+      "title": "Planification"
+    },
+    "analysis": {
+      "title": "Analyse",
+      "lplpo": "Consommation et demande de médicaments (LPLPO)"
+    }
+  },
+  "no_filter_selected": "Aucun filtre sélectionné",
+  "please_apply_filter": "Aucune donnée pour le moment. Veuillez appliquer un filtre pour afficher les résultats.",
+  "notification": {
+    "title": "Notification",
+    "no_data": "Aucune notification",
+    "more": "Voir plus",
+    "mark_all_as_read": "Tout marquer comme lu",
+    "loading": "Chargement…",
+    "error": "Une erreur s’est produite",
+    "refreshing": "Actualisation…"
+  },
+  "text_direction": {
+    "label": "Sens du texte",
+    "auto": "Automatique",
+    "ltr": "De gauche à droite",
+    "rtl": "De droite à gauche"
+  },
+  "username": "Nom d’utilisateur",
+  "back_to_home": "Retour à l’accueil",
+  "total_count": "Total",
+  "role_management": {
+    "title": "Gestion des rôles",
+    "placeholder": "Page des rôles des paramètres généraux"
+  }
+}

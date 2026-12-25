@@ -1,0 +1,17 @@
+{
+  "reconciliation_period": {
+    "title": "Période de rapprochement",
+    "from": "Du",
+    "to": "Au"
+  },
+  "list": {
+    "title": "Détails du rapprochement",
+    "column": {
+      "description": "Description",
+      "smile_qty": "SMILE",
+      "real_qty": "Réel",
+      "reason": "Motif",
+      "action": "Action"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "list": {
+    "list": "Gestion des équipements de santé",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un numéro de série"
+      },
+      "working_status": {
+        "label": "État opérationnel",
+        "placeholder": "Sélectionner l’état opérationnel"
+      },
+      "status": {
+        "label": "Statut",
+        "placeholder": "Sélectionner un statut"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "asset_type": "Type d’équipement",
+      "manufacture": "Fabricant",
+      "model": "Modèle",
+      "asset_id": "ID de l’équipement",
+      "serial_number": "Numéro de série",
+      "asset_status": "Statut",
+      "working_status": "État opérationnel",
+      "ownership_status": "Statut de propriété",
+      "ownership_qty": "Quantité détenue",
+      "action": "Action"
+    }
+  },
+  "title": {
+    "healthcare": "Équipement de santé",
+    "list": "Liste des équipements de santé",
+    "create": "Créer un équipement de santé",
+    "edit": "Modifier l’équipement de santé",
+    "detail": "Détails de l’équipement de santé"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "ID du dongle IoT",
+      "placeholder": "Saisir l’ID du dongle IoT"
+    },
+    "error_dongle_id": "L’ID IoT n’est pas authentifié. Veuillez demander l’approbation du ministère de la Santé."
+  },
+  "asset_status": {
+    "OPERATIONAL": "Fonctionnel",
+    "UNDER_MAINTAINENCE": "En réparation",
+    "OUT_OF_SERVICE": "Endommagé",
+    "IDLE": "En veille",
+    "NEED_REPAIR": "À réparer",
+    "RETIRED": "Mis au rebut"
+  },
+  "working_status": {
+    "function": "Fonctionnel",
+    "standby": "En veille",
+    "repair": "En réparation",
+    "damaged": "Endommagé",
+    "need_repair": "À réparer",
+    "disposed": "Mis au rebut"
+  },
+  "modal": {
+    "title": "Avertissement",
+    "description": "Incohérence détectée : l’ID {{dongleId}} ne correspond pas ou la configuration a échoué. Veuillez contacter le fournisseur."
+  }
+}

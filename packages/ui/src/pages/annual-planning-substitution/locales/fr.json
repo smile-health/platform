@@ -1,0 +1,30 @@
+{
+  "title": "Liste des substitutions",
+  "material": "Article",
+  "select_material": "Sélectionner un article",
+  "add_substitution": "Ajouter une substitution",
+  "edit_substitution": "Modifier la substitution",
+  "substitute_material": "Article de substitution",
+  "add_material": "Ajouter un article",
+  "actual_distribution_material": "Article réellement distribué",
+  "select_actual_distribution_material": "Sélectionner l’article réellement distribué",
+  "select_planned_material": "Sélectionner l’article prévu",
+  "table": {
+    "planned_material": "Article prévu",
+    "substitute_material": "Article de substitution"
+  },
+  "deletion": {
+    "description": "Voulez-vous vraiment supprimer cette substitution de la planification annuelle ?",
+    "subdescription": "Les substitutions de planification annuelle supprimées ne peuvent pas être récupérées."
+  },
+  "toast": {
+    "create_success": "La substitution de planification annuelle a été créée.",
+    "update_success": "La substitution de planification annuelle a été mise à jour.",
+    "delete_success": "La substitution de planification annuelle a été supprimée.",
+    "download_template_success": "Le modèle de substitution de planification annuelle a été téléchargé.",
+    "download_template_error": "Impossible de télécharger le modèle de substitution de planification annuelle.",
+    "import_success": "Les substitutions de planification annuelle ont été importées.",
+    "import_error": "Impossible d’importer les substitutions de planification annuelle.",
+    "validation_error": "Le fichier importé contient des erreurs de validation."
+  }
+}

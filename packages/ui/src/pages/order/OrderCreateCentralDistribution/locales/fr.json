@@ -1,0 +1,220 @@
+{
+  "title": "Créer une distribution centrale",
+  "section": {
+    "detail": "Détails de la commande",
+    "material": "Articles de l’entité {{form}}",
+    "distribution_table": "Tableau de distribution centrale",
+    "batch": {
+      "list": "Liste des lots",
+      "add": "Ajouter un lot",
+      "edit": "Modifier le lot"
+    }
+  },
+  "info": {
+    "confirmation": {
+      "reset": "Voulez-vous vraiment supprimer les données saisies ?",
+      "submit": "Voulez-vous vraiment enregistrer ces données ?"
+    },
+    "material": {
+      "empty": "Veuillez d’abord compléter les détails de la commande",
+      "available": "Cochez la case pour sélectionner l’article. L’article sélectionné apparaîtra dans le tableau de distribution centrale ci-dessous"
+    },
+    "empty": {
+      "title": "Aucune donnée disponible",
+      "description": {
+        "material": "Cette liste est vide pour le moment. Veuillez sélectionner des articles.",
+        "batch": "Cette liste est vide pour le moment. Veuillez ajouter un lot"
+      }
+    },
+    "message": {
+      "new_distribution": "nouvelle distribution centrale"
+    }
+  },
+  "action": {
+    "save": "Enregistrer",
+    "remove": "Retirer",
+    "cancel": "Annuler",
+    "edit": "Modifier",
+    "new_batch": "Nouveau lot",
+    "quantity": {
+      "batch": {
+        "add": "Lot",
+        "update": "Modifier le lot"
+      },
+      "non_batch": {
+        "add": "Quantité",
+        "update": "Modifier la quantité"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "Fournisseur",
+      "placeholder": "Sélectionner un fournisseur",
+      "validation": {
+        "required": "Le fournisseur est obligatoire"
+      }
+    },
+    "customer": {
+      "label": "Destinataire",
+      "placeholder": "Sélectionner un destinataire",
+      "validation": {
+        "required": "Le destinataire est obligatoire"
+      }
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité",
+      "info": "Seules les activités encore actives dans cette entité sont affichées",
+      "validation": {
+        "required": "L’activité est obligatoire"
+      }
+    },
+    "delivery": {
+      "label": "Type de livraison",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "Le type de livraison est obligatoire"
+      }
+    },
+    "date": {
+      "required": {
+        "label": "Date de besoin",
+        "validation": {
+          "invalid": "La date ne peut pas être antérieure à aujourd’hui"
+        }
+      },
+      "expired": {
+        "label": "Date de péremption",
+        "validation": {
+          "required": "La date de péremption est obligatoire",
+          "expired_date_can_not_be_in_past": "La date de péremption ne peut pas être antérieure à aujourd’hui"
+        }
+      },
+      "production": {
+        "label": "Date de production",
+        "validation": {
+          "required": "La date de production est obligatoire"
+        }
+      }
+    },
+    "do": {
+      "label": "N° du bon (DO)",
+      "placeholder": "Saisir le n° de bon de livraison (DO)",
+      "validation": {
+        "required": "Le n° de bon de livraison (DO) est obligatoire"
+      }
+    },
+    "po": {
+      "label": "Numéro de contrat",
+      "placeholder": "Saisir ou choisir dans la liste",
+      "validation": {
+        "required": "Le numéro de contrat est obligatoire"
+      }
+    },
+    "comment": {
+      "label": "Commentaire",
+      "placeholder": "Saisir un commentaire"
+    },
+    "material": {
+      "search": {
+        "placeholder": "Rechercher un article"
+      },
+      "add": {
+        "placeholder": "Ajouter un article"
+      }
+    },
+    "order_items": {
+      "validation": {
+        "required": "Vous n’avez sélectionné aucun article"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "Les données du lot sont obligatoires"
+      },
+      "id": {
+        "label": "ID du lot",
+        "placeholder": "Saisir l’ID du lot",
+        "validation": {
+          "required": "L’ID du lot est obligatoire"
+        }
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "Saisir la quantité",
+      "validation": {
+        "required": "La quantité est obligatoire",
+        "min": "La quantité minimale doit être au moins égale à 0",
+        "pieces": "La quantité doit être un multiple de {{value}}"
+      }
+    },
+    "price": {
+      "total": {
+        "placeholder": "Saisir le prix total"
+      },
+      "unit": {
+        "placeholder": "Prix/{{unit}}"
+      }
+    },
+    "manufacturer": {
+      "label": "Fabricant",
+      "placeholder": "Sélectionner un fabricant",
+      "validation": {
+        "required": "Le fabricant est obligatoire"
+      }
+    },
+    "plan": {
+      "year": {
+        "label": "Exercice budgétaire",
+        "placeholder": "Sélectionner un exercice budgétaire",
+        "validation": {
+          "required": "L’exercice budgétaire est obligatoire"
+        }
+      },
+      "source": {
+        "label": "Source de financement",
+        "placeholder": "Sélectionner une source de financement",
+        "validation": {
+          "required": "La source de financement est obligatoire"
+        }
+      }
+    }
+  },
+  "column": {
+    "material_name": "Nom de l’article",
+    "selection": "Sélection",
+    "batch_info": "Infos lot",
+    "quantity": "Quantité",
+    "quantity_unit": "Quantité (unité : {{unit}})",
+    "plan": {
+      "year": "Exercice budgétaire",
+      "source": "Source de financement"
+    },
+    "price": {
+      "total": "Prix total",
+      "unit": "Prix/{{unit}}"
+    },
+    "action": "Action"
+  },
+  "label": {
+    "batch_code": "N° de lot",
+    "manufacturer": "Fabricant",
+    "allocated": "Alloué",
+    "plan": {
+      "year": "Exercice budgétaire",
+      "source": "Source de financement"
+    },
+    "date": {
+      "expired": "Date de péremption",
+      "production": "Date de production"
+    },
+    "option": {
+      "create": "Créer {{ value }}"
+    }
+  },
+  "validation": {
+    "batch_code_alread_exist": "L’ID du lot existe déjà pour le même fabricant",
+    "manufacturer_alread_exist": "Impossible d’ajouter un nouveau lot du même fabricant"
+  }
+}

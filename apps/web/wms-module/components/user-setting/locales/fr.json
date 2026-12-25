@@ -1,0 +1,75 @@
+{
+  "title": {
+    "index": "Paramètres des utilisateurs",
+    "add": "Ajouter un utilisateur",
+    "edit": "Modifier l’utilisateur",
+    "list": {
+      "index": "Liste des utilisateurs",
+      "management": "Gestion des utilisateurs"
+    },
+    "user": "Utilisateur",
+    "detail": "Détails de l’utilisateur",
+    "details": "Détails",
+    "status": "Statut de l’utilisateur"
+  },
+  "column": {
+    "username": "Nom d’utilisateur",
+    "fullname": "Nom complet",
+    "role": "Rôle",
+    "firstname": "Prénom",
+    "lastname": "Nom de famille",
+    "location": "Emplacement",
+    "email": "E-mail",
+    "entity": {
+      "index": "Entité",
+      "name": "Nom de l’entité",
+      "address": "Adresse de l’entité",
+      "type": "Type",
+      "tag": "Étiquette"
+    },
+    "mobile_phone": "Numéro de téléphone",
+    "birthdate": "Date de naissance",
+    "gender": "Sexe",
+    "view_only": "Lecture seule",
+    "last": {
+      "login": "Dernière connexion",
+      "device": "Dernier appareil utilisé"
+    },
+    "status": "Statut",
+    "action": "Action"
+  },
+  "filter": {
+    "search": {
+      "label": "Rechercher",
+      "placeholder": "Rechercher un nom d’utilisateur"
+    },
+    "type": {
+      "label": "Type",
+      "placeholder": "Sélectionner un type"
+    },
+    "role": {
+      "label": "Rôle",
+      "placeholder": "Sélectionner un rôle"
+    },
+    "status": {
+      "label": "Statut",
+      "placeholder": "Sélectionner un statut",
+      "active": "Actif",
+      "inactive": "Inactif"
+    },
+    "button": {
+      "search": "Rechercher"
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "button": "Activer",
+      "question": "Voulez-vous vraiment activer cet élément ?"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "question": "Voulez-vous vraiment désactiver cet élément ?",
+      "description": "Cet utilisateur perdra l’accès à SMILE."
+    }
+  }
+}

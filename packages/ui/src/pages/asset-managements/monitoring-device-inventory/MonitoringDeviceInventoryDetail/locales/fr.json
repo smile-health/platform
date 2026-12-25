@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Détails du dispositif de surveillance"
+  },
+  "section": {
+    "device_info": {
+      "title": "Informations sur l’appareil"
+    },
+    "operational_details": {
+      "title": "Détails opérationnels"
+    },
+    "entity": {
+      "title": "Entité"
+    },
+    "budget": {
+      "title": "Budget"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "Relation entre équipement opérationnel et dispositif de surveillance"
+    }
+  },
+  "button": {
+    "more_details": "Plus de détails"
+  },
+  "modal": {
+    "delete_confirmation": "Voulez-vous vraiment supprimer cet appareil ?"
+  },
+  "data": {
+    "asset_name": "Nom de l’équipement",
+    "serial_number": "Numéro de série",
+    "device_status": "Statut de l’appareil",
+    "operational_status": "État opérationnel",
+    "updated_by": "Mis à jour par",
+    "updated_at": "Mis à jour le",
+    "created_by": "Créé par",
+    "created_at": "Créé le"
+  }
+}

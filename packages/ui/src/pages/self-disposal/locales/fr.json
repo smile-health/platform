@@ -1,0 +1,161 @@
+{
+  "title": "Auto-élimination",
+  "create_title": "Créer une auto-élimination",
+  "tab": {
+    "list": "Liste des auto-éliminations",
+    "create": "Créer"
+  },
+  "filter": {
+    "all_placeholder": "Tous",
+    "activity": "Activité",
+    "material_type": "Type d’article",
+    "material_hirearchy": "Modèle de produit",
+    "transaction_type": "Type de transaction",
+    "transaction_reason": "Motif",
+    "created_from": "Créé du",
+    "created_to": "Créé au",
+    "created_at": "Créé le",
+    "entity_tag": "Étiquette d’entité",
+    "primary_vendor": "Fournisseur principal",
+    "province": "Province",
+    "city": "District/Ville",
+    "primary_health_care": "Centre de santé (Puskesmas)",
+    "flow": "Méthode d’élimination",
+    "search": "Rechercher",
+    "reason": "Motif"
+  },
+  "placeholder": {
+    "activity": "Rechercher une activité",
+    "material_type": "Rechercher un type d’article",
+    "material": "Rechercher un nom d’article",
+    "entity": "Rechercher un nom d’entité",
+    "entity_tag": "Sélectionner une étiquette d’entité",
+    "province": "Sélectionner une province",
+    "city": "Sélectionner un district/une ville",
+    "primary_health_care": "Sélectionner un centre de santé (Puskesmas)",
+    "primary_vendor": "Sélectionner un fournisseur principal",
+    "reason": "Sélectionner un motif",
+    "flow": "Sélectionner une méthode d’élimination"
+  },
+  "table": {
+    "entity": "Entité",
+    "activity": "Activité",
+    "material_info": "Infos article",
+    "transaction_reason": "Motif",
+    "opening_stock": "Stock initial (dose/pcs)",
+    "operation": "Opération",
+    "self_disposal_info": "Infos auto-élimination",
+    "disposal_number": "Numéro d’élimination",
+    "quantity": "Quantité (dose/pcs)",
+    "self_disposal_qty": "Qté auto-éliminée (dose/pcs)",
+    "disposal_method": "Méthode d’élimination",
+    "closing_stock": "Stock final (dose/pcs)",
+    "created_at": "Créé le",
+    "created_by": "Créé par",
+    "device_type": "Type d’appareil",
+    "batch_of": "Lot de",
+    "detail_of": "Détails de",
+    "take_activity_from": "Prélevé sur l’activité",
+    "batch_id": "ID du lot",
+    "production_date": "Date de production (jj/mm/aaaa)",
+    "manufacturer": "Fabricant",
+    "expired_date": "Date de péremption (jj/mm/aaaa)",
+    "description": "Remarques",
+    "disposal_report_number": "N° du procès-verbal d’élimination",
+    "comment": "Commentaire",
+    "see_batch": "Voir le lot",
+    "close": "Fermer"
+  },
+  "material_type": {
+    "vaccine": "Vaccin",
+    "logistic_bhp": "Consommables (BHP)"
+  },
+  "order_status": {
+    "shipped": "Expédié",
+    "fulfilled": "Reçu",
+    "cancelled": "Annulé",
+    "not_yet_received": "Pas encore reçu"
+  },
+  "to": "Au",
+  "from": "Du",
+  "mobile_phone": "Téléphone mobile",
+  "web": "Web",
+  "create": {
+    "disposal_detail": "Détails de l’élimination",
+    "entity": {
+      "label": "Entité",
+      "placeholder": "Sélectionner une entité"
+    },
+    "activity": {
+      "label": "Sélectionner une activité",
+      "placeholder": "Sélectionner une activité",
+      "note": "Seules les activités encore actives dans cette entité sont affichées"
+    },
+    "flow": {
+      "label": "Méthode d’élimination",
+      "placeholder": "Sélectionner une méthode d’élimination"
+    },
+    "title_material_select": "Articles de l’entité {{entity_name}}",
+    "caption_choose_material": "Cliquez sur une colonne du tableau pour sélectionner l’article",
+    "search_material": "Rechercher un article",
+    "material_table": {
+      "material_name": "Nom de l’article",
+      "stock_of_disposal": "Stock pour {{value}}"
+    },
+    "disposal_table": {
+      "material_info": "Infos article",
+      "title": "Tableau d’élimination",
+      "activity": "Activité",
+      "stock_of_disposal": "Total au rebut",
+      "quantity": "Quantité",
+      "action": "Action"
+    },
+    "disposal_batch_table": {
+      "title": "Quantité",
+      "title_batch": "Quantité par lot",
+      "batch_info": "Infos lot",
+      "batch_id": "ID du lot",
+      "production_date": "Date de production",
+      "manufacturer": "Fabricant",
+      "expired_date": "Date de péremption",
+      "stock_from_discard": "Mise au rebut interne",
+      "qty_stock_from_discard": "Qté auto-éliminée d’origine interne",
+      "quantity": "Quantité",
+      "stock_from_received": "Mise au rebut externe",
+      "qty_stock_from_received": "Qté auto-éliminée d’origine externe",
+      "take_from_another_activity": "Prélever sur une autre activité",
+      "enter_qty": "Saisir la quantité"
+    },
+    "validation": {
+      "material_items": "Aucun article n’est sélectionné. Veuillez vérifier les articles ajoutés et appuyer sur le bouton Enregistrer du lot pour enregistrer les modifications.",
+      "quantity_must_multiply": "La quantité doit être un multiple de {{number}}",
+      "required_materials": "Aucun article n’a encore été ajouté",
+      "max_qty": "La quantité ne peut pas dépasser le stock disponible",
+      "min_qty": "La quantité doit être supérieure à 0"
+    },
+    "warning_changes": [
+      "Voulez-vous vraiment supprimer cet élément ?",
+      "Toutes les informations saisies pour cet article seront perdues."
+    ],
+    "comment": "Commentaire",
+    "placeholder_comment": "Saisir un commentaire…",
+    "disposal_report_number": "N° du procès-verbal d’élimination",
+    "placeholder_disposal_report_number": "Saisir le n° du procès-verbal d’élimination",
+    "send": "Envoyer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "add": "Ajouter",
+    "action": {
+      "add_batch_quantity": "Quantité par lot",
+      "update_batch_quantity": "Modifier la quantité par lot",
+      "add_detail_quantity": "Détails",
+      "update_detail_quantity": "Modifier les détails"
+    }
+  },
+  "reset": {
+    "description": "Voulez-vous vraiment supprimer toutes les données saisies ?"
+  },
+  "toast": {
+    "create_success": "L’auto-élimination a été créée"
+  }
+}

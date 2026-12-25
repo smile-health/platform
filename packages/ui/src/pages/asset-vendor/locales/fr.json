@@ -1,0 +1,78 @@
+{
+  "list": {
+    "title": "Paramètres des fournisseurs d’équipements",
+    "list": "Paramètres des fournisseurs d’équipements",
+    "add": "Ajouter un fournisseur d’équipements",
+    "status": "Statut du fournisseur d’équipements",
+    "tab": {
+      "list": "Liste des fournisseurs d’équipements",
+      "create": "Ajouter un fournisseur d’équipements"
+    },
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un fournisseur d’équipements"
+      },
+      "program": {
+        "label": "Programme",
+        "placeholder": "Sélectionner un programme"
+      },
+      "type": {
+        "label": "Type de fournisseur d’équipements",
+        "placeholder": "Sélectionner un type"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "name": "Nom du fournisseur d’équipements",
+      "type": "Type de fournisseur d’équipements",
+      "workspace": "Programme",
+      "last_updated_at": "Dernière mise à jour le",
+      "last_updated_by": "Dernière mise à jour par",
+      "action": "Action"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ajouter un fournisseur d’équipements",
+      "detail": "Détails du fournisseur d’équipements",
+      "edit": "Modifier le fournisseur d’équipements"
+    },
+    "detail": {
+      "label": {
+        "name": "Nom du fournisseur d’équipements",
+        "type": "Type de fournisseur d’équipements",
+        "description": "Description",
+        "last_updated_at": "Dernière mise à jour le",
+        "last_updated_by": "Dernière mise à jour par"
+      },
+      "placeholder": {
+        "name": "Nom du fournisseur d’équipements",
+        "type": "Saisir pour rechercher",
+        "description": "Description"
+      }
+    },
+    "program": {
+      "title": "Programmes",
+      "without_program": "Aucun programme"
+    }
+  },
+  "detail": {
+    "title": "Détails du fournisseur d’équipements"
+  },
+  "action": {
+    "delete": {
+      "button": "Supprimer",
+      "confirmation": "Voulez-vous vraiment supprimer ce fournisseur d’équipements ?",
+      "description": "Un élément supprimé ne peut pas être récupéré"
+    },
+    "activate": {
+      "confirmation": "Voulez-vous vraiment activer ce fournisseur d’équipements ?"
+    },
+    "deactivate": {
+      "confirmation": "Voulez-vous vraiment désactiver ce fournisseur d’équipements ?"
+    }
+  }
+}

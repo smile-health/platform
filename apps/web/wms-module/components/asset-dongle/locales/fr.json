@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "Paramètres des balances à déchets",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un nom d’entité"
+      },
+      "type": {
+        "label": "Type",
+        "placeholder": "Sélectionner un type"
+      }
+    },
+    "button": {
+      "search": "Rechercher",
+      "add_asset_dongle": "Ajouter un ID de dongle IoT"
+    },
+    "column": {
+      "entity_name": "Nom de l’entité",
+      "location": "Emplacement",
+      "province": "Province",
+      "regency": "District/Ville",
+      "amount_of_dongle": "Nombre de dongles IoT",
+      "dongle_id": "ID du dongle IoT",
+      "created_at": "Créé le",
+      "action": "Action"
+    }
+  },
+  "title": {
+    "list": "Paramètres des ID de dongle IoT",
+    "create": "Ajouter un ID de dongle IoT",
+    "dongle_id": "ID du dongle IoT"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "ID du dongle IoT",
+      "placeholder": "Saisir l’ID du dongle IoT"
+    }
+  }
+}

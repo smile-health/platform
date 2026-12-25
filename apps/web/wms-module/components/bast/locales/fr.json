@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "Procès-verbal de remise (BAST)",
+    "filter": {
+      "handover_document": {
+        "search": {
+          "label": "Rechercher",
+          "placeholder": "Rechercher un procès-verbal de remise"
+        }
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "no_handover_document": "N° de procès-verbal de remise",
+      "entity_name": "Nom de l’entité",
+      "created_by": "Créé par",
+      "handover_document": "Procès-verbal de remise (BAST)",
+      "description": "Description",
+      "status": "Statut",
+      "created_at": "Date d’envoi",
+      "material_name": "Nom de l’article",
+      "qty": "Qté",
+      "material_id": "ID de l’article",
+      "action": "Action"
+    },
+    "action": {
+      "approve": "Approuver",
+      "reject": "Rejeter",
+      "description": "Voulez-vous vraiment approuver le procès-verbal de remise {{bast}} ?"
+    }
+  },
+  "title": {
+    "handover_document": "Procès-verbal de remise (BAST)",
+    "handover_document_list": "Liste des procès-verbaux de remise",
+    "handover_document_detail": "Détails du procès-verbal de remise",
+    "handover_document_approval": "Approbation du procès-verbal de remise"
+  },
+  "bast_status": {
+    "PENDING": "En attente d’approbation",
+    "APPROVED": "Approuvé",
+    "REJECTED": "Rejeté"
+  }
+}

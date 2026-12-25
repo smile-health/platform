@@ -1,0 +1,88 @@
+{
+  "page": {
+    "title": "Détails de l’instruction d’élimination"
+  },
+  "item": {
+    "title": "Article"
+  },
+  "section": {
+    "handover_info": {
+      "title": "Infos de remise"
+    },
+    "sender": {
+      "title": "Expéditeur"
+    },
+    "receiver": {
+      "title": "Destinataire"
+    },
+    "details": {
+      "title": "Détails"
+    },
+    "comment": {
+      "title": "Commentaire"
+    },
+    "view_qty_detail": {
+      "title": "Voir le détail des qtés"
+    },
+    "view_wms_detail": {
+      "title": "Voir les détails WMS"
+    },
+    "opening_and_closing_of_total_discard": {
+      "title": "Total au rebut initial et final"
+    },
+    "view_wms_status_history": {
+      "title": "Voir l’historique des statuts WMS"
+    }
+  },
+  "data": {
+    "name": "Nom",
+    "unit": "Unité",
+    "entity": "Entité",
+    "address": "Adresse",
+    "bast_no": "N° du procès-verbal de remise",
+    "instruction_type": "Type d’instruction d’élimination",
+    "activity": "Activité",
+    "created_at": "Créé le",
+    "created_by": "Créé par",
+    "batch_info": "Infos lot",
+    "disposal_instruction_from_internal": "Instruction d’élimination d’origine interne",
+    "disposal_instruction_from_external": "Instruction d’élimination d’origine externe",
+    "opening_of_total_discard": "Total au rebut initial",
+    "closing_of_total_discard": "Total au rebut final",
+    "total_weight": "Poids total (kg)",
+    "waste_bag_code": "Code du sac de déchets",
+    "waste_type": "Type de déchets",
+    "weight_per_bag": "Poids par sac (kg)",
+    "landfilled": "Enfoui",
+    "ready_for_treatment": "Prêt pour le traitement",
+    "in_transit": "En transit",
+    "incinerated": "Incinéré",
+    "in_temporary_storage": "En stockage temporaire",
+    "wms_status_history": "Historique des statuts WMS"
+  },
+  "form": {
+    "field": {
+      "comment": {
+        "label": "Commentaire",
+        "placeholder": "Saisir un commentaire…",
+        "validation": {
+          "required": "Le commentaire est obligatoire"
+        }
+      }
+    }
+  },
+  "info": {
+    "wms_not_available": "Données WMS pas encore disponibles"
+  },
+  "button": {
+    "submit_comment": "Envoyer le commentaire",
+    "view_qty_detail": "Voir le détail des qtés",
+    "view_wms_detail": "Voir les détails WMS",
+    "download_handover_report_letter": "Procès-verbal de remise",
+    "view_history": "Voir l’historique"
+  },
+  "api_response": {
+    "comment_success": "Le commentaire a été envoyé",
+    "comment_failed": "Impossible d’envoyer le commentaire"
+  }
+}

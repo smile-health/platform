@@ -1,0 +1,79 @@
+{
+  "title": {
+    "list": "Paramètres des programmes",
+    "create": "Ajouter un programme",
+    "edit": "Modifier le programme",
+    "detail": "Détails du programme"
+  },
+  "create": "Ajouter un programme",
+  "column": {
+    "name": "Nom",
+    "classification_material": "Classification des articles",
+    "updated_by": "Mis à jour par",
+    "updated_at": "Mis à jour le",
+    "activity_name": "Nom de l’activité",
+    "activity_process": "Processus de l’activité",
+    "protocol": "Protocole"
+  },
+  "filter": {
+    "search": {
+      "label": "Rechercher",
+      "placeholder": "Saisir le nom du programme"
+    },
+    "classification_material": {
+      "label": "Classification des articles",
+      "placeholder": "Sélectionner la classification des articles"
+    }
+  },
+  "form": {
+    "success": {
+      "create": "Le programme a été créé",
+      "update": "Le programme a été mis à jour"
+    },
+    "label": {
+      "key": "Clé du programme",
+      "name": "Nom du programme",
+      "description": "Description",
+      "classification_material": "Classification des articles",
+      "color": "Couleur du programme",
+      "protocol": "Protocole"
+    },
+    "placeholder": {
+      "classification_material": "Sélectionner la classification des articles",
+      "description": "Saisir une description…",
+      "protocol": "Rechercher un protocole"
+    },
+    "error": {
+      "protocol": "Veuillez sélectionner au moins un protocole"
+    },
+    "options": {
+      "classification_material": {
+        "hierarchy": "Classification KFA (avec hiérarchie)",
+        "non_hierarchy": "Hors classification (sans hiérarchie)"
+      },
+      "activity_process": {
+        "bottom_up": "Ascendant",
+        "top_down": "Descendant"
+      },
+      "protocol": {
+        "default": "Par défaut",
+        "custom": "Rage",
+        "dengue": "Dengue"
+      }
+    }
+  },
+  "details": {
+    "title": {
+      "detail": "Détails",
+      "activity": "Liste des activités"
+    },
+    "button": {
+      "activate": "Activer",
+      "deactivate": "Désactiver"
+    },
+    "tabs_title": {
+      "detail": "Détails",
+      "activity": "Activité"
+    }
+  }
+}

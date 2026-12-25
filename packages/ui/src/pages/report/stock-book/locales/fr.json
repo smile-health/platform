@@ -1,0 +1,33 @@
+{
+  "title": {
+    "page": "Rapport du registre des stocks"
+  },
+  "action": {
+    "export": "Exporter",
+    "export_all": "Tout exporter"
+  },
+  "form": {
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité",
+      "required": "L’activité est obligatoire"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province",
+      "required": "La province est obligatoire"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "period": {
+      "label": "Période",
+      "placeholder": "Sélectionner le mois et l’année"
+    }
+  }
+}

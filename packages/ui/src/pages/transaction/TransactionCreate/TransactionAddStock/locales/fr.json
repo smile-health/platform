@@ -1,0 +1,78 @@
+{
+  "title": "Transaction",
+  "transaction_form": "Formulaire de transaction",
+  "transaction_detail": "Détails de la transaction",
+  "select_activity": "Sélectionner une activité",
+  "placeholder_select_activity": "Sélectionner une activité",
+  "caption_activity": "Seules les activités encore actives dans cette entité sont affichées",
+  "entity_name": "Nom de l’entité",
+  "select_entity": "Sélectionner une entité",
+  "transaction_type": "Type de transaction",
+  "select_transaction_type": "Sélectionner le type de transaction",
+  "transaction_table": "Tableau des transactions",
+  "send": "Envoyer",
+  "reset": "Réinitialiser",
+  "select_reason": "Sélectionner un motif",
+  "enter_reason": "Saisir le motif",
+  "batch": "Lot",
+  "detail": "Détails",
+  "add_material": "Ajouter un article",
+  "cancel": "Annuler",
+  "save": "Enregistrer",
+  "from": "Du",
+  "select_status": "Sélectionner un statut",
+  "delete": "Retirer",
+  "max": "max.",
+  "close": "Fermer",
+  "enter_qty": "Saisir la quantité",
+  "choose_manufacture": "Sélectionner un fabricant",
+  "enter_batch_code": "Saisir le numéro de lot",
+  "choose_budget_source": "Sélectionner une source de financement",
+  "choose_budget_year": "Sélectionner un exercice budgétaire",
+  "enter_total_price": "Saisir le prix total",
+  "caption_detail_batch": "Liste : {{type}}",
+  "info_purchase_price": "Info : saisissez la quantité et le prix total pour calculer le prix (prix total ÷ quantité).",
+  "error_message_complete_data": "Veuillez compléter toutes les données",
+  "table": {
+    "column": {
+      "activity": "Activité",
+      "stock_on_hand": "Stock physique",
+      "available_stock": "Stock disponible",
+      "quantity": "Quantité",
+      "reason": "Motif",
+      "action": "Action",
+      "batch_code": "N° de lot",
+      "production_date": "Date de production",
+      "manufacturer": "Fabricant",
+      "expired_date": "Date de péremption",
+      "allocated": "Alloué",
+      "material_status": "État de l’article",
+      "unit": "Unité",
+      "budget_source": "Source de financement",
+      "budget_year": "Exercice budgétaire",
+      "total_price": "Prix total",
+      "purchase_per_unit": "Prix",
+      "material_info": "Infos article",
+      "stock_info": "Infos stock",
+      "batch_info": "Infos : {{type}}",
+      "budget_info": "Infos financement",
+      "edit": "Modifier"
+    }
+  },
+  "validation": {
+    "quantity_must_multiply": "La quantité doit être un multiple de {{number}}",
+    "required_materials": "Aucun article n’a encore été ajouté"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "add_new_batch": "Ajouter un lot",
+  "error_production_date": "La date de production ne peut pas être postérieure à aujourd’hui",
+  "error_expired_date": "La date de péremption ne peut pas être antérieure à aujourd’hui",
+  "toast": {
+    "success": {
+      "create": "La transaction d’ajout de stock a été enregistrée"
+    }
+  },
+  "restricted": "Restreint"
+}

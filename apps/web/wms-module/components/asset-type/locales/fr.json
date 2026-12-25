@@ -1,0 +1,49 @@
+{
+  "list": {
+    "list": "Gestion des types d’équipement",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un type d’équipement"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "name": "Type d’équipement",
+      "description": "Description",
+      "max_temperature": "Seuil de température max. (°C)",
+      "min_temperature": "Seuil de température min. (°C)",
+      "updated_by": "Mis à jour par",
+      "action": "Action"
+    },
+    "button": {
+      "add": "Ajouter un type d’équipement"
+    }
+  },
+  "title": {
+    "asset_type": "Type d’équipement",
+    "list": "Liste des types d’équipement",
+    "create": "Type d’équipement",
+    "edit": "Modifier le type d’équipement"
+  },
+  "form": {
+    "asset_type": {
+      "label": "Type d’équipement",
+      "placeholder": "Saisir le nom du type d’équipement"
+    },
+    "description": {
+      "label": "Description",
+      "placeholder": "Saisir une description"
+    },
+    "min_temperature": {
+      "label": "Seuil de température min. (°C)",
+      "placeholder": "ex. : 10"
+    },
+    "max_temperature": {
+      "label": "Seuil de température max. (°C)",
+      "placeholder": "ex. : 20"
+    }
+  }
+}

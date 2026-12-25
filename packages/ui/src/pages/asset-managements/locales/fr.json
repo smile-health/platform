@@ -1,0 +1,272 @@
+{
+  "asset_inventory": "Inventaire des dispositifs de surveillance",
+  "asset_inventory_list": "Liste des dispositifs de surveillance",
+  "disable": "Désactiver",
+  "enable": "Activer",
+  "create_inventory_asset": "Ajouter un dispositif de surveillance",
+  "create": "Créer",
+  "working_status": {
+    "unsubscribed": "Non abonné",
+    "not_used": "Non utilisé",
+    "defrosting": "Dégivrage",
+    "unrepairable": "Irréparable",
+    "damaged": "Endommagé",
+    "repair": "En réparation",
+    "standby": "En veille",
+    "function": "Fonctionnel",
+    "need_repair": "À réparer"
+  },
+  "form": {
+    "title": {
+      "asset_specifications": "Spécifications de l’équipement",
+      "working_status": "Statut de l’enregistreur",
+      "entity": "Entité",
+      "ownership": "Propriété",
+      "budget": "Budget",
+      "electricity": "Électricité",
+      "warranty": "Garantie",
+      "calibration": "Étalonnage",
+      "maintenance": "Maintenance"
+    },
+    "validation": {
+      "group_validation": "Veuillez remplir tous les champs de cette section",
+      "not_same": "Les champs {{ field_1 }} et {{ field_2 }} doivent être différents.",
+      "must_be_higher_or_same": "La valeur du champ {{ field_1 }} doit être supérieure ou égale à celle du champ {{ field_2 }}.",
+      "must_be_lower_or_same": "La valeur du champ {{ field_1 }} doit être inférieure ou égale à celle du champ {{ field_2 }}."
+    }
+  },
+  "columns": {
+    "other_option": "(Autre : {{ option }})",
+    "asset_name": "Nom de l’équipement",
+    "asset_type": {
+      "label": "Type d’équipement",
+      "placeholder": "Sélectionner un type d’équipement",
+      "other_option": "Autre type d’équipement"
+    },
+    "temperature_threshold": "Seuil de température",
+    "other_asset_type": "Autre type d’équipement",
+    "other_temperature_threshold": "Autre seuil de température",
+    "production_year": "Année de production",
+    "manufacture": {
+      "label": "Fabricant",
+      "placeholder": "Sélectionner le fabricant"
+    },
+    "other_manufacture": "Autre fabricant",
+    "relation": "Relation",
+    "working_status": {
+      "label": "Statut de l’enregistreur",
+      "placeholder": "Sélectionner le statut de l’enregistreur"
+    },
+    "entity_tag": "Étiquette d’entité",
+    "entity": "Entité",
+    "contact_person": {
+      "label": "Responsable {{ number }}",
+      "placeholder": "Ex. : John Doe"
+    },
+    "phone_number": {
+      "label": "Numéro de téléphone {{ number }}",
+      "placeholder": "Ex. : 081234567890"
+    },
+    "temperature_filter": "Filtre de température",
+    "vendor": "Fournisseur",
+    "communication_provider": "Opérateur de télécommunications",
+    "asset_model": "Modèle d’équipement",
+    "asset_model_name": "Nom du modèle d’équipement",
+    "other_asset_model": "Autre modèle d’équipement",
+    "temperature": "Température",
+    "view_temperature": "Voir la température",
+    "device_status": "Statut de l’appareil",
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "connected": "Connecté",
+    "disconnected": "Déconnecté",
+    "done": "Effectué",
+    "not_yet": "Pas encore",
+    "verified": "Vérifié",
+    "capacity": "Capacité",
+    "pqs_code": "Code PQS",
+    "netto_capacity": "Capacité nette {{temperature}}",
+    "serial_number": "Numéro de série",
+    "owned_amount": {
+      "label": "Quantité ({{ type }})",
+      "placeholder": "ex. : 10",
+      "type": {
+        "owned": "En propriété",
+        "borrowed": "Emprunté"
+      }
+    },
+    "electricity": "Durée de disponibilité de l’électricité (par jour)",
+    "own_status": "Statut de propriété",
+    "borrowed_from": "Emprunté à",
+    "borrowed_from_others": "Emprunté à (autre)",
+    "maintainers": "Mainteneurs",
+    "budget_year": "Exercice budgétaire",
+    "budget_source": "Source de financement",
+    "other_budget_source": "Autre source de financement",
+    "asset_temperature": "Température de l’équipement",
+    "asset_status": "État de fonctionnement",
+    "ownership_qty": "Quantité détenue",
+    "electricity_available": "Disponibilité de l’électricité",
+    "status": {
+      "label": "Statut",
+      "placeholder": "Sélectionner un statut"
+    },
+    "warranty": {
+      "start_date": "Date de début de garantie",
+      "end_date": "Date de fin de garantie"
+    },
+    "calibration": {
+      "last_calibration_date": "Date du dernier étalonnage",
+      "schedule": {
+        "label": "Calendrier d’étalonnage",
+        "placeholder": "Sélectionner le calendrier d’étalonnage"
+      }
+    },
+    "maintenance": {
+      "last_maintenance_date": "Date de la dernière maintenance",
+      "schedule": {
+        "label": "Calendrier de maintenance",
+        "placeholder": "Sélectionner le calendrier de maintenance"
+      }
+    }
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "Réfrigérateur à vaccins",
+    "cold_room": "Chambre froide",
+    "freezer": "Congélateur"
+  },
+  "relationship": {
+    "with_relation": "Avec relation",
+    "without_relation": "Sans relation"
+  },
+  "ownership": {
+    "owned": "En propriété",
+    "borrowed": "Emprunté",
+    "status": "Statut"
+  },
+  "temperature_logger": {
+    "normal": "Normal",
+    "above_maximum": "Au-dessus du maximum",
+    "below_minimum": "Au-dessous du minimum",
+    "maximum": "Maximum",
+    "minimum": "Minimum"
+  },
+  "capacity": {
+    "netto_capacity": "Capacité nette",
+    "gross_capacity": "Capacité brute",
+    "litres": "Litres"
+  },
+  "deletion": {
+    "delete_confirmation": "Voulez-vous vraiment supprimer cet équipement ?",
+    "send_it": "Envoyer",
+    "reason": "Motif",
+    "reason_placeholder": "Saisir le motif ici"
+  },
+  "asset_inventory_detail": "Détails du dispositif de surveillance",
+  "detail": {
+    "asset_type": "Type d’équipement",
+    "production_year": "Année de production",
+    "maintainer": "Mainteneur",
+    "asset_status": "Statut de l’enregistreur",
+    "temperature_threshold": "Seuil de température",
+    "asset_inventory": "Température de l’équipement",
+    "change_status": "Modifier le statut",
+    "asset_logger_name": "Nom de l’équipement/enregistreur",
+    "asset_logger_relation": "Relation entre équipement et enregistreur",
+    "sensor": "Capteur",
+    "logger": "Enregistreur",
+    "from_date": "Date de début",
+    "to_date": "Date de fin",
+    "date": "Date",
+    "status": "Statut",
+    "cold_chain_equipment_status": "Statut de l’équipement de la chaîne du froid",
+    "pqs_code": "Code PQS",
+    "net_capacity": "Capacité nette {{ temperature }}",
+    "more_details": "Plus de détails"
+  },
+  "disable_confirmation": "Voulez-vous vraiment désactiver cet équipement ?",
+  "toast": {
+    "change_status_success": "Le statut de l’équipement a été modifié",
+    "change_status_failed": "Impossible de modifier le statut de l’équipement",
+    "create_success": "Le dispositif de surveillance a été créé",
+    "create_failed": "Impossible de créer le dispositif de surveillance",
+    "update_success": "Le dispositif de surveillance a été mis à jour",
+    "update_failed": "Impossible de mettre à jour le dispositif de surveillance",
+    "delete_success": "Le dispositif de surveillance a été supprimé",
+    "delete_failed": "Impossible de supprimer le dispositif de surveillance"
+  },
+  "type_to_search": "Saisir pour rechercher",
+  "input_qty": "Veuillez saisir la quantité",
+  "back_to_detail": "Retour aux détails de l’inventaire des équipements",
+  "add_another_option": "Ajouter une autre option",
+  "other_inputs": {
+    "other_asset_type": "Autre type d’équipement",
+    "other_manufacture": "Autre fabricant",
+    "other_asset_model": "Autre modèle d’équipement",
+    "other_budget_source": "Autre source de financement",
+    "asset_type_name": "Nom du type d’équipement",
+    "minimum_temperature": "Seuil de température min.",
+    "maximum_temperature": "Seuil de température max.",
+    "manufacture_name": "Nom du fabricant",
+    "asset_model_name": "Nom du modèle d’équipement",
+    "gross_capacity": "Capacité brute",
+    "netto_capacity": "Capacité nette",
+    "budget_source_name": "Nom de la source de financement",
+    "cannot_more_than": "Ne peut pas être supérieur à {{max}}",
+    "cannot_less_than": "Ne peut pas être inférieur à {{min}}",
+    "must_more_than": "Doit être supérieur à {{min}}",
+    "borrowed_from_entity_name": "Nom de l’entité"
+  },
+  "add_relation_asset_logger": "Associer un équipement et un enregistreur",
+  "input_sensor": "Saisir le nombre de capteurs (1 à 10)",
+  "relation": {
+    "delete_relation_confirmation": "Voulez-vous vraiment supprimer cette relation ?",
+    "yes_sure": "Oui, confirmer",
+    "toast": {
+      "success_delete": "La relation a été supprimée",
+      "failed_delete": "Impossible de supprimer la relation",
+      "success_create": "La relation a été créée",
+      "create_failed": "Impossible de créer la relation"
+    },
+    "sensor_1_10": "Seuls les nombres de 1 à 10 sont acceptés"
+  },
+  "filter": {
+    "primary_health_care": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner le centre de santé (Puskesmas)"
+    }
+  },
+  "device_relation": {
+    "title": {
+      "table": "Relation entre équipement opérationnel et dispositif de surveillance",
+      "form": "Ajouter une relation"
+    },
+    "form": {
+      "asset_type": {
+        "label": "Type d’équipement",
+        "placeholder": "Sélectionner un type d’équipement"
+      },
+      "sensor": {
+        "label": "Capteur",
+        "placeholder": "Sélectionner le capteur"
+      },
+      "monitoring_device_name": {
+        "label": "Nom du dispositif de surveillance",
+        "placeholder": "Sélectionner le dispositif de surveillance"
+      }
+    },
+    "table": {
+      "no": "N°",
+      "name": "Nom",
+      "sensor": "Capteur",
+      "asset_type": "Type d’équipement",
+      "asset_temperature": "Température de l’équipement",
+      "action": "Action"
+    },
+    "button": {
+      "add": "Ajouter une relation",
+      "delete": "Supprimer",
+      "save_relation": "Enregistrer la relation"
+    }
+  }
+}

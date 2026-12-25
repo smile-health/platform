@@ -1,0 +1,168 @@
+{
+  "meta": "SMILE | Ajouter un inventaire physique",
+  "title": "Ajouter un inventaire physique",
+  "form": {
+    "detail": {
+      "title": "Détails de l’inventaire physique",
+      "label": {
+        "entity": "Entité",
+        "periode": "Période"
+      },
+      "placeholder": {
+        "entity": "Sélectionner une entité",
+        "periode": "Sélectionner une période"
+      },
+      "cold_storage": [
+        "Volume total du stock :",
+        "Capacité nette de l’équipement :",
+        "Pourcentage utilisé :"
+      ],
+      "warning_changes": [
+        "Voulez-vous vraiment supprimer cet élément ?",
+        "Toutes les informations saisies pour cet article seront perdues."
+      ]
+    },
+    "material": {
+      "title": "Modèle de produit",
+      "table": {
+        "search": [
+          "Rechercher un modèle de produit",
+          "Rechercher un article"
+        ],
+        "description": [
+          "Veuillez d’abord sélectionner l’entité et la période d’inventaire",
+          "Cochez la case pour sélectionner l’article. Les articles sélectionnés apparaîtront dans le tableau des transactions ci-dessous"
+        ],
+        "column": {
+          "name": "Nom de l’article",
+          "available_stock": "Stock disponible",
+          "last_update": "Dernier inventaire physique mis à jour le {{date}}",
+          "selection": "Sélection",
+          "total_on_hand_stock": "Stock physique total",
+          "remaining_stock": "Stock restant",
+          "mandatory": "Obligatoire"
+        }
+      },
+      "yes": "Oui",
+      "no": "Non"
+    },
+    "trademark": {
+      "title": "Variante de produit",
+      "table": {
+        "search": "Rechercher une variante de produit",
+        "column": {
+          "name": "Nom de l’article",
+          "so_info": "Infos inventaire",
+          "selection": "Sélection",
+          "remaining_stock": "Stock restant"
+        }
+      }
+    },
+    "transaction": {
+      "title": "Tableau de l’inventaire physique",
+      "action": {
+        "add_batch_quantity": "Quantité par lot",
+        "update_batch_quantity": "Modifier la quantité par lot",
+        "add_detail_quantity": "Détails",
+        "update_detail_quantity": "Modifier les détails"
+      },
+      "columns": {
+        "material_info": "Infos article",
+        "activity": "Activité",
+        "expired_date": "Date de péremption",
+        "remaining_stock": "Stock restant dans SMILE",
+        "stock_in_transit": "Stock en transit",
+        "real_stock": "Stock restant réel",
+        "action": "Action",
+        "batch": "Infos lot"
+      },
+      "description": {
+        "batch": {
+          "production_date": "Date de production : {{value}}",
+          "manufacturer": "Fabricant : {{value}}",
+          "expired_date": "Date de péremption : {{value}}",
+          "code": "Numéro de lot : {{value}}"
+        },
+        "stock": {
+          "remaining_stock": "Stock restant dans SMILE : {{value}}",
+          "real_stock": "Stock restant réel : {{value}}"
+        }
+      },
+      "placeholder": {
+        "add_material": "Ajouter un article",
+        "activity": "Sélectionner une activité",
+        "batch": "Saisir le numéro de lot",
+        "qty": "Saisir la quantité"
+      },
+      "detail": {
+        "title": [
+          "Lots de l’article {{name}}",
+          "Détails de l’article {{name}}"
+        ]
+      },
+      "validation": {
+        "qty_unit": "La quantité doit être un multiple de {{amount}}",
+        "material": "Aucun article sélectionné"
+      },
+      "drawer": {
+        "title": [
+          "Liste des lots",
+          "Liste détaillée"
+        ],
+        "description": [
+          "Modèle de produit",
+          "Variante de produit",
+          "Stock disponible"
+        ]
+      }
+    },
+    "new_batch": {
+      "title": [
+        "Ajouter un lot",
+        "Ajouter un détail"
+      ],
+      "label": {
+        "activity": "Activité",
+        "batch_code": "N° de lot",
+        "manufacturer": "Fabricant",
+        "production_date": "Date de production",
+        "expired_date": "Date de péremption"
+      },
+      "placeholder": {
+        "activity": "Sélectionner une activité",
+        "batch_code": "Saisir le numéro de lot",
+        "manufacturer": "Sélectionner un fabricant"
+      },
+      "validation": {
+        "production_date": "La date de production ne peut pas être postérieure à aujourd’hui",
+        "expired_date": "La date de péremption ne peut pas être antérieure à aujourd’hui",
+        "batch_code_alread_exist": "Ce numéro de lot existe déjà",
+        "activity_alread_exist": "Impossible d’ajouter un nouveau lot avec la même activité"
+      }
+    },
+    "reset": {
+      "description": "Voulez-vous vraiment supprimer toutes les données saisies ?"
+    },
+    "submit": {
+      "error": {
+        "no_material": "Aucun élément sélectionné"
+      },
+      "warning": {
+        "warning_item": "Aucun élément à enregistrer. Veuillez vérifier les articles ajoutés et appuyer sur le bouton d’enregistrement du lot pour enregistrer les modifications",
+        "out_date": [
+          "Voulez-vous vraiment mettre à jour ces données ?",
+          "Ces données ont déjà fait l’objet d’un inventaire physique pendant cette période."
+        ]
+      },
+      "success": {
+        "out_date": "Vous effectuez un inventaire physique en dehors des dates fixées par le ministère de la Santé",
+        "today": "L’inventaire physique a été enregistré"
+      }
+    }
+  },
+  "modal_confirmation_stock": {
+    "desc_one": "Certains éléments ne sont pas encore renseignés",
+    "desc_two": "Le système considérera que le stock de ces éléments est égal à 0. Voulez-vous vraiment continuer ?"
+  },
+  "cut_off_time": "Heure d’arrêté du stock"
+}

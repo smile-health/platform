@@ -1,0 +1,198 @@
+{
+  "title": "Transaction",
+  "transaction_list": "Liste des transactions",
+  "transaction_detail": "Détails de la transaction",
+  "transaction_create": "Créer une transaction",
+  "filter": {
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material_type": {
+      "label": "Type d’article",
+      "placeholder": "Sélectionner un type d’article"
+    },
+    "material": {
+      "label": "Article",
+      "placeholder": "Sélectionner un article"
+    },
+    "transaction_type": {
+      "label": "Type de transaction",
+      "placeholder": "Sélectionner un type de transaction"
+    },
+    "reason": {
+      "label": "Motif",
+      "placeholder": "Sélectionner un motif"
+    },
+    "has_order": {
+      "label": "Avec commande",
+      "placeholder": "Sélectionner avec ou sans commande"
+    },
+    "order_type": {
+      "label": "Type de commande",
+      "placeholder": "Sélectionner un type de commande"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "primary_vendor": {
+      "label": "Fournisseur principal",
+      "placeholder": "Sélectionner un fournisseur principal"
+    },
+    "integrated_healthcare": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner un centre de santé"
+    },
+    "consumption_customer_tag": {
+      "label": "Étiquette du destinataire du dernier kilomètre",
+      "placeholder": "Sélectionner une étiquette de destinataire"
+    },
+    "consumption_customer": {
+      "label": "Destinataire du dernier kilomètre",
+      "placeholder": "Sélectionner un destinataire du dernier kilomètre"
+    },
+    "material_kfa_level": {
+      "label": "Niveau d’article KFA",
+      "placeholder": "Sélectionner un niveau d’article KFA"
+    }
+  },
+  "order_number": "Numéro de commande",
+  "others": {
+    "active_substance_and_strength": "Modèle de produit"
+  },
+  "has_order_options": {
+    "yes": "Avec commande",
+    "no": "Sans commande"
+  },
+  "order_type_options": {
+    "order": "Commande",
+    "allocation": "Allocation",
+    "return": "Retour",
+    "routine_allocation": "Allocation de routine"
+  },
+  "columns": {
+    "si_no": "N°",
+    "entity_name": "Nom de l’entité",
+    "material": "Infos article",
+    "activity": "Activité",
+    "opening_stock": "Initial (doses/pcs)",
+    "transaction_type": "Type de transaction",
+    "order_number": "Numéro de commande",
+    "quantity": "Quantité (doses/pcs)",
+    "closing_stock": "Final (doses/pcs)",
+    "action": "Action",
+    "device_type": "Appareil",
+    "mobile_phone": "Téléphone mobile",
+    "web": "Web",
+    "created_by": "Créé par",
+    "view_batch": "Voir le lot",
+    "open_vial": "Flacon entamé",
+    "close_vial": "Flacon non entamé",
+    "stock_history": "Historique du stock",
+    "created_at": "Créé le"
+  },
+  "batch_columns": {
+    "material_name": "Nom de l’article",
+    "batch_from": "Origine du lot",
+    "patient": "Patient",
+    "taken_from_activity_stock": "Prélevé sur le stock de l’activité",
+    "batch_code": "N° de lot",
+    "expired_date": "Date de péremption",
+    "production_date": "Date de production",
+    "manufacturer": "Fabricant",
+    "actual_tranasction_date": "Date réelle de la transaction",
+    "source_of_fund": "Source de financement",
+    "budget_year": "Exercice budgétaire",
+    "price": "Prix",
+    "total_price": "Prix total",
+    "view_patient": "Voir le patient"
+  },
+  "patient_columns": {
+    "patient_from": "Patients du numéro de lot",
+    "identity_type": "Type d’identité",
+    "patient_id": "ID du patient",
+    "nik": "NIK",
+    "passport": "Passeport",
+    "vaccination_method": "Méthode de vaccination",
+    "vaccination_sequence": "Rang de vaccination"
+  },
+  "list_transaction_create": {
+    "dispatching": "Sortie",
+    "discard": "Mise au rebut",
+    "return_health_facilities": "Retour",
+    "add_stock": "Ajout de stock",
+    "reduce_stock": "Retrait de stock",
+    "cancellation_of_discard": "Annulation de mise au rebut",
+    "general_transaction": "Transaction générale"
+  },
+  "detail": {
+    "vaccination": {
+      "title": "Vaccination",
+      "alert_updated_by": "Cette transaction a été mise à jour par {{entityName}} le {{transactionDate}}",
+      "sequence": "Rang de vaccination",
+      "age_at_vaccination": "Âge lors de la vaccination",
+      "material_status": "État de l’article",
+      "disease_history": "Antécédents médicaux",
+      "type": "Type",
+      "method": "Méthode"
+    },
+    "side_effect": {
+      "title": "Historique des MAPI",
+      "reaction": "Réaction",
+      "at": "à",
+      "add": {
+        "title": "Ajouter une notification de MAPI",
+        "button_add": "Ajouter une MAPI",
+        "reaction_type": {
+          "label": "Réaction après la vaccination",
+          "placeholder": "Sélectionner une réaction",
+          "error": "La réaction après la vaccination est obligatoire"
+        },
+        "other_reaction": {
+          "label": "Autre réaction",
+          "placeholder": "Saisir une autre réaction",
+          "error": "L’autre réaction est obligatoire"
+        },
+        "actual_reaction_date": {
+          "label": "Date réelle de la réaction",
+          "placeholder": "Sélectionner une date",
+          "error": {
+            "required": "La date réelle de la réaction est obligatoire",
+            "invalid": "La date réelle de la réaction doit être comprise entre la date de vaccination et les 30 jours suivants"
+          }
+        },
+        "success": "La notification de MAPI a été ajoutée"
+      }
+    },
+    "patient_identity": {
+      "title": "Identité du patient",
+      "number": "Numéro d’identité",
+      "nik": "NIK",
+      "passport": "Passeport",
+      "fullname": "Nom complet",
+      "gender": "Sexe",
+      "date_of_birth": "Date de naissance",
+      "current_age": "Âge actuel",
+      "status": "Situation familiale",
+      "province": "Province",
+      "regency": "District/Ville",
+      "district": "Village/Sous-district",
+      "last_education": "Niveau d’études",
+      "occupation": "Profession",
+      "religion": "Religion",
+      "ethnicity": "Groupe ethnique",
+      "phone_number": "Numéro de téléphone",
+      "residential_address": "Adresse de résidence",
+      "registered_address": "Adresse officielle"
+    },
+    "disease_history": {
+      "title": "Antécédents médicaux et prévention",
+      "dengue": {
+        "has_dengue_question": "Le patient a-t-il déjà eu la dengue ?",
+        "last_time_dengue_question": "À quand remonte le dernier épisode de dengue du patient ?",
+        "has_vaccination_question": "Le patient a-t-il déjà été vacciné volontairement contre cette maladie ?"
+      }
+    }
+  }
+}

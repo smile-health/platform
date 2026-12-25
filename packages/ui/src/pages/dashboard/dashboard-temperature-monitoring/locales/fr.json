@@ -1,0 +1,143 @@
+{
+  "title": {
+    "page": "Tableau de bord de surveillance de la température",
+    "sub_title": "La durée maximale des données affichées dans le tableau de bord de surveillance de la température est de 1 mois.",
+    "number_of_cold_storages": "Nombre d’unités de stockage frigorifique",
+    "number_of_rtmds": "Nombre de RTMD"
+  },
+  "form": {
+    "date": {
+      "label": "Date",
+      "placeholder": "Sélectionner la plage de dates"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "city": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "entity": {
+      "label": "Établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "asset_model": {
+      "label": "Modèle d’équipement",
+      "placeholder": "Sélectionner le modèle d’équipement"
+    }
+  },
+  "summary": {
+    "total": "Total",
+    "relation_to_rtmd": "RTMD installé",
+    "online": "En ligne",
+    "last_updated_at": "Dernière mise à jour : {{time}}",
+    "cold_storages_info": {
+      "total": "Nombre d’unités de stockage frigorifique enregistrées dans l’application SMILE. Ce nombre ne comprend pas le stockage frigorifique passif (glacières et porte-vaccins).",
+      "relation_to_rtmd": "Nombre d’unités de stockage frigorifique actives (réfrigérateur, réfrigérateur et congélateur, réfrigérateur/congélateur, congélateur et chambre de congélation) enregistrées dans l’application SMILE et connectées à des dispositifs de surveillance à distance de la température (RTMD), selon les paramètres mis à jour par les utilisateurs."
+    },
+    "rtmds_info": {
+      "total": "Nombre de RTMD enregistrés dans l’application SMILE.",
+      "online": "Nombre de RTMD dont les relevés de température ont bien été transmis à l’application SMILE."
+    }
+  },
+  "filter": {
+    "active": {
+      "start_date": "Date de début",
+      "end_date": "Date de fin"
+    }
+  },
+  "rtmd_status": {
+    "title": "Statut des RTMD",
+    "info": "Statut des RTMD, classés en ligne ou hors ligne selon la présence de relevés de température transmis à l’application SMILE au cours de la période sélectionnée. Un RTMD sans aucun relevé de température pendant cette période est considéré comme hors ligne.",
+    "online": "En ligne",
+    "offline": "Hors ligne"
+  },
+  "offline_duration": {
+    "title": "Durée quotidienne moyenne hors ligne",
+    "info": "Durée moyenne hors ligne (sans relevé de température) des RTMD en ligne.",
+    "less_than_one_hour": "< 1 heure",
+    "one_to_ten_hours": "1-10 heures",
+    "more_than_ten_hours": "> 10 heures",
+    "x_axis": "Date d’envoi des données",
+    "y_axis": "Durée quotidienne moyenne hors ligne (heures)",
+    "number_of_rtmd": "Nombre de RTMD",
+    "hours_unit": "heure(s)"
+  },
+  "temperature_excursion": {
+    "title": "Excursion de température",
+    "info": "Épisode au cours duquel la température s’écarte des plages recommandées pour la conservation des vaccins, à savoir 2 °C à 8 °C et -25 °C à -15 °C. Une excursion de température est définie à partir des relevés transmis par les RTMD, comparés à la température idéale ou recommandée pour chaque type de stockage.\n\nLes excursions sont classées comme suit :\nTempérature au-dessus de la plage : température supérieure à 8 °C OU supérieure à -15 °C pour la congélation. Pour la congélation, on distingue :\n• De plus de -15 °C à -0,5 °C, et\n• Plus de -0,5 °C.\nTempérature au-dessous de la plage : température inférieure à 2 °C OU inférieure à -15 °C. Pour la plage de 2 °C à 8 °C, on distingue :\n• De -0,5 °C à moins de 2 °C, et\n• Moins de -0,5 °C",
+    "filter": {
+      "duration": {
+        "label": "Durée de l’excursion de température",
+        "less_than_one_hour": "< 1 heure",
+        "one_to_ten_hours": "1-10 heures",
+        "more_than_ten_hours": "> 10 heures"
+      },
+      "temperature_range": {
+        "label": "Plage de température",
+        "placeholder": "Sélectionner la plage de température",
+        "2_to_8": "2 °C à 8 °C",
+        "minus_25_to_minus_15": "-25 °C à -15 °C"
+      },
+      "certification_status": {
+        "label": "Statut de certification du stockage frigorifique"
+      },
+      "who_pqs": {
+        "who_pqs": "PQS de l’OMS",
+        "non_who_pqs": "Hors PQS de l’OMS"
+      },
+      "reset": "Réinitialiser",
+      "hint": "Cliquez sur une catégorie de couleur du graphique ci-dessous pour voir les données détaillées."
+    },
+    "charts": {
+      "excursion_episodes": {
+        "title": "Nombre d’épisodes d’excursion",
+        "subtitle": "Par catégorie d’excursion et semaine de l’année",
+        "info": "Nombre d’épisodes ou fréquence des excursions de température par catégorie et par semaine de l’année.",
+        "y_axis": "Nombre d’épisodes"
+      },
+      "cold_storages_excursion": {
+        "title": "Nombre d’unités de stockage frigorifique ayant subi une excursion de température",
+        "subtitle": "Par catégorie d’excursion et semaine de l’année",
+        "info": "Nombre d’unités de stockage frigorifique ayant subi une excursion de température, par catégorie et par semaine de l’année.",
+        "y_axis": "Nombre d’unités de stockage frigorifique"
+      },
+      "excursion_by_type": {
+        "title": "Nombre d’épisodes d’excursion de température",
+        "subtitle": "Par type de stockage frigorifique",
+        "info": "Nombre d’épisodes ou fréquence des excursions de température pour chaque catégorie d’excursion, par type de stockage frigorifique."
+      },
+      "entities_excursion": {
+        "title": "Nombre d’entités",
+        "subtitle": "Dont le stockage frigorifique a subi une excursion de température",
+        "info": "Nombre d’entités dont le stockage frigorifique a subi une excursion de température, pour chaque catégorie d’excursion."
+      },
+      "readings_distribution": {
+        "title": "Répartition des statuts des relevés de température",
+        "subtitle": "Par province",
+        "info": "Répartition de la durée moyenne des statuts des relevés de température transmis par les RTMD. D’après les relevés, les statuts sont regroupés en : normal et excursion (selon chaque catégorie d’excursion pour chaque plage de température recommandée). Le statut hors ligne correspond à la durée pendant laquelle le RTMD n’a transmis aucun relevé de température.",
+        "tooltip": {
+          "cold_storages_count": "Nombre d’unités de stockage frigorifique : {{count}}",
+          "facilities_count": "Nombre d’établissements : {{count}}"
+        }
+      },
+      "legend": {
+        "below": "Moins de -0,5 °C",
+        "between": "-0,5 °C à 2 °C",
+        "above": "Plus de 8 °C",
+        "above_minus_half": "Plus de -0,5 °C",
+        "normal": "Normal (2 °C à 8 °C)",
+        "offline": "Hors ligne"
+      }
+    }
+  },
+  "charts": {
+    "week": "Semaine {{week}}",
+    "temp_range": "{{min}} °C à {{max}} °C"
+  }
+}

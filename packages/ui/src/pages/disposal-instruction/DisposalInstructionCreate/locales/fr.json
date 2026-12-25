@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "Créer une instruction d’élimination"
+  },
+  "section": {
+    "detail_form": {
+      "title": "Détails de l’élimination"
+    },
+    "select_material": {
+      "title": "Article",
+      "title_in_entity": "Articles de l’entité {{entity}}",
+      "instruction": "Veuillez d’abord compléter les détails de l’élimination",
+      "description": "Cochez la case pour sélectionner l’article. L’article sélectionné apparaîtra dans le tableau d’élimination ci-dessous"
+    },
+    "disposal_table": {
+      "title": "Tableau d’élimination"
+    },
+    "batch_qty_drawer": {
+      "title": "Quantité par lot"
+    },
+    "add_batch_qty": {
+      "title": "Ajouter une quantité par lot"
+    }
+  },
+  "table": {
+    "column": {
+      "activity": "Activité",
+      "si_no": "N°",
+      "material_name": "Nom de l’article",
+      "material_info": "Infos article",
+      "stock_qty_on": "Stock pour {{activity}}",
+      "selection": "Sélection",
+      "total_discard": "Total au rebut",
+      "quantity": "Quantité",
+      "action": "Action",
+      "batch_info": "Infos lot",
+      "production_date": "Date de production",
+      "manufacturer": "Fabricant",
+      "expired_date": "Date de péremption",
+      "discard_from_internal": "Mise au rebut interne",
+      "disposal_instruction_qty_from_internal": "Qté à éliminer d’origine interne",
+      "discard_from_external": "Mise au rebut externe",
+      "disposal_instruction_qty_from_external": "Qté à éliminer d’origine externe"
+    }
+  },
+  "field": {
+    "discard_qty": {
+      "validation": {
+        "max_qty": "La quantité ne peut pas dépasser le retour maximal"
+      }
+    },
+    "received_qty": {
+      "validation": {
+        "max_qty": "La quantité ne peut pas dépasser le retour maximal"
+      }
+    },
+    "bast_no": {
+      "label": "N° du procès-verbal de remise",
+      "placeholder": "Saisir le n° du procès-verbal de remise"
+    },
+    "comment": {
+      "label": "Commentaire",
+      "placeholder": "Saisir un commentaire…"
+    }
+  },
+  "form": {
+    "activity": {
+      "info": "Seules les activités encore actives dans cette entité sont affichées"
+    },
+    "validation": {
+      "stock_at_least_one_qty": "Aucun article à enregistrer. Veuillez vérifier les articles ajoutés et appuyer sur le bouton Enregistrer du lot pour enregistrer les modifications.",
+      "qty_unit": "La quantité doit être un multiple de {{amount}}"
+    }
+  },
+  "button": {
+    "add_batch_quantity": "Quantité par lot",
+    "add_quantity": "Quantité",
+    "update_batch_quantity": "Modifier la quantité par lot",
+    "update_quantity": "Modifier la quantité",
+    "submit_confirmation": "Envoyer"
+  },
+  "api": {
+    "create_success": "L’instruction d’élimination a été créée"
+  }
+}

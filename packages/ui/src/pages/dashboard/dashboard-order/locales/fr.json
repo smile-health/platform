@@ -1,0 +1,121 @@
+{
+  "title": {
+    "response_time": "Délai de réponse aux commandes",
+    "order_difference": "Écart de commande",
+    "consumption_supply": "Réception et distribution",
+    "tabs": {
+      "all": "Vue d’ensemble",
+      "entity": "Entité",
+      "location": "Région",
+      "material": "Article"
+    },
+    "response_time_axis": "Jour"
+  },
+  "description": {
+    "response_time": "Le rapport Délai de réponse aux commandes indique le temps nécessaire [durée] entre la réception d’une commande et son traitement, son expédition et sa réception. Ce temps est calculé en moyenne <b>d’une étape à la suivante au sein d’une même commande</b>.",
+    "order_difference": "Le rapport Écart de commande <b>compare</b> la quantité ou le nombre de doses à chaque étape du processus de commande. Ces étapes sont : <b>commande, recommandation, allocation, expédition et réception</b>.",
+    "consumption_supply": "<b>Réception et distribution compare</b> les quantités <b>reçues par l’entité [réception] et les doses sorties [distribution]</b>."
+  },
+  "information": {
+    "response_time": [
+      "Délai moyen entre la commande et la recommandation : durée moyenne entre la <b>création</b> de la commande par le destinataire et sa recommandation par le fournisseur.",
+      "Délai moyen entre la recommandation et l’allocation : durée moyenne entre la <b>recommandation</b> de la commande et son allocation par le fournisseur.",
+      "Délai moyen entre l’allocation et l’expédition : durée moyenne <b>entre l’allocation</b> de la commande et son expédition par le fournisseur.",
+      "Délai moyen entre l’expédition et la réception : durée moyenne <b>entre l’expédition</b> de la commande par le fournisseur et sa réception par le destinataire."
+    ],
+    "order_difference": [
+      "Nouvelle commande : <b>compare</b> la quantité ou le nombre de doses commandé par le destinataire à la quantité recommandée par le système [pour ramener le stock à son niveau maximal].",
+      "<b>Recommandation : compare la quantité commandée par le destinataire à la quantité recommandée par le fournisseur.</b>",
+      "Expédition : <b>compare</b> la quantité commandée par le destinataire à la quantité expédiée par le fournisseur.",
+      "Réception : <b>compare</b> la quantité expédiée par le fournisseur à la quantité reçue par le destinataire."
+    ],
+    "consumption_supply": [
+      "La <b>réception</b> comprend tous les types de réception, comme les réceptions issues de la distribution, les <b>transferts depuis d’autres entités</b> et les <b>retours des destinataires</b>.",
+      "La <b>distribution</b> comprend tous les types de sortie, comme la distribution, les <b>transferts vers d’autres entités, les retours aux fournisseurs</b> et la consommation."
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "Période"
+    },
+    "range": {
+      "label": "Plage de dates"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "level": {
+        "label": "Niveau d’article KFA",
+        "placeholder": "Sélectionner le niveau d’article KFA"
+      },
+      "name": {
+        "label": "Article",
+        "placeholder": "Sélectionner un article"
+      }
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "information_type": {
+      "label": "Type d’information",
+      "placeholder": "Sélectionner le type d’information"
+    },
+    "reason": {
+      "label": "Motif",
+      "placeholder": "Sélectionner un motif"
+    }
+  },
+  "columns": {
+    "type": "Type",
+    "period": "Période",
+    "entity": "Entité",
+    "location": "Emplacement",
+    "no": "N°",
+    "material": "Article"
+  },
+  "data": {
+    "dayly": "Quotidien",
+    "weekly": "Hebdomadaire",
+    "montly": "Mensuel",
+    "material_level": {
+      "active_subtance": "Modèle de produit"
+    },
+    "information_type": {
+      "shipping": "Expédition",
+      "receptions": "Réceptions",
+      "new_order": "Nouvelle commande",
+      "supply": "Réception",
+      "issue": "Sortie"
+    },
+    "reason": {
+      "population_growth": "Croissance démographique",
+      "plague": "Flambée épidémique",
+      "others": "Autres",
+      "stock": {
+        "low": "Stock faible",
+        "sufficient": "Stock suffisant"
+      }
+    }
+  },
+  "from_to": "Du {{from}} au {{to}}",
+  "last_updated_at": "Dernière mise à jour le"
+}

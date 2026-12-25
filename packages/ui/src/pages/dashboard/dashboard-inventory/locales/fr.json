@@ -1,0 +1,117 @@
+{
+  "title": {
+    "abnormal": "Stock anormal",
+    "availability": "Disponibilité du stock",
+    "count": "Ajout/Retrait de stock",
+    "filling": "Réapprovisionnement",
+    "tabs": {
+      "all": "Vue d’ensemble",
+      "entity": "Entité",
+      "entity-material": "Entité et article",
+      "location": "Région",
+      "material": "Article"
+    },
+    "all_reason": "Tous",
+    "availability_duration": "% de durée de disponibilité"
+  },
+  "description": {
+    "abnormal": "Le rapport Stock anormal présente les situations où le stock d’articles est anormal. Il existe trois types d’anomalie :<br/>« <lt/> min. » : la quantité de stock disponible est inférieure à la limite minimale de l’entité.<br/>« <gt/> max. » : la quantité de stock disponible est supérieure à la limite maximale de l’entité.<br/>« rupture de stock » : le stock de l’entité est nul ou épuisé.",
+    "availability": "Le rapport Disponibilité du stock présente le pourcentage d’articles disponibles dans une entité au cours d’une période donnée.",
+    "count": "Le rapport Comptage de stock présente les transactions Comptage de stock, Ajout de stock et Retrait de stock. La transaction Comptage de stock n’est plus utilisée : elle est remplacée par Ajout de stock et Retrait de stock.\nElle reste affichée dans le rapport afin de montrer les transactions déjà effectuées.",
+    "filling": "Le rapport Réapprovisionnement présente la durée nécessaire pour passer d’une rupture de stock à un niveau de stock normal. Le stock est normal lorsqu’il est supérieur à la limite minimale et inférieur à la limite maximale au cours du mois."
+  },
+  "information": {
+    "abnormal": [
+      "<b>Fréquence :</b> nombre d’anomalies pour chaque transaction.",
+      "<b>Durée :</b> durée totale des anomalies cumulée sur une période donnée, calculée jusqu’à la transaction qui modifie le statut anormal."
+    ],
+    "count": [
+      "<b>Type de transaction :</b> il existe 3 transactions : Comptage de stock, Ajout de stock et Retrait de stock (obligatoire).",
+      "<b>Motif :</b> choix des motifs à afficher ou à prendre en compte. Si aucun motif n’est sélectionné, tous les motifs s’affichent."
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "Période"
+    },
+    "range": {
+      "label": "Plage de dates"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "level": {
+        "label": "Niveau d’article KFA",
+        "placeholder": "Sélectionner le niveau d’article KFA"
+      },
+      "name": {
+        "label": "Article",
+        "placeholder": "Sélectionner un article"
+      }
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "transaction_type": {
+      "label": "Type de transaction",
+      "placeholder": "Sélectionner le type de transaction"
+    },
+    "reason": {
+      "label": "Motif",
+      "placeholder": "Sélectionner un motif"
+    },
+    "information_type": {
+      "label": "Type d’information",
+      "placeholder": "Sélectionner le type d’information"
+    }
+  },
+  "columns": {
+    "type": "Type",
+    "period": "Période",
+    "entity": "Entité",
+    "location": "Emplacement",
+    "no": "N°",
+    "material": "Article"
+  },
+  "data": {
+    "dayly": "Quotidien",
+    "weekly": "Hebdomadaire",
+    "montly": "Mensuel",
+    "frequency": "Fréquence",
+    "duration": "Durée (jours)",
+    "material_level": {
+      "active_subtance": "Modèle de produit"
+    },
+    "stock": {
+      "add": "Ajout de stock",
+      "empty": "Rupture de stock"
+    },
+    "percent": {
+      "availability": "Pourcentage de disponibilité",
+      "entity": "Pourcentage de disponibilité par entité",
+      "material": "Pourcentage de disponibilité par article"
+    }
+  },
+  "stock": "Stock",
+  "from_to": "Du {{from}} au {{to}}",
+  "last_updated_at": "Dernière mise à jour le"
+}

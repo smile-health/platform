@@ -1,0 +1,9 @@
+{
+  "title": "Télécharger le rapport",
+  "last_updated": "Dernière mise à jour",
+  "download": "Télécharger le fichier",
+  "empty": {
+    "title": "Fichier non disponible",
+    "description": "Aucun fichier n’est disponible au téléchargement pour le moment. Si vous pensez qu’il s’agit d’une erreur, veuillez contacter l’administrateur."
+  }
+}
