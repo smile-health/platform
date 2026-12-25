@@ -1,0 +1,248 @@
+{
+  "title": {
+    "notification": "通知"
+  },
+  "info": {
+    "request_accepted": "申請の承認",
+    "request_accepted_desc": "{{name}}からの手動計量の申請が承認されました。",
+    "request_rejected": "申請の却下",
+    "request_rejected_desc": "{{name}}からの手動計量の申請が却下されました。"
+  },
+  "request": {
+    "title": "手動計量",
+    "description": "{{name}}からの手動計量の申請"
+  },
+  "button": {
+    "mark_all_as_read": "すべて既読にする",
+    "contact_patient": "患者に連絡",
+    "mark_as_finished": "完了にする",
+    "action": "操作",
+    "download": "ダウンロード"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "通知種別",
+      "placeholder": "通知種別を選択"
+    },
+    "program": {
+      "label": "プログラム",
+      "placeholder": "プログラムを選択",
+      "without_program": "プログラムなし"
+    },
+    "health_center": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "receive_date": {
+      "label": "通知受信日"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "すべて既読にしますか？"
+    },
+    "description": {
+      "mark_all": "「はい」をクリックすると、すべての通知が既読になります。"
+    }
+  },
+  "partnership.partnership_expired": {
+    "title": "提携期限のお知らせ",
+    "message": "提携契約は{{dayText}}（{{expiryDate}}）に期限を迎えます。内容を確認し、必要に応じて更新してください。"
+  },
+  "partnership.partnership_expired_exceed": {
+    "title": "提携期限の超過",
+    "message": "提携契約は{{expiryDate}}に期限が切れました。"
+  },
+  "partnership.partnership_created": {
+    "title": "新しい提携の作成",
+    "message": "{{healthcareFacility}}と{{thirdParty}}の間で新しい提携契約が作成されました。"
+  },
+  "partnership.partnership_updated": {
+    "title": "提携の更新",
+    "message": "提携契約が更新されました。最新の内容を確認してください。"
+  },
+  "partnership.partnership_compliance_alert": {
+    "title": "提携コンプライアンスの警告",
+    "message": "契約に確認が必要なコンプライアンス上の問題があります。"
+  },
+  "waste_bag.waste_bag_residue_created": {
+    "title": "残渣の廃棄物袋の作成",
+    "message": "残渣の廃棄物袋が新しく作成されました。"
+  },
+  "waste_bag.waste_bag_domestic_created": {
+    "title": "一般廃棄物袋の作成",
+    "message": "一般廃棄物袋が新しく作成されました。"
+  },
+  "waste_bag.waste_bag_in_temporary_storage": {
+    "title": "一時保管場所への廃棄物の搬入",
+    "message": "廃棄物袋が一時保管場所に搬入されました。"
+  },
+  "waste_bag.waste_bag_out_temporary_storage": {
+    "title": "一時保管場所からの廃棄物の搬出",
+    "message": "廃棄物袋が一時保管場所から搬出されました。"
+  },
+  "waste_bag.waste_bag_temporary_storage_expired": {
+    "title": "一時保管の期限超過",
+    "message": "廃棄物袋が一時保管場所の最長保管期間を超えました。"
+  },
+  "waste_bag.waste_bag_in_cold_storage": {
+    "title": "保冷設備への廃棄物の搬入",
+    "message": "廃棄物袋が保冷設備に搬入されました。"
+  },
+  "waste_bag.waste_bag_out_cold_storage": {
+    "title": "保冷設備からの廃棄物の搬出",
+    "message": "廃棄物袋が保冷設備から搬出されました。"
+  },
+  "waste_bag.waste_bag_cold_storage_expired": {
+    "title": "保冷保管の期限超過",
+    "message": "廃棄物袋が保冷設備の最長保管期間を超えました。"
+  },
+  "waste_bag_group.waste_bag_group_in_temporary_storage": {
+    "title": "廃棄物グループの一時保管場所への搬入",
+    "message": "廃棄物グループが一時保管場所に搬入されました。"
+  },
+  "waste_bag_group.waste_bag_group_out_temporary_storage": {
+    "title": "廃棄物グループの一時保管場所からの搬出",
+    "message": "廃棄物グループが一時保管場所から搬出されました。"
+  },
+  "waste_bag_group.waste_bag_group_temporary_storage_expired": {
+    "title": "廃棄物グループの一時保管の期限超過",
+    "message": "廃棄物グループが一時保管場所の最長保管期間を超えました。"
+  },
+  "waste_bag_group.waste_bag_group_in_cold_storage": {
+    "title": "廃棄物グループの保冷設備への搬入",
+    "message": "廃棄物グループが保冷設備に搬入されました。"
+  },
+  "waste_bag_group.waste_bag_group_out_cold_storage": {
+    "title": "廃棄物グループの保冷設備からの搬出",
+    "message": "廃棄物グループが保冷設備から搬出されました。"
+  },
+  "waste_bag_group.waste_bag_group_cold_storage_expired": {
+    "title": "廃棄物グループの保冷保管の期限超過",
+    "message": "廃棄物グループが保冷設備の最長保管期間を超えました。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfill_in_process": {
+    "title": "内部埋立中",
+    "message": "廃棄物グループは現在、内部埋立中です。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfilled": {
+    "title": "内部埋立の完了",
+    "message": "廃棄物グループの内部埋立が完了しました。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerate_in_process": {
+    "title": "焼却中",
+    "message": "廃棄物グループは現在、焼却中です。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerated": {
+    "title": "焼却の完了",
+    "message": "廃棄物グループの焼却が完了しました。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilise_in_process": {
+    "title": "滅菌中",
+    "message": "廃棄物グループは現在、滅菌中です。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilised": {
+    "title": "滅菌の完了",
+    "message": "廃棄物グループの滅菌が完了しました。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled_in_process": {
+    "title": "外部埋立中",
+    "message": "廃棄物グループは現在、外部埋立中です。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled": {
+    "title": "外部埋立の完了",
+    "message": "廃棄物グループの外部埋立が完了しました。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled_in_process": {
+    "title": "リサイクル中",
+    "message": "廃棄物グループは現在、リサイクル中です。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled": {
+    "title": "リサイクルの完了",
+    "message": "廃棄物グループのリサイクルが完了しました。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed_in_process": {
+    "title": "処分中",
+    "message": "廃棄物グループは現在、処分中です。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed": {
+    "title": "処分の完了",
+    "message": "廃棄物グループの処分が完了しました。"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_follow_up": {
+    "title": "運搬の対応が必要",
+    "message": "廃棄物グループの運搬状況を確認し、対応してください。"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_handover": {
+    "title": "廃棄物の引き渡し完了",
+    "message": "廃棄物グループが{{vehicleNumber}}に引き渡されました。"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_pickup": {
+    "title": "廃棄物の収集予定",
+    "message": "廃棄物グループは運搬業者による収集が予定されています。"
+  },
+  "waste_bag_group_transport.waste_bag_group_handover_to_treatment": {
+    "title": "外部処理への廃棄物の引き渡し",
+    "message": "{{totalData}}件の廃棄物グループが運搬業者から外部業者に引き渡されました。"
+  },
+  "waste_bag_group_treatment.waste_bag_group_treatment_receivment": {
+    "title": "処理施設での廃棄物の受領",
+    "message": "処理施設が廃棄物グループを受領しました。"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_end_status": {
+    "title": "廃棄物処理の全工程完了",
+    "message": "廃棄物グループのステータスが「{{status}}」になりました。"
+  },
+  "manual_request.manual_request_created": {
+    "title": "手動計量の申請",
+    "message": "手動計量の申請が送信されました。"
+  },
+  "manual_request.manual_request_approved": {
+    "title": "手動計量の申請の承認",
+    "message": "手動計量の申請が{{name}}により承認されました。"
+  },
+  "manual_request.manual_request_rejected": {
+    "title": "手動計量の申請の却下",
+    "message": "手動計量の申請が{{name}}により却下されました。"
+  },
+  "asset.asset_inactive": {
+    "title": "無効な資産の検出",
+    "message": "資産{{assetName}}は現在無効です。ステータスを確認してください。"
+  },
+  "asset.asset_warranty_expired": {
+    "title": "資産の保証期限のお知らせ",
+    "message": "資産{{assetName}}の保証は{{expiryDate}}に終了します。"
+  },
+  "asset.asset_calibration_due": {
+    "title": "資産の校正期限",
+    "message": "資産{{assetName}}は{{calibrationDate}}に校正が必要です。"
+  },
+  "waste.waste_status_changed": {
+    "title": "廃棄物ステータスの更新",
+    "message": "廃棄物袋のステータスが{{oldStatus}}から{{newStatus}}に変わりました。"
+  },
+  "waste.waste_accumulated_update": {
+    "title": "日次廃棄物累計の更新",
+    "message": "本日処理した廃棄物の累計：{{summaryData}}。"
+  },
+  "bast.create_request": {
+    "title": "BAST番号の申請",
+    "message": "BAST番号{{bastNo}}は確認できる状態です。"
+  },
+  "waste_classification.deleted": {
+    "title": "廃棄物分類の無効化",
+    "message": "廃棄物分類（ID：{{id}}）が無効化されました。"
+  },
+  "waste_hierarchy.deleted": {
+    "title": "廃棄物階層の無効化",
+    "message": "廃棄物階層（ID：{{id}}）が無効化されました。"
+  },
+  "waste_bag.waste_bag_in_external_temporary_storage": {
+    "title": "外部一時保管場所への廃棄物の搬入",
+    "message": "廃棄物グループが外部一時保管場所に搬入されました。"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "title": "ホーム",
+  "group": "区分",
+  "home_superadmin": {
+    "filter": {
+      "date_range": {
+        "label": "日付範囲"
+      },
+      "waste_type": {
+        "label": "廃棄物種別",
+        "placeholder": "廃棄物種別を選択"
+      },
+      "date_type": {
+        "label": "日付種別",
+        "placeholder": "日付種別を選択"
+      },
+      "healthcare_facility": {
+        "label": "保健医療施設名",
+        "placeholder": "保健医療施設名を入力"
+      }
+    },
+    "column": {
+      "province": "州",
+      "total_transaction": "記録合計",
+      "city": "市",
+      "healthcare_facility": "保健医療施設名",
+      "total_weight": "総重量（{{ unit }}）",
+      "view_detail_transaction": "記録の詳細を見る",
+      "view_detail_district": "県・市の詳細を見る",
+      "view_detail_healthcare": "施設の詳細を見る",
+      "view_history": "履歴を見る",
+      "view_detail": "詳細を見る",
+      "waste_type": "廃棄物種別",
+      "waste_weight": "廃棄物重量（{{ unit }}）"
+    },
+    "column_transaction": {
+      "waste_group_number": "廃棄物グループ番号",
+      "waste_transporter": "廃棄物運搬業者",
+      "waste_treatment_facilitator": "廃棄物処理業者",
+      "waste_characteristic": "廃棄物種別 / 区分 / 特性",
+      "waste_source": "発生源",
+      "waste_in_date": "廃棄物搬入日",
+      "storage_limit": "保管期限",
+      "last_follow_up": "最終対応",
+      "waste_weight": "廃棄物重量（{{ unit }}）",
+      "action": "操作"
+    },
+    "modal": {
+      "waste_status": "廃棄物ステータス",
+      "updated_status": "ステータス更新日"
+    },
+    "modal_waste_characteristics_summary": {
+      "waste_characteristic": "廃棄物特性",
+      "waste_weight": "廃棄物重量（{{ unit }}）"
+    }
+  },
+  "home_hf": {
+    "title": "廃棄物記録の概要",
+    "modal": {
+      "title": "履歴",
+      "waste_status": "廃棄物ステータス",
+      "updated_status": "ステータス更新日"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "記録を検索"
+      },
+      "waste_group": {
+        "label": "廃棄物区分",
+        "placeholder": "廃棄物区分を選択"
+      },
+      "waste_type": {
+        "label": "廃棄物種別",
+        "placeholder": "廃棄物種別を選択"
+      },
+      "waste_characteristic": {
+        "label": "廃棄物特性",
+        "placeholder": "廃棄物特性を選択"
+      },
+      "waste_status": {
+        "label": "廃棄物ステータス",
+        "placeholder": "廃棄物ステータスを選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "waste_group_number": "廃棄物グループ番号",
+      "waste_number": "廃棄物袋番号",
+      "waste_code": "廃棄物袋コード",
+      "waste_transporter": "廃棄物運搬業者",
+      "waste_treatment": "廃棄物処理",
+      "waste_hierarchy": "廃棄物の種別/区分/特性",
+      "waste_source": "発生源",
+      "waste_date": "搬入日",
+      "storage_date_limit": "最長保管期間（日）",
+      "last_follow_up": "最終対応",
+      "weight": "重量（{{ unit }}）",
+      "action": "操作"
+    }
+  },
+  "home_tp": {
+    "filter": {
+      "date_range": {
+        "label": "日付範囲"
+      },
+      "search": {
+        "label": "検索",
+        "placeholder": "機関名/廃棄物区分番号/運搬担当者/車両番号を検索"
+      },
+      "healthcare_facility": {
+        "label": "保健医療施設名",
+        "placeholder": "保健医療施設名を入力"
+      }
+    },
+    "transport_tab": {
+      "column": {
+        "entity_name": "機関名",
+        "waste_group_number": "廃棄物グループ番号",
+        "waste_weight": "廃棄物重量（{{ unit }}）",
+        "transport_officer": "運搬担当者",
+        "treatment_operator": "処理オペレーター",
+        "vehicle_number": "車両番号",
+        "handover_time_to_transport": "{{ handover }}への引き渡し日時",
+        "action": "操作"
+      }
+    },
+    "recyle_tab": {
+      "column": {
+        "entity_name": "機関名",
+        "waste_group_number": "廃棄物グループ番号",
+        "waste_weight": "廃棄物重量（{{ unit }}）",
+        "transport_officer": "運搬担当者",
+        "vehicle_number": "車両番号",
+        "manifest_number": "マニフェスト番号",
+        "handover_time_to_transport": "{{ handover }}への引き渡し日時",
+        "on_site_recyler": "施設内リサイクル業者",
+        "handover_time_to_recyle": "リサイクル業者への引き渡し日時",
+        "action": "操作"
+      }
+    },
+    "tab": {
+      "transport": "運搬業者",
+      "recycle": "リサイクル業者",
+      "landfill": "埋立業者",
+      "treatment": "処理業者",
+      "government": "地域処理業者",
+      "waste_bank": "ごみ銀行",
+      "specialized": "専門処理業者"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "meta": "在庫",
+  "title": "在庫を見る",
+  "filter": {
+    "label": {
+      "activity": "活動",
+      "material_type": "品目種別",
+      "material_hirearchy": "製品テンプレート",
+      "expired_date": "使用期限",
+      "entity": "機関",
+      "entity_tag": "機関タグ",
+      "province": "州",
+      "city": "県・市",
+      "primary_health_care": "保健センター（Puskesmas）",
+      "primary_vendor": "主要供給元"
+    },
+    "placeholder": {
+      "activity": "活動を検索",
+      "material_type": "品目種別を検索",
+      "material": "品目名を検索",
+      "expired_date": "dd/mm/yyyy〜dd/mm/yyyy",
+      "entity": "機関名を検索",
+      "entity_tag": "機関タグを選択",
+      "province": "州を選択",
+      "city": "県・市を選択",
+      "primary_health_care": "保健センター（Puskesmas）を選択",
+      "primary_vendor": "主要供給元を選択",
+      "batch": "ロットを選択"
+    }
+  },
+  "table": {
+    "title": {
+      "trademark": "製品バリアント",
+      "activity": "活動",
+      "budget_source": "ロット「{{name}}」の財源"
+    },
+    "column": {
+      "material": {
+        "material_hirearchy": "製品テンプレート",
+        "enitity_name": "機関名",
+        "stock_on_hand": "現在庫",
+        "allocated": "引当済み",
+        "available_stock": "利用可能在庫",
+        "in_transit": "輸送中",
+        "action": "操作",
+        "updated_at": "更新日時",
+        "vial": [
+          "{{value}}（開封済みバイアル）",
+          "{{value}}（未開封バイアル）",
+          "{{value}}（開封済みバイアル）",
+          "{{value}}（未開封バイアル）"
+        ],
+        "open_vial": "開封済みバイアル",
+        "close_vial": "未開封バイアル"
+      },
+      "activity": {
+        "name": "活動"
+      },
+      "batch": {
+        "info": "ロット情報",
+        "stock_info": "在庫情報",
+        "budget_info": "予算情報",
+        "production_date": "製造日：{{value}}",
+        "expired_date": "使用期限：{{value}}",
+        "manufacturer": "製造業者：{{value}}",
+        "stock": {
+          "on_hand": "現在庫：{{value}}",
+          "allocated": "引当済み：{{value}}",
+          "available": "利用可能在庫：{{value}}",
+          "in_transit": "輸送中：{{value}}"
+        }
+      },
+      "budget_source": {
+        "name": "財源：{{value}}",
+        "price": "価格（{{currency}}）：{{value}}",
+        "total_price": "合計金額（{{currency}}）：{{value}}"
+      }
+    },
+    "action": {
+      "trademark": "製品バリアントを見る",
+      "batch": "ロットを見る",
+      "activity": "活動を見る",
+      "budget_source": "財源を見る",
+      "detail": "詳細"
+    }
+  },
+  "popup_batch": {
+    "title": "ロットの詳細",
+    "hierarchy": [
+      "品目・製品テンプレート：{{material}}",
+      "製品バリアントのロット：{{batch}}"
+    ],
+    "non_hierarchy": "活動「{{activity}}」・品目「{{material}}」"
+  },
+  "detail": {
+    "title": "在庫詳細",
+    "entity": {
+      "title": "機関",
+      "name": "機関名",
+      "address": "住所",
+      "updated_at": "更新日時"
+    },
+    "material": {
+      "name": [
+        "品目名（製品テンプレート）",
+        "品目名"
+      ],
+      "stock": {
+        "on_hand": "現在庫",
+        "allocated": "引当済み",
+        "available": "利用可能在庫",
+        "in_transit": "輸送中"
+      }
+    },
+    "title_table": [
+      "製品バリアント",
+      "活動"
+    ],
+    "drawer": {
+      "title": [
+        "活動一覧",
+        "ロット一覧"
+      ],
+      "description": {
+        "hiearchy": [
+          "製品テンプレート",
+          "製品バリアント"
+        ],
+        "non_hiearchy": [
+          "活動",
+          "品目"
+        ]
+      }
+    }
+  }
+}

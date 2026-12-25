@@ -1,0 +1,168 @@
+{
+  "meta": "SMILE | 棚卸を追加",
+  "title": "棚卸を追加",
+  "form": {
+    "detail": {
+      "title": "棚卸詳細",
+      "label": {
+        "entity": "機関",
+        "periode": "期間"
+      },
+      "placeholder": {
+        "entity": "機関を選択",
+        "periode": "期間を選択"
+      },
+      "cold_storage": [
+        "在庫の合計容積：",
+        "資産の正味容量：",
+        "使用率："
+      ],
+      "warning_changes": [
+        "これを削除しますか？",
+        "この品目に入力した情報はすべて失われます。"
+      ]
+    },
+    "material": {
+      "title": "製品テンプレート品目",
+      "table": {
+        "search": [
+          "製品テンプレートを検索",
+          "品目を検索"
+        ],
+        "description": [
+          "先に機関と棚卸期間を選択してください。",
+          "チェックボックスをクリックして品目を選択してください。選択した品目は下の入出庫表に表示されます。"
+        ],
+        "column": {
+          "name": "品目名",
+          "available_stock": "利用可能在庫",
+          "last_update": "棚卸の最終更新：{{date}}",
+          "selection": "選択",
+          "total_on_hand_stock": "現在庫合計",
+          "remaining_stock": "残在庫",
+          "mandatory": "棚卸必須"
+        }
+      },
+      "yes": "はい",
+      "no": "いいえ"
+    },
+    "trademark": {
+      "title": "製品バリアント",
+      "table": {
+        "search": "製品バリアントを検索",
+        "column": {
+          "name": "品目名",
+          "so_info": "棚卸情報",
+          "selection": "選択",
+          "remaining_stock": "残在庫"
+        }
+      }
+    },
+    "transaction": {
+      "title": "棚卸表",
+      "action": {
+        "add_batch_quantity": "ロット数量",
+        "update_batch_quantity": "ロット数量を更新",
+        "add_detail_quantity": "詳細",
+        "update_detail_quantity": "詳細を更新"
+      },
+      "columns": {
+        "material_info": "品目情報",
+        "activity": "活動",
+        "expired_date": "使用期限",
+        "remaining_stock": "SMILE上の残在庫",
+        "stock_in_transit": "輸送中在庫",
+        "real_stock": "実残在庫",
+        "action": "操作",
+        "batch": "ロット情報"
+      },
+      "description": {
+        "batch": {
+          "production_date": "製造日：{{value}}",
+          "manufacturer": "製造業者：{{value}}",
+          "expired_date": "使用期限：{{value}}",
+          "code": "ロット番号：{{value}}"
+        },
+        "stock": {
+          "remaining_stock": "SMILE上の残在庫：{{value}}",
+          "real_stock": "実残在庫：{{value}}"
+        }
+      },
+      "placeholder": {
+        "add_material": "品目を追加",
+        "activity": "活動を選択",
+        "batch": "ロット番号を入力",
+        "qty": "数量を入力"
+      },
+      "detail": {
+        "title": [
+          "品目「{{name}}」のロット",
+          "品目「{{name}}」の詳細"
+        ]
+      },
+      "validation": {
+        "qty_unit": "数量は{{amount}}の倍数で入力してください。",
+        "material": "品目が選択されていません。"
+      },
+      "drawer": {
+        "title": [
+          "ロット一覧",
+          "詳細一覧"
+        ],
+        "description": [
+          "製品テンプレート品目",
+          "製品バリアント",
+          "利用可能在庫"
+        ]
+      }
+    },
+    "new_batch": {
+      "title": [
+        "新しいロットを追加",
+        "新しい詳細を追加"
+      ],
+      "label": {
+        "activity": "活動",
+        "batch_code": "ロット番号",
+        "manufacturer": "製造業者",
+        "production_date": "製造日",
+        "expired_date": "使用期限"
+      },
+      "placeholder": {
+        "activity": "活動を選択",
+        "batch_code": "ロット番号を入力",
+        "manufacturer": "製造業者を選択"
+      },
+      "validation": {
+        "production_date": "製造日に今日より後の日付は指定できません。",
+        "expired_date": "使用期限に今日より前の日付は指定できません。",
+        "batch_code_alread_exist": "このロット番号はすでに存在します。",
+        "activity_alread_exist": "同じ活動で新しいロットを追加することはできません。"
+      }
+    },
+    "reset": {
+      "description": "入力したデータをすべて削除しますか？"
+    },
+    "submit": {
+      "error": {
+        "no_material": "選択された項目がありません。"
+      },
+      "warning": {
+        "warning_item": "選択された項目がありません。追加した品目をもう一度確認し、ロットの保存ボタンを押して変更を保存してください。",
+        "out_date": [
+          "この内容で更新しますか？",
+          "この期間の棚卸はすでに実施されています。"
+        ]
+      },
+      "success": {
+        "out_date": "保健省が定めた棚卸日以外に棚卸を実施しています。",
+        "today": "棚卸を保存しました。"
+      }
+    }
+  },
+  "modal_confirmation_stock": {
+    "desc_one": "未入力の項目があります。",
+    "desc_two": "未入力の項目の在庫は0として扱われます。続行しますか？"
+  },
+  "cut_off_time": "在庫締め日時"
+}

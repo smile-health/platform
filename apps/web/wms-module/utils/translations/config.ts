@@ -19,4 +19,5 @@ export const languageNames: Record<LanguageCode, string> = {
   ar: 'العربية',
   ru: 'Русский',
   zh: '简体中文',
+  ja: '日本語',
 }

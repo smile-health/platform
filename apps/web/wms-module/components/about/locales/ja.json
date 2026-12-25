@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "このアプリについて"
+  },
+  "title": {
+    "list": "情報",
+    "edit": "機関情報を編集"
+  },
+  "info": {
+    "title": "このフォームは、廃棄物を排出する機関の追加データを変更するためのものです。",
+    "body": "アカウント情報を変更するには、SMILEのホーム画面から「プロフィールを見る」メニューを開いてください。"
+  },
+  "button": {
+    "edit": "編集"
+  },
+  "detail": {
+    "registration_code": "WMS登録コード",
+    "satu_sehat_code": "SATUSEHATコード",
+    "entity_name": "機関名",
+    "entity_tag": "機関タグ",
+    "head_name": "施設長名",
+    "gender": "性別",
+    "email": "メールアドレス",
+    "phone": "電話番号",
+    "province": "州",
+    "city": "県・市",
+    "address": "住所",
+    "latitude": "緯度",
+    "longitude": "経度",
+    "nib": "NIB",
+    "last_updated": "最終更新",
+    "total_bad_room": "病床数",
+    "percentage_bad_room": "病床使用率（%）"
+  },
+  "form": {
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIBを入力"
+    },
+    "head_name": {
+      "label": "施設長名",
+      "placeholder": "施設長名を入力"
+    },
+    "gender": {
+      "label": "性別",
+      "placeholder": "性別を入力"
+    },
+    "email": {
+      "label": "メールアドレス",
+      "placeholder": "メールアドレスを入力"
+    },
+    "phone": {
+      "label": "電話番号",
+      "placeholder": "電話番号を入力"
+    },
+    "total_bad_room": {
+      "label": "病床数",
+      "placeholder": "病床数を入力"
+    },
+    "percentage_bad_room": {
+      "label": "病床使用率（%）",
+      "placeholder": "病床使用率を入力"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "list": {
+    "list": "保健医療資産の管理",
+    "tab": {
+      "list": "機関一覧",
+      "create": "機関を追加"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "モデルを検索"
+      },
+      "healthcare_facility": {
+        "label": "保健医療施設",
+        "placeholder": "保健医療施設を選択"
+      },
+      "asset_type": {
+        "label": "資産種別",
+        "placeholder": "資産種別を選択"
+      },
+      "manufacture": {
+        "label": "製造業者",
+        "placeholder": "製造業者を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "healthcare_facility": "保健医療施設",
+      "asset_type": "資産種別",
+      "manufacture": "製造業者",
+      "model": "モデル",
+      "asset_id": "資産ID",
+      "sync_status": "同期",
+      "last_maintenance": "最終保守",
+      "last_calibration": "最終校正",
+      "asset_status": "ステータス",
+      "year_production": "製造年",
+      "warranty_start": "保証開始日",
+      "warranty_end": "保証終了日",
+      "action": "操作"
+    },
+    "column_maintenance": {
+      "operator_name": "オペレーター名",
+      "maintenance_date": "保守日"
+    },
+    "column_calibration": {
+      "operator_name": "オペレーター名",
+      "calibration_start_date": "校正開始日",
+      "calibration_end_date": "校正終了日"
+    },
+    "button": {
+      "add": "保健医療資産を追加"
+    }
+  },
+  "title": {
+    "healthcare": "保健医療資産",
+    "list": "保健医療資産一覧",
+    "create": "保健医療資産を作成",
+    "edit": "保健医療資産を編集"
+  },
+  "title_asset_activity": {
+    "maintenance": "保守活動",
+    "calibration": "校正活動"
+  },
+  "action": {
+    "activate": {
+      "button": "有効化",
+      "confirmation": "この製品を有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "confirmation": "この製品を無効化しますか？"
+    }
+  },
+  "button": {
+    "add_maintenance": "保守を追加",
+    "add_calibration": "校正を追加"
+  },
+  "form": {
+    "healthcare_facility": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択",
+      "validation": {
+        "required": "保健医療施設は必須です。"
+      }
+    },
+    "asset_type": {
+      "label": "資産種別",
+      "placeholder": "資産種別を選択",
+      "validation": {
+        "required": "資産種別は必須です。"
+      }
+    },
+    "manufacture": {
+      "label": "製造業者",
+      "placeholder": "製造業者を選択",
+      "validation": {
+        "required": "製造業者は必須です。"
+      }
+    },
+    "model": {
+      "label": "モデル",
+      "placeholder": "モデルを選択",
+      "validation": {
+        "required": "モデルは必須です。"
+      }
+    },
+    "asset_id": {
+      "label": "資産ID",
+      "placeholder": "資産IDを入力"
+    },
+    "asset_status": {
+      "label": "資産ステータス",
+      "placeholder": "資産ステータスを入力"
+    },
+    "sync": {
+      "label": "同期"
+    },
+    "year_production": {
+      "label": "製造年",
+      "placeholder": "製造年を入力（例：2024）"
+    },
+    "warranty_start": {
+      "label": "保証開始日",
+      "placeholder": "保証開始日を入力"
+    },
+    "warranty_end": {
+      "label": "保証終了日",
+      "placeholder": "保証終了日を入力"
+    }
+  },
+  "form_asset_activity": {
+    "operator_name": {
+      "label": "オペレーター名",
+      "placeholder": "オペレーター名を入力"
+    },
+    "calibration_start_date": {
+      "label": "校正開始日",
+      "placeholder": "日付を選択"
+    },
+    "calibration_end_date": {
+      "label": "校正終了日",
+      "placeholder": "日付を選択"
+    },
+    "maintenance_date": {
+      "label": "保守日",
+      "placeholder": "日付を選択"
+    }
+  },
+  "detail": {
+    "title": "保健医療資産について",
+    "calibration_act": "校正活動",
+    "maintenance_act": "保守活動"
+  },
+  "asset_status": {
+    "OPERATIONAL": "正常",
+    "UNDER_MAINTAINENCE": "修理中",
+    "OUT_OF_SERVICE": "損傷",
+    "IDLE": "待機中",
+    "NEED_REPAIR": "要修理",
+    "RETIRED": "廃棄済み"
+  }
+}

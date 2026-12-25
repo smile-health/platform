@@ -1,0 +1,60 @@
+{
+  "index": {
+    "title": "廃棄物保管場所",
+    "edit": "廃棄物保管場所を編集"
+  },
+  "filter": {
+    "search": {
+      "label": "検索",
+      "placeholder": "場所名を検索"
+    }
+  },
+  "form": {
+    "facility_name": {
+      "label": "施設名",
+      "placeholder": "施設名を入力"
+    },
+    "location_name": {
+      "label": "場所名",
+      "placeholder": "場所名を入力"
+    },
+    "latitude": {
+      "label": "緯度",
+      "placeholder": "緯度を入力"
+    },
+    "longitude": {
+      "label": "経度",
+      "placeholder": "経度を入力"
+    },
+    "address": {
+      "label": "住所",
+      "placeholder": "住所を入力"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "city": {
+      "label": "市",
+      "placeholder": "市を選択"
+    },
+    "distance_limit": {
+      "label": "距離制限",
+      "placeholder": "距離制限を入力（メートル）"
+    }
+  },
+  "column": {
+    "facility_name": "施設名",
+    "location_name": "場所名",
+    "latitude": "緯度",
+    "longitude": "経度",
+    "address": "住所",
+    "province": "州",
+    "city": "市",
+    "action": "操作"
+  },
+  "information": {
+    "title": "廃棄物保管場所",
+    "description": "廃棄物保管場所では、保健医療施設における医療廃棄物の一時保管場所のデータを監視・管理します。"
+  }
+}

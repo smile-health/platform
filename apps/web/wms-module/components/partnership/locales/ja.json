@@ -1,0 +1,187 @@
+{
+  "list": {
+    "list": "提携",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "契約番号を検索"
+      },
+      "company_name": {
+        "label": "会社名",
+        "placeholder": "会社名を選択"
+      },
+      "waste_characteristic": {
+        "label": "廃棄物特性",
+        "placeholder": "廃棄物特性を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "partnership_type": "提携種別",
+      "company_name": "会社名",
+      "entitas_name": "機関名",
+      "entity_name": "機関名",
+      "contract_date": "契約日",
+      "contract_start_date": "契約開始日",
+      "contract_end_date": "契約終了日",
+      "contract_id": "契約番号",
+      "partnership_status": "提携ステータス",
+      "pic_name": "担当者名",
+      "phone_number": "電話番号",
+      "position": "役職",
+      "price_kg": "価格/kg",
+      "province": "州",
+      "city": "県・市",
+      "address": "事務所住所",
+      "latitude": "緯度",
+      "longitude": "経度",
+      "waste_type": "廃棄物種別",
+      "waste_group": "廃棄物区分",
+      "waste_characteristic": "廃棄物特性",
+      "last_updated": "最終更新",
+      "waste_code": "KLHKコード",
+      "nib": "NIB",
+      "action": "操作"
+    },
+    "column_third_party": {
+      "treatment_company ": "処理業者",
+      "landfill_company": "埋立業者",
+      "recycle_company": "リサイクル業者"
+    },
+    "column_vehicle": {
+      "vehicle_type ": "車両種別",
+      "vehicle_number": "車両番号",
+      "capacity": "積載量（kg）"
+    },
+    "column_operator": {
+      "username ": "ユーザー名",
+      "name": "名称",
+      "role": "役割",
+      "company_name": "会社名",
+      "company_type": "会社種別",
+      "email": "メールアドレス",
+      "phone": "電話番号"
+    },
+    "column_classification_partnership": {
+      "waste_characteristics": "廃棄物特性",
+      "waste_code": "KLHKコード",
+      "price": "価格/kg",
+      "partnership_type": "提携種別",
+      "contract_date": "契約日",
+      "contract_start_date": "契約開始日",
+      "contract_end_date": "契約終了日",
+      "contract_id": "契約番号",
+      "partnership_status": "提携ステータス"
+    },
+    "button": {
+      "add": "提携を追加",
+      "add_specification": "廃棄物仕様を追加",
+      "edit_specification": "廃棄物仕様を編集"
+    }
+  },
+  "title": {
+    "partnership": "提携",
+    "list": "提携一覧",
+    "create": "提携を作成",
+    "edit": "提携を編集"
+  },
+  "form": {
+    "waste_specification": {
+      "label": "廃棄物仕様",
+      "placeholder": "廃棄物仕様を選択"
+    },
+    "waste_type": {
+      "label": "廃棄物種別",
+      "placeholder": "廃棄物種別を選択"
+    },
+    "waste_group": {
+      "label": "廃棄物区分",
+      "placeholder": "廃棄物区分を選択"
+    },
+    "waste_characteristic": {
+      "label": "廃棄物特性",
+      "placeholder": "廃棄物特性を選択"
+    },
+    "partnership_type": {
+      "label": "提携種別",
+      "placeholder": "提携種別を選択"
+    },
+    "waste_category": {
+      "label": "廃棄物カテゴリー",
+      "placeholder": "廃棄物カテゴリーを選択"
+    },
+    "company_name": {
+      "label": "会社名",
+      "placeholder": "会社名を入力"
+    },
+    "pic_name": {
+      "label": "担当者名",
+      "placeholder": "担当者名を入力"
+    },
+    "nib": {
+      "label": "NIB番号",
+      "placeholder": "NIB番号"
+    },
+    "phone_number": {
+      "label": "電話番号",
+      "placeholder": "電話番号を入力"
+    },
+    "position": {
+      "label": "役職",
+      "placeholder": "役職を入力"
+    },
+    "price_kg": {
+      "label": "価格/kg（Rp）",
+      "placeholder": "価格/kgを入力"
+    },
+    "contract_date": {
+      "label": "契約日",
+      "placeholder": "契約日を入力"
+    },
+    "contract_id": {
+      "label": "契約番号",
+      "placeholder": "契約番号を入力"
+    },
+    "partnership_status": {
+      "label": "提携ステータス",
+      "placeholder": "提携ステータスを選択"
+    },
+    "help_text_characteristic": "空欄にすると、この区分のすべての特性が選択されます。"
+  },
+  "detail": {
+    "healthcare_info": "保健医療施設の提携情報",
+    "operator_info": "提携先オペレーター情報",
+    "vehicle_info": "提携先車両情報",
+    "third_party_info": "外部業者の提携情報",
+    "classification_partnership_info": "特性情報"
+  },
+  "status_partnership": {
+    "ACTIVE": "有効",
+    "SUSPENDED": "一時停止中",
+    "PENDING": "承認待ち",
+    "TERMINATED": "終了",
+    "EXPIRED": "期限切れ"
+  },
+  "status_partnership_info": {
+    "ACTIVE": "契約は現在有効です。",
+    "SUSPENDED": "契約は一時停止中です。",
+    "PENDING": "契約は承認待ちです。",
+    "TERMINATED": "契約は終了したか、更新されていません。",
+    "EXPIRED": "契約の有効期間が過ぎています。"
+  },
+  "provider_type": {
+    "TRANSPORTER": "運搬のみ",
+    "TRANSPORTER_TREATMENT": "運搬・処理",
+    "TRANSPORTER_LANDFILL": "運搬・埋立",
+    "TRANSPORTER_RECYCLER": "運搬・リサイクル",
+    "SPECIALIZED_TREATMENT_PROVIDER": "運搬・専門処理",
+    "TRANSPORTER_GOVERNMENT": "自治体運搬・埋立地",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "自治体運搬・ごみ銀行"
+  },
+  "information": {
+    "title": "提携",
+    "description": "提携では、廃棄物管理に関わる外部業者のデータを監視・管理します。"
+  }
+}

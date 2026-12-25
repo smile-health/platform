@@ -1,0 +1,118 @@
+{
+  "title": {
+    "page": "在庫ダッシュボード",
+    "expired_date": "使用期限",
+    "month": "月",
+    "province": "州",
+    "regency": "県・市",
+    "sort_by": "{{type}}IDで並べ替え",
+    "stock": {
+      "number": "在庫数",
+      "by": "{{title}}別の在庫",
+      "month": "ロット別の期末在庫"
+    },
+    "entity": {
+      "main": "機関",
+      "tag": "機関タグ",
+      "material": "機関・品目",
+      "stock": "在庫保有機関"
+    },
+    "material": "品目",
+    "kfa_material_level": "KFA品目レベル：{{level}}"
+  },
+  "description": {
+    "stock": {
+      "remaining": "残在庫データは{{title}}別に集計して表示しています。",
+      "in_transit": "輸送中在庫データは{{title}}別に集計して表示しています。"
+    },
+    "information_month": "各品目ロットの期末在庫数を、そのロットの最終入出庫月に基づいて表示します。グラフの各点は、選択した期間内でロットが最後に入出庫された月の期末在庫を示します。"
+  },
+  "form": {
+    "date": {
+      "periode": {
+        "start": {
+          "label": "期間の開始日"
+        },
+        "end": {
+          "label": "期間の終了日"
+        }
+      },
+      "expired": {
+        "label": "使用期限"
+      }
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "level": {
+        "label": "KFA品目レベル",
+        "placeholder": "KFA品目レベルを選択"
+      },
+      "name": {
+        "label": "品目名",
+        "placeholder": "品目名を選択"
+      }
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "information_type": {
+      "label": "情報種別"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "製品バリアント"
+    },
+    "information_type": {
+      "remaining_stock": "残在庫",
+      "in_transit_stock": "輸送中在庫"
+    },
+    "default_activity": {
+      "routine": "定期接種",
+      "ori": "ORI"
+    }
+  },
+  "column": {
+    "province": "州",
+    "regency": "県・市",
+    "activity": "活動",
+    "material": "品目名",
+    "unit": "単位",
+    "entity": {
+      "name": "機関名",
+      "tag": "機関タグ"
+    },
+    "batch": {
+      "code": "ロット番号",
+      "expired": "ロット使用期限"
+    },
+    "stock": {
+      "remaining": "残在庫合計",
+      "in_transit": "輸送中在庫合計",
+      "min": "最小在庫",
+      "max": "最大在庫"
+    },
+    "no": "No.",
+    "kfa_level": "KFAレベル"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "title": {
+    "page": "入出庫監視ダッシュボード",
+    "month": "月",
+    "province": "州",
+    "regency": "県・市",
+    "receipts_by": "{{title}}別の受領",
+    "accept_return_by": "{{title}}別の返品受領",
+    "issues_by": "{{title}}別の配布",
+    "return_by": "{{title}}別の返品",
+    "consumption_by": "{{title}}別の消費",
+    "discards_by": "{{title}}別の廃棄",
+    "number": "{{type}}数",
+    "by": "{{title}}別の{{type}}",
+    "reason": "理由",
+    "transaction_reason": "入出庫理由",
+    "transaction_by": "{{section}}別の入出庫",
+    "transaction_by_type": "{{section}}別の入出庫（{{type}}）",
+    "endpoint_transactions": "配布末端での入出庫",
+    "order_transactions": "注文に関する入出庫",
+    "total_transactions": "入出庫{{type}}合計",
+    "sort": {
+      "id": "{{type}}IDで並べ替え",
+      "name": "{{type}}名で並べ替え",
+      "title": "{{type}}のタイトルで並べ替え"
+    },
+    "entity": {
+      "main": "機関",
+      "tag": "機関タグ",
+      "complete": "全機関"
+    },
+    "total": "合計",
+    "material": "品目"
+  },
+  "description": {
+    "page": [
+      {
+        "title": "配布",
+        "description": "注文コードに基づく、上位機関から下位機関への品目の出荷です。"
+      },
+      {
+        "title": "配布品の受領",
+        "description": "配布された品目を受領したことを、注文コードに基づいて確認するものです。"
+      },
+      {
+        "title": "返品",
+        "description": "注文コードに基づく、下位機関から上位機関への品目の返送です。"
+      },
+      {
+        "title": "返品の受領",
+        "description": "返品された品目を受領したことを、注文コードに基づいて確認するものです。"
+      },
+      {
+        "title": "ラストマイル配布",
+        "description": "サービス提供のために受領機関へ配布した品目の正味数量です（ラストマイル配布の合計から返品を差し引いた数）。"
+      },
+      {
+        "title": "廃棄",
+        "description": "廃棄は、期限切れ、損傷、破損などで使用できない品目を分け、有効な在庫から除くための入出庫です。"
+      },
+      {
+        "title": "在庫追加",
+        "description": "在庫追加は、中央（国家予算（APBN））からの配布以外で品目を在庫に加えるための入出庫です。地方予算（APBD）や独自購入による品目などを加え、在庫を実際の状況に合わせて記録します。"
+      },
+      {
+        "title": "在庫減少",
+        "description": "在庫減少は、記録の訂正に伴い品目の在庫数を減らすための入出庫です。有効な証拠を提示した場合にのみ実行できます。"
+      }
+    ],
+    "information": "{{type}}データは{{title}}別に集計して表示しています。"
+  },
+  "form": {
+    "period": {
+      "label": "期間"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "level": {
+        "label": "KFA品目レベル",
+        "placeholder": "KFA品目レベルを選択"
+      },
+      "name": {
+        "label": "品目名",
+        "placeholder": "品目名を選択"
+      }
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "transaction_type": {
+      "label": "入出庫種別",
+      "placeholder": "入出庫種別を選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "information_type": {
+      "label": "情報種別"
+    }
+  },
+  "data": {
+    "material_level": {
+      "active_subtance": "製品テンプレート"
+    },
+    "information_type": {
+      "frequency": "頻度",
+      "quantity": "数量"
+    },
+    "transaction_type": {
+      "receipts": "受領",
+      "accept_return": "返品受領",
+      "issues": "配布",
+      "return": "返品",
+      "consumption": "ラストマイル配布",
+      "discards": "廃棄",
+      "stock": {
+        "add": "在庫追加",
+        "reduce": "在庫減少"
+      }
+    }
+  },
+  "column": {
+    "province": "州",
+    "regency": "県・市",
+    "activity": "活動",
+    "material": "品目名",
+    "manufacturer": "製造業者名",
+    "vendor": "供給元",
+    "customer": "納入先",
+    "created_at": "作成日時",
+    "transaction_type": "入出庫種別",
+    "unit": "単位",
+    "total": "{{type}}合計",
+    "entity": {
+      "tag": "機関タグ",
+      "id": "機関ID",
+      "name": "機関名"
+    },
+    "batch": {
+      "code": "ロット番号",
+      "expired": "ロット使用期限"
+    },
+    "no": "No.",
+    "material_level": "品目{{level}}"
+  }
+}

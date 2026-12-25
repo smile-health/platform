@@ -1,0 +1,123 @@
+{
+  "page": {
+    "title_create": "温度監視機器を作成",
+    "title_edit": "温度監視機器を編集"
+  },
+  "section": {
+    "asset_specification": {
+      "title": "資産仕様"
+    },
+    "operational_status": {
+      "title": "運用状況"
+    },
+    "entity": {
+      "title": "機関"
+    },
+    "budget": {
+      "title": "予算"
+    }
+  },
+  "field": {
+    "asset_type": {
+      "label": "資産種別",
+      "placeholder": "遠隔温度監視",
+      "validation": {
+        "required": "資産種別は必須です。"
+      }
+    },
+    "asset_model": {
+      "label": "資産モデル",
+      "placeholder": "資産モデルを選択",
+      "validation": {
+        "required": "資産モデルは必須です。"
+      }
+    },
+    "manufacturer": {
+      "label": "製造業者",
+      "placeholder": "製造業者を選択",
+      "validation": {
+        "required": "製造業者を選択してください。"
+      }
+    },
+    "vendor": {
+      "label": "サプライヤー",
+      "placeholder": "サプライヤーを選択",
+      "validation": {
+        "required": "サプライヤーは必須です。"
+      }
+    },
+    "communication_provider": {
+      "label": "通信事業者",
+      "placeholder": "通信事業者を選択",
+      "validation": {
+        "required": "通信事業者は必須です。"
+      }
+    },
+    "serial_number": {
+      "label": "シリアル番号",
+      "placeholder": "シリアル番号",
+      "validation": {
+        "required": "シリアル番号は必須です。",
+        "max": "シリアル番号は255文字以内で入力してください。"
+      }
+    },
+    "production_year": {
+      "label": "製造年",
+      "placeholder": "製造年を選択",
+      "validation": {
+        "required": "製造年は必須です。",
+        "max": "製造年に未来の年は指定できません。",
+        "production_year_must_be_less_than_budget_year": "製造年は予算年度より前の年にしてください。"
+      }
+    },
+    "operational_status": {
+      "label": "運用状況",
+      "placeholder": "運用状況を選択",
+      "validation": {
+        "required": "運用状況は必須です。"
+      }
+    },
+    "entity": {
+      "label": "機関",
+      "placeholder": "機関を選択",
+      "validation": {
+        "required": "機関を選択してください。"
+      }
+    },
+    "contact_person": {
+      "label": "担当者{{number}}",
+      "placeholder": "担当者を選択",
+      "validation": {
+        "required": "担当者は必須です。"
+      }
+    },
+    "phone_number": {
+      "label": "電話番号{{number}}",
+      "placeholder": "電話番号を入力",
+      "validation": {
+        "required": "電話番号は必須です。"
+      }
+    },
+    "budget_year": {
+      "label": "予算年度",
+      "placeholder": "予算年度を選択",
+      "validation": {
+        "required": "予算年度を選択してください。",
+        "budget_year_must_be_greater_than_production_year": "予算年度は製造年より後の年にしてください。"
+      }
+    },
+    "budget_source": {
+      "label": "財源",
+      "placeholder": "財源を選択",
+      "validation": {
+        "required": "財源を選択してください。"
+      }
+    }
+  },
+  "api": {
+    "create_success": "温度監視機器を作成しました。",
+    "update_success": "温度監視機器を更新しました。",
+    "create_failed": "温度監視機器を作成できませんでした。",
+    "update_failed": "温度監視機器を更新できませんでした。"
+  }
+}

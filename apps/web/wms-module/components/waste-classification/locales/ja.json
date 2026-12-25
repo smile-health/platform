@@ -1,0 +1,17 @@
+{
+  "list": {
+    "list": "廃棄物分類の説明",
+    "column": {
+      "waste_type": "廃棄物種別",
+      "waste_type_description": "廃棄物種別の説明",
+      "waste_group": "廃棄物区分",
+      "waste_group_description": "廃棄物区分の説明",
+      "waste_characteristics": "廃棄物特性",
+      "waste_characteristics_description": "廃棄物特性の説明"
+    },
+    "message": {
+      "no_characteristics": "特性が定義されていません。",
+      "no_data": "廃棄物仕様がありません。"
+    }
+  }
+}

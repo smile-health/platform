@@ -1,0 +1,156 @@
+{
+  "page": {
+    "title": "CCE温度の詳細",
+    "title_warehouse": "倉庫温度の詳細"
+  },
+  "section": {
+    "device_info": {
+      "title": "機器情報"
+    },
+    "operational_details": {
+      "title": "運用の詳細"
+    },
+    "entity": {
+      "title": "機関"
+    },
+    "budget": {
+      "title": "予算"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "運用資産と温度監視機器の関連付け"
+    }
+  },
+  "button": {
+    "more_details": "その他の詳細",
+    "change_status": "運用状況を変更"
+  },
+  "modal": {
+    "change_status": {
+      "title": "運用状況を変更",
+      "fields": {
+        "operational_status": {
+          "label": "運用状況",
+          "placeholder": "運用状況を選択"
+        }
+      },
+      "button": {
+        "cancel": "キャンセル",
+        "save": "変更"
+      }
+    },
+    "change_threshold": {
+      "title": "警告の確認",
+      "description": "この温度しきい値を変更しますか？",
+      "warning": "温度しきい値を変更すると、容量予測ダッシュボードの計算に影響します。",
+      "button": {
+        "cancel": "キャンセル",
+        "yes": "はい、変更します"
+      }
+    }
+  },
+  "message": {
+    "storage_temperature_monitoring": "保管温度監視",
+    "temperature_threshold": "温度しきい値"
+  },
+  "data": {
+    "asset_type": "資産種別",
+    "budget_source": "財源",
+    "budget_year": "予算年度",
+    "temperature_threshold": {
+      "label": "温度しきい値",
+      "minimum": "最小",
+      "maximum": "最大",
+      "button": {
+        "change_threshold": "温度しきい値を変更",
+        "cancel": "キャンセル",
+        "save": "変更を保存"
+      }
+    },
+    "humidity_threshold": {
+      "label": "湿度しきい値",
+      "minimum": "最小",
+      "maximum": "最大"
+    },
+    "operational_status": "運用状況",
+    "contact_person": "担当者{{ number }}",
+    "production_year": "製造年"
+  },
+  "relation_table": {
+    "title_cce": "資産の温度",
+    "title_warehouse": "資産の温度・湿度",
+    "columns": {
+      "description": {
+        "label": "説明"
+      },
+      "sensor": {
+        "label": "センサー"
+      },
+      "asset_temperature": {
+        "label": "温度",
+        "label_warehouse": "温度・湿度",
+        "temperature": "温度",
+        "humidity": "湿度",
+        "description": "説明"
+      },
+      "connection_and_power": {
+        "label": "機器の状態",
+        "connection_status": {
+          "online": "オンライン",
+          "offline": "オフライン"
+        },
+        "power_status": {
+          "connected": "接続中",
+          "disconnected": "未接続",
+          "on": "電源オン",
+          "off": "電源オフ"
+        }
+      }
+    }
+  },
+  "logger_activity": {
+    "title": "温度ロガーの記録",
+    "tabs": {
+      "temperature": "温度監視",
+      "humidity": "湿度監視"
+    },
+    "export": {
+      "title": "{{ type }}ロガーの記録 - {{ device_information }}",
+      "type": {
+        "temperature": "温度",
+        "humidity": "湿度"
+      }
+    },
+    "chart": {
+      "temperature": "温度",
+      "humidity": "湿度",
+      "threshold": "{{ type }}しきい値（{{ metric }}）",
+      "lower_threshold": "下限しきい値（{{ metric }}）",
+      "upper_threshold": "上限しきい値（{{ metric }}）"
+    },
+    "filters": {
+      "logger": {
+        "label": "ロガー",
+        "placeholder": "ロガーを選択"
+      },
+      "date_range": {
+        "label": "期間",
+        "placeholder": "期間を選択"
+      }
+    },
+    "button": {
+      "search": "検索",
+      "export": "エクスポート"
+    },
+    "activity_table": {
+      "columns": {
+        "date": "日付",
+        "temperature": "温度（°C）",
+        "humidity": "湿度（%）",
+        "cold_chain_status": "コールドチェーン機器の状況",
+        "room_status": "保管室の状況",
+        "temperature_threshold": "温度しきい値",
+        "humidity_threshold": "湿度しきい値"
+      }
+    }
+  }
+}

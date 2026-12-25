@@ -1,0 +1,121 @@
+{
+  "title": {
+    "response_time": "注文対応時間",
+    "order_difference": "注文差異",
+    "consumption_supply": "受領と配布",
+    "tabs": {
+      "all": "全体",
+      "entity": "機関",
+      "location": "地域",
+      "material": "品目"
+    },
+    "response_time_axis": "日"
+  },
+  "description": {
+    "response_time": "注文対応時間レポートは、注文を受けてから処理、出荷、受領されるまでにかかる時間（期間）を示します。所要時間は、<b>1件の注文における各段階から次の段階まで</b>の平均として計算されます。",
+    "order_difference": "注文差異レポートは、注文プロセスの各段階における数量（回分数）を<b>比較</b>します。注文プロセスの段階は、<b>注文、推奨、引当、出荷、受領</b>です。",
+    "consumption_supply": "<b>「受領と配布」では</b>、<b>機関が受領した数量（受領）と払い出した回分数（配布）を比較します</b>。"
+  },
+  "information": {
+    "response_time": [
+      "注文から推奨までの平均時間：納入先が注文を<b>作成</b>してから、供給元が推奨するまでの平均時間です。",
+      "推奨から引当までの平均時間：注文が<b>推奨</b>されてから、供給元が引き当てるまでの平均時間です。",
+      "引当から出荷までの平均時間：<b>注文が</b>引き当てられてから、供給元が出荷するまでの平均時間です。",
+      "出荷から受領までの平均時間：<b>注文が</b>供給元から出荷されてから、納入先が受領するまでの平均時間です。"
+    ],
+    "order_difference": [
+      "新規注文：納入先が注文した数量（回分数）と、システムが推奨した数量（在庫を最大在庫まで戻すための数量）を<b>比較</b>します。",
+      "<b>推奨：納入先が注文した数量と、供給元が推奨した数量を比較します。</b>",
+      "出荷：納入先が注文した数量と、供給元が出荷した数量を<b>比較</b>します。",
+      "受領：供給元が出荷した数量と、納入先が受領した数量を<b>比較</b>します。"
+    ],
+    "consumption_supply": [
+      "<b>受領</b>には、配布による受領、<b>他の機関からの振替</b>、<b>納入先からの返品</b>など、すべての種類の受領が含まれます。",
+      "<b>配布</b>には、配布、<b>他の機関への振替、供給元への返品、</b>消費など、すべての種類の払出が含まれます。"
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "期間"
+    },
+    "range": {
+      "label": "日付範囲"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "level": {
+        "label": "KFA品目レベル",
+        "placeholder": "KFA品目レベルを選択"
+      },
+      "name": {
+        "label": "品目",
+        "placeholder": "品目を選択"
+      }
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "information_type": {
+      "label": "情報種別",
+      "placeholder": "情報種別を選択"
+    },
+    "reason": {
+      "label": "理由",
+      "placeholder": "理由を選択"
+    }
+  },
+  "columns": {
+    "type": "種別",
+    "period": "期間",
+    "entity": "機関",
+    "location": "場所",
+    "no": "No.",
+    "material": "品目"
+  },
+  "data": {
+    "dayly": "日次",
+    "weekly": "週次",
+    "montly": "月次",
+    "material_level": {
+      "active_subtance": "製品テンプレート"
+    },
+    "information_type": {
+      "shipping": "出荷",
+      "receptions": "受領",
+      "new_order": "新規注文",
+      "supply": "受領",
+      "issue": "払出"
+    },
+    "reason": {
+      "population_growth": "人口増加",
+      "plague": "アウトブレイク",
+      "others": "その他",
+      "stock": {
+        "low": "在庫不足",
+        "sufficient": "在庫充足"
+      }
+    }
+  },
+  "from_to": "{{from}}〜{{to}}",
+  "last_updated_at": "最終更新日時"
+}

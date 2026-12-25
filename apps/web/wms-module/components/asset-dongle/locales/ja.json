@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "廃棄物はかり設定",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "機関名を検索"
+      },
+      "type": {
+        "label": "種別",
+        "placeholder": "種別を選択"
+      }
+    },
+    "button": {
+      "search": "検索",
+      "add_asset_dongle": "IoTドングルIDを追加"
+    },
+    "column": {
+      "entity_name": "機関名",
+      "location": "場所",
+      "province": "州",
+      "regency": "県・市",
+      "amount_of_dongle": "IoTドングル数",
+      "dongle_id": "IoTドングルID",
+      "created_at": "作成日時",
+      "action": "操作"
+    }
+  },
+  "title": {
+    "list": "IoTドングルID設定",
+    "create": "IoTドングルIDを追加",
+    "dongle_id": "IoTドングルID"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "IoTドングルID",
+      "placeholder": "IoTドングルIDを入力"
+    }
+  }
+}

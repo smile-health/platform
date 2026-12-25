@@ -1,0 +1,72 @@
+{
+  "list": {
+    "list": "廃棄物追跡",
+    "waste_source": "発生源別集計",
+    "waste_bag": "廃棄物袋別集計",
+    "waste_characteristic": "廃棄物特性別集計",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "廃棄物袋コードを検索"
+      },
+      "date_range": {
+        "label": "日付範囲",
+        "placeholder": "期間を選択"
+      },
+      "healthcare_facility_name": {
+        "label": "保健医療施設名",
+        "placeholder": "保健医療施設名を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column_waste_source": {
+      "source_type": "発生源種別",
+      "waste_source_name": "発生源名",
+      "total_waste_bag": "廃棄物袋の合計",
+      "total_weight_in_kgs": "総重量（{{ unit }}）"
+    },
+    "column_waste_bag": {
+      "waste_bag_code": "廃棄物袋コード",
+      "healthcare_facility": "保健医療施設",
+      "carrier": "運搬業者",
+      "waste_treatment_facilitator": "廃棄物処理業者",
+      "waste_characteristic": "廃棄物種別 / 区分 / 特性",
+      "waste_source": "発生源",
+      "waste_in_date": "搬入日",
+      "storage_date_limit": "保管期限（日）",
+      "status": "ステータス",
+      "weight_kg": "重量（{{ unit }}）",
+      "healthcare_facility_operator": "保健医療施設オペレーター",
+      "action": "操作"
+    },
+    "column_waste_characteristics": {
+      "healthcare_facility": "保健医療施設",
+      "waste_characteristic": "廃棄物種別 / 区分 / 特性",
+      "waste_action": "対応",
+      "total_weight": "総重量（{{ unit }}）",
+      "average_weight": "1日あたりの平均重量（{{ unit }}）",
+      "total_bag": "合計袋数（袋）",
+      "average_bag": "1日あたりの平均袋数（袋）"
+    },
+    "emptyDescription": "廃棄物追跡の期間を選択"
+  },
+  "modal": {
+    "title": "履歴",
+    "info": {
+      "transaction_code": "追跡コード",
+      "healthcare_facility": "保健医療施設名",
+      "waste_characteristic": "廃棄物特性"
+    },
+    "column": {
+      "updated_status": "ステータス更新日",
+      "waste_action": "廃棄物の対応",
+      "waste_status": "廃棄物ステータス"
+    }
+  },
+  "information": {
+    "title": "廃棄物の追跡",
+    "description": "廃棄物追跡では、廃棄物袋の合計数や廃棄物の総重量など、発生源のデータを監視し記録します。"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "bast_no": "処分記録書番号",
+    "item": "品目",
+    "activity": "活動",
+    "type": "種別",
+    "created_by": "作成者",
+    "device_type": "端末種別"
+  },
+  "field": {
+    "disposal_report_number": {
+      "label": "処分記録書番号",
+      "placeholder": "処分記録書番号で検索"
+    },
+    "disposal_instruction_type": {
+      "label": "処分指示種別",
+      "placeholder": "指示種別を選択"
+    },
+    "created_date": {
+      "label": "作成日"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を検索"
+    },
+    "search_material": {
+      "label": "品目を検索",
+      "placeholder": "品目を検索"
+    }
+  }
+}

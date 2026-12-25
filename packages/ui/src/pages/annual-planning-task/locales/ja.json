@@ -1,0 +1,91 @@
+{
+  "title": "タスク一覧",
+  "add": "タスクを追加",
+  "list": {
+    "columns": {
+      "task_id": "タスクID",
+      "material_name": "品目名",
+      "activity": "活動",
+      "national_ip": "全国使用指数",
+      "monthly_distribution": "月次配布",
+      "group_target": "対象グループ",
+      "number_of_doses": "投与回数",
+      "target_coverage": "目標カバー率"
+    },
+    "all_province": "すべての州",
+    "all_month": "すべての月"
+  },
+  "import": {
+    "description": ".xls/.xlsxファイルをアップロード（最大10MB）",
+    "success": "タスクをインポートしました。",
+    "error": "タスクをインポートできませんでした。"
+  },
+  "delete": {
+    "description": "このタスクを削除しますか？",
+    "success": "タスクを削除しました。",
+    "error": "タスクを削除できませんでした。"
+  },
+  "create": {
+    "success": "タスクを追加しました。",
+    "error": "タスクを追加できませんでした。"
+  },
+  "edit": {
+    "title": "タスクを編集",
+    "success": "タスクを編集しました。",
+    "error": "タスクを編集できませんでした。"
+  },
+  "coverage": {
+    "title": "カバー率の詳細",
+    "province": {
+      "list": "州一覧",
+      "placeholder": "州を検索",
+      "name": "州名"
+    }
+  },
+  "form": {
+    "material_util_index": "使用指数",
+    "amount_of_giving": {
+      "title": "投与回数",
+      "add": "投与回数を追加",
+      "edit": "投与回数を編集",
+      "invalid": "投与回数は1以上で入力してください。",
+      "confirmation": {
+        "cancel": {
+          "title": "この投与回数の入力を取り消しますか？",
+          "description": "投与回数は保存されません。"
+        }
+      }
+    },
+    "national_ip": {
+      "label": "全国使用指数",
+      "placeholder": "例：1.00",
+      "invalid": "全国使用指数は小数点以下3桁までの数値で入力してください。",
+      "should_not_exceed_sku": "全国使用指数はSKUを超えることはできません。",
+      "not_negative": "全国使用指数に負の値は入力できません。"
+    },
+    "monthly_distribution": {
+      "invalid": "月次配布は1以上で入力してください。"
+    },
+    "select_all_month": "すべての月を選択",
+    "group_target": {
+      "add": "対象グループを追加",
+      "placeholder": "対象グループを選択",
+      "edit": "対象グループを編集"
+    },
+    "number_of_doses": {
+      "placeholder": "投与回数を入力",
+      "edit": "投与回数を編集"
+    },
+    "coverage": {
+      "label": "カバー率",
+      "update": "カバー率を更新",
+      "add": "カバー率を追加",
+      "edit": "カバー率を編集",
+      "placeholder": "数量を入力",
+      "saved": "{{total}}州中{{coverage}}州を保存済み",
+      "target": {
+        "invalid": "1〜100の割合を入力してください。"
+      }
+    }
+  }
+}

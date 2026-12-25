@@ -1,0 +1,43 @@
+{
+  "title": "年間コミットメント",
+  "table": {
+    "title": "年間コミットメント一覧",
+    "column": {
+      "no": "番号",
+      "contract_number": "契約番号",
+      "year": "年",
+      "material": "品目",
+      "supplier": "サプライヤー",
+      "lastUpdatedAt": "最終更新日時",
+      "action": "操作"
+    }
+  },
+  "button": {
+    "create": "年間コミットメントを追加",
+    "import": "インポート",
+    "export": "エクスポート",
+    "downloadTemplate": "テンプレートをダウンロード"
+  },
+  "field": {
+    "contract_number": {
+      "label": "契約番号",
+      "placeholder": "契約番号を選択"
+    },
+    "year": {
+      "label": "年",
+      "placeholder": "入力して検索"
+    },
+    "materialName": {
+      "label": "品目名",
+      "placeholder": "品目名を選択"
+    },
+    "supplier": {
+      "label": "サプライヤー",
+      "placeholder": "サプライヤーを選択"
+    },
+    "provinceReceiver": {
+      "label": "受領州",
+      "placeholder": "受領州を選択"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "title": "プログラム計画",
+  "list_program_plan": "プログラム計画一覧",
+  "add_program_plan": "プログラム計画を追加",
+  "edit_program_plan": "プログラム計画を編集",
+  "delete_program_plan": "プログラム計画を削除",
+  "program_plan_name": "プログラム計画名",
+  "confirm": "確認",
+  "optional": "任意",
+  "message": {
+    "import_success": "プログラム計画をインポートしました。",
+    "successfully_created": "プログラム計画を作成しました。"
+  },
+  "table": {
+    "year": "年",
+    "year_plan": "計画年度",
+    "previous_year": "プログラム計画",
+    "select_data_to_be_copied": "コピーするデータを選択",
+    "type": "種別",
+    "status": "ステータス",
+    "approach": "アプローチ"
+  },
+  "placeholder": {
+    "select_year": "年を選択",
+    "select_year_plan": "計画年度を選択",
+    "select_previous_year": "プログラム計画を選択"
+  },
+  "tabs": {
+    "target_group": "対象グループ",
+    "population": "人口",
+    "task": "タスク",
+    "ratio": "比率",
+    "substitution": "代替",
+    "needs_calculation": "タスク",
+    "material_ratio": "比率",
+    "material_substitution": "品目の代替"
+  },
+  "status": {
+    "activate": "有効化",
+    "deactivate": "無効化",
+    "target_group": "対象グループ",
+    "population": "人口",
+    "need_calculation": "タスク",
+    "material_ratio": "比率",
+    "final": "確定",
+    "draft": "下書き",
+    "mark_as_final": {
+      "label": "確定にする",
+      "confirmation": "これを確定にしますか？"
+    }
+  },
+  "mark_as_final": "確定にする",
+  "deactivate": "無効化",
+  "activate": "有効化",
+  "detail_and_configure": "詳細と設定",
+  "cannot_modify_final_plan": "確定済みの計画は変更できません。",
+  "confirmation_activation": {
+    "description": "これを確定にしますか？",
+    "subdescription_top": "続行する前に、以下の必須データがすべて入力されていることを確認してください。",
+    "subdescription_bottom": "必須データがすべて入力されるまで「はい」は押せません。"
+  },
+  "use_data_from_prev_year": "他のプログラム計画のデータを使用",
+  "required_when_using_data_from_prev_year": "他のプログラム計画のデータを使用する場合は必須です。",
+  "toast": {
+    "activate_success": "プログラム計画を有効化しました。",
+    "deactivate_success": "プログラム計画を無効化しました。",
+    "create": "プログラム計画を作成しました。",
+    "mark_as_final_success": "プログラム計画を確定にしました。"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "meta": "SMILE | 処分輸送",
+  "title": "処分輸送",
+  "sectionTitle": "処分輸送一覧",
+  "create": "新規作成",
+  "tab": {
+    "all": "すべて",
+    "vendor": "供給元",
+    "customer": "納入先"
+  },
+  "filter": {
+    "label": {
+      "activity": "活動",
+      "shipment_date": "出荷日",
+      "primary_vendor": "主要供給元",
+      "primary_health_care": "保健センター（Puskesmas）",
+      "entity_tag": "機関タグ",
+      "province": "州",
+      "city": "県・市",
+      "search": "処分輸送番号"
+    },
+    "placeholder": {
+      "activity": "活動を選択",
+      "shipment_date": "dd/mm/yyyy〜dd/mm/yyyy",
+      "primary_vendor": "主要供給元を選択",
+      "primary_health_care": "保健センター（Puskesmas）を選択",
+      "entity_tag": "機関タグを選択",
+      "province": "州を選択",
+      "city": "県・市を選択",
+      "search": "処分輸送番号を検索",
+      "status": "すべて"
+    },
+    "value": {
+      "status": [
+        "出荷済み",
+        "完了",
+        "キャンセル済み"
+      ]
+    },
+    "status": {
+      "shipped": "出荷済み",
+      "fulfilled": "完了",
+      "cancelled": "キャンセル済み"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "処分輸送番号",
+      "activity": "活動",
+      "total": "品目",
+      "sender": "供給元",
+      "created_by": "作成者",
+      "receiver": "納入先",
+      "device_user": "使用端末",
+      "device_type": "端末種別",
+      "expired_date": "使用期限",
+      "production_date": "製造日",
+      "distribution_discard": "廃棄在庫からの輸送",
+      "distribution_received": "受領在庫からの輸送",
+      "shipped": "出荷済み",
+      "received": "受領済み",
+      "quantity": "数量",
+      "material": "品目名",
+      "stock_disposal": "廃棄合計",
+      "selection": "選択",
+      "material_info": "品目情報",
+      "batch_info": "ロット情報",
+      "batch": {
+        "batch_code": "ロット番号：{{value}}",
+        "stock_from_activity": "在庫の活動：{{value}}",
+        "production_date": "製造日：{{value}}",
+        "manufacturer": "製造業者：{{value}}",
+        "expired_date": "使用期限：{{value}}",
+        "qty": "数量：{{value}}"
+      },
+      "stock_discard": "内部からの廃棄",
+      "stock_received": "外部からの廃棄",
+      "quantity_from_discard": "内部からの廃棄",
+      "quantity_from_received": "外部からの廃棄",
+      "total_discard": "廃棄合計"
+    }
+  },
+  "detail": {
+    "title": "処分輸送詳細",
+    "meta": "SMILE | 処分輸送詳細",
+    "disposal_shipment_status": "処分輸送ステータス",
+    "action": {
+      "download_memorandum": "記録書をダウンロード",
+      "received": "受領",
+      "cancel": "注文をキャンセル",
+      "receive_shipment": "輸送品を受領",
+      "cancel_shipment": "輸送をキャンセル",
+      "proceed_shipment": "輸送を続行",
+      "submit_comment": "コメントを送信",
+      "back_to_detail": "詳細に戻る",
+      "batch_quantity": "ロット数量",
+      "quantity": "数量",
+      "update_batch_quantity": "ロット数量を更新",
+      "update_quantity": "数量を更新"
+    },
+    "info": {
+      "no": "処分輸送番号{{no}}",
+      "created": "{{date}}に{{name}}が作成",
+      "created_at": "作成日時",
+      "no_memorandum": "記録書番号"
+    },
+    "status_confirmation": {
+      "title": "処分輸送をキャンセルしますか？",
+      "subtitle": "この処分輸送をキャンセル済みにしますか？キャンセルすると、以降の処理は行えなくなります。",
+      "submit": "送信",
+      "success_cancel": "処分輸送をキャンセルしました。"
+    },
+    "status_confirmation_receive": {
+      "title": "処分輸送品を受領しますか？",
+      "subtitle": "この処分輸送を受領済みにすると、現物の数量とロット番号がアプリの記録と一致していることを確認したものとみなされます。",
+      "submit": "送信",
+      "success_receive": "処分輸送品の受領が完了しました。"
+    },
+    "customer_vendor": {
+      "customer": {
+        "title": "納入先",
+        "name": "納入先名"
+      },
+      "vendor": {
+        "title": "供給元",
+        "name": "供給元名"
+      }
+    },
+    "material": {
+      "title_detail": "品目詳細",
+      "view_detail": "詳細を見る"
+    },
+    "comment": {
+      "title": "コメント",
+      "placeholder": "コメントを入力してください…",
+      "success_submit": "コメントを送信しました。",
+      "status_at_posting": "投稿時のステータス"
+    },
+    "receive_placeholder": "受領数量を入力してください。",
+    "address": "住所",
+    "process_warning": "数量やロット番号が一致しない場合は、「輸送品を受領」をクリックせず、ヘルプデスクに報告してください。",
+    "proceed_shipment": "輸送を続行",
+    "cancel_shipment": "輸送をキャンセル",
+    "receive_shipment": "輸送品を受領",
+    "back_to_detail": "詳細に戻る"
+  },
+  "receive": {
+    "title": "受領確認",
+    "meta": "SMILE | 受領確認",
+    "description": "品目の数量やロット番号が一致しない場合は、受領をクリックせず、ヘルプデスクに報告してください。",
+    "validation": {
+      "not_same": "数量は出荷数量と同じにしてください。"
+    },
+    "success": "処分輸送品を受領しました。"
+  },
+  "form": {
+    "meta": "SMILE | 処分輸送を作成",
+    "title": {
+      "detail": "輸送詳細",
+      "create": "処分輸送を作成",
+      "batch_from": "{{activity}}のロット",
+      "detail_from": "{{activity}}の詳細"
+    },
+    "label": {
+      "entity_receiver": "納入先",
+      "entity_sender": "供給元",
+      "activity": "活動を選択",
+      "no_document": "処分記録書番号"
+    },
+    "placeholder": {
+      "entity_receiver": "納入先を選択",
+      "entity_sender": "供給元を選択",
+      "activity": "活動を選択",
+      "no_document": "処分記録書番号を入力"
+    },
+    "material": {
+      "title": "{{sender}}の品目",
+      "description": "チェックボックスをクリックして品目を選択してください。選択した品目は下の輸送表に表示されます。",
+      "table_title": "輸送表",
+      "empty_detail": "先に輸送詳細を入力してください。",
+      "search": "品目を検索"
+    },
+    "validation": {
+      "qty": {
+        "unit": "数量は{{amount}}の倍数で入力してください。",
+        "amount": "数量は0より大きくしてください。",
+        "max": "数量は返品可能な最大数を超えることはできません。",
+        "cannot_more_than": "数量は{{amount}}以下にしてください。",
+        "has_to_be_equal": "数量は{{amount}}と同じにしてください。"
+      }
+    },
+    "add_other_activities": "ほかの活動から追加：",
+    "modal": {
+      "warning_item": "保存する品目がありません。追加した品目を確認し、ロットの保存ボタンを押して変更を保存してください。"
+    },
+    "success": "処分輸送を作成しました。",
+    "table": {
+      "column": {
+        "stock_discard": "内部からの廃棄",
+        "quantity_from_discard": "処分輸送数量（内部）",
+        "stock_received": "外部からの廃棄",
+        "quantity_from_received": "処分輸送数量（外部）"
+      }
+    }
+  },
+  "table_material": {
+    "column": {
+      "material": "品目名",
+      "stock_disposal": "{{activity}}の在庫",
+      "selection": "選択"
+    }
+  }
+}

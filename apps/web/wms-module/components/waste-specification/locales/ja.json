@@ -1,0 +1,208 @@
+{
+  "list": {
+    "list": "廃棄物仕様",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "キーワードを入力"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "waste_code": "廃棄物コード",
+      "waste_type": "廃棄物種別",
+      "waste_group": "廃棄物区分",
+      "waste_characteristic": "廃棄物特性",
+      "multiple_transporters": "複数の外部業者",
+      "use_cold_storage": "保冷設備の使用",
+      "internal_treatment": "内部処理",
+      "external_treatment": "外部処理",
+      "vehicle_type": "車両種別",
+      "updated_at": "更新日時",
+      "updated_by": "更新者",
+      "action": "操作"
+    },
+    "options": {
+      "tag": "タグを選択",
+      "type": "種別を選択"
+    },
+    "action": {
+      "activate": {
+        "title": "有効化"
+      },
+      "deactivate": {
+        "title": "無効化"
+      }
+    }
+  },
+  "title": {
+    "waste_specification": "廃棄物仕様",
+    "list": "廃棄物仕様一覧",
+    "create": "廃棄物分類",
+    "edit": "廃棄物仕様を編集"
+  },
+  "detail": {
+    "title": "廃棄物仕様の詳細",
+    "waste_code": "廃棄物コード",
+    "waste_type": "廃棄物種別",
+    "waste_group": "廃棄物区分",
+    "waste_characteristic": "廃棄物特性",
+    "waste_bag_color": "廃棄物袋の色",
+    "minimum_decay_time_process": "最短減衰期間",
+    "multiple_transporters": "複数の外部業者",
+    "use_cold_storage": "保冷設備の使用",
+    "cold_storage_max_processing": "最長保冷保管期間",
+    "temporary_storage_max_processing": "最長一時保管期間",
+    "internal_treatment": "内部処理",
+    "external_treatment": "外部処理",
+    "vehicle_type": "車両種別",
+    "created_at": "作成日時",
+    "created_by": "作成者",
+    "updated_at": "更新日時",
+    "updated_by": "更新者"
+  },
+  "action": {
+    "activate": {
+      "button": "有効化",
+      "confirmation": "この製品を有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "confirmation": "この製品を無効化しますか？"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "製品テンプレート",
+    "trademark": "製品バリアント",
+    "non_hierarchy": "階層なし"
+  },
+  "form": {
+    "waste_type": {
+      "label": "廃棄物種別",
+      "placeholder": "廃棄物種別を選択",
+      "validation": {
+        "required": "廃棄物種別は必須です。"
+      }
+    },
+    "waste_group": {
+      "label": "廃棄物区分",
+      "placeholder": "廃棄物区分を選択",
+      "validation": {
+        "required": "廃棄物区分は必須です。"
+      }
+    },
+    "waste_characteristic": {
+      "label": "廃棄物特性",
+      "placeholder": "廃棄物特性を選択",
+      "validation": {
+        "required": "廃棄物特性は必須です。"
+      }
+    },
+    "waste_code": {
+      "label": "廃棄物コード",
+      "placeholder": "廃棄物コードを入力"
+    },
+    "waste_bag_color": {
+      "label": "廃棄物袋の色",
+      "placeholder": "廃棄物袋の色を選択",
+      "validation": {
+        "required": "廃棄物袋を選択してください。"
+      }
+    },
+    "use_cold_storage": {
+      "label": "保冷設備の使用",
+      "validation": {
+        "required": "保冷設備の使用有無を選択してください。"
+      }
+    },
+    "multiple_transporters": {
+      "label": "複数の外部業者"
+    },
+    "storage_rule": {
+      "label": "保管ルール",
+      "placeholder": "保管ルールを入力"
+    },
+    "cold_storage_max_processing_type": {
+      "label": "最長保冷保管期間（日）"
+    },
+    "cold_storage_max_processing_time": {
+      "placeholder": "最長保冷保管期間を入力"
+    },
+    "temporary_storage_min_processing_type": {
+      "label": "最短一時保管期間"
+    },
+    "temporary_storage_min_processing_time": {
+      "placeholder": "最短一時保管期間を入力（日）"
+    },
+    "temporary_storage_max_processing_type": {
+      "label": "最長一時保管期間（日）"
+    },
+    "minimum_decay_time_process": {
+      "label": "最短減衰期間（日）",
+      "placeholder": "最短減衰期間を入力"
+    },
+    "temporary_storage_max_processing_time": {
+      "placeholder": "最長一時保管期間を入力"
+    },
+    "waste_internal_treatment": {
+      "label": "廃棄物の内部処理",
+      "placeholder": "内部処理を選択"
+    },
+    "waste_external_treatment": {
+      "label": "廃棄物の外部処理",
+      "placeholder": "外部処理を選択",
+      "transport_auto_selected": "処理、リサイクル、埋立のいずれかを選択すると、運搬が自動的に選択されます。",
+      "validation": {
+        "required": "廃棄物の外部処理を選択してください。"
+      }
+    },
+    "vehicle_type": {
+      "label": "車両種別",
+      "placeholder": "車両種別を選択",
+      "validation": {
+        "required": "車両種別を選択してください。"
+      }
+    }
+  },
+  "master_waste_create": "廃棄物分類を追加",
+  "internal_treatment": {
+    "PYROLYSIS": "焼却/熱分解",
+    "DISINFECTION": "滅菌/消毒",
+    "INTERNAL_LANDFILL": "埋立"
+  },
+  "external_treatment": {
+    "TRANSPORTER_TREATMENT": "運搬 - 処理",
+    "TRANSPORTER_LANDFILL": "運搬 - 埋立",
+    "TRANSPORTER_RECYCLER": "運搬 - リサイクル",
+    "SPECIALIZED_TREATMENT_PROVIDER": "専門処理",
+    "TRANSPORTER_GOVERNMENT": "地域運搬業者 - 最終処分場",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "地域運搬業者 - ごみ銀行"
+  },
+  "waste_bag_color": {
+    "BLACK": "黒",
+    "GRAY": "灰色",
+    "PURPLE": "紫",
+    "BROWN": "茶色",
+    "RED": "赤",
+    "YELLOW": "黄色",
+    "NONE": "なし"
+  },
+  "vehicle_type": {
+    "BOX_TRUCK": "箱型トラック",
+    "REFRIGERATED_BOX_TRUCK": "冷蔵トラック",
+    "OPEN_BODY_TRUCK": "平ボディトラック",
+    "TANKER": "タンクローリー",
+    "HAZARDOUS_MATERIAL_TRUCK": "危険物運搬トラック",
+    "RADIOACTIVE_MATERIAL_TRUCK": "放射性物質運搬トラック",
+    "FLATBED_TRUCK": "フラットベッドトラック",
+    "LOADER_TRUCK": "積載トラック",
+    "TRAILER": "トレーラー",
+    "VAN": "バン"
+  },
+  "information": {
+    "title": "廃棄物仕様",
+    "description": "廃棄物仕様では、種別、区分、特性、保管方法、処理方法に基づく廃棄物の分類・仕様データを記録、監視、管理します。"
+  }
+}

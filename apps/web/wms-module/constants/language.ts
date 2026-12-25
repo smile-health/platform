@@ -2,6 +2,7 @@ import FlagAr from '@/components/icons/FlagAr';
 import FlagId from '@/components/icons/FlagId';
 import FlagRu from '@/components/icons/FlagRu';
 import FlagUs from '@/components/icons/FlagUs';
+import FlagJa from '@/components/icons/FlagJa';
 import FlagZh from '@/components/icons/FlagZh';
 import type { LanguageCode } from '@repo/ui/utils/locale';
 
@@ -30,6 +31,11 @@ export const LANGUAGE = {
     value: 'zh',
     label: '简体中文',
     icon: FlagZh,
+  },
+  ja: {
+    value: 'ja',
+    label: '日本語',
+    icon: FlagJa,
   },
 } satisfies Record<LanguageCode, unknown>;
 

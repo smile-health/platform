@@ -1,0 +1,41 @@
+{
+  "list": {
+    "list": "手動計量の承認",
+    "by": "担当：",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "手動計量を検索"
+      },
+      "healthcare_facility_name": {
+        "label": "保健医療施設",
+        "placeholder": "保健医療施設を選択"
+      },
+      "date_range": {
+        "label": "日付範囲",
+        "placeholder": "期間を選択"
+      },
+      "status": {
+        "label": "ステータス",
+        "placeholder": "ステータスを選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "title": "手動計量"
+    }
+  },
+  "manual_scale_status": {
+    "APPROVED": "承認済み",
+    "REJECTED": "却下",
+    "PENDING": "処理待ち",
+    "WAITING_FOR_APPROVAL": "承認待ち",
+    "EXPIRED": "期限切れ"
+  },
+  "information": {
+    "title": "手動計量の承認",
+    "description": "手動計量の承認では、廃棄物の計量結果を確認し検証します。"
+  }
+}

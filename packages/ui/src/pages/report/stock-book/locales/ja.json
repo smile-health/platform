@@ -1,0 +1,33 @@
+{
+  "title": {
+    "page": "在庫台帳レポート"
+  },
+  "action": {
+    "export": "エクスポート",
+    "export_all": "すべてエクスポート"
+  },
+  "form": {
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択",
+      "required": "活動を選択してください。"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択",
+      "required": "州を選択してください。"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "period": {
+      "label": "期間",
+      "placeholder": "対象年月を選択"
+    }
+  }
+}

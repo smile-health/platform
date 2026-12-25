@@ -1,0 +1,56 @@
+{
+  "title": {
+    "activity": "活動",
+    "settings": "活動設定",
+    "list": "活動一覧",
+    "create": "活動を追加",
+    "edit": "活動を編集",
+    "information": "活動の詳細",
+    "search": "活動を検索"
+  },
+  "column": {
+    "name": "活動名",
+    "activity_process": "活動プロセス",
+    "protocol": "プロトコル"
+  },
+  "action": {
+    "delete": {
+      "button": "活動を削除",
+      "confirmation": "この活動を削除しますか？",
+      "description": "削除した項目は元に戻せません。"
+    },
+    "status": {
+      "confirmation": [
+        "これを有効化しますか？",
+        "これを無効化しますか？"
+      ],
+      "description": "この活動は入出庫や在庫で使用できなくなります。",
+      "success": {
+        "activate": "活動を有効化しました。",
+        "deactivate": "活動を無効化しました。"
+      }
+    }
+  },
+  "form": {
+    "name": {
+      "label": "活動名",
+      "placeholder": "活動名",
+      "validation": {
+        "required": "活動名を入力してください。"
+      }
+    },
+    "process": {
+      "label": "活動プロセス",
+      "validation": {
+        "required": "活動プロセスを選択してください。"
+      }
+    },
+    "protocol": {
+      "label": "プロトコル",
+      "placeholder": "プロトコルを選択"
+    },
+    "is_final_distribution": {
+      "label": "ラストマイル配布"
+    }
+  }
+}

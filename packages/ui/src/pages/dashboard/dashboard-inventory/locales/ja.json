@@ -1,0 +1,117 @@
+{
+  "title": {
+    "abnormal": "異常在庫",
+    "availability": "在庫充足状況",
+    "count": "在庫追加・減少",
+    "filling": "在庫補充",
+    "tabs": {
+      "all": "全体",
+      "entity": "機関",
+      "entity-material": "機関・品目",
+      "location": "地域",
+      "material": "品目"
+    },
+    "all_reason": "すべて",
+    "availability_duration": "充足期間の割合（%）"
+  },
+  "description": {
+    "abnormal": "異常在庫レポートは、在庫が正常でない状態を示すレポートです。異常種別には次の3つがあります。<br/>「<lt/>最小」：利用可能な在庫数が、その機関の最小在庫を下回っている状態。<br/>「<gt/>最大」：利用可能な在庫数が、その機関の最大在庫を上回っている状態。<br/>「在庫切れ」：その機関の在庫が0、または在庫切れの状態。",
+    "availability": "在庫充足状況レポートは、特定の期間に機関で利用可能だった品目の割合を示すレポートです。",
+    "count": "棚卸レポートは、棚卸、在庫追加、在庫減少の入出庫を示すレポートです。棚卸の入出庫は現在使用されておらず、機能は在庫追加と在庫減少に置き換えられています。\n過去に行われた入出庫を示すため、棚卸の入出庫も引き続きレポートに表示されます。",
+    "filling": "在庫補充レポートは、在庫切れから正常な在庫水準に補充されるまでの期間を示すレポートです。正常な在庫水準とは、当月の在庫が最小在庫を上回り、最大在庫を下回っている状態です。"
+  },
+  "information": {
+    "abnormal": [
+      "<b>頻度：</b>各入出庫で異常が発生した回数。",
+      "<b>期間：</b>特定の期間に異常が続いた時間の合計。異常状態を解消する入出庫が行われるまで計算されます。"
+    ],
+    "count": [
+      "<b>入出庫種別：</b>棚卸、在庫追加、在庫減少の3種類があります（必須）。",
+      "<b>理由：</b>表示・計算の対象とする理由を選択します。選択しない場合は、すべての理由が表示されます。"
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "期間"
+    },
+    "range": {
+      "label": "日付範囲"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "level": {
+        "label": "KFA品目レベル",
+        "placeholder": "KFA品目レベルを選択"
+      },
+      "name": {
+        "label": "品目",
+        "placeholder": "品目を選択"
+      }
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "transaction_type": {
+      "label": "入出庫種別",
+      "placeholder": "入出庫種別を選択"
+    },
+    "reason": {
+      "label": "理由",
+      "placeholder": "理由を選択"
+    },
+    "information_type": {
+      "label": "情報種別",
+      "placeholder": "情報種別を選択"
+    }
+  },
+  "columns": {
+    "type": "種別",
+    "period": "期間",
+    "entity": "機関",
+    "location": "場所",
+    "no": "No.",
+    "material": "品目"
+  },
+  "data": {
+    "dayly": "日次",
+    "weekly": "週次",
+    "montly": "月次",
+    "frequency": "頻度",
+    "duration": "期間（日）",
+    "material_level": {
+      "active_subtance": "製品テンプレート"
+    },
+    "stock": {
+      "add": "在庫追加",
+      "empty": "在庫切れ"
+    },
+    "percent": {
+      "availability": "在庫充足率",
+      "entity": "機関の在庫充足率",
+      "material": "品目の在庫充足率"
+    }
+  },
+  "stock": "在庫",
+  "from_to": "{{from}}〜{{to}}",
+  "last_updated_at": "最終更新日時"
+}

@@ -1,0 +1,78 @@
+{
+  "list": {
+    "title": "資産サプライヤー設定",
+    "list": "資産サプライヤー設定",
+    "add": "資産サプライヤーを追加",
+    "status": "資産サプライヤーのステータス",
+    "tab": {
+      "list": "資産サプライヤー一覧",
+      "create": "資産サプライヤーを追加"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "資産サプライヤーを検索"
+      },
+      "program": {
+        "label": "プログラム",
+        "placeholder": "プログラムを選択"
+      },
+      "type": {
+        "label": "資産サプライヤー種別",
+        "placeholder": "種別を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "name": "資産サプライヤー名",
+      "type": "資産サプライヤー種別",
+      "workspace": "プログラム",
+      "last_updated_at": "最終更新日時",
+      "last_updated_by": "最終更新者",
+      "action": "操作"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "資産サプライヤーを追加",
+      "detail": "資産サプライヤーの詳細",
+      "edit": "資産サプライヤーを編集"
+    },
+    "detail": {
+      "label": {
+        "name": "資産サプライヤー名",
+        "type": "資産サプライヤー種別",
+        "description": "説明",
+        "last_updated_at": "最終更新日時",
+        "last_updated_by": "最終更新者"
+      },
+      "placeholder": {
+        "name": "資産サプライヤー名",
+        "type": "入力して検索",
+        "description": "説明"
+      }
+    },
+    "program": {
+      "title": "プログラム",
+      "without_program": "プログラムなし"
+    }
+  },
+  "detail": {
+    "title": "資産サプライヤーの詳細"
+  },
+  "action": {
+    "delete": {
+      "button": "削除",
+      "confirmation": "この資産サプライヤーを削除しますか？",
+      "description": "削除した項目は元に戻せません。"
+    },
+    "activate": {
+      "confirmation": "この資産サプライヤーを有効化しますか？"
+    },
+    "deactivate": {
+      "confirmation": "この資産サプライヤーを無効化しますか？"
+    }
+  }
+}

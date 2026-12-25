@@ -1,0 +1,69 @@
+{
+  "list": {
+    "list": "記録簿",
+    "logbook": "記録簿",
+    "bags": "廃棄物袋",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "記録を検索"
+      },
+      "date_range": {
+        "label": "日付範囲",
+        "placeholder": "期間を選択"
+      },
+      "healthcare_facility_name": {
+        "label": "保健医療施設名",
+        "placeholder": "保健医療施設名を選択"
+      },
+      "waste_group": {
+        "label": "廃棄物区分",
+        "placeholder": "廃棄物区分を選択"
+      },
+      "waste_type": {
+        "label": "廃棄物種別",
+        "placeholder": "廃棄物種別を選択"
+      },
+      "waste_characteristic": {
+        "label": "廃棄物特性",
+        "placeholder": "廃棄物特性を選択"
+      },
+      "waste_treatment": {
+        "label": "廃棄物処理",
+        "placeholder": "廃棄物処理を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "waste_group_code": "廃棄物区分コード",
+      "waste_code": "廃棄物コード（PP 22/2021準拠）",
+      "waste_bag_code": "廃棄物袋コード",
+      "waste_characteristic": "廃棄物種別 / 区分 / 特性",
+      "healthcare_facility": "保健医療施設",
+      "waste_in_date": "廃棄物搬入日",
+      "waste_source": "発生源",
+      "waste_in_weight": "廃棄物搬入量（{{ unit }}）",
+      "storage_date_limit": "保管期限日",
+      "waste_out_date": "廃棄物搬出日",
+      "waste_out_weight": "廃棄物搬出量（{{ unit }}）",
+      "third_party": "引き渡し先",
+      "manifest_number": "マニフェスト番号",
+      "remaining_waste_at_collection_place": "一時保管場所の残存廃棄物（{{ unit }}）",
+      "action": "操作"
+    },
+    "card": {
+      "total_kg": "合計（kg）",
+      "total_waste_bag": "廃棄物袋の合計",
+      "total_waste_in": "廃棄物搬入合計",
+      "total_waste_out": "廃棄物搬出合計",
+      "remaining_waste_at_collection_place": "一時保管場所の残存廃棄物"
+    }
+  },
+  "information": {
+    "title": "記録簿",
+    "description": "記録簿には、各保健医療施設についてシステム内で発生したすべての活動、廃棄物記録、データ変更が時系列かつリアルタイムで記録されます。",
+    "sub_description": "廃棄物の排出者である<bold>保健省</bold>および<bold>地方保健局</bold>のユーザーは、各自が保有または作成した廃棄物記録データのみ閲覧できます。"
+  }
+}

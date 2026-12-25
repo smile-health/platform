@@ -1,0 +1,56 @@
+{
+  "list": {
+    "list": "運搬車両",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "車両番号を検索"
+      },
+      "healthcare_partner": {
+        "label": "提携保健医療施設",
+        "placeholder": "提携保健医療施設を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "vehicle_type ": "車両種別",
+      "vehicle_number": "車両番号",
+      "capacity": "積載量（kg）",
+      "healthcare_consumer": "保健医療施設",
+      "action": "操作"
+    },
+    "button": {
+      "add": "提携先車両を追加"
+    }
+  },
+  "title": {
+    "partnership_vehicle": "提携先車両",
+    "list": "提携先車両一覧",
+    "create": "提携先車両を作成",
+    "edit": "提携先車両を編集"
+  },
+  "form": {
+    "healthcare_consumer": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "vehicle_number": {
+      "label": "車両番号",
+      "placeholder": "車両番号を入力",
+      "validation": {
+        "duplicate": "この車両番号はこの機関にすでに登録されています。",
+        "invalid_format": "車両番号の形式が正しくありません。"
+      }
+    },
+    "capacity": {
+      "label": "積載量（kg）",
+      "placeholder": "積載量（kg）を入力"
+    },
+    "vehicle_type": {
+      "label": "車両種別",
+      "placeholder": "車両種別を入力"
+    }
+  }
+}

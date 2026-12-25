@@ -1,0 +1,198 @@
+{
+  "title": "入出庫",
+  "transaction_list": "入出庫一覧",
+  "transaction_detail": "入出庫詳細",
+  "transaction_create": "入出庫を新規作成",
+  "filter": {
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material_type": {
+      "label": "品目種別",
+      "placeholder": "品目種別を選択"
+    },
+    "material": {
+      "label": "品目",
+      "placeholder": "品目を選択"
+    },
+    "transaction_type": {
+      "label": "入出庫種別",
+      "placeholder": "入出庫種別を選択"
+    },
+    "reason": {
+      "label": "理由",
+      "placeholder": "理由を選択"
+    },
+    "has_order": {
+      "label": "注文あり",
+      "placeholder": "注文の有無を選択"
+    },
+    "order_type": {
+      "label": "注文種別",
+      "placeholder": "注文種別を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "primary_vendor": {
+      "label": "主要供給元",
+      "placeholder": "主要供給元を選択"
+    },
+    "integrated_healthcare": {
+      "label": "保健センター（Puskesmas）",
+      "placeholder": "保健センター（Puskesmas）を選択"
+    },
+    "consumption_customer_tag": {
+      "label": "ラストマイル納入先タグ",
+      "placeholder": "ラストマイル納入先タグを選択"
+    },
+    "consumption_customer": {
+      "label": "ラストマイル納入先",
+      "placeholder": "ラストマイル納入先を選択"
+    },
+    "material_kfa_level": {
+      "label": "KFA品目レベル",
+      "placeholder": "KFA品目レベルを選択"
+    }
+  },
+  "order_number": "注文番号",
+  "others": {
+    "active_substance_and_strength": "製品テンプレート"
+  },
+  "has_order_options": {
+    "yes": "注文あり",
+    "no": "注文なし"
+  },
+  "order_type_options": {
+    "order": "注文",
+    "allocation": "引当",
+    "return": "返品",
+    "routine_allocation": "定期配分"
+  },
+  "columns": {
+    "si_no": "番号",
+    "entity_name": "機関名",
+    "material": "品目情報",
+    "activity": "活動",
+    "opening_stock": "期首（回分/個）",
+    "transaction_type": "入出庫種別",
+    "order_number": "注文番号",
+    "quantity": "数量（回分/個）",
+    "closing_stock": "期末（回分/個）",
+    "action": "操作",
+    "device_type": "端末",
+    "mobile_phone": "携帯電話",
+    "web": "Web",
+    "created_by": "作成者",
+    "view_batch": "ロットを見る",
+    "open_vial": "開封済みバイアル",
+    "close_vial": "未開封バイアル",
+    "stock_history": "在庫履歴",
+    "created_at": "作成日時"
+  },
+  "batch_columns": {
+    "material_name": "品目名",
+    "batch_from": "ロットの取得元",
+    "patient": "患者",
+    "taken_from_activity_stock": "取得元の活動在庫",
+    "batch_code": "ロット番号",
+    "expired_date": "使用期限",
+    "production_date": "製造日",
+    "manufacturer": "製造業者",
+    "actual_tranasction_date": "入出庫実施日",
+    "source_of_fund": "財源",
+    "budget_year": "予算年度",
+    "price": "価格",
+    "total_price": "合計金額",
+    "view_patient": "患者を見る"
+  },
+  "patient_columns": {
+    "patient_from": "ロット番号別の患者",
+    "identity_type": "身分証種別",
+    "patient_id": "患者ID",
+    "nik": "NIK",
+    "passport": "パスポート",
+    "vaccination_method": "接種方法",
+    "vaccination_sequence": "接種順序"
+  },
+  "list_transaction_create": {
+    "dispatching": "払出",
+    "discard": "廃棄",
+    "return_health_facilities": "返品",
+    "add_stock": "在庫追加",
+    "reduce_stock": "在庫減少",
+    "cancellation_of_discard": "廃棄取消",
+    "general_transaction": "一般入出庫"
+  },
+  "detail": {
+    "vaccination": {
+      "title": "ワクチン接種",
+      "alert_updated_by": "この入出庫は{{transactionDate}}に{{entityName}}が更新しました。",
+      "sequence": "接種順序",
+      "age_at_vaccination": "接種時の年齢",
+      "material_status": "品目ステータス",
+      "disease_history": "病歴",
+      "type": "種別",
+      "method": "方法"
+    },
+    "side_effect": {
+      "title": "有害事象（KIPI）履歴",
+      "reaction": "反応",
+      "at": "・",
+      "add": {
+        "title": "有害事象（KIPI）報告を追加",
+        "button_add": "KIPIを追加",
+        "reaction_type": {
+          "label": "ワクチン接種後の反応",
+          "placeholder": "反応を選択",
+          "error": "ワクチン接種後の反応は必須です。"
+        },
+        "other_reaction": {
+          "label": "その他の反応",
+          "placeholder": "その他の反応を入力",
+          "error": "その他の反応は必須です。"
+        },
+        "actual_reaction_date": {
+          "label": "反応の発生日",
+          "placeholder": "実際の反応日を選択",
+          "error": {
+            "required": "反応の発生日は必須です。",
+            "invalid": "反応の発生日は、接種日から接種後30日までの日付にしてください。"
+          }
+        },
+        "success": "予防接種後有害事象（KIPI）の報告を追加しました。"
+      }
+    },
+    "patient_identity": {
+      "title": "患者の本人情報",
+      "number": "身分証番号",
+      "nik": "NIK",
+      "passport": "パスポート",
+      "fullname": "氏名",
+      "gender": "性別",
+      "date_of_birth": "生年月日",
+      "current_age": "現在の年齢",
+      "status": "婚姻状況",
+      "province": "州",
+      "regency": "県・市",
+      "district": "村/郡",
+      "last_education": "最終学歴",
+      "occupation": "職業",
+      "religion": "宗教",
+      "ethnicity": "民族",
+      "phone_number": "電話番号",
+      "residential_address": "居住地住所",
+      "registered_address": "登録住所"
+    },
+    "disease_history": {
+      "title": "病歴と予防",
+      "dengue": {
+        "has_dengue_question": "患者はこれまでにデング熱にかかったことがありますか？",
+        "last_time_dengue_question": "患者が最後にデング熱にかかったのはいつですか？",
+        "has_vaccination_question": "患者はこの病気のワクチン接種を任意で受けたことがありますか？"
+      }
+    }
+  }
+}

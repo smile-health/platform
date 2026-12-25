@@ -1,0 +1,75 @@
+{
+  "title": {
+    "index": "ユーザー設定",
+    "add": "ユーザーを追加",
+    "edit": "ユーザーを編集",
+    "list": {
+      "index": "ユーザー一覧",
+      "management": "ユーザー管理"
+    },
+    "user": "ユーザー",
+    "detail": "ユーザーの詳細",
+    "details": "詳細",
+    "status": "ユーザーステータス"
+  },
+  "column": {
+    "username": "ユーザー名",
+    "fullname": "氏名",
+    "role": "役割",
+    "firstname": "名",
+    "lastname": "姓",
+    "location": "場所",
+    "email": "メールアドレス",
+    "entity": {
+      "index": "機関",
+      "name": "機関名",
+      "address": "機関の住所",
+      "type": "種別",
+      "tag": "タグ"
+    },
+    "mobile_phone": "電話番号",
+    "birthdate": "生年月日",
+    "gender": "性別",
+    "view_only": "閲覧のみ",
+    "last": {
+      "login": "最終ログイン",
+      "device": "最終利用端末"
+    },
+    "status": "ステータス",
+    "action": "操作"
+  },
+  "filter": {
+    "search": {
+      "label": "検索",
+      "placeholder": "ユーザー名を検索"
+    },
+    "type": {
+      "label": "種別",
+      "placeholder": "種別を選択"
+    },
+    "role": {
+      "label": "役割",
+      "placeholder": "役割を選択"
+    },
+    "status": {
+      "label": "ステータス",
+      "placeholder": "ステータスを選択",
+      "active": "有効",
+      "inactive": "無効"
+    },
+    "button": {
+      "search": "検索"
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "button": "有効化",
+      "question": "これを有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "question": "これを無効化しますか？",
+      "description": "このユーザーはSMILEにアクセスできなくなります。"
+    }
+  }
+}

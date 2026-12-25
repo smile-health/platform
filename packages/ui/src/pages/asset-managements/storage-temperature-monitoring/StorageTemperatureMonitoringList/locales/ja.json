@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "保管温度監視一覧"
+  },
+  "filter": {
+    "search": {
+      "label": "検索",
+      "placeholder": "シリアル番号で検索"
+    },
+    "asset_type": {
+      "label": "資産種別",
+      "placeholder": "資産種別を選択"
+    },
+    "manufacturer": {
+      "label": "製造業者",
+      "placeholder": "製造業者を選択"
+    },
+    "asset_relation": {
+      "label": "関連付け",
+      "placeholder": "関連付けを選択"
+    },
+    "operational_status": {
+      "label": "運用状況",
+      "placeholder": "運用状況を選択"
+    },
+    "device_status": {
+      "label": "機器の状態",
+      "placeholder": "機器の状態を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "temperature_filter": {
+      "label": "温度の絞り込み",
+      "placeholder": "温度の絞り込みを選択"
+    },
+    "asset_model": {
+      "label": "資産モデル",
+      "placeholder": "資産モデルを選択"
+    }
+  },
+  "table": {
+    "title": "保管温度監視一覧",
+    "column": {
+      "no": "No.",
+      "asset_name": "資産名",
+      "asset_type": "資産種別",
+      "temperature_humidity": "温度・湿度",
+      "temperature": "温度",
+      "connection_power": "接続・電源",
+      "operational_status": "運用状況",
+      "not_related": "関連付けなし",
+      "not_detected": "検出なし",
+      "device_status": "機器の状態"
+    }
+  },
+  "temperature_status": {
+    "normal": "正常",
+    "above_threshold": "しきい値超過",
+    "below_threshold": "しきい値未満"
+  }
+}

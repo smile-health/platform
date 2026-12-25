@@ -1,0 +1,100 @@
+{
+  "title": {
+    "page": "棚卸ダッシュボード"
+  },
+  "tab": {
+    "entity": "機関の実施状況",
+    "result": "棚卸結果",
+    "material": "製品テンプレート品目別の棚卸結果"
+  },
+  "information": {
+    "title": "棚卸ダッシュボード",
+    "description": "棚卸ダッシュボードのレポートは、特定の期間における機関の棚卸実施状況と在庫の結果を示します。",
+    "item": {
+      "title": "表",
+      "description": [
+        "<bold>SMILE上の棚卸済み在庫：</bold>SMILEシステムに記録されている在庫の合計。",
+        "<bold>SMILE上の期限切れ在庫：</bold>棚卸の時点で使用期限が過ぎている在庫の合計。",
+        "<bold>輸送中在庫：</bold>棚卸の時点で未受領の配布在庫の合計＋未受領の返品在庫の合計。",
+        "<bold>棚卸の実在庫：</bold>棚卸の時点で実際にある品目の在庫の合計。",
+        "<bold>差異：</bold>SMILE上の在庫と棚卸時の実在庫との数量の差。"
+      ]
+    }
+  },
+  "form": {
+    "period": {
+      "label": "棚卸期間",
+      "placeholder": "棚卸期間を選択"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "name": {
+        "label": "品目名",
+        "placeholder": "品目名を選択"
+      },
+      "level": {
+        "label": "KFA品目レベル",
+        "placeholder": "KFA品目レベルを選択"
+      }
+    },
+    "expired": {
+      "label": "使用期限"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "information_type": {
+      "label": "情報種別"
+    },
+    "batch": {
+      "label": "ロット",
+      "placeholder": "ロット"
+    }
+  },
+  "column": {
+    "entity": {
+      "main": "機関",
+      "condition": "機関の状況",
+      "have_transaction": "入出庫あり",
+      "not_yet": "棚卸未実施",
+      "done": "棚卸実施済み",
+      "total": "機関数合計"
+    },
+    "result": {
+      "difference": "差異",
+      "stock": {
+        "taking": "SMILE上の棚卸済み在庫",
+        "expired": "SMILE上の期限切れ在庫",
+        "in_transit": "輸送中在庫",
+        "real": "棚卸の実在庫"
+      }
+    },
+    "material": {
+      "real": "実数"
+    },
+    "opname_recap": "必須品目の進捗",
+    "display_in_dashboard": "ダッシュボード表示",
+    "no": "No."
+  },
+  "last_updated_at": "最終更新日時"
+}

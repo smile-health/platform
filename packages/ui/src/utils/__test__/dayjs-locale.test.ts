@@ -20,8 +20,8 @@ describe('dayjs Arabic locale', () => {
   })
 })
 
-describe('dayjs Chinese locale', () => {
-  it('writes the year first', () => {
+describe('dayjs year-first locales', () => {
+  it('writes Chinese dates year first', () => {
     const date = dayjs('2026-11-05 09:30').locale('zh')
     expect(date.format('DD MMM YYYY HH:mm')).toBe('2026年11月5日 09:30')
     expect(date.format('DD MMMM YYYY')).toBe('2026年11月5日')
@@ -29,6 +29,15 @@ describe('dayjs Chinese locale', () => {
     expect(date.format('DD MMMM')).toBe('11月5日')
     expect(date.format('YYYY-MM-DD')).toBe('2026-11-05')
     expect(date.format('MMMM')).toBe('十一月')
+  })
+
+  it('writes Japanese dates year first', () => {
+    const date = dayjs('2026-11-05 09:30').locale('ja')
+    expect(date.format('DD MMM YYYY HH:mm')).toBe('2026年11月5日 09:30')
+    expect(date.format('MMMM YYYY')).toBe('2026年11月')
+    expect(date.format('DD MMMM')).toBe('11月5日')
+    expect(date.format('MMMM')).toBe('11月')
+    expect(date.format('YYYY-MM-DD')).toBe('2026-11-05')
   })
 
   it('leaves other languages day first', () => {

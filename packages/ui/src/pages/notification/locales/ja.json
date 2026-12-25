@@ -1,0 +1,63 @@
+{
+  "title": {
+    "notification": "通知"
+  },
+  "button": {
+    "mark_all_as_read": "すべて既読にする",
+    "contact_patient": "患者に連絡",
+    "mark_as_finished": "完了にする",
+    "action": "操作",
+    "download": "ダウンロード"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "通知種別",
+      "placeholder": "通知種別を選択"
+    },
+    "program": {
+      "label": "プログラム",
+      "placeholder": "プログラムを選択",
+      "without_program": "プログラムなし"
+    },
+    "health_center": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "receive_date": {
+      "label": "通知受信日"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "すべて既読にしますか？"
+    },
+    "description": {
+      "mark_all": "「はい」をクリックすると、すべての通知が既読になります。"
+    }
+  },
+  "information": {
+    "title": "情報",
+    "description": "通知をブロックすると、プッシュ通知をリアルタイムで受信できません。通知を有効にする場合は、ブラウザーの設定から手動で変更してください。",
+    "button": {
+      "understand": "はい、理解しました。"
+    }
+  },
+  "finishedVaccine": {
+    "description": "患者{{identityNumber}}のワクチン接種リマインダーは、次回予定日に完了になります。この操作によりリマインダーは停止しますのでご注意ください。",
+    "description_with_next_schedule": "患者{{identityNumber}}のワクチン接種リマインダーは、次回予定<strong>（{{nextSchedule}}）</strong>に完了になります。この操作によりリマインダーは停止しますのでご注意ください。",
+    "form": {
+      "reason": {
+        "label": "理由",
+        "placeholder": "理由を選択",
+        "error": "理由を入力してください。"
+      }
+    },
+    "success": "この患者のワクチン接種は完了しました。",
+    "error": "患者をワクチン接種完了にする際にエラーが発生しました。",
+    "finished": "完了"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "show_report": "レポートを表示",
+  "all_regions": "全地域",
+  "export_as": "{{format}}でエクスポート",
+  "empty": "表示するデータがありません。",
+  "close": "閉じる",
+  "last_updated_at": "最終更新日時",
+  "sort": {
+    "asc": "昇順",
+    "desc": "降順"
+  },
+  "data": {
+    "entity_tag": {
+      "province": "州保健局",
+      "regency": "県・市保健局",
+      "primary_health_care": "保健センター（Puskesmas）",
+      "hospital": "病院"
+    },
+    "activity": {
+      "routine": "定期接種"
+    }
+  },
+  "info": "情報"
+}

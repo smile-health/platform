@@ -1,0 +1,80 @@
+{
+  "stock_opname": "棚卸",
+  "stock_opname_list": "棚卸一覧",
+  "stock_opname_create": "棚卸を作成",
+  "form": {
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material_type": {
+      "label": "品目種別",
+      "placeholder": "品目種別を選択"
+    },
+    "material": {
+      "label": "品目",
+      "placeholder": "品目を選択"
+    },
+    "batch": {
+      "label": "ロット",
+      "placeholder": "ロットで検索"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "stock_taking_period": {
+      "label": "棚卸期間",
+      "placeholder": "棚卸期間を選択",
+      "required": "棚卸期間は必須です。"
+    },
+    "expired_date": {
+      "label": "使用期限",
+      "start": "使用期限（開始日）",
+      "end": "使用期限（終了日）"
+    },
+    "do_from": {
+      "label": "実施日（開始）",
+      "start": "実施日（開始）",
+      "end": "実施日（終了）"
+    },
+    "show_stock_zero": {
+      "label": "在庫ゼロを表示"
+    },
+    "integrated_healthcare": {
+      "label": "保健センター（Puskesmas）",
+      "placeholder": "保健センター（Puskesmas）を選択"
+    },
+    "material_kfa_level": {
+      "label": "KFA品目レベル",
+      "placeholder": "KFA品目レベルを選択",
+      "required": "KFA品目レベルは必須です。"
+    },
+    "created_at": {
+      "label": "作成日"
+    }
+  },
+  "columns": {
+    "entity_name": "機関名",
+    "material_name": "品目名",
+    "material_info": "品目情報",
+    "activity": "活動",
+    "batch": "ロット",
+    "expired_date": "使用期限",
+    "remaining_stock_in_smile": "SMILE上の残在庫",
+    "stock_in_transit": "輸送中在庫",
+    "remaining_stock_real": "実残在庫",
+    "stock_taking_period": "期間",
+    "compliance": "順守状況",
+    "stock_opname_new_has_opnamed": "棚卸済み",
+    "stock_opname_new_has_not_opnamed": "未実施",
+    "do_at": "実施日時",
+    "created_by": "作成者",
+    "last_stocktaken_by": "最終棚卸実施者"
+  },
+  "others": {
+    "active_substance_and_strength": "製品テンプレート",
+    "trademark": "製品バリアント"
+  },
+  "cut_off_time": "在庫締め日時"
+}

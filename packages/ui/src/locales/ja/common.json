@@ -1,0 +1,621 @@
+{
+  "item": "件",
+  "action": "操作",
+  "all": "すべて",
+  "name": "名称",
+  "address": "住所",
+  "at": "機関：",
+  "on_for_date": "日時：",
+  "at_for_time": "・",
+  "attach_file": "ファイルを添付",
+  "back": "戻る",
+  "back_to_list": "一覧に戻る",
+  "by": "担当：",
+  "cancel": "キャンセル",
+  "confirmation": "確認",
+  "contact_name": "連絡先氏名",
+  "delete": "削除",
+  "remove": "削除",
+  "description": "説明",
+  "detail": "詳細",
+  "details": "詳細",
+  "download_template": "テンプレートをダウンロード",
+  "edit": "編集",
+  "update": "更新",
+  "add": "追加",
+  "view": "表示",
+  "empty": "空",
+  "delete_all_selected": "選択項目をすべて削除",
+  "data_has_been_selected": "{{selectedRows}}件のデータを選択しました。",
+  "created_at": "作成日時",
+  "updated_at": "更新日時",
+  "created_by": "作成者",
+  "updated_by": "更新者",
+  "see_detail": "詳細を見る",
+  "see_more": "もっと見る",
+  "see_less": "一部のみ表示",
+  "submit": "送信",
+  "example": "例",
+  "send": "送信",
+  "add_item": "品目を追加",
+  "view_detail": "詳細を見る",
+  "finish": "完了",
+  "form": {
+    "location_levels": [
+      "州",
+      "県・市",
+      "郡",
+      "村"
+    ],
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "city": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "subdistrict": {
+      "label": "郡",
+      "placeholder": "郡を選択"
+    },
+    "primary_health_care": {
+      "label": "保健センター（Puskesmas）",
+      "placeholder": "保健センター（Puskesmas）を選択"
+    },
+    "village": {
+      "label": "村",
+      "placeholder": "村を選択"
+    },
+    "entity": {
+      "label": "機関",
+      "placeholder": "機関を選択"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "label": "品目",
+      "placeholder": "品目を選択"
+    },
+    "material_type": {
+      "label": "品目種別",
+      "placeholder": "品目種別を選択"
+    },
+    "entity_type": {
+      "label": "機関種別",
+      "placeholder": "機関種別を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "integrated_healthcare": {
+      "label": "保健センター（Puskesmas）",
+      "placeholder": "保健センター（Puskesmas）を選択"
+    },
+    "program": {
+      "title": "プログラム",
+      "information": "データが関連付けられると、選択したプログラムは解除（チェックを外すこと）できません。",
+      "no_program": "プログラムなし",
+      "placeholder": {
+        "name": "プログラム名を検索",
+        "select": "プログラムを選択"
+      },
+      "logistics": "物流"
+    },
+    "date_range": {
+      "label": "日付範囲",
+      "placeholder": "期間を選択"
+    },
+    "color": {
+      "placeholder": "色を選択"
+    }
+  },
+  "validation": {
+    "min": "最小{{value}}",
+    "max": "最大{{value}}",
+    "char": {
+      "min": "{{char}}文字以上で入力してください。",
+      "max": "{{char}}文字以内で入力してください。"
+    },
+    "phone_start_with": "{{local}}または{{international}}で始めてください。",
+    "numeric_only": "数字のみ",
+    "required": "必須項目です。",
+    "numeric_cannot_negative": "負の値は入力できません。",
+    "message_invalid_date": "日付の形式が正しくありません。有効な日付を入力してください。",
+    "satu_sehat": "SATUSEHATコードは10桁で入力してください。",
+    "greater_or_equal_than": "{{first_value}}は{{second_value}}以上にしてください。",
+    "lesser_or_equal_than": "{{first_value}}は{{second_value}}以下にしてください。",
+    "greater_than_zero": "{{ value }}は0より大きい値にしてください。"
+  },
+  "export": "エクスポート",
+  "export_all": "すべてエクスポート",
+  "gender": {
+    "male": "男性",
+    "female": "女性"
+  },
+  "import": "インポート",
+  "litre": "リットル",
+  "logistic": "消耗品（BHP）",
+  "message": {
+    "common": {
+      "error": "エラーが発生しました。しばらくしてからもう一度お試しください。"
+    },
+    "empty": {
+      "title": "データがありません。",
+      "description": "一覧にデータがありません。新規登録を依頼するには、ヘルプデスクに連絡してください。",
+      "description_empty_list_only": "この一覧は現在空です。"
+    },
+    "success": {
+      "add": "{{type}}を追加しました。",
+      "create": "{{type}}を作成しました。",
+      "update": "{{type}}を更新しました。",
+      "update_status": "{{type}}のステータスを更新しました。",
+      "delete": "{{type}}を削除しました。"
+    },
+    "failed": {
+      "add": "{{type}}を追加できませんでした。",
+      "create": "{{type}}を作成できませんでした。",
+      "update": "{{type}}を更新できませんでした。",
+      "update_status": "{{type}}のステータスを更新できませんでした。",
+      "delete": "{{type}}を削除できませんでした。"
+    },
+    "confirm": {
+      "delete": "このデータを削除しますか？"
+    }
+  },
+  "phone_number": "電話番号",
+  "reference": "参照",
+  "refrigerator": "冷蔵庫",
+  "to": "終了日",
+  "from": "開始日",
+  "other": "その他",
+  "save": "保存",
+  "reset": "リセット",
+  "search": "検索",
+  "search_by": "検索条件",
+  "search_by_keyword": "キーワードで検索",
+  "select_activity": "活動を選択",
+  "select_type": "種別を選択",
+  "status": {
+    "label": "ステータス",
+    "active": "有効",
+    "inactive": "無効",
+    "activate": "有効化",
+    "deactivate": "無効化",
+    "success": "成功",
+    "failed": "失敗"
+  },
+  "temperature": {
+    "min": "最低温度",
+    "max": "最高温度"
+  },
+  "type": "種別",
+  "vaccine": "ワクチン",
+  "yes": "はい",
+  "no": "いいえ",
+  "close": "閉じる",
+  "selected": "選択済み",
+  "updated": {
+    "by": "更新者",
+    "at": "更新日時"
+  },
+  "expand_filter": {
+    "hide": "すべての絞り込みを閉じる",
+    "show": "すべての絞り込みを表示"
+  },
+  "expand_active_filter": {
+    "less": "一部のみ表示",
+    "show": "すべて表示"
+  },
+  "active_filter": "適用中の絞り込み",
+  "filtered_at": "絞り込み日時",
+  "pagination": {
+    "empty": "全0件中0件を表示",
+    "data": "全{{result}}件中{{start}}〜{{end}}件を表示",
+    "previous": "前へ",
+    "next": "次へ",
+    "first": "最初",
+    "showing": "表示",
+    "items_per_page": "件/ページ"
+  },
+  "show_report": "レポートを表示",
+  "tab": {
+    "audit_trail": "監査証跡",
+    "annual_planning_target_group": "対象グループ",
+    "population": "人口",
+    "assets": {
+      "label": "資産",
+      "tabs": {
+        "asset_type": "資産種別",
+        "asset_model": "資産モデル",
+        "asset_vendor": "資産サプライヤー",
+        "pqs_code": "PQSコード"
+      }
+    },
+    "material": {
+      "tabs": {
+        "material_data": "品目データ",
+        "material_volume": "品目の包装容積"
+      }
+    },
+    "entity": "機関",
+    "user": "ユーザー",
+    "budget_source": "財源",
+    "manufacturer": "製造業者",
+    "model_asset_management": "資産モデル",
+    "asset_vendor": "資産サプライヤー",
+    "global_asset_managements": {
+      "managements": {
+        "label": "管理",
+        "tabs": {
+          "asset_inventory": "運用資産台帳",
+          "remote_temperature_monitoring_device": "温度監視機器台帳",
+          "storage_temperature_monitoring": {
+            "label": "保管温度監視",
+            "tabs": {
+              "cold_chain_equipment": "コールドチェーン機器（CCE）",
+              "warehouse": "倉庫"
+            }
+          }
+        }
+      },
+      "dashboards": {
+        "label": "ダッシュボード",
+        "tabs": {
+          "asset_ownership_inventory": "資産所有台帳ダッシュボード",
+          "cold_storage_capacity": "保冷容量ダッシュボード",
+          "temperature_monitoring": "温度監視ダッシュボード"
+        }
+      }
+    }
+  },
+  "dropdown_setting": {
+    "view_profile": "プロフィールを見る",
+    "global_settings": "全体設定",
+    "global_asset_managements": "資産管理",
+    "logout": "ログアウト"
+  },
+  "file": {
+    "title": "ファイルを選択",
+    "placeholder": "ファイルが選択されていません。",
+    "file_size": "ファイルサイズは{{size}} MB以下にしてください。",
+    "cannot_file_type": "このファイル形式は使用できません。"
+  },
+  "error": {
+    "403": {
+      "title": "このページへのアクセスは禁止されています。",
+      "description": "このページにアクセスする権限がありません<strong>（403エラー）。</strong>",
+      "list": {
+        "title": "次の方法をお試しください：",
+        "description": "",
+        "content": [
+          "正しいURLを入力したか確認してください。",
+          "誤りと思われる場合は、システム管理者にお問い合わせください。"
+        ]
+      },
+      "button": "ホームに戻る"
+    },
+    "500": {
+      "title": "サーバー内部エラーが発生しています。",
+      "description": "現在、システムが正常に動作していません<strong>（500エラー）。</strong>担当チームが復旧に取り組んでいます。",
+      "list": {
+        "title": "その間、次の方法をお試しください：",
+        "description": "ご理解とご協力をお願いいたします。",
+        "content": [
+          "<strong>ページを再読み込み</strong>を数回行ってください。",
+          "しばらくしてから<strong>もう一度お試し</strong>ください。"
+        ]
+      },
+      "button": "再読み込み"
+    },
+    "502": {
+      "title": "ゲートウェイエラーが発生しています。",
+      "description": "現在、サーバー間の通信に問題が発生しています<strong>（502エラー）。</strong>担当チームが復旧に取り組んでいます。",
+      "list": {
+        "title": "その間、次の方法をお試しください：",
+        "description": "ご理解とご協力をお願いいたします。",
+        "content": [
+          "<strong>ページを再読み込み</strong>を数回行ってください。",
+          "しばらくしてから<strong>もう一度お試し</strong>ください。"
+        ]
+      },
+      "button": "再読み込み"
+    },
+    "504": {
+      "title": "システムの処理能力が上限に達しています。",
+      "description": "現在、アクセスが集中しており、データの取得に通常より時間がかかっています<strong>（504エラー）。</strong>担当チームが復旧に取り組んでいます。",
+      "list": {
+        "title": "その間、次の方法をお試しください：",
+        "description": "ご理解とご協力をお願いいたします。",
+        "content": [
+          "<strong>ページを再読み込み</strong>を数回行ってください。",
+          "しばらくしてから<strong>もう一度お試し</strong>ください。",
+          "ほかの機能を利用してください。"
+        ]
+      },
+      "button": "再読み込み"
+    },
+    "404_pages": {
+      "title": "このページは存在しません。",
+      "description": "お探しのページは、削除または名称変更されたか、一時的に利用できない可能性があります<strong>（404エラー）。</strong>",
+      "list": {
+        "title": "次の方法をお試しください：",
+        "description": "",
+        "content": [
+          "正しいURLを入力したか確認してください。",
+          "ナビゲーションメニューから元の画面に戻ってください。"
+        ]
+      },
+      "button": "ホームに戻る"
+    },
+    "404_data": {
+      "title": "このデータは存在しません。",
+      "description": "お探しのデータは、削除されたか、一時的に利用できない可能性があります<strong>（404エラー）。</strong>",
+      "list": {
+        "title": "次の方法をお試しください：",
+        "description": "",
+        "content": [
+          "正しいURLを入力したか確認してください。",
+          "ナビゲーションメニューから元の画面に戻ってください。"
+        ]
+      },
+      "button": "ホームに戻る"
+    },
+    "connection": {
+      "title": "インターネットに接続されていません。",
+      "description": "現在オフラインのようです。",
+      "list": {
+        "title": "次の方法をお試しください：",
+        "description": "",
+        "content": [
+          "インターネット接続を確認して、もう一度お試しください。",
+          "端末のネットワーク設定を確認してください。"
+        ]
+      },
+      "button": "再読み込み"
+    }
+  },
+  "modal_import_error": {
+    "title": "{{total}}行をインポートできませんでした。",
+    "description": "エラーを修正してから、もう一度ファイルをインポートしてください。",
+    "list": {
+      "title": "{{row}}行目"
+    }
+  },
+  "loading_popup": {
+    "title": "しばらくお待ちください。",
+    "description": "リクエストを処理しています。"
+  },
+  "download_async_popup": {
+    "title": "リクエストを処理しています。",
+    "description": "通知ベルを定期的に確認してください。",
+    "action": "エクスポート履歴を見る"
+  },
+  "modal_export_async_popup": {
+    "title": "リクエストを処理しています。",
+    "description": "エクスポート履歴を定期的に確認してください。",
+    "action": "エクスポート履歴を見る"
+  },
+  "up_to_abbr": "〜",
+  "programs": "プログラム",
+  "item_selected": "件選択中",
+  "order": {
+    "type": {
+      "order": "注文",
+      "distribution": "配布",
+      "return": "返品",
+      "central_distribution": "中央配布",
+      "relocation": "移管"
+    }
+  },
+  "date": {
+    "year": "年",
+    "preset": {
+      "today": "今日",
+      "this": {
+        "week": "今週",
+        "month": "今月",
+        "year": "今年"
+      },
+      "last": {
+        "days": "過去{{day}}日間",
+        "month": "先月",
+        "months": "過去{{month}}か月間",
+        "year": "昨年"
+      }
+    }
+  },
+  "menu": {
+    "dashboard": {
+      "title": "ダッシュボード",
+      "item": {
+        "inventory_overview": "在庫概要",
+        "in_transit": "輸送中",
+        "stock_taking": "棚卸",
+        "asset_ownership": "資産台帳",
+        "download": "レポートダウンロード",
+        "storage_capacity": "保管容量",
+        "monitoring": "入出庫の監視",
+        "planning": "計画",
+        "stock": "在庫",
+        "compliance_transaction_input": "入出庫入力の遵守状況",
+        "transaction": {
+          "title": "入出庫",
+          "item": {
+            "general": "一般入出庫",
+            "detail": "入出庫詳細"
+          }
+        },
+        "consumed": {
+          "item": {
+            "asik": "SMILE vs ASIKダッシュボード"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "title": "在庫",
+      "item": {
+        "transaction": "入出庫一覧",
+        "reconciliation": "照合",
+        "stock": {
+          "view": "在庫を見る",
+          "opname": "棚卸"
+        }
+      }
+    },
+    "order": {
+      "title": "注文",
+      "item": {
+        "list": "注文一覧",
+        "ticketing": "インシデント報告"
+      }
+    },
+    "disposal": {
+      "title": "処分",
+      "item": {
+        "view": "廃棄合計を見る",
+        "distribution": "処分輸送",
+        "self": "自己処分"
+      }
+    },
+    "report": {
+      "title": "レポート",
+      "item": {
+        "monthly": "月次レポート",
+        "yearly": "年次レポート",
+        "stock_book": "在庫台帳レポート",
+        "activity": {
+          "title": "活動",
+          "item": {
+            "user": "ユーザー活動状況",
+            "immunization": "予防接種会場の活動",
+            "count_transaction": "入出庫件数",
+            "adjust_stock": "在庫追加・減少",
+            "reconciliation": "照合実施状況"
+          }
+        },
+        "inventory": {
+          "title": "在庫",
+          "item": {
+            "supply_consumption": "受領と配布",
+            "discard": "廃棄",
+            "stock": {
+              "abnormal": "異常在庫",
+              "zero": "在庫切れからの補充",
+              "filling": "在庫補充",
+              "availability": "在庫充足状況"
+            }
+          }
+        },
+        "order": {
+          "title": "注文",
+          "item": {
+            "time": "注文対応時間",
+            "difference": "注文差異"
+          }
+        },
+        "asset": {
+          "title": "資産",
+          "item": {
+            "excursion": "温度逸脱"
+          }
+        },
+        "planning": {
+          "title": "計画",
+          "item": {
+            "annual": "年間計画"
+          }
+        }
+      }
+    },
+    "asset": {
+      "title": "資産",
+      "item": {
+        "temperature": "温度",
+        "inventory": "資産台帳",
+        "storage_capacity_dashboard": "ワクチン保冷容量ダッシュボードを見る",
+        "capacity_annual_planning": "年間計画用の容量"
+      }
+    },
+    "setting": {
+      "title": "設定",
+      "item": {
+        "account": "マイアカウント",
+        "user": "ユーザー",
+        "activity": "活動",
+        "entity": "機関",
+        "material_volume": "品目の容積",
+        "manufacturer": "製造業者",
+        "communication_provider": "通信事業者",
+        "temperature_device": "遠隔温度監視装置",
+        "budget_source": "財源",
+        "stocktacking_period": "棚卸期間",
+        "freeze_transaction": "入出庫の停止",
+        "import_material_entity": "機関品目のインポート",
+        "protocol": "プロトコル",
+        "parameter_category": "パラメーター区分",
+        "parameter_analysis": "分析パラメーター",
+        "test_method": "検査方法",
+        "environmental_health_history": "検査履歴"
+      }
+    },
+    "bmhp": {
+      "title": "医療用消耗品（BMHP）",
+      "description": "医療用消耗品の管理",
+      "item": {
+        "master_pemeriksaan": "検査マスター"
+      }
+    },
+    "immunization": {
+      "title": "計画",
+      "description": "医療用消耗品の管理",
+      "item": {
+        "master_pemeriksaan_label": "プログラム計画",
+        "bmhp_history": "年間計画",
+        "master_pemeriksaan": "検査マスター",
+        "sub_kategori": "検査種別",
+        "master_method": "方法マスター",
+        "master_parameter": "パラメーターマスター",
+        "master_material": "品目マスター",
+        "master_target_group": "対象グループマスター",
+        "master_variant": "バリアントマスター",
+        "annual_needs_calculation": "年間必要量計算"
+      }
+    },
+    "annual": {
+      "title": "計画"
+    },
+    "analysis": {
+      "title": "分析",
+      "lplpo": "医薬品使用報告・請求票（LPLPO）"
+    }
+  },
+  "no_filter_selected": "絞り込み条件が選択されていません。",
+  "please_apply_filter": "データがありません。絞り込み条件を適用すると結果が表示されます。",
+  "notification": {
+    "title": "通知",
+    "no_data": "通知はありません。",
+    "more": "もっと見る",
+    "mark_all_as_read": "すべて既読にする",
+    "loading": "読み込み中…",
+    "error": "エラーが発生しました。",
+    "refreshing": "更新中…"
+  },
+  "text_direction": {
+    "label": "文字の方向",
+    "auto": "自動",
+    "ltr": "左から右",
+    "rtl": "右から左"
+  },
+  "username": "ユーザー名",
+  "back_to_home": "ホームに戻る",
+  "total_count": "合計",
+  "role_management": {
+    "title": "役割管理",
+    "placeholder": "全体設定の役割ページ"
+  }
+}

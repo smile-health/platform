@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "温度監視機器の詳細"
+  },
+  "section": {
+    "device_info": {
+      "title": "機器情報"
+    },
+    "operational_details": {
+      "title": "運用の詳細"
+    },
+    "entity": {
+      "title": "機関"
+    },
+    "budget": {
+      "title": "予算"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "運用資産と温度監視機器の関連付け"
+    }
+  },
+  "button": {
+    "more_details": "その他の詳細"
+  },
+  "modal": {
+    "delete_confirmation": "この機器を削除しますか？"
+  },
+  "data": {
+    "asset_name": "資産名",
+    "serial_number": "シリアル番号",
+    "device_status": "機器の状態",
+    "operational_status": "運用状況",
+    "updated_by": "更新者",
+    "updated_at": "更新日時",
+    "created_by": "作成者",
+    "created_at": "作成日時"
+  }
+}

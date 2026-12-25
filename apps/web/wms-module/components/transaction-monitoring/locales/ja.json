@@ -1,0 +1,110 @@
+{
+  "title": {
+    "page": "廃棄物発生量監視ダッシュボード",
+    "month": "月",
+    "province": "州",
+    "regency": "県・市",
+    "total": "廃棄物発生量の合計（{{informationType}}）",
+    "waste_bag_group": "廃棄物区分別の発生量（{{informationType}}）",
+    "waste_bag_characteristic": "廃棄物特性別の発生量（{{informationType}}）",
+    "trend_waste_bag_month": "月別の廃棄物発生量の推移（{{informationType}}）",
+    "characteristic": "廃棄物特性",
+    "by": "{{title}}別の廃棄物発生量（{{informationType}}）",
+    "sort": {
+      "id": "{{type}}IDで並べ替え",
+      "name": "{{type}}名で並べ替え",
+      "title": "{{type}}のタイトルで並べ替え"
+    },
+    "sort_province": "州ID順に並べ替え",
+    "entity": {
+      "main": "機関",
+      "group": "機関の廃棄物区分",
+      "complete": "全機関"
+    }
+  },
+  "description": {
+    "information": "表示される廃棄物発生量は{{title}}別に集計されています。"
+  },
+  "data": {
+    "information_type": {
+      "bag": "袋",
+      "weight": "重量"
+    }
+  },
+  "column": {
+    "province": "州",
+    "regency": "県・市",
+    "activity": "活動",
+    "material": "品目名",
+    "manufacturer": "製造業者名",
+    "vendor": "供給元",
+    "customer": "納入先",
+    "created_at": "作成日時",
+    "transaction_type": "入出庫種別",
+    "unit": "単位",
+    "total": "総発生量",
+    "waste_group": "廃棄物区分",
+    "waste_characteristic": "廃棄物種別 / 区分 / 特性",
+    "projection_waste_bag": "予測発生量（月）",
+    "max_waste_bag": "最大発生量（月）",
+    "gap_waste_bag": "発生量の差",
+    "entity": {
+      "tag": "機関タグ",
+      "id": "機関ID",
+      "name": "機関名"
+    },
+    "batch": {
+      "code": "ロット番号",
+      "expired": "ロット使用期限"
+    },
+    "no": "No."
+  },
+  "filter": {
+    "date_range": {
+      "label": "日付範囲"
+    },
+    "waste_type": {
+      "label": "廃棄物種別",
+      "placeholder": "廃棄物種別を選択"
+    },
+    "waste_group": {
+      "label": "廃棄物区分",
+      "placeholder": "廃棄物区分を選択"
+    },
+    "waste_characteristic": {
+      "label": "廃棄物特性",
+      "placeholder": "廃棄物特性を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "information_type": {
+      "label": "情報種別"
+    }
+  },
+  "all_regions": "全地域",
+  "empty": "データが見つかりません。",
+  "export_as": "{{type}}形式でエクスポート",
+  "last_updated_at": "最終更新日時",
+  "sort": {
+    "asc": "昇順",
+    "desc": "降順"
+  },
+  "information": {
+    "title": "廃棄物発生量監視ダッシュボード",
+    "description": "廃棄物発生量監視ダッシュボードでは、廃棄物発生量データ（発生した廃棄物の量と種類）を、期間、場所、発生源カテゴリー別に、視覚的かつインタラクティブにリアルタイムで表示します。"
+  }
+}

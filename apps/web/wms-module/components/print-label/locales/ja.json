@@ -1,0 +1,174 @@
+{
+  "list": {
+    "list": "ラベル印刷",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "発生源 / 廃棄物特性を検索"
+      },
+      "activity": {
+        "label": "活動",
+        "placeholder": "活動を選択"
+      },
+      "hierarchical": {
+        "label": "階層あり"
+      },
+      "source_type": {
+        "label": "発生源種別",
+        "placeholder": "発生源種別を選択"
+      },
+      "material_type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "material_level": {
+        "label": "品目レベル",
+        "placeholder": "品目レベルを選択",
+        "radio": {
+          "all": "すべて",
+          "active_substance": "製品テンプレート",
+          "trademark": "製品バリアント",
+          "non_hierarchy": "階層なし"
+        }
+      },
+      "program": {
+        "label": "プログラム",
+        "placeholder": "プログラムを選択"
+      },
+      "without_program": "プログラムなし",
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "select": "選択",
+      "source_type": "発生源種別",
+      "waste_source_group": "発生源グループ",
+      "waste_source": "発生源",
+      "waste_classification": "廃棄物分類",
+      "waste_characteristic": "廃棄物特性",
+      "total_label": "ラベル枚数",
+      "updated_at": "更新日時",
+      "updated_by": "更新者",
+      "print": "印刷",
+      "action": "操作"
+    },
+    "options": {
+      "tag": "タグを選択",
+      "type": "種別を選択"
+    },
+    "action": {
+      "activate": {
+        "title": "有効化"
+      },
+      "deactivate": {
+        "title": "無効化"
+      }
+    },
+    "button": {
+      "add": "ラベル印刷を追加"
+    }
+  },
+  "title": {
+    "master_waste": "ラベル印刷",
+    "list": "ラベル印刷一覧",
+    "create": "ラベル印刷を作成",
+    "edit": "ラベル印刷を編集"
+  },
+  "detail": {
+    "title": "廃棄物特性の詳細",
+    "waste_code": "廃棄物コード",
+    "waste_characteristic": "廃棄物特性",
+    "waste_bag_color": "廃棄物袋の色",
+    "use_cold_storage": "保冷設備の使用",
+    "cold_storage_max_processing": "保冷設備での最長処理期間",
+    "temporary_storage_min_processing": "一時保管の最短処理期間",
+    "temporary_storage_max_processing": "一時保管の最長処理期間",
+    "internal_treatment": "内部処理",
+    "third_party_treatment": "外部業者による処理",
+    "vehicle_type": "車両種別",
+    "storage_rule": "保管ルール",
+    "created_at": "作成日時",
+    "created_by": "作成者",
+    "updated_at": "更新日時",
+    "updated_by": "更新者"
+  },
+  "action": {
+    "activate": {
+      "button": "有効化",
+      "confirmation": "この製品を有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "confirmation": "この製品を無効化しますか？"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "製品テンプレート",
+    "trademark": "製品バリアント",
+    "non_hierarchy": "階層なし",
+    "print": "ラベル印刷",
+    "explain_waste_classification": "廃棄物分類の説明"
+  },
+  "form": {
+    "source_type": {
+      "label": "発生源種別",
+      "placeholder": "発生源種別を選択",
+      "validation": {
+        "required": "発生源種別は必須です。"
+      }
+    },
+    "waste_source": {
+      "label": "発生源",
+      "placeholder": "発生源を選択",
+      "validation": {
+        "required": "発生源は必須です。"
+      }
+    },
+    "waste_type": {
+      "label": "廃棄物種別",
+      "placeholder": "廃棄物種別を選択",
+      "validation": {
+        "required": "廃棄物種別は必須です。"
+      }
+    },
+    "waste_group": {
+      "label": "廃棄物区分",
+      "placeholder": "廃棄物区分を選択",
+      "validation": {
+        "required": "廃棄物区分は必須です。"
+      }
+    },
+    "waste_characteristic": {
+      "label": "廃棄物特性",
+      "placeholder": "廃棄物特性を選択",
+      "validation": {
+        "required": "廃棄物特性は必須です。"
+      }
+    },
+    "total_number": {
+      "label": "印刷総数",
+      "placeholder": "印刷総数を入力",
+      "validation": {
+        "required": "総数は必須です。"
+      }
+    }
+  },
+  "scroll_list": {
+    "title": "品目",
+    "description": "先に機関と入出庫種別を選択してください。",
+    "column": {
+      "material_name": "品目名",
+      "available_stock": "利用可能在庫",
+      "current_stock": "現在の在庫"
+    }
+  },
+  "modal": {
+    "confirmation": "確認",
+    "description": "ラベルが印刷されます。見やすい場所に貼ってください。",
+    "copies": "部数"
+  },
+  "message": {
+    "max_characteristics": "一度に印刷できる廃棄物特性は最大{{max}}件です。"
+  }
+}

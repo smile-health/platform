@@ -1,0 +1,150 @@
+{
+  "title": "配布を新規作成",
+  "section": {
+    "detail": "注文の詳細",
+    "material": "{{form}}の品目",
+    "distribution_table": "配布表",
+    "batch": "ロット一覧"
+  },
+  "info": {
+    "confirmation": {
+      "reset": "入力したデータを削除しますか？",
+      "submit": "このデータを保存しますか？"
+    },
+    "material": {
+      "empty": "先に注文の詳細を入力してください。",
+      "available": "チェックボックスをクリックして品目を選択してください。選択した品目は下の配布表に表示されます。"
+    },
+    "empty": {
+      "title": "データがありません。",
+      "description": {
+        "material": "この一覧は現在空です。品目を選択してください。",
+        "stock": "この一覧は現在空です。他の活動から在庫を取得してください。"
+      }
+    },
+    "message": {
+      "new_distribution": "新しい配布"
+    }
+  },
+  "action": {
+    "save": "保存",
+    "remove": "削除",
+    "quantity": {
+      "batch": {
+        "add": "ロット数量",
+        "update": "ロット数量を更新"
+      },
+      "non_batch": {
+        "add": "数量",
+        "update": "数量を更新"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "供給元",
+      "placeholder": "供給元を選択",
+      "validation": {
+        "required": "供給元を選択してください。"
+      }
+    },
+    "customer": {
+      "label": "納入先",
+      "placeholder": "納入先を選択",
+      "validation": {
+        "required": "納入先を選択してください。"
+      }
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択",
+      "info": "この機関で現在有効な活動のみが表示されます。",
+      "other": "他の活動から在庫を取得",
+      "validation": {
+        "required": "活動を選択してください。"
+      }
+    },
+    "date": {
+      "label": "希望納期",
+      "validation": {
+        "invalid": "今日以降の日付を入力してください。"
+      }
+    },
+    "comment": {
+      "label": "コメント",
+      "placeholder": "コメントを入力"
+    },
+    "material": {
+      "search": {
+        "placeholder": "品目を検索"
+      },
+      "add": {
+        "placeholder": "品目を追加"
+      }
+    },
+    "status": {
+      "placeholder": "ステータスを選択"
+    },
+    "order_items": {
+      "validation": {
+        "required": "品目が選択されていません。"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "ロットのデータを入力してください。",
+        "empty": "数量を入力してください。"
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "数量を入力",
+      "validation": {
+        "required": "数量を入力してください。",
+        "min": "数量は0以上で入力してください。",
+        "multiple": "数量は{{value}}の倍数で入力してください。",
+        "max": "利用可能在庫を超える数量は入力できません。"
+      }
+    },
+    "order_stock_status": {
+      "validation": {
+        "required": "品目ステータスを選択してください。"
+      }
+    }
+  },
+  "column": {
+    "material": {
+      "name": "品目名",
+      "info": "品目情報",
+      "status": "品目ステータス"
+    },
+    "selection": "選択",
+    "stock": {
+      "activity": "{{activity}}の在庫",
+      "available": "利用可能在庫合計",
+      "info": "在庫情報"
+    },
+    "batch_info": "ロット情報",
+    "activity": "活動",
+    "quantity": "数量",
+    "action": "操作"
+  },
+  "label": {
+    "activity": "活動",
+    "stock": {
+      "on_hand": "現在庫",
+      "available": "利用可能在庫",
+      "from_activity": "在庫元の活動"
+    },
+    "batch_code": "ロット番号",
+    "manufacturer": "製造業者",
+    "allocated": "引当済み",
+    "date": {
+      "expired": "使用期限",
+      "production": "製造日"
+    },
+    "material_batch": {
+      "valid": "品目ロット",
+      "expired": "期限切れの品目ロット"
+    }
+  }
+}

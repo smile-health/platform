@@ -1,0 +1,349 @@
+{
+  "list": {
+    "title": "品目設定",
+    "tab": {
+      "list": "機関一覧",
+      "create": "機関を追加"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "品目を検索"
+      },
+      "activity": {
+        "label": "活動",
+        "placeholder": "活動を選択"
+      },
+      "hierarchical": {
+        "label": "階層あり"
+      },
+      "material_type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "material_level": {
+        "label": "品目レベル",
+        "placeholder": "品目レベルを選択",
+        "radio": {
+          "all": "すべて",
+          "active_substance": "製品テンプレート",
+          "trademark": "製品バリアント",
+          "non_hierarchy": "階層なし"
+        }
+      },
+      "program": {
+        "label": "プログラム",
+        "placeholder": "プログラムを選択"
+      },
+      "without_program": "プログラムなし",
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "material_name": "品目名",
+      "material_type": "品目種別",
+      "material_subtype": "品目サブ種別",
+      "updated_by": "更新者",
+      "managed_by_batch": "ロット管理対象ですか？",
+      "activity_name": "活動名",
+      "min_temperature": "最低温度",
+      "max_temperature": "最高温度",
+      "action": "操作",
+      "material_level": {
+        "label": "品目レベル",
+        "kfa_93": "製品バリアント",
+        "kfa_92": "製品テンプレート",
+        "non_hierarchy": "階層なし"
+      }
+    },
+    "options": {
+      "tag": "タグを選択",
+      "type": "種別を選択"
+    },
+    "action": {
+      "activate": {
+        "title": "有効化"
+      },
+      "deactivate": {
+        "title": "無効化"
+      }
+    },
+    "button": {
+      "add": "品目を追加"
+    }
+  },
+  "title": {
+    "material": "品目",
+    "list": "品目一覧",
+    "create": "品目を追加",
+    "edit": "品目を編集"
+  },
+  "detail": {
+    "title": "品目詳細",
+    "active_substance": "製品テンプレート",
+    "active_substance_and_strength": "製品テンプレート",
+    "trademark": "製品バリアント",
+    "packaging": "包装",
+    "name": "品目名",
+    "level": "品目レベル",
+    "description": "説明",
+    "code": "品目コード",
+    "kfa_92_code": "製品テンプレートコード",
+    "kfa_93_code": "製品バリアントコード",
+    "unit": {
+      "consumption": "使用単位",
+      "distribution": "配布単位",
+      "distribution_pieces": "配布単位あたりの使用単位数"
+    },
+    "retail": {
+      "price_min": "最低小売価格",
+      "price_max": "最高小売価格",
+      "validation": {
+        "max_greater_min": "最高小売価格は最低小売価格以上にしてください。",
+        "min_greater_max": "最低小売価格は最高小売価格以下にしてください。"
+      }
+    },
+    "temperature": {
+      "sensitive": "温度管理が必要",
+      "min": "最低温度",
+      "max": "最高温度",
+      "validation": {
+        "max_greater_min": "最高温度は最低温度以上にしてください。",
+        "min_greater_max": "最低温度は最高温度以下にしてください。"
+      }
+    },
+    "batch": "ロット管理",
+    "manufacture": "製造業者",
+    "manufactured": "製造業者",
+    "activity": "活動",
+    "material": {
+      "type": "品目種別",
+      "subtype": "品目サブ種別",
+      "companion": "付随品目",
+      "vaccine": "ワクチン品目",
+      "sequence": "接種順序が必要"
+    },
+    "patient": "患者",
+    "stock": {
+      "adjust": "在庫の追加・減少可",
+      "entity": "在庫の追加・減少が可能な機関",
+      "role": "在庫の追加・減少が可能な役割"
+    },
+    "so_required": "棚卸必須"
+  },
+  "action": {
+    "activate": {
+      "button": "有効化",
+      "confirmation": "この製品を有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "confirmation": "この製品を無効化しますか？"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "製品テンプレート",
+    "trademark": "製品バリアント",
+    "non_hierarchy": "階層なし"
+  },
+  "form": {
+    "title": "品目情報",
+    "global_info": "共通情報",
+    "material_name": {
+      "label": "品目名",
+      "placeholder": "品目名",
+      "validation": {
+        "required": "品目名は必須です。"
+      }
+    },
+    "hierarchical": {
+      "label": "分類方法",
+      "placeholder": "分類方法",
+      "option": {
+        "yes": "KFA",
+        "no": "分類なし"
+      },
+      "validation": {
+        "required": "分類方法は必須です。"
+      }
+    },
+    "material_level": {
+      "label": "品目レベル",
+      "placeholder": "品目レベル",
+      "validation": {
+        "required": "品目レベルは必須です。"
+      },
+      "radio": {
+        "active_substance": "製品テンプレート",
+        "trademark": "製品バリアント"
+      }
+    },
+    "material_active_substance": {
+      "label": "品目の製品テンプレート",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "品目の製品テンプレートは必須です。"
+      }
+    },
+    "kfa_93_code": {
+      "label": "製品バリアントコード",
+      "placeholder": "例：93766587",
+      "validation": {
+        "required": "製品バリアントコードは必須です。"
+      }
+    },
+    "kfa_92_code": {
+      "label": "製品テンプレートコード",
+      "placeholder": "例：92766587",
+      "validation": {
+        "required": "製品テンプレートコードは必須です。"
+      }
+    },
+    "material_code": {
+      "label": "品目コード",
+      "placeholder": "例：123ABC",
+      "validation": {
+        "required": "品目コードは必須です。"
+      }
+    },
+    "unit_of_consumption": {
+      "label": "使用単位",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "使用単位は必須です。"
+      }
+    },
+    "unit_of_distribution": {
+      "label": "配布単位",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "配布単位は必須です。"
+      }
+    },
+    "number_of_unit_consumption_per_unit_distribution": {
+      "label": "配布単位あたりの使用単位数",
+      "placeholder": "例：1",
+      "validation": {
+        "required": "配布単位あたりの使用単位数は必須です。"
+      }
+    },
+    "minimum_retail_price": {
+      "label": "最低小売価格",
+      "placeholder": "例：1000",
+      "validation": {
+        "required": "最低小売価格は必須です。"
+      }
+    },
+    "maximum_retail_price": {
+      "label": "最高小売価格",
+      "placeholder": "例：5000",
+      "validation": {
+        "required": "最高小売価格は必須です。"
+      }
+    },
+    "temperature_sensitive": {
+      "label": "温度管理が必要",
+      "placeholder": "温度管理が必要",
+      "validation": {
+        "required": "温度管理の要否は必須です。"
+      }
+    },
+    "minimum_temperature": {
+      "label": "最低温度",
+      "placeholder": "例：5",
+      "validation": {
+        "numeric": "最低温度は数字のみで入力してください。"
+      }
+    },
+    "maximum_temperature": {
+      "label": "最高温度",
+      "placeholder": "例：15",
+      "validation": {
+        "numeric": "最高温度は数字のみで入力してください。",
+        "diff": "最高温度は最低温度より高くしてください。"
+      }
+    },
+    "material_type": {
+      "label": "品目種別",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "品目種別は必須です。"
+      }
+    },
+    "material_subtype": {
+      "label": "品目サブ種別",
+      "placeholder": "品目サブ種別を選択"
+    },
+    "managed_by_batch": {
+      "label": "ロット管理対象ですか？",
+      "placeholder": "ロット管理"
+    },
+    "description": {
+      "label": "説明",
+      "placeholder": "説明",
+      "validation": {
+        "required": "品目の説明は必須です。"
+      }
+    },
+    "manufacture": {
+      "label": "製造業者",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "製造業者は必須です。"
+      }
+    },
+    "activity": {
+      "label": "活動",
+      "description": "患者データが必要な活動には、「順序」オプションが表示されます。",
+      "placeholder": "活動を検索",
+      "is_sequence": "順序",
+      "requires_patient_data": "患者データが必要",
+      "validation": {
+        "required": "活動を選択してください。"
+      },
+      "error": {
+        "not_found": "活動が見つかりません。"
+      }
+    },
+    "companion_material": {
+      "label": "付随品目",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "付随品目は必須です。"
+      }
+    },
+    "add_remove_stock": {
+      "label": "在庫の追加・減少",
+      "validation": {
+        "required": "在庫の追加・減少は必須です。"
+      }
+    },
+    "entity_type": {
+      "label": "機関種別",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "機関種別は必須です。"
+      }
+    },
+    "role": {
+      "label": "役割を選択",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "役割を選択してください。"
+      }
+    },
+    "so_required": {
+      "label": "棚卸必須"
+    }
+  },
+  "scroll_list": {
+    "title": "品目",
+    "description": "先に機関と入出庫種別を選択してください。",
+    "column": {
+      "material_name": "品目名",
+      "available_stock": "利用可能在庫",
+      "current_stock": "現在の在庫"
+    }
+  }
+}

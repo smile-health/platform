@@ -1,0 +1,246 @@
+{
+  "title": "年間必要量計算",
+  "meta": "SMILE | 年間必要量計算",
+  "list": {
+    "title": "年間必要量計算一覧",
+    "create": "必要量計算を作成",
+    "min_max": {
+      "status_activation": "最小・最大の有効化状況",
+      "status_min_max": "最小・最大ステータス",
+      "activated": "有効化済み",
+      "not_yet_activated": "未有効化",
+      "district_min_max_activation": "県・市の最小・最大の有効化",
+      "item_selected": "{{value}}件選択中",
+      "activate_selected_item": "選択項目を有効化",
+      "already_activated": "有効化済み",
+      "toast": {
+        "description": "{{province}}の州の最小・最大を有効化しますか？",
+        "success": "最小・最大を有効化しました。"
+      }
+    },
+    "min_max_level": {
+      "province": "州レベル：",
+      "district": "県・市レベル："
+    },
+    "activate": "有効化",
+    "filter": {
+      "program_plan": {
+        "label": "プログラム計画",
+        "placeholder": "プログラム計画を選択"
+      },
+      "status": {
+        "placeholder": "ステータスを選択"
+      }
+    },
+    "column": {
+      "program_plan": "プログラム計画",
+      "city_district": "県・市",
+      "approval_status": "承認ステータス",
+      "min_max_status": "最小・最大ステータス"
+    },
+    "action": {
+      "review_entry": "入力内容を確認",
+      "continue_calculation": "計算を続ける",
+      "correct_data": "データを調整"
+    },
+    "empty": {
+      "title": "絞り込み条件が選択されていません。",
+      "description": "データがありません。絞り込み条件を適用すると結果が表示されます。"
+    },
+    "status": {
+      "approved": "承認済み",
+      "desk": "審査中",
+      "draft": "下書き",
+      "revision": "要修正"
+    }
+  },
+  "detail": {
+    "title": "年間必要量計算の詳細",
+    "meta": "SMILE | 年間必要量計算の詳細",
+    "section": {
+      "area_program_plan": "地域とプログラム計画",
+      "population_adjustment": "人口の調整",
+      "define_ip": "県・市の使用指数を設定",
+      "result": "必要量の計算結果"
+    },
+    "export": {
+      "toast": {
+        "success": "必要量の計算結果をエクスポートしました。"
+      }
+    }
+  },
+  "table_title": {
+    "needs_calculation": "必要量計算表",
+    "material_list": "品目一覧",
+    "health_care_list": "保健医療施設一覧"
+  },
+  "status": {
+    "draft": "下書き",
+    "desk": "審査中",
+    "revision": "要修正",
+    "approved": "承認済み"
+  },
+  "create": {
+    "title": "年間必要量計算を作成",
+    "meta": "SMILE | 年間必要量計算を作成",
+    "step": "ステップ",
+    "stepper": {
+      "step_3": [
+        "人口の調整",
+        "県・市の使用指数を設定",
+        "必要量の計算結果"
+      ],
+      "step_4": [
+        "地域とプログラム計画",
+        "人口の調整",
+        "県・市の使用指数を設定",
+        "必要量の計算結果"
+      ]
+    },
+    "form": {
+      "area_program_plan": {
+        "program_plan": {
+          "label": "プログラム計画",
+          "placeholder": "プログラム計画を選択"
+        }
+      },
+      "adjustment": "調整",
+      "column": [
+        "保健センター名",
+        "人口の調整",
+        "最終更新者",
+        "割合",
+        "数量（Pusdatin）",
+        "数量の調整"
+      ],
+      "info_correction": "対象グループ{{total}}件中{{filled}}件を保存済み",
+      "info_data_column": {
+        "all_approved": "すべて承認済み",
+        "approved": "承認済み：{{value}}",
+        "revision": "要修正：{{value}}",
+        "revised": "対象グループ{{revision}}件中{{revised}}件を修正済み"
+      },
+      "button": {
+        "process": "処理",
+        "correction": "調整を追加",
+        "update_correction": "調整を更新",
+        "fix": "修正",
+        "update": "更新"
+      },
+      "status": {
+        "placeholder": "ステータスを選択"
+      },
+      "drawer_correction_data": {
+        "title": "調整データを追加",
+        "preview_title": "人口の調整をプレビュー",
+        "health_care_list": "保健センター（Puskesmas）一覧",
+        "health_care_name": "保健センター名",
+        "column": [
+          "対象グループ",
+          "割合",
+          "数量（Pusdatin）",
+          "数量の調整"
+        ],
+        "qty_correction": {
+          "placeholder": "数量を入力"
+        },
+        "button": {
+          "preview": "プレビュー",
+          "save_and_next": "保存して次へ"
+        },
+        "revision": "修正"
+      },
+      "district_ip": {
+        "column": {
+          "material_name": "品目名",
+          "activity": "活動",
+          "target_group": "対象グループ",
+          "national_ip": "全国使用指数",
+          "district_ip": "県・市の使用指数",
+          "data_status": "データの状態",
+          "latest_updated_by": "最終更新者"
+        },
+        "drawer": {
+          "title": "県・市の使用指数を変更",
+          "approve_all": "すべて承認",
+          "revise_all": "すべて要修正",
+          "see_calculation_result": "計算結果を見る"
+        },
+        "validation": {
+          "district_ip": "県・市の使用指数はSKUを超えられません。"
+        }
+      },
+      "calculation_result": {
+        "column": {
+          "health_care_name": "保健センター名",
+          "one_year": "1年",
+          "one_month": "1か月",
+          "one_week": "1週間",
+          "monthly_distribution": "月次配布",
+          "latest_updated_by": "最終更新者",
+          "month": "月",
+          "quantity": "数量",
+          "updated_by": "更新者",
+          "needs": "{{material}} - {{activity}}の必要量",
+          "needs_empty": "必要量"
+        },
+        "dose": "回分",
+        "dose_distribution": "1か月あたり{{dose}}回分",
+        "activity": {
+          "label": "活動",
+          "placeholder": "活動を選択"
+        },
+        "material": {
+          "label": "品目",
+          "placeholder": "品目を選択"
+        },
+        "health_care": {
+          "label": "保健センター（Puskesmas）名",
+          "placeholder": "保健センター（Puskesmas）を選択"
+        },
+        "drawer": {
+          "title": "月次配布の詳細"
+        },
+        "confirmation": {
+          "description": {
+            "submit": "この計算を完了しますか？",
+            "review": {
+              "approved": "すべてのデータを承認して、この審査を完了しますか？",
+              "revised": "一部のデータの修正を依頼して、この審査を完了しますか？"
+            },
+            "revision": "この修正を完了しますか？"
+          }
+        },
+        "information": {
+          "title": "必要量計算"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "年間必要量計算を作成しました。",
+        "update": "年間必要量計算を更新しました。",
+        "create_population": "人口の調整を作成しました。",
+        "update_population": "人口の調整を更新しました。",
+        "create_district_ip": "県・市の使用指数を作成しました。",
+        "update_district_ip": "県・市の使用指数を更新しました。",
+        "update_status": "年間必要量計算のステータスを更新しました。"
+      }
+    }
+  },
+  "review": {
+    "title": "年間必要量計算の審査",
+    "meta": "SMILE | 年間必要量計算の審査"
+  },
+  "revision": {
+    "title": "必要量計算データの調整",
+    "meta": "SMILE | 必要量計算データの調整"
+  },
+  "information": {
+    "description": {
+      "column": "<h6 class=\"ui-text-base ui-font-bold\">列の説明</h6><ul class=\"ui-list-disc ui-ml-4\"><li><b>1年：</b><div>1年間に必要な品目の総量を示します。すべての対象グループの必要量を合計した値です。</div></li><li><b>1か月：</b><div>品目の月平均必要量を示します。この値は参考情報であり、年間必要量を逆算する根拠として使用しないでください。</div></li><li><b>1週間：</b><div>品目の週平均必要量を示します。この値は参考情報であり、年間必要量を逆算する根拠として使用しないでください。</div></li><li><b>最小：</b><div>在庫切れを防ぐため、物流管理の方針に基づいて各機関レベルで確保すべき最小在庫を示します。</div></li><li><b>最大：</b><div>物流管理の方針に基づいて各機関レベルで確保すべき最大在庫を示します。</div></li><li><b>月次配布：</b><div>品目の必要量の月別内訳を表示します。詳しい情報は「詳細」ボタンから確認できます。</div></li></ul>",
+      "formula": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">品目種別ごとの年間必要量の計算式</h6><ol style=\"list-style: decimal\" class=\"ui-ml-4\"><li class=\"ui-font-bold\"><b>ワクチン</b><ol style=\"list-style: lower-alpha\" class=\"ui-font-normal ui-ml-4\"><li>バイアルの必要量<div>必要なバイアル数は次の式で計算します：（人口 × 目標接種率 × 接種回数）÷ ワクチン接種指数</div></li><li>回分の必要量<div>必要な回分数は次の式で計算します：必要バイアル数 × 1バイアルあたりの回分数</div></li></ol></div></li><li class=\"ui-font-bold\"><b>溶解液</b><div class=\"ui-font-normal\">溶解液の必要量は次の式で計算します：ワクチンの必要バイアル数 × 比率 × 1バイアルあたりの回分数</div></li><li class=\"ui-font-bold\"><b>ワクチンバイアルセット（スポイト）</b><div class=\"ui-font-normal\">ワクチンバイアルセットの必要量は次の式で計算します：ワクチンの必要バイアル数 × 比率</div></li><li class=\"ui-font-bold\"><b>注射器材</b><div class=\"ui-font-normal\">注射器材の必要量は次の式で計算します：ワクチンの必要バイアル数 × 比率 × 使用指数</div></li><li class=\"ui-font-bold\"><b>セーフティボックス</b><div class=\"ui-font-normal\">セーフティボックスの必要量は次の式で計算します：注射器の必要量 × 比率</div></li></ol>",
+      "note": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">備考</h6><ul class=\"ui-list-disc ui-ml-4\"><li>最小・最大の値は、年間を通じて使用するサブプログラムの品目にのみ適用されます。</li></ul>"
+    }
+  }
+}

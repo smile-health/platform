@@ -1,0 +1,62 @@
+{
+  "title": {
+    "settings": "プロトコル",
+    "search": "プロトコルを検索"
+  },
+  "column": {
+    "name": "プロトコル名"
+  },
+  "action": {
+    "configure": {
+      "button": "詳細と設定"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "success": "プロトコルを無効化しました。"
+    },
+    "activate": {
+      "button": "有効化",
+      "success": "プロトコルを有効化しました。"
+    }
+  },
+  "detail": {
+    "title": "プロトコル詳細",
+    "material_activity": {
+      "title": "品目・活動管理",
+      "search": "品目名",
+      "relation": {
+        "add": {
+          "button": "関連付けを追加",
+          "success": "関連を追加しました。"
+        },
+        "material": {
+          "label": "品目",
+          "placeholder": "品目を選択"
+        },
+        "activity": {
+          "label": "活動",
+          "placeholder": "活動を選択"
+        },
+        "confirmation": {
+          "cancel": {
+            "title": "品目と活動の関連付けをキャンセルしますか？",
+            "description": "キャンセルすると変更内容は失われます。続行しますか？"
+          },
+          "delete": {
+            "title": "確認",
+            "description": "この品目を削除しますか？",
+            "success": "品目を削除しました。"
+          },
+          "deactivate": {
+            "title": "確認",
+            "description": "このプロトコルを無効化しますか？"
+          },
+          "activate": {
+            "title": "確認",
+            "description": "このプロトコルを有効化しますか？"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "title": {
+    "index": "ユーザー設定",
+    "add": "ユーザーを追加",
+    "edit": "ユーザーを編集",
+    "list": {
+      "index": "ユーザー一覧",
+      "management": "ユーザー設定"
+    },
+    "user": "ユーザー",
+    "detail": "ユーザーの詳細",
+    "main": "基本情報",
+    "additional": "追加情報",
+    "status": "ユーザーステータス",
+    "change_history": "変更履歴",
+    "log": "ユーザー活動情報",
+    "entity": "機関情報"
+  },
+  "column": {
+    "username": "ユーザー名",
+    "fullname": "氏名",
+    "role": "役割",
+    "firstname": "名",
+    "lastname": "姓",
+    "location": "場所",
+    "entity": {
+      "index": "機関",
+      "name": "機関名",
+      "address": "機関の住所"
+    },
+    "mobile_phone": "電話番号",
+    "birthdate": "生年月日",
+    "gender": "性別",
+    "last": {
+      "login": "最終ログイン",
+      "device": "最終利用端末"
+    },
+    "status": "ステータス",
+    "action": "操作"
+  },
+  "form": {
+    "name": {
+      "placeholder": "ユーザー名、名、姓で検索",
+      "label": "検索"
+    },
+    "role": {
+      "label": "役割",
+      "placeholder": "役割を選択",
+      "validation": {
+        "required": "役割を選択してください。"
+      }
+    },
+    "wms_role": {
+      "label": "WMSの役割",
+      "placeholder": "WMSの役割を選択",
+      "validation": {
+        "required": "WMSの役割を選択してください。"
+      }
+    },
+    "primary_vendor": {
+      "label": "主要供給元",
+      "placeholder": "主要供給元を選択"
+    },
+    "date": {
+      "label": "日付"
+    },
+    "username": {
+      "label": "ユーザー名",
+      "placeholder": "ユーザー名を入力",
+      "validation": {
+        "required": "ユーザー名を入力してください。",
+        "invalid": "ユーザー名に使用できるのは、英字、数字、ピリオド、アンダースコアのみです。"
+      }
+    },
+    "firstname": {
+      "label": "名",
+      "placeholder": "名を入力",
+      "validation": {
+        "required": "名を入力してください。"
+      }
+    },
+    "lastname": {
+      "label": "姓",
+      "placeholder": "姓を入力"
+    },
+    "email": {
+      "placeholder": "メールアドレスを入力",
+      "validation": {
+        "required": "メールアドレスを入力してください。",
+        "invalid": "メールアドレスの形式が正しくありません。"
+      },
+      "daily_recap_email": "日次まとめメールを受け取る"
+    },
+    "password": {
+      "label": "パスワード",
+      "placeholder": "パスワードを入力",
+      "validation": {
+        "required": "パスワードを入力してください。",
+        "invalid": "パスワードには、英大文字、英小文字、数字、記号をそれぞれ1文字以上含めてください。"
+      }
+    },
+    "password_confirmation": {
+      "label": "パスワード（確認）",
+      "placeholder": "確認用パスワードを入力",
+      "validation": {
+        "required": "確認用パスワードを入力してください。",
+        "match": "パスワードが一致しません。"
+      }
+    },
+    "manufacturer": {
+      "label": "製造業者/IoTベンダー",
+      "placeholder": "製造業者/IoTベンダーを選択",
+      "validation": {
+        "required": "製造業者/IoTベンダーを選択してください。"
+      }
+    },
+    "address": {
+      "label": "住所",
+      "placeholder": "住所を入力",
+      "other_label": "場所"
+    },
+    "mobile_phone": {
+      "label": "携帯電話番号",
+      "placeholder": "携帯電話番号を入力"
+    },
+    "birthdate": {
+      "label": "生年月日",
+      "placeholder": "生年月日を入力"
+    },
+    "gender": {
+      "label": "性別",
+      "male": "男性",
+      "female": "女性",
+      "validation": {
+        "required": "性別を選択してください。"
+      }
+    },
+    "view_only": {
+      "label": "閲覧のみ",
+      "disabled_information": "スーパー管理者には「閲覧のみ」を設定できません。"
+    },
+    "entity": {
+      "program": "ワークスペースは機関を選択すると利用できます。",
+      "validation": {
+        "required": "機関を選択してください。"
+      }
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "question": "これを有効化しますか？"
+    },
+    "deactivate": {
+      "question": "これを無効化しますか？",
+      "description": "このユーザーはSMILEにアクセスできなくなります。"
+    }
+  },
+  "action": {
+    "see_changes": "変更内容を見る"
+  },
+  "history": {
+    "information": "件の情報を更新",
+    "add": "追加",
+    "changed": "変更後",
+    "removed": "削除",
+    "password": "パスワードは{{date}}に更新されました。"
+  }
+}

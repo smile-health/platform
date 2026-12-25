@@ -1,0 +1,407 @@
+{
+  "title": {
+    "request": "注文の詳細",
+    "distribution": "配布の詳細",
+    "return": "返品の詳細",
+    "central_distribution": "中央配布の詳細",
+    "relocation": "移管注文の詳細",
+    "allocate_request": "注文の引当",
+    "allocate_relocation": "移管の引当",
+    "receive_order": "注文を受領",
+    "receive_distribution": "配布を受領",
+    "receive_return": "返品を受領",
+    "receive_central_distribution": "中央配布を受領",
+    "receive_relocation": "移管を受領"
+  },
+  "order_status": {
+    "title": "注文ステータス"
+  },
+  "customer": {
+    "title": "納入先"
+  },
+  "vendor": {
+    "title": "供給元"
+  },
+  "details": {
+    "title": "詳細"
+  },
+  "comment": {
+    "title": "コメント"
+  },
+  "history": {
+    "title": "注文履歴"
+  },
+  "modal": {
+    "hierarchy": {
+      "button": {
+        "show": "ロット数量を表示",
+        "hide": "ロット数量を非表示"
+      }
+    },
+    "add_item": {
+      "title": "品目を追加",
+      "empty_data_title": "データがありません。",
+      "empty_data_desc": "この一覧は現在空です。先に品目を選択してください。"
+    },
+    "edit_item": {
+      "title": "品目を編集"
+    },
+    "cancel_order": {
+      "title": "注文をキャンセル"
+    },
+    "validate_order": {
+      "title": "注文を検証"
+    },
+    "confirm_order": {
+      "title": "注文を確認",
+      "trademark_popup": {
+        "title": "製品バリアント",
+        "button": {
+          "save": "保存"
+        }
+      },
+      "product_template": "製品テンプレート"
+    },
+    "cancel_confirmation": {
+      "title": "確認を取り消す",
+      "description": "続行すると確認が取り消され、注文は処理待ちに戻ります。",
+      "submit_button": "はい、確認を取り消します。"
+    },
+    "allocate": {
+      "title_batch": "ロットを引当",
+      "title_non_batch": "数量を追加",
+      "add_stock_from_other_activity": "他の活動から在庫を取得"
+    },
+    "quantity_detail": {
+      "title": "数量の詳細",
+      "title_hierarchy": "製品バリアントの数量の詳細"
+    },
+    "ship_order": {
+      "title": "注文を出荷"
+    },
+    "order_history_detail": {
+      "title": "注文履歴の詳細"
+    },
+    "input_qty": "数量を入力"
+  },
+  "drawer": {
+    "hierarchy": {
+      "allocate": {
+        "button": {
+          "add_trademark": "製品バリアント"
+        }
+      }
+    },
+    "validate_order": {
+      "title": "注文を検証"
+    },
+    "confirm_order": {
+      "title": "注文を確認"
+    },
+    "allocate": {
+      "title": "注文の引当"
+    },
+    "batch_list": {
+      "title": "製品バリアント"
+    }
+  },
+  "info": {
+    "receive": "品目の数量やロット番号が一致しない場合は、受領をクリックせず、ヘルプデスクに報告してください。"
+  },
+  "data": {
+    "customer_name": "納入先名",
+    "address": "住所",
+    "required_by_date": "希望納期",
+    "vendor_name": "供給元名",
+    "delivery_number": "納品書（DO）番号",
+    "do_number": "納品書（DO）番号",
+    "request_number": "注文番号",
+    "distribution_number": "配布番号",
+    "return_number": "返品番号",
+    "central_distribution_number": "中央配布番号",
+    "relocation_number": "移管注文番号",
+    "activity": "活動",
+    "stock_from_activity": "在庫元の活動",
+    "delivery_type": "出荷種別",
+    "contract_number": "契約番号",
+    "created_by": "作成者",
+    "created_at": "作成日時",
+    "release_date": "リリース日",
+    "actual_shipment_date": "実際の出荷日",
+    "actual_receipt_date": "実際の受領日",
+    "submit_comment": "コメントを送信",
+    "status_at_posting": "投稿時のステータス",
+    "batch_code": "ロット番号",
+    "expired_date": "使用期限",
+    "service_type": "サービス種別",
+    "quantity": "数量"
+  },
+  "button": {
+    "letter_report": "注文書",
+    "var_report": "受領報告書",
+    "batch_note": "引当票",
+    "sbbk": "出庫伝票（SBBK）",
+    "confirmation_note": "確認票",
+    "view_shipment_detail": "出荷の詳細を見る",
+    "cancel_order": "注文をキャンセル",
+    "cancel_confirmation": "確認を取り消す",
+    "allocate": "引当",
+    "ship_order": "注文を出荷",
+    "confirm_order": "注文を確認",
+    "receive": "受領を送信",
+    "receive_order": "注文を受領",
+    "submit_comment": "コメントを送信",
+    "submit_validation": "検証を送信",
+    "submit_confirmation": "確認を送信",
+    "submit_allocation": "引当を送信",
+    "quantity": "数量",
+    "batch_quantity": "ロット数量",
+    "update_quantity": "数量を更新",
+    "update_batch_quantity": "ロット数量を更新",
+    "validate": "検証",
+    "copy_history": "履歴をコピー",
+    "update_product_variant": "製品バリアントを更新"
+  },
+  "table": {
+    "title": {
+      "item": "注文品目"
+    },
+    "column": {
+      "si_number": "番号",
+      "material_name": "品目",
+      "product_variant": "製品バリアント",
+      "ordered": "注文数",
+      "validated": "検証済み",
+      "confirmed": "確認済み",
+      "allocated": "引当済み",
+      "shipped": "出荷済み",
+      "received": "受領済み",
+      "total_available_stock": "利用可能在庫合計",
+      "available_stock": "利用可能在庫",
+      "available_stock_at": "{{ name }}の利用可能在庫",
+      "stock_on_hand": "現在庫",
+      "allocation": "引当",
+      "batch_info": "ロット情報",
+      "batch_detail": "ロットの詳細",
+      "activity": "活動",
+      "quantity": "数量",
+      "total_quantity": "合計数量",
+      "material_status": "品目ステータス",
+      "reason": "理由",
+      "trademark_material": "製品バリアント"
+    },
+    "trademark": {
+      "batch": {
+        "production_date": "製造日：{{ date }}",
+        "expired_date": "使用期限：{{ date }}",
+        "manufacturer": "製造業者：{{ name }}"
+      },
+      "column": {
+        "received_qty": {
+          "placeholder": "例：100",
+          "validation": {
+            "multiply": "数量は{{value}}の倍数で入力してください。"
+          }
+        },
+        "allocated_qty": {
+          "placeholder": "例：100",
+          "validation": {
+            "multiply": "数量は{{value}}の倍数で入力してください。",
+            "less_than": "数量は{{value}}より小さい値を入力してください。"
+          }
+        },
+        "batch_from": "ロットの取得元",
+        "non_batch": "ロットなしの取得元",
+        "material_active_substance": "製品テンプレート品目",
+        "stock_on_hand_at": "{{ name }}の現在庫",
+        "available_stock_at": "{{ name }}の利用可能在庫",
+        "activity_name": "活動：{{ activity_name }}",
+        "material_name": "品目：{{ material_name }}"
+      },
+      "validation": {
+        "min_qty": "数量を1つ以上入力してください。",
+        "required": "数量を入力してください。"
+      },
+      "button": {
+        "close": "閉じる",
+        "save": "保存"
+      }
+    },
+    "view_product_variant": "製品バリアントを見る",
+    "product_variant": "製品バリアント",
+    "enter_product_variant_qty": "製品バリアントの数量を入力"
+  },
+  "form": {
+    "allocated_qty": {
+      "validation": {
+        "less_than": "数量は{{value}}より小さい値を入力してください。",
+        "multiply": "数量は{{value}}の倍数で入力してください。",
+        "total_must_same_as_confirmed_qty": "引当数量の合計は確認済み数量（{{value}}）と一致する必要があります。"
+      }
+    },
+    "received_qty": {
+      "placeholder": "例：100",
+      "validation": {
+        "multiply": "数量は{{value}}の倍数で入力してください。"
+      }
+    },
+    "material": {
+      "label": "品目を追加",
+      "placeholder": "品目を選択",
+      "validation": {
+        "required": "品目を選択してください。"
+      }
+    },
+    "letter_number": {
+      "label": "文書番号",
+      "placeholder": "文書番号を入力",
+      "validation": {
+        "required": "文書番号を入力してください。"
+      }
+    },
+    "comment": {
+      "label": "コメント",
+      "placeholder": "コメントを入力",
+      "validation": {
+        "required": "コメントを入力してください。"
+      }
+    },
+    "ordered_qty": {
+      "label": "注文数量",
+      "placeholder": "注文数量を入力",
+      "helper": "推奨数量",
+      "validation": {
+        "zero": "数量は0より大きい値を入力してください。",
+        "required": "注文数量を入力してください。",
+        "multiply": "数量は{{value}}の倍数で入力してください。",
+        "must_lesser_than_vendor_stock": "数量は供給元の在庫{{value}}を超えることはできません。"
+      },
+      "button": {
+        "update_trademark_material": "製品バリアントを更新",
+        "add_trademark_material": "製品バリアント"
+      }
+    },
+    "reason": {
+      "label": "理由",
+      "placeholder": "理由を選択",
+      "validation": {
+        "required": "理由を入力してください。"
+      }
+    },
+    "other_reason": {
+      "label": "その他の理由",
+      "placeholder": "その他の理由を入力",
+      "validation": {
+        "required": "その他の理由を入力してください。"
+      }
+    },
+    "validated_qty": {
+      "placeholder": "数量を入力",
+      "validation": {
+        "required": "数量を入力してください。",
+        "multiply": "数量は{{value}}の倍数で入力してください。",
+        "max": "利用可能在庫を超える数量は入力できません。"
+      }
+    },
+    "confirmed_qty": {
+      "placeholder": "数量を入力",
+      "validation": {
+        "required": "数量を入力してください。",
+        "multiply": "数量は{{value}}の倍数で入力してください。",
+        "max": "利用可能在庫を超える数量は入力できません。"
+      }
+    },
+    "receive_qty": {
+      "placeholder": "数量を入力",
+      "validation": {
+        "required": "数量を入力してください。",
+        "equal": "数量は出荷数量（{{ value }}）と一致する必要があります。"
+      }
+    },
+    "material_status": {
+      "label": "品目ステータス",
+      "placeholder": "ステータスを選択"
+    },
+    "allocations": {
+      "validation": {
+        "at_least_one": "引当を1件以上入力してください。",
+        "is_match_with_confirmed_qty": "引当が一致しません。"
+      }
+    },
+    "sales_ref": {
+      "label": "参照番号",
+      "placeholder": "参照番号を入力",
+      "validation": {
+        "required": "参照番号を入力してください。"
+      }
+    },
+    "estimated_date": {
+      "label": "到着予定日",
+      "placeholder": "到着予定日を入力",
+      "validation": {
+        "required": "到着予定日を入力してください。"
+      }
+    },
+    "taken_by_customer": {
+      "label": "納入先による引き取り？",
+      "validation": {
+        "required": "納入先による引き取りの有無を選択してください。"
+      }
+    },
+    "actual_shipment_date": {
+      "label": "実際の出荷日",
+      "placeholder": "実際の出荷日を入力",
+      "validation": {
+        "required": "実際の出荷日を入力してください。",
+        "max": "実際の出荷日は今日以前の日付を入力してください。"
+      }
+    },
+    "received_date": {
+      "label": "受領日",
+      "placeholder": "受領日を入力",
+      "validation": {
+        "required": "受領日を入力してください。",
+        "format": "受領日の形式が正しくありません。",
+        "future_date": "受領日は今日以前の日付を入力してください。",
+        "past_date": "選択した日付が実際の出荷日から離れすぎています。"
+      }
+    }
+  },
+  "text": {
+    "zero_stock": "在庫ゼロ"
+  },
+  "message": {
+    "add_item_success": "品目を追加しました。",
+    "add_item_failed": "品目を追加できませんでした。",
+    "edit_item_success": "注文を編集しました。",
+    "edit_item_failed": "注文を編集できませんでした。",
+    "comment_success": "コメントを送信しました。",
+    "comment_failed": "コメントの送信中にエラーが発生しました。",
+    "cancel_order_success": "注文をキャンセルしました。",
+    "cancel_order_failed": "注文をキャンセルできませんでした。",
+    "validate_order_success": "注文を検証しました。",
+    "validate_order_failed": "注文を検証できませんでした。",
+    "confirm_order_success": "注文を確認しました。",
+    "confirm_order_failed": "注文を確認できませんでした。",
+    "cancel_confirmation_success": "確認を取り消しました。",
+    "cancel_confirmation_failed": "確認を取り消せませんでした。",
+    "allocate_order_success": "注文を引き当てました。",
+    "allocate_order_failed": "注文を引き当てられませんでした。",
+    "ship_order_success": "注文を出荷しました。",
+    "ship_order_failed": "注文を出荷できませんでした。",
+    "receive_order_success": "注文を受領しました。",
+    "receive_order_failed": "注文を受領できませんでした。",
+    "status_not_eligible": "このステータスを確認する前に、前のステータスを完了してください。",
+    "status_already_fulfilled": "ステータスはすでに完了しています。",
+    "status_already_allocated": "ステータスはすでに引当済みです。"
+  },
+  "capacity_projection": {
+    "title": "保冷容量の予測",
+    "projection_of_total_stock_volume": "総注文容積の予測（リットル）",
+    "storage_net_capacity": "保冷設備の正味容量（リットル）",
+    "projection_of_percentage_used": "容量使用率の予測（%）",
+    "based_on_ordered_qty": "注文数量に基づく",
+    "based_on_confirmed_qty": "確認済み数量に基づく",
+    "based_on_allocated_qty": "引当済み数量に基づく"
+  }
+}

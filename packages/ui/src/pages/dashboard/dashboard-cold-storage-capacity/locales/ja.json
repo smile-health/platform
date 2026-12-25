@@ -1,0 +1,141 @@
+{
+  "title": {
+    "page": "コールドチェーン容量分析ダッシュボード"
+  },
+  "filter": {
+    "period": {
+      "label": "期間",
+      "placeholder": "期間を選択"
+    },
+    "entity": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    }
+  },
+  "section": {
+    "last_updated_at": "最終更新日時",
+    "capacity_status": {
+      "title": "保冷容量の状況",
+      "info": "ワクチンの保管に使用している保冷設備の容量状況を、品目が占める容積に基づいて示します。",
+      "legend_label": "容量"
+    },
+    "number_of_entity": {
+      "title": "機関数",
+      "title_by": "保冷容量の状況別",
+      "info": "保冷設備のうち品目が占める容積に基づく機関の分布です。0%〜15%、15%超〜85%、85%超〜100%の3つに区分しています。",
+      "entities": "か所",
+      "category": {
+        "low": "使用容量0%〜15%",
+        "medium": "使用容量15%超〜85%",
+        "high": "使用容量85%超〜100%"
+      }
+    },
+    "avg_order_lead_time": {
+      "title": "平均注文リードタイム",
+      "subtitle": "過去12か月のデータ",
+      "info": "注文リードタイムとは、納入先機関が行った注文が処理され、供給元機関から出荷されて納入先機関が受領するまでにかかる期間です。<br/><br/>平均注文リードタイムは、すべての注文のリードタイムの平均です。<br/><br/>最長期間は、注文の処理が完了するまでにかかった最も長い記録です。",
+      "ideal_time": "標準期間",
+      "actual_time": "実際の期間",
+      "longest_time": "最長期間",
+      "days": "日"
+    },
+    "avg_monthly_consumption": {
+      "title": "月平均消費量",
+      "subtitle": "過去12か月のデータ",
+      "info": "12か月間に使用または配布された在庫の平均数量です。",
+      "unit": "回分"
+    },
+    "day_of_supply": {
+      "title": "在庫日数",
+      "subtitle": "本日のデータ",
+      "info": "算出した消費ペース（払出・配布）に基づいて、在庫があと何日もつかを推定した値です。",
+      "unit": "日"
+    },
+    "details": {
+      "title": "保冷設備の詳細",
+      "subtitle": "詳細データを表示するには、グラフの色区分または下の表の行をクリックしてください。",
+      "reset": "リセット",
+      "certification_status": {
+        "label": "保冷設備の認証状況",
+        "who_pqs": "WHO PQS",
+        "non_who_pqs": "WHO PQS以外"
+      }
+    },
+    "functional_status": {
+      "title": "稼働状況",
+      "info": "現在の稼働状況別に見た保冷設備の分布です。",
+      "category": {
+        "standby": "待機中",
+        "well_functioning": "正常",
+        "need_repair": "要修理",
+        "broken": "故障",
+        "under_repair": "修理中"
+      },
+      "entities": "か所",
+      "assets": "台",
+      "temp_not_set_info": "「–」は、有効な温度が選択されていないことを示します。温度監視の詳細メニューで有効な温度を選択してください。"
+    },
+    "remaining_capacity": {
+      "title": "温度しきい値別の残り容量",
+      "subtitle": "稼働状況：正常",
+      "info": "保冷設備の種別と、品目が占める容積の区分に基づく容量状況の分布です。残り容積とは、保冷設備のうちワクチンの保管に使用されていない容積です。",
+      "category": {
+        "volume_used": "使用容積",
+        "remaining_volume": "残り容積"
+      },
+      "entities": "か所",
+      "to": "〜"
+    },
+    "stored_materials": {
+      "title": "保管品目",
+      "info": "保冷設備に保管されている品目の種類を、品目が占める容積に基づいて示します。容積（リットル（L））と割合（%）で表示します。",
+      "has_volume": "容積情報がある品目",
+      "no_volume": "容積情報がまだない品目"
+    },
+    "stock_of_materials": {
+      "title": "品目の在庫",
+      "info": "保冷設備に保管されている在庫の数量を、回分数と容積で示します。",
+      "column": {
+        "no": "番号",
+        "material_name": "品目名",
+        "stock_doses": "在庫（回分）",
+        "volume_litre": "容積（リットル）"
+      },
+      "total": "合計"
+    },
+    "annual_capacity": {
+      "title": "保冷設備の年間容量",
+      "subtitle": "年：{{year}}"
+    },
+    "facilities_by_capacity_status_dist_interval": {
+      "title": "容量状況別の施設数",
+      "subtitle": "配布間隔別",
+      "info": "各施設の保冷設備の容量を、施設レベルごとに定められた標準配布間隔と比較したものです。<br/><br/>計算結果に基づき、施設は「間隔未満」「適正」「間隔超過」に区分されます。",
+      "entities": "か所",
+      "category": {
+        "below_interval": "充足",
+        "above_interval": "不足"
+      }
+    },
+    "facilities_by_capacity_status_temp": {
+      "title": "容量状況別の施設数",
+      "subtitle": "配布間隔・保管温度別",
+      "info": "温度しきい値別の残り容量は、温度しきい値に基づいて計算した保冷設備の使用容量の合計を示します。使用容積は、温度しきい値が設定されている品目に基づいて計算され、保冷設備の種別ごとの内訳は示しません。",
+      "entities": "か所",
+      "to": "〜",
+      "category": {
+        "below_interval": "充足",
+        "above_interval": "不足"
+      }
+    },
+    "annual_target_coverage": {
+      "title": "年間目標カバー率",
+      "info": "容積（リットル）に換算した目標の数です。<br/><br/>カバー率は、年初から現在までに使用した容量の累計です。",
+      "unit": "L",
+      "category": {
+        "achievement": "達成",
+        "annual_target": "年間目標"
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "title": {
+    "page": "在庫概要ダッシュボード",
+    "ema": "在庫状況別の品目・機関・活動",
+    "temperature": "温度状況別のワクチン冷蔵庫",
+    "activity": "ユーザー利用状況別の機関",
+    "location": "場所",
+    "material": "品目・活動"
+  },
+  "information": {
+    "ema": {
+      "description": "各機関・活動における品目の状況を、現在の在庫状況に基づいて示す<b>円グラフ</b>です。",
+      "detail": [
+        "<b>正常</b>：在庫が最小在庫と最大在庫の間にある状態",
+        "<b>最小未満</b>：在庫が最小在庫を下回っているが、0より多い状態",
+        "<b>最大超過</b>：在庫が最大在庫を上回っている状態",
+        "<b>在庫切れ</b>：在庫が0の状態"
+      ]
+    },
+    "temperature": {
+      "description": "ワクチン冷蔵庫の状況を、最新の温度状況に基づいて示す<b>円グラフ</b>です。",
+      "detail": [
+        "<b>正常</b>：温度が設定された下限と上限の範囲内にある状態",
+        "<b>低温</b>：温度が下限を下回っている状態",
+        "<b>高温</b>：温度が上限を上回っている状態",
+        "<b>不明</b>：ロガーから温度データを受信していない状態"
+      ]
+    },
+    "activity": {
+      "description": "選択した「基準日」から過去7日間のユーザー利用状況に基づいて、機関の分布を示す<b>横積み上げ棒グラフ</b>です。",
+      "detail": [
+        "<b>緑</b>：利用中の機関の数",
+        "<b>赤</b>：未利用の機関の数"
+      ]
+    }
+  },
+  "form": {
+    "date": {
+      "period": {
+        "start": {
+          "label": "期間の開始日"
+        },
+        "end": {
+          "label": "期間の終了日"
+        }
+      }
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "name": {
+        "label": "品目名",
+        "placeholder": "品目名を選択"
+      }
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "operational_status": {
+      "label": "運用状況",
+      "placeholder": "運用状況を選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "information_type": {
+      "label": "情報種別"
+    }
+  },
+  "all": "すべて",
+  "last_updated": "最終更新",
+  "last_updated_at": "最終更新日時",
+  "entity_tooltip": "{{value}}（1に対して{{count}}）",
+  "functional": "正常",
+  "with_relation": "関連付けあり",
+  "no_access_asset_management": "このページへのアクセス権がありません。",
+  "temperature": {
+    "above": "しきい値超過",
+    "below": "しきい値未満"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": {
+    "pqs": "WHO PQSコード設定",
+    "list": "WHO PQSコード",
+    "add": "PQSコードを追加",
+    "detail": "PQSコードの詳細",
+    "edit": "PQSコードを編集"
+  },
+  "detail": {
+    "title": "PQSコードの詳細",
+    "section": {
+      "detail": {
+        "header": "詳細",
+        "warning": "変更できません。このPQSコードはすでに資産モデルに関連付けられています。",
+        "label": {
+          "pqs_code": "PQSコード",
+          "pqs_type": "PQS種別",
+          "cceigat_desc": "CCEIGATの説明",
+          "last_updated_at": "最終更新日時",
+          "last_updated_by": "最終更新者"
+        }
+      },
+      "capacity": {
+        "header": "温度しきい値別の容量",
+        "label": {
+          "net_capacity": "正味容量{{ temperature }}"
+        },
+        "column": {
+          "category": "カテゴリー",
+          "net_capacity": "正味容量",
+          "litre": "{{ value }}リットル"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "search": "検索"
+      },
+      "placeholder": {
+        "search": "PQSコードを検索"
+      }
+    },
+    "column": {
+      "pqs_code": "PQSコード",
+      "net_capacity": {
+        "label": "正味容量{{ temperature }}"
+      },
+      "last_updated_at": "最終更新日時",
+      "action": "操作"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "PQSコードを削除",
+      "confirmation": "このPQSコードを削除しますか？"
+    }
+  },
+  "form": {
+    "pqs_code": {
+      "label": "PQSコード",
+      "placeholder": "PQSコードを入力",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    },
+    "pqs_type": {
+      "label": "PQS種別",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    },
+    "cceigat_desc": {
+      "label": "CCEIGATの説明",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    },
+    "capacity": {
+      "label": "正味容量{{ temperature }}",
+      "placeholder": "例：3,14",
+      "validation": {
+        "at_least_one_capacity_required": "容量を1つ以上入力してください。"
+      }
+    }
+  }
+}

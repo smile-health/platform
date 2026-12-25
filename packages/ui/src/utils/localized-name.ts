@@ -1,5 +1,6 @@
 import { EN_NAMES } from './localized-name.en'
 import { RU_NAMES } from './localized-name.ru'
+import { JA_NAMES } from './localized-name.ja'
 import { ZH_NAMES } from './localized-name.zh'
 import type { NameDictionary } from './localized-name.types'
 
@@ -19,6 +20,7 @@ export const PROGRAM_NAMES: Record<string, NameDictionary> = {
   en: EN_NAMES.programs,
   ru: RU_NAMES.programs,
   zh: ZH_NAMES.programs,
+  ja: JA_NAMES.programs,
   ar: {
     byKey: {
       waste_management: 'إدارة النفايات',
@@ -80,6 +82,7 @@ export const ROLE_NAMES: Record<string, NameDictionary> = {
   en: EN_NAMES.roles,
   ru: RU_NAMES.roles,
   zh: ZH_NAMES.roles,
+  ja: JA_NAMES.roles,
   ar: {
     byLabel: {
       super_admin: 'المسؤول العام',
@@ -163,6 +166,7 @@ export const STATIC_LABELS: Record<string, Record<string, string>> = {
   en: EN_NAMES.staticLabels,
   ru: RU_NAMES.staticLabels,
   zh: ZH_NAMES.staticLabels,
+  ja: JA_NAMES.staticLabels,
   ar: {
     no: 'رقم',
     si_no: 'رقم',
@@ -218,6 +222,7 @@ export const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
   en: EN_NAMES.activities,
   ru: RU_NAMES.activities,
   zh: ZH_NAMES.activities,
+  ja: JA_NAMES.activities,
   // Istilah mengikuti terminologi WHO EMRO (EPI, Global TB Programme, malaria).
   ar: {
     malaria_rutin: 'الملاريا - روتيني',
@@ -274,6 +279,7 @@ export const MASTER_NAMES: Record<string, Record<string, string>> = {
   en: EN_NAMES.masters,
   ru: RU_NAMES.masters,
   zh: ZH_NAMES.masters,
+  ja: JA_NAMES.masters,
   ar: {
     // Tipe transaksi
     pengeluaran: 'صرف',
