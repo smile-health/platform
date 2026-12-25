@@ -1,0 +1,91 @@
+{
+  "title": "Lista de tareas",
+  "add": "Agregar tarea",
+  "list": {
+    "columns": {
+      "task_id": "ID de tarea",
+      "material_name": "Nombre del insumo",
+      "activity": "Actividad",
+      "national_ip": "Índice de uso nacional",
+      "monthly_distribution": "Distribución mensual",
+      "group_target": "Grupo objetivo",
+      "number_of_doses": "Número de dosis",
+      "target_coverage": "Meta de cobertura"
+    },
+    "all_province": "Todas las provincias",
+    "all_month": "Todos los meses"
+  },
+  "import": {
+    "description": "Cargue un archivo .xls o .xlsx (máx. 10 MB)",
+    "success": "Tarea importada correctamente",
+    "error": "No se pudo importar la tarea"
+  },
+  "delete": {
+    "description": "¿Desea eliminar esta tarea?",
+    "success": "Tarea eliminada correctamente",
+    "error": "No se pudo eliminar la tarea"
+  },
+  "create": {
+    "success": "Tarea agregada correctamente",
+    "error": "No se pudo agregar la tarea"
+  },
+  "edit": {
+    "title": "Editar tarea",
+    "success": "Tarea editada correctamente",
+    "error": "No se pudo editar la tarea"
+  },
+  "coverage": {
+    "title": "Detalle de cobertura",
+    "province": {
+      "list": "Lista de provincias",
+      "placeholder": "Buscar provincia",
+      "name": "Nombre de la provincia"
+    }
+  },
+  "form": {
+    "material_util_index": "Índice de uso del insumo",
+    "amount_of_giving": {
+      "title": "Número de administraciones",
+      "add": "Agregar número de administraciones",
+      "edit": "Editar número de administraciones",
+      "invalid": "El número de administraciones debe ser al menos 1",
+      "confirmation": {
+        "cancel": {
+          "title": "¿Desea cancelar el número de administraciones?",
+          "description": "El número de administraciones no se guardará"
+        }
+      }
+    },
+    "national_ip": {
+      "label": "Índice de uso nacional",
+      "placeholder": "Ejemplo: 1.00",
+      "invalid": "El índice de uso nacional debe ser un número decimal con un máximo de 3 decimales",
+      "should_not_exceed_sku": "El índice de uso nacional no debe superar el SKU",
+      "not_negative": "El índice de uso nacional no puede ser negativo"
+    },
+    "monthly_distribution": {
+      "invalid": "La distribución mensual debe ser al menos 1"
+    },
+    "select_all_month": "Seleccionar todos los meses",
+    "group_target": {
+      "add": "Agregar grupo objetivo",
+      "placeholder": "Seleccione grupo objetivo",
+      "edit": "Editar grupo objetivo"
+    },
+    "number_of_doses": {
+      "placeholder": "Ingrese dosis",
+      "edit": "Editar número de dosis"
+    },
+    "coverage": {
+      "label": "Cobertura",
+      "update": "Actualizar cobertura",
+      "add": "Agregar cobertura",
+      "edit": "Editar cobertura",
+      "placeholder": "Ingrese cantidad",
+      "saved": "{{coverage}} de {{total}} provincias guardadas",
+      "target": {
+        "invalid": "Ingrese un porcentaje de 1 a 100"
+      }
+    }
+  }
+}

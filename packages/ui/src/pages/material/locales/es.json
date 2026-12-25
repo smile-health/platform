@@ -1,0 +1,349 @@
+{
+  "list": {
+    "title": "Configuración de insumos",
+    "tab": {
+      "list": "Lista de entidades",
+      "create": "Agregar entidad"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar insumo"
+      },
+      "activity": {
+        "label": "Actividad",
+        "placeholder": "Seleccione actividad"
+      },
+      "hierarchical": {
+        "label": "Jerarquía"
+      },
+      "material_type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "material_level": {
+        "label": "Nivel de insumo",
+        "placeholder": "Seleccione el nivel de insumo",
+        "radio": {
+          "all": "Todos",
+          "active_substance": "Plantilla de producto",
+          "trademark": "Variante de producto",
+          "non_hierarchy": "Sin jerarquía"
+        }
+      },
+      "program": {
+        "label": "Programa",
+        "placeholder": "Seleccione programa"
+      },
+      "without_program": "Ningún programa asignado",
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "material_name": "Nombre del insumo",
+      "material_type": "Tipo de insumo",
+      "material_subtype": "Subtipo de insumo",
+      "updated_by": "Actualizado por",
+      "managed_by_batch": "¿Gestionado por lote?",
+      "activity_name": "Nombre de la actividad",
+      "min_temperature": "Temperatura mín.",
+      "max_temperature": "Temperatura máx.",
+      "action": "Acción",
+      "material_level": {
+        "label": "Nivel de insumo",
+        "kfa_93": "Variante de producto",
+        "kfa_92": "Plantilla de producto",
+        "non_hierarchy": "Sin jerarquía"
+      }
+    },
+    "options": {
+      "tag": "Seleccione etiqueta",
+      "type": "Seleccione tipo"
+    },
+    "action": {
+      "activate": {
+        "title": "Activar"
+      },
+      "deactivate": {
+        "title": "Desactivar"
+      }
+    },
+    "button": {
+      "add": "Agregar insumo"
+    }
+  },
+  "title": {
+    "material": "Insumo",
+    "list": "Lista de insumos",
+    "create": "Agregar insumo",
+    "edit": "Editar insumo"
+  },
+  "detail": {
+    "title": "Detalle del insumo",
+    "active_substance": "Plantilla de producto",
+    "active_substance_and_strength": "Plantilla de producto",
+    "trademark": "Variante de producto",
+    "packaging": "Empaque",
+    "name": "Nombre del insumo",
+    "level": "Nivel de insumo",
+    "description": "Descripción",
+    "code": "Código de insumo",
+    "kfa_92_code": " Código de plantilla de producto",
+    "kfa_93_code": " Código de variante de producto",
+    "unit": {
+      "consumption": "Unidad de consumo",
+      "distribution": "Unidad de distribución",
+      "distribution_pieces": "Cantidad de unidades de consumo por unidad de distribución"
+    },
+    "retail": {
+      "price_min": "Precio minorista mínimo",
+      "price_max": "Precio minorista máximo",
+      "validation": {
+        "max_greater_min": "El precio minorista máximo no puede ser menor que el mínimo.",
+        "min_greater_max": "El precio minorista mínimo no puede ser mayor que el máximo."
+      }
+    },
+    "temperature": {
+      "sensitive": "Sensible a la temperatura",
+      "min": "Temperatura mín.",
+      "max": "Temperatura máx.",
+      "validation": {
+        "max_greater_min": "La temperatura máxima no puede ser menor que la temperatura mínima.",
+        "min_greater_max": "La temperatura mínima no puede ser mayor que la temperatura máxima."
+      }
+    },
+    "batch": "Gestionado por lote",
+    "manufacture": "Fabricante",
+    "manufactured": "Fabricado por",
+    "activity": "Actividad",
+    "material": {
+      "type": "Tipo de insumo",
+      "subtype": "Subtipo de insumo",
+      "companion": "Insumo complementario",
+      "vaccine": "Insumo de vacuna",
+      "sequence": "Requiere secuencia"
+    },
+    "patient": "Paciente",
+    "stock": {
+      "adjust": "Permite aumentar/reducir existencias",
+      "entity": "Entidades que aumentan/reducen existencias",
+      "role": "Roles que aumentan/reducen existencias"
+    },
+    "so_required": "Obligatorio en el inventario físico"
+  },
+  "action": {
+    "activate": {
+      "button": "Activar",
+      "confirmation": "¿Desea activar este producto?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "confirmation": "¿Desea desactivar este producto?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Plantilla de producto",
+    "trademark": "Variante de producto",
+    "non_hierarchy": "Sin jerarquía"
+  },
+  "form": {
+    "title": "Información del insumo",
+    "global_info": "Información global",
+    "material_name": {
+      "label": "Nombre del insumo",
+      "placeholder": "Nombre del insumo",
+      "validation": {
+        "required": "El campo Nombre del insumo es obligatorio."
+      }
+    },
+    "hierarchical": {
+      "label": "Método de clasificación",
+      "placeholder": "Método de clasificación",
+      "option": {
+        "yes": "KFA",
+        "no": "Sin clasificación"
+      },
+      "validation": {
+        "required": "El campo Método de clasificación es obligatorio."
+      }
+    },
+    "material_level": {
+      "label": "Nivel de insumo",
+      "placeholder": "Nivel de insumo",
+      "validation": {
+        "required": "El campo Nivel de insumo es obligatorio."
+      },
+      "radio": {
+        "active_substance": "Plantilla de producto",
+        "trademark": "Variante de producto"
+      }
+    },
+    "material_active_substance": {
+      "label": "Plantilla de producto del insumo",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El campo Plantilla de producto del insumo es obligatorio."
+      }
+    },
+    "kfa_93_code": {
+      "label": "Código de variante de producto",
+      "placeholder": "Ejemplo: 93766587",
+      "validation": {
+        "required": "El campo Código de variante de producto es obligatorio."
+      }
+    },
+    "kfa_92_code": {
+      "label": "Código de plantilla de producto",
+      "placeholder": "Ejemplo: 92766587",
+      "validation": {
+        "required": "El campo Código de plantilla de producto es obligatorio."
+      }
+    },
+    "material_code": {
+      "label": "Código de insumo",
+      "placeholder": "Ejemplo: 123ABC",
+      "validation": {
+        "required": "El campo Código de insumo es obligatorio."
+      }
+    },
+    "unit_of_consumption": {
+      "label": "Unidad de consumo",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El campo Unidad de consumo es obligatorio."
+      }
+    },
+    "unit_of_distribution": {
+      "label": "Unidad de distribución",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El campo Unidad de distribución es obligatorio."
+      }
+    },
+    "number_of_unit_consumption_per_unit_distribution": {
+      "label": "Cantidad de unidades de consumo por unidad de distribución",
+      "placeholder": "Ejemplo: 1",
+      "validation": {
+        "required": "El campo Cantidad de unidades de consumo por unidad de distribución es obligatorio."
+      }
+    },
+    "minimum_retail_price": {
+      "label": "Precio minorista mínimo",
+      "placeholder": "Ejemplo: 1000",
+      "validation": {
+        "required": "El campo Precio minorista mínimo es obligatorio."
+      }
+    },
+    "maximum_retail_price": {
+      "label": "Precio minorista máximo",
+      "placeholder": "Ejemplo: 5000",
+      "validation": {
+        "required": "El campo Precio minorista máximo es obligatorio."
+      }
+    },
+    "temperature_sensitive": {
+      "label": "Sensible a la temperatura",
+      "placeholder": "Sensible a la temperatura",
+      "validation": {
+        "required": "El campo Sensible a la temperatura es obligatorio."
+      }
+    },
+    "minimum_temperature": {
+      "label": "Temperatura mín.",
+      "placeholder": "Ejemplo: 5",
+      "validation": {
+        "numeric": "La temperatura mínima solo admite números."
+      }
+    },
+    "maximum_temperature": {
+      "label": "Temperatura máx.",
+      "placeholder": "Ejemplo: 15",
+      "validation": {
+        "numeric": "La temperatura máxima solo admite números.",
+        "diff": "La temperatura máxima debe ser mayor que la temperatura mínima."
+      }
+    },
+    "material_type": {
+      "label": "Tipo de insumo",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El campo Tipo de insumo es obligatorio."
+      }
+    },
+    "material_subtype": {
+      "label": "Subtipo de insumo",
+      "placeholder": "Seleccione el subtipo de insumo"
+    },
+    "managed_by_batch": {
+      "label": "¿Gestionado por lote?",
+      "placeholder": "Gestionado por lote"
+    },
+    "description": {
+      "label": "Descripción",
+      "placeholder": "Descripción",
+      "validation": {
+        "required": "El campo Descripción del insumo es obligatorio."
+      }
+    },
+    "manufacture": {
+      "label": "Fabricado por",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El campo fabricante es obligatorio"
+      }
+    },
+    "activity": {
+      "label": "Actividad",
+      "description": "Las actividades que requieren datos del paciente mostrarán la opción «Secuencia».",
+      "placeholder": "Buscar actividad",
+      "is_sequence": "Secuencia",
+      "requires_patient_data": "Requiere datos del paciente",
+      "validation": {
+        "required": "La actividad es obligatoria"
+      },
+      "error": {
+        "not_found": "No se encontró la actividad."
+      }
+    },
+    "companion_material": {
+      "label": "Insumo complementario",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El campo Insumo complementario es obligatorio."
+      }
+    },
+    "add_remove_stock": {
+      "label": "Aumentar/reducir existencias",
+      "validation": {
+        "required": "El campo Aumentar/reducir existencias es obligatorio."
+      }
+    },
+    "entity_type": {
+      "label": "Tipo de entidad",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El campo Tipo de entidad es obligatorio."
+      }
+    },
+    "role": {
+      "label": "Seleccione rol",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El rol es obligatorio"
+      }
+    },
+    "so_required": {
+      "label": "Obligatorio en el inventario físico"
+    }
+  },
+  "scroll_list": {
+    "title": "Insumo",
+    "description": "Seleccione primero la entidad y el tipo de transacción.",
+    "column": {
+      "material_name": "Nombre del insumo",
+      "available_stock": "Existencias disponibles",
+      "current_stock": "Existencias actuales"
+    }
+  }
+}

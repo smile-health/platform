@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Detalle del dispositivo de monitoreo"
+  },
+  "section": {
+    "device_info": {
+      "title": "Información del dispositivo"
+    },
+    "operational_details": {
+      "title": "Detalles operativos"
+    },
+    "entity": {
+      "title": "Entidad"
+    },
+    "budget": {
+      "title": "Presupuesto"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "Vínculo entre equipo operativo y dispositivo de monitoreo"
+    }
+  },
+  "button": {
+    "more_details": "Más detalles"
+  },
+  "modal": {
+    "delete_confirmation": "¿Desea eliminar este dispositivo?"
+  },
+  "data": {
+    "asset_name": "Nombre del equipo",
+    "serial_number": "Número de serie",
+    "device_status": "Estado del dispositivo",
+    "operational_status": "Estado operativo",
+    "updated_by": "Actualizado por",
+    "updated_at": "Actualizado el",
+    "created_by": "Creado por",
+    "created_at": "Creado el"
+  }
+}

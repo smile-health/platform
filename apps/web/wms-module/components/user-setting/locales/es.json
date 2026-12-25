@@ -1,0 +1,75 @@
+{
+  "title": {
+    "index": "Configuración de usuarios",
+    "add": "Agregar usuario",
+    "edit": "Editar usuario",
+    "list": {
+      "index": "Lista de usuarios",
+      "management": "Gestión de usuarios"
+    },
+    "user": "Usuario",
+    "detail": "Detalle del usuario",
+    "details": "Detalle",
+    "status": "Estado del usuario"
+  },
+  "column": {
+    "username": "Nombre de usuario",
+    "fullname": "Nombre completo",
+    "role": "Rol",
+    "firstname": "Nombre",
+    "lastname": "Apellido",
+    "location": "Ubicación",
+    "email": "Correo electrónico",
+    "entity": {
+      "index": "Entidad",
+      "name": "Nombre de la entidad",
+      "address": "Dirección de la entidad",
+      "type": "Tipo",
+      "tag": "Etiqueta"
+    },
+    "mobile_phone": "Teléfono",
+    "birthdate": "Fecha de nacimiento",
+    "gender": "Sexo",
+    "view_only": "Solo lectura",
+    "last": {
+      "login": "Último inicio de sesión",
+      "device": "Último dispositivo de acceso"
+    },
+    "status": "Estado",
+    "action": "Acción"
+  },
+  "filter": {
+    "search": {
+      "label": "Buscar",
+      "placeholder": "Buscar nombre de usuario"
+    },
+    "type": {
+      "label": "Tipo",
+      "placeholder": "Seleccione tipo"
+    },
+    "role": {
+      "label": "Rol",
+      "placeholder": "Seleccione rol"
+    },
+    "status": {
+      "label": "Estado",
+      "placeholder": "Seleccione estado",
+      "active": "Activo",
+      "inactive": "Inactivo"
+    },
+    "button": {
+      "search": "Buscar"
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "button": "Activar",
+      "question": "¿Desea activar este elemento?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "question": "¿Desea desactivar este elemento?",
+      "description": "Este usuario perderá el acceso a SMILE."
+    }
+  }
+}

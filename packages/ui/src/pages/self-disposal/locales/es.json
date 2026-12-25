@@ -1,0 +1,161 @@
+{
+  "title": "Destrucción propia",
+  "create_title": "Crear destrucción propia",
+  "tab": {
+    "list": "Lista de destrucciones propias",
+    "create": "Crear"
+  },
+  "filter": {
+    "all_placeholder": "Todos",
+    "activity": "Actividad",
+    "material_type": "Tipo de insumo",
+    "material_hirearchy": "Plantilla de producto",
+    "transaction_type": "Tipo de transacción",
+    "transaction_reason": "Motivo",
+    "created_from": "Creado desde",
+    "created_to": "Creado hasta",
+    "created_at": "Creado el",
+    "entity_tag": "Etiqueta de entidad",
+    "primary_vendor": "Proveedor principal",
+    "province": "Provincia",
+    "city": "Ciudad/distrito",
+    "primary_health_care": "Centro de salud (Puskesmas)",
+    "flow": "Método de destrucción",
+    "search": "Buscar",
+    "reason": "Motivo"
+  },
+  "placeholder": {
+    "activity": "Buscar actividad",
+    "material_type": "Buscar tipo de insumo",
+    "material": "Buscar nombre de insumo",
+    "entity": "Buscar nombre de entidad",
+    "entity_tag": "Seleccione etiqueta de entidad",
+    "province": "Seleccione provincia",
+    "city": "Seleccione ciudad/distrito",
+    "primary_health_care": "Seleccione centro de salud",
+    "primary_vendor": "Seleccione proveedor principal",
+    "reason": "Seleccione motivo",
+    "flow": "Seleccione método de destrucción"
+  },
+  "table": {
+    "entity": "Entidad",
+    "activity": "Actividad",
+    "material_info": "Información del insumo",
+    "transaction_reason": "Motivo",
+    "opening_stock": "Existencias iniciales (dosis/pzas.)",
+    "operation": "Operación",
+    "self_disposal_info": "Información de destrucción propia",
+    "disposal_number": "Número de destrucción",
+    "quantity": "Cantidad (dosis/pzas.)",
+    "self_disposal_qty": "Cant. de destrucción propia (dosis/pzas.)",
+    "disposal_method": "Método de destrucción",
+    "closing_stock": "Existencias finales (dosis/pzas.)",
+    "created_at": "Creado el",
+    "created_by": "Creado por",
+    "device_type": "Tipo de dispositivo",
+    "batch_of": "Lote de",
+    "detail_of": "Detalle de",
+    "take_activity_from": "Tomado de la actividad",
+    "batch_id": "ID de lote",
+    "production_date": "Fecha de fabricación (dd/mm/aaaa)",
+    "manufacturer": "Fabricante",
+    "expired_date": "Fecha de vencimiento (dd/mm/aaaa)",
+    "description": "Notas",
+    "disposal_report_number": "Número de acta de destrucción",
+    "comment": "Comentario",
+    "see_batch": "Ver lote",
+    "close": "Cerrar"
+  },
+  "material_type": {
+    "vaccine": "Vacuna",
+    "logistic_bhp": "Logística de consumibles (BHP)"
+  },
+  "order_status": {
+    "shipped": "Enviado",
+    "fulfilled": "Completado",
+    "cancelled": "Cancelado",
+    "not_yet_received": "Aún no recibido"
+  },
+  "to": "A",
+  "from": "Desde",
+  "mobile_phone": "Teléfono",
+  "web": "Web",
+  "create": {
+    "disposal_detail": "Detalle de destrucción",
+    "entity": {
+      "label": "Entidad",
+      "placeholder": "Seleccione entidad"
+    },
+    "activity": {
+      "label": "Seleccione actividad",
+      "placeholder": "Seleccione actividad",
+      "note": "Solo se muestran las actividades que siguen activas en esta entidad"
+    },
+    "flow": {
+      "label": "Método de destrucción",
+      "placeholder": "Seleccione método de destrucción"
+    },
+    "title_material_select": "Insumos en {{entity_name}}",
+    "caption_choose_material": "Haga clic en la columna de la tabla para seleccionar el insumo",
+    "search_material": "Buscar insumo",
+    "material_table": {
+      "material_name": "Nombre del insumo",
+      "stock_of_disposal": "Existencias en {{value}}"
+    },
+    "disposal_table": {
+      "material_info": "Información del insumo",
+      "title": "Tabla de destrucción",
+      "activity": "Actividad",
+      "stock_of_disposal": "Total de descartes",
+      "quantity": "Cantidad",
+      "action": "Acción"
+    },
+    "disposal_batch_table": {
+      "title": "Cantidad",
+      "title_batch": "Cantidad por lote",
+      "batch_info": "Información del lote",
+      "batch_id": "ID de lote",
+      "production_date": "Fecha de fabricación",
+      "manufacturer": "Fabricante",
+      "expired_date": "Fecha de vencimiento",
+      "stock_from_discard": "Descarte interno",
+      "qty_stock_from_discard": "Cant. de destrucción propia de origen interno",
+      "quantity": "Cantidad",
+      "stock_from_received": "Descarte externo",
+      "qty_stock_from_received": "Cant. de destrucción propia de origen externo",
+      "take_from_another_activity": "Tomar de otra actividad",
+      "enter_qty": "Ingrese cantidad"
+    },
+    "validation": {
+      "material_items": "No hay ningún artículo seleccionado. Revise los insumos agregados y presione el botón Guardar del lote para guardar los cambios.",
+      "quantity_must_multiply": "La cantidad debe ser múltiplo de {{number}}",
+      "required_materials": "Aún no se han agregado insumos",
+      "max_qty": "La cantidad no puede superar las existencias disponibles",
+      "min_qty": "La cantidad debe ser mayor que 0"
+    },
+    "warning_changes": [
+      "¿Desea quitar este elemento?",
+      "Se perderá toda la información que ingresó en este insumo."
+    ],
+    "comment": "Comentario",
+    "placeholder_comment": "Ingrese un comentario…",
+    "disposal_report_number": "Número de acta de destrucción",
+    "placeholder_disposal_report_number": "Ingrese el número de acta de destrucción",
+    "send": "Enviar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "add": "Agregar",
+    "action": {
+      "add_batch_quantity": "Cantidad por lote",
+      "update_batch_quantity": "Actualizar cantidad del lote",
+      "add_detail_quantity": "Detalle",
+      "update_detail_quantity": "Actualizar detalle"
+    }
+  },
+  "reset": {
+    "description": "¿Desea eliminar todos los datos ingresados?"
+  },
+  "toast": {
+    "create_success": "Destrucción propia creada correctamente"
+  }
+}

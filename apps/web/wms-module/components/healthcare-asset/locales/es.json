@@ -1,0 +1,68 @@
+{
+  "list": {
+    "list": "Gestión de equipos del establecimiento de salud",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar número de serie"
+      },
+      "working_status": {
+        "label": "Estado operativo",
+        "placeholder": "Seleccione estado operativo"
+      },
+      "status": {
+        "label": "Estado",
+        "placeholder": "Seleccione estado"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "asset_type": "Tipo de equipo",
+      "manufacture": "Fabricante",
+      "model": "Modelo",
+      "asset_id": "ID del equipo",
+      "serial_number": "Número de serie",
+      "asset_status": "Estado",
+      "working_status": "Estado operativo",
+      "ownership_status": "Estado de propiedad",
+      "ownership_qty": "Cantidad en propiedad",
+      "action": "Acción"
+    }
+  },
+  "title": {
+    "healthcare": "Equipo del establecimiento de salud",
+    "list": "Lista de equipos del establecimiento de salud",
+    "create": "Crear equipo del establecimiento de salud",
+    "edit": "Editar equipo del establecimiento de salud",
+    "detail": "Detalle del equipo del establecimiento de salud"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "ID del dongle IoT",
+      "placeholder": "Ingrese ID del dongle IoT"
+    },
+    "error_dongle_id": "El ID de IoT no está autenticado. Solicite la aprobación del Ministerio de Salud."
+  },
+  "asset_status": {
+    "OPERATIONAL": "Operativo",
+    "UNDER_MAINTAINENCE": "En reparación",
+    "OUT_OF_SERVICE": "Dañado",
+    "IDLE": "En espera",
+    "NEED_REPAIR": "Requiere reparación",
+    "RETIRED": "Dado de baja"
+  },
+  "working_status": {
+    "function": "Operativo",
+    "standby": "En espera",
+    "repair": "En reparación",
+    "damaged": "Dañado",
+    "need_repair": "Requiere reparación",
+    "disposed": "Dado de baja"
+  },
+  "modal": {
+    "title": "Advertencia",
+    "description": "Hay una discrepancia: el ID {{dongleId}} no coincide o la configuración falló. Comuníquese con el proveedor."
+  }
+}

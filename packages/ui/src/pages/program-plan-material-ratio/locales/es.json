@@ -1,0 +1,32 @@
+{
+  "title": "Proporción",
+  "add": "Agregar proporción",
+  "add_material_ratio": "Agregar proporción de insumos",
+  "edit_material_ratio": "Editar proporción de insumos",
+  "material_a": "Insumo A",
+  "material_b": "Insumo B",
+  "source_material": "Insumo de origen",
+  "affected_material": "Insumo afectado",
+  "subtype": "Subtipo",
+  "select_subtype": "Seleccione subtipo",
+  "select_material": "Seleccione insumo",
+  "material": "Insumo",
+  "ratio_number": "Valor de la proporción",
+  "example_1": "Ejemplo: 1",
+  "toast": {
+    "create_success": "Proporción de insumos creada correctamente.",
+    "update_success": "Proporción de insumos actualizada correctamente.",
+    "delete_success": "Proporción de insumos eliminada correctamente."
+  },
+  "material_ratio": "Proporción de insumos",
+  "import": {
+    "description": "Cargue un archivo .xls o .xlsx (máx. 10 MB)",
+    "success": "Proporción de insumos importada correctamente.",
+    "error": "No se pudo importar la proporción de insumos."
+  },
+  "delete": {
+    "description": "¿Desea eliminar esta proporción de insumos?",
+    "success": "Proporción de insumos eliminada correctamente.",
+    "error": "No se pudo eliminar la proporción de insumos."
+  }
+}

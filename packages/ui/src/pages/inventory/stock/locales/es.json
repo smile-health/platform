@@ -1,0 +1,136 @@
+{
+  "meta": "Existencias",
+  "title": "Ver existencias",
+  "filter": {
+    "label": {
+      "activity": "Actividad",
+      "material_type": "Tipo de insumo",
+      "material_hirearchy": "Plantilla de producto",
+      "expired_date": "Fecha de vencimiento",
+      "entity": "Entidad",
+      "entity_tag": "Etiqueta de entidad",
+      "province": "Provincia",
+      "city": "Ciudad/distrito",
+      "primary_health_care": "Centro de salud (Puskesmas)",
+      "primary_vendor": "Proveedor principal"
+    },
+    "placeholder": {
+      "activity": "Buscar actividad",
+      "material_type": "Buscar tipo de insumo",
+      "material": "Buscar nombre de insumo",
+      "expired_date": "dd/mm/aaaa - dd/mm/aaaa",
+      "entity": "Buscar nombre de entidad",
+      "entity_tag": "Seleccione etiqueta de entidad",
+      "province": "Seleccione provincia",
+      "city": "Seleccione ciudad/distrito",
+      "primary_health_care": "Seleccione centro de salud",
+      "primary_vendor": "Seleccione proveedor principal",
+      "batch": "Seleccione lote"
+    }
+  },
+  "table": {
+    "title": {
+      "trademark": "Variante de producto",
+      "activity": "Actividad",
+      "budget_source": "Fuente de financiamiento del lote {{name}}"
+    },
+    "column": {
+      "material": {
+        "material_hirearchy": "Plantilla de producto",
+        "enitity_name": "Nombre de la entidad",
+        "stock_on_hand": "Existencias actuales",
+        "allocated": "Asignado",
+        "available_stock": "Existencias disponibles",
+        "in_transit": "En tránsito",
+        "action": "Acción",
+        "updated_at": "Actualizado el",
+        "vial": [
+          "{{value}} (vial abierto)",
+          "{{value}} (vial cerrado)",
+          "{{value}} (vial abierto)",
+          "{{value}} (vial cerrado)"
+        ],
+        "open_vial": "Vial abierto",
+        "close_vial": "Vial cerrado"
+      },
+      "activity": {
+        "name": "Actividad"
+      },
+      "batch": {
+        "info": "Información del lote",
+        "stock_info": "Info. de existencias",
+        "budget_info": "Presupuesto",
+        "production_date": "Fecha de fabricación: {{value}}",
+        "expired_date": "Fecha de vencimiento: {{value}}",
+        "manufacturer": "Fabricante: {{value}}",
+        "stock": {
+          "on_hand": "Existencias actuales: {{value}}",
+          "allocated": "Asignado: {{value}}",
+          "available": "Existencias disponibles: {{value}}",
+          "in_transit": "En tránsito: {{value}}"
+        }
+      },
+      "budget_source": {
+        "name": "Fuente de financiamiento: {{value}}",
+        "price": "Precio ({{currency}}): {{value}}",
+        "total_price": "Precio total ({{currency}}): {{value}}"
+      }
+    },
+    "action": {
+      "trademark": "Ver variante de producto",
+      "batch": "Ver lote",
+      "activity": "Ver actividad",
+      "budget_source": "Ver fuente de financiamiento",
+      "detail": "Detalle"
+    }
+  },
+  "popup_batch": {
+    "title": "Detalle del lote",
+    "hierarchy": [
+      "Insumo - Plantilla de producto: {{material}}",
+      "Lote de la variante de producto - {{batch}}"
+    ],
+    "non_hierarchy": "Actividad {{activity}} e insumo {{material}}"
+  },
+  "detail": {
+    "title": "Detalle de existencias",
+    "entity": {
+      "title": "Entidad",
+      "name": "Nombre de la entidad",
+      "address": "Dirección",
+      "updated_at": "Actualizado el"
+    },
+    "material": {
+      "name": [
+        "Nombre del insumo (plantilla de producto)",
+        "Nombre del insumo"
+      ],
+      "stock": {
+        "on_hand": "Existencias actuales",
+        "allocated": "Asignado",
+        "available": "Existencias disponibles",
+        "in_transit": "En tránsito"
+      }
+    },
+    "title_table": [
+      "Variante de producto",
+      "Actividad"
+    ],
+    "drawer": {
+      "title": [
+        "Lista de actividades",
+        "Lista de lotes"
+      ],
+      "description": {
+        "hiearchy": [
+          "Plantilla de producto",
+          "Variante de producto"
+        ],
+        "non_hiearchy": [
+          "Actividad",
+          "Insumo"
+        ]
+      }
+    }
+  }
+}

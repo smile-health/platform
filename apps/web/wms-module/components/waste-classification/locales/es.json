@@ -1,0 +1,17 @@
+{
+  "list": {
+    "list": "Explicación de la clasificación de residuos",
+    "column": {
+      "waste_type": "Tipo de residuo",
+      "waste_type_description": "Descripción del tipo de residuo",
+      "waste_group": "Grupo de residuo",
+      "waste_group_description": "Descripción del grupo de residuo",
+      "waste_characteristics": "Características de residuo",
+      "waste_characteristics_description": "Descripción de las características de residuo"
+    },
+    "message": {
+      "no_characteristics": "No hay características definidas.",
+      "no_data": "No hay especificaciones de residuos disponibles."
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "list": {
+    "title": "Tipo de equipo",
+    "list": "Configuración de tipos de equipo",
+    "add": "Agregar tipo de equipo",
+    "status": "Estado del tipo de equipo",
+    "tab": {
+      "list": "Lista de tipos de equipo",
+      "create": "Agregar tipo de equipo"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar tipo de equipo"
+      },
+      "program": {
+        "label": "Programa",
+        "placeholder": "Seleccione programa"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "name": "Nombre del tipo de equipo",
+      "workspace": "Programa",
+      "update_at": "Actualizado el",
+      "update_by": "Actualizado por",
+      "action": "Acción"
+    },
+    "import": {
+      "asset_type_cce": "Equipo de cadena de frío",
+      "asset_type_warehouse": "Almacén"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Agregar tipo de equipo",
+      "detail": "Detalle del tipo de equipo",
+      "edit": "Editar tipo de equipo"
+    },
+    "detail": {
+      "header": {
+        "asset_utilization": "Uso del equipo",
+        "warning": "No se permiten cambios. Este tipo de equipo ya está relacionado con un modelo de equipo.",
+        "detail": "Detalle"
+      },
+      "label": {
+        "name": "Nombre del tipo de equipo",
+        "description": "Descripción",
+        "last_updated_at": "Última actualización",
+        "last_updated_by": "Última actualización por",
+        "is_cce_equipment": "¿Es equipo de cadena de frío (CCE)?",
+        "is_warehouse": "¿Es almacén?",
+        "temperature_threshold": "Umbral de temperatura",
+        "is_adjustable": "¿El umbral de temperatura es ajustable?",
+        "humidity_threshold": {
+          "label": "Umbral de humedad",
+          "min_humidity": "Humedad mín.",
+          "max_humidity": "Humedad máx."
+        }
+      },
+      "placeholder": {
+        "name": "Nombre del tipo de equipo",
+        "description": "Descripción",
+        "temp_treshold_min": "ej.: 10",
+        "temp_treshold_max": "ej.: 20"
+      },
+      "validation": {
+        "max_greater_min": "La temperatura máxima debe ser mayor o igual que la temperatura mínima.",
+        "min_greater_max": "La temperatura mínima debe ser menor o igual que la temperatura máxima."
+      },
+      "is_warehouse": {
+        "label": "¿Es almacén?",
+        "radio": {
+          "yes": "Sí",
+          "no": "No"
+        }
+      },
+      "is_cce_equipment": {
+        "label": "¿Es equipo de cadena de frío (CCE)?",
+        "radio": {
+          "yes": "Sí",
+          "no": "No"
+        }
+      },
+      "temperature_threshold": {
+        "label": "Umbral de temperatura",
+        "warning": "El umbral de temperatura seleccionado no se puede desmarcar una vez enviado.",
+        "column": {
+          "min_temperature": "Temperatura mín.",
+          "max_temperature": "Temperatura máx."
+        }
+      },
+      "humidity_threshold": {
+        "label": "Umbral de humedad",
+        "warning": "El umbral de humedad seleccionado no se puede desmarcar una vez enviado.",
+        "column": {
+          "min_humidity": "Humedad mín.",
+          "max_humidity": "Humedad máx."
+        }
+      },
+      "is_adjustable": {
+        "label": "¿El umbral de temperatura es ajustable?",
+        "radio": {
+          "yes": "Sí",
+          "no": "No"
+        }
+      }
+    },
+    "program": {
+      "title": "Programas",
+      "without_program": "Ningún programa asignado"
+    }
+  },
+  "detail": {
+    "title": "Detalle del tipo de equipo"
+  },
+  "action": {
+    "delete": {
+      "button": "Eliminar",
+      "confirmation": "¿Desea eliminar este tipo de equipo?",
+      "description": "El elemento eliminado no se puede recuperar"
+    },
+    "activate": {
+      "confirmation": "¿Desea activar este tipo de equipo?"
+    },
+    "deactivate": {
+      "confirmation": "¿Desea desactivar este tipo de equipo?"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "page": {
+    "title": {
+      "label": "Compromiso anual",
+      "create": "Agregar compromiso anual",
+      "edit": "Editar compromiso anual"
+    }
+  },
+  "section": {
+    "detail": {
+      "title": "Detalle del compromiso anual"
+    },
+    "centralAllocation": {
+      "title": "Asignación central"
+    },
+    "buffer": {
+      "title": "Reserva"
+    }
+  },
+  "field": {
+    "contract_number": {
+      "label": "Número de contrato",
+      "placeholder": "Seleccione número de contrato"
+    },
+    "year": {
+      "label": "Año",
+      "placeholder": "Seleccione año"
+    },
+    "contract_start_date": {
+      "label": "Fecha de inicio del contrato",
+      "placeholder": "Seleccione fecha"
+    },
+    "contract_end_date": {
+      "label": "Fecha de fin del contrato",
+      "placeholder": "Seleccione fecha"
+    },
+    "supplier": {
+      "label": "Proveedor",
+      "placeholder": "Seleccione proveedor"
+    },
+    "description": {
+      "label": "Descripción",
+      "placeholder": "Ingrese descripción"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "N.º",
+      "materialName": "Nombre del insumo",
+      "provinceReceiver": "Provincia destinataria",
+      "numberVial": "Cantidad (vial/unidad)",
+      "numberDose": "Cantidad (dosis/unidad)",
+      "action": "Acción"
+    },
+    "addMaterial": "Agregar insumo"
+  },
+  "button": {
+    "back": "Volver",
+    "save": "Guardar",
+    "remove": "Quitar"
+  },
+  "validation": {
+    "provinces": "La provincia no puede repetirse en otro insumo con el mismo nombre",
+    "atLeastOneRequired": "Debe completar al menos una asignación central o reserva"
+  },
+  "option": {
+    "create": "Crear {{value}}"
+  },
+  "modal": {
+    "confirmNoMaterial": {
+      "title": "Confirmación",
+      "description": "¿Desea guardar sin ingresar insumos?"
+    }
+  }
+}

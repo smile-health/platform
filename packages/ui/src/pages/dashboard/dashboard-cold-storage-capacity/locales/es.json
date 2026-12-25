@@ -1,0 +1,141 @@
+{
+  "title": {
+    "page": "Panel de análisis de la capacidad de la cadena de frío"
+  },
+  "filter": {
+    "period": {
+      "label": "Período",
+      "placeholder": "Seleccione período"
+    },
+    "entity": {
+      "label": "Establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud"
+    }
+  },
+  "section": {
+    "last_updated_at": "Última actualización",
+    "capacity_status": {
+      "title": "Estado de la capacidad de almacenamiento en frío",
+      "info": "Estado de la capacidad de los equipos de almacenamiento en frío usados para conservar vacunas, según el volumen que ocupan los insumos.",
+      "legend_label": "Capacidad"
+    },
+    "number_of_entity": {
+      "title": "Número de entidades",
+      "title_by": "por estado de la capacidad de almacenamiento en frío",
+      "info": "Distribución de las entidades según el volumen de almacenamiento en frío ocupado por los insumos. Se divide en tres categorías: 0%-15%, >15%-85%, >85%-100%.",
+      "entities": "entidades",
+      "category": {
+        "low": "Capacidad ocupada 0% - 15%",
+        "medium": "Capacidad ocupada >15% - 85%",
+        "high": "Capacidad ocupada >85% - 100%"
+      }
+    },
+    "avg_order_lead_time": {
+      "title": "Plazo de entrega promedio de pedidos",
+      "subtitle": "Datos de los últimos 12 meses",
+      "info": "El plazo de entrega de un pedido es el tiempo necesario para procesarlo desde que lo realiza la entidad destinataria hasta que la entidad proveedora lo envía y la entidad destinataria lo recibe.<br/><br/>El plazo de entrega promedio es el promedio de los plazos de entrega de todos los pedidos.<br/><br/>La duración máxima es el tiempo más largo registrado para completar un pedido.",
+      "ideal_time": "Tiempo ideal",
+      "actual_time": "Tiempo real",
+      "longest_time": "Tiempo más largo",
+      "days": "días"
+    },
+    "avg_monthly_consumption": {
+      "title": "Consumo mensual promedio",
+      "subtitle": "Datos de los últimos 12 meses",
+      "info": "Cantidad promedio de existencias usadas o distribuidas durante un período de 12 meses.",
+      "unit": "dosis"
+    },
+    "day_of_supply": {
+      "title": "Días de abastecimiento",
+      "subtitle": "Datos de hoy",
+      "info": "Estimación de cuánto durarán las existencias según la tasa de consumo calculada (salida/dispensación).",
+      "unit": "día"
+    },
+    "details": {
+      "title": "Detalle de almacenamiento en frío",
+      "subtitle": "Haga clic en una de las categorías de color del gráfico o en una fila de la tabla de abajo para ver los datos detallados.",
+      "reset": "Restablecer",
+      "certification_status": {
+        "label": "Estado de certificación del almacenamiento en frío",
+        "who_pqs": "PQS de la OMS",
+        "non_who_pqs": "Sin PQS de la OMS"
+      }
+    },
+    "functional_status": {
+      "title": "Estado de funcionamiento",
+      "info": "Distribución de los equipos de almacenamiento en frío según su estado de funcionamiento actual.",
+      "category": {
+        "standby": "En espera",
+        "well_functioning": "Operativo",
+        "need_repair": "Requiere reparación",
+        "broken": "Averiado",
+        "under_repair": "En reparación"
+      },
+      "entities": "entidades",
+      "assets": "equipos",
+      "temp_not_set_info": "El signo «–» indica que no se ha seleccionado la temperatura activa. Seleccione la temperatura activa en el menú Detalle de monitoreo de temperatura."
+    },
+    "remaining_capacity": {
+      "title": "Capacidad restante por umbral de temperatura",
+      "subtitle": "Estado de funcionamiento: operativo",
+      "info": "Distribución del estado de la capacidad de los equipos de almacenamiento en frío según el tipo de equipo y las categorías de volumen ocupado por los insumos. El volumen restante es el volumen de los equipos que no se usa para conservar vacunas.",
+      "category": {
+        "volume_used": "Volumen usado",
+        "remaining_volume": "Volumen restante"
+      },
+      "entities": "entidades",
+      "to": "a"
+    },
+    "stored_materials": {
+      "title": "Insumos almacenados",
+      "info": "Tipo de insumos almacenados en frío según el volumen que ocupan. La información se presenta en volumen en litros (L) y en porcentaje (%).",
+      "has_volume": "Insumos que ya tienen información de volumen",
+      "no_volume": "Insumos que aún no tienen información de volumen"
+    },
+    "stock_of_materials": {
+      "title": "Existencias de insumos",
+      "info": "Información sobre la cantidad de existencias almacenadas en frío, expresada en número de dosis y volumen.",
+      "column": {
+        "no": "N.º",
+        "material_name": "Nombre del insumo",
+        "stock_doses": "Existencias (dosis)",
+        "volume_litre": "Volumen (litros)"
+      },
+      "total": "Total"
+    },
+    "annual_capacity": {
+      "title": "Capacidad anual de almacenamiento en frío",
+      "subtitle": "Año: {{year}}"
+    },
+    "facilities_by_capacity_status_dist_interval": {
+      "title": "Número de establecimientos por estado de la capacidad",
+      "subtitle": "Por intervalo de distribución",
+      "info": "Capacidad de almacenamiento en frío de cada establecimiento en comparación con el intervalo de distribución estándar definido para su nivel.<br/><br/>Según el cálculo, los establecimientos se clasifican en: por debajo del intervalo, ideal y por encima del intervalo.",
+      "entities": "entidades",
+      "category": {
+        "below_interval": "Suficiente",
+        "above_interval": "Insuficiente"
+      }
+    },
+    "facilities_by_capacity_status_temp": {
+      "title": "Número de establecimientos por estado de la capacidad",
+      "subtitle": "Por intervalo de distribución y temperatura de almacenamiento",
+      "info": "La capacidad restante por umbral de temperatura muestra la capacidad total usada del almacenamiento en frío, calculada según el umbral de temperatura. El volumen usado se calcula con los insumos que tienen el umbral de temperatura definido, sin desglosarlo por tipo de equipo de almacenamiento en frío.",
+      "entities": "entidades",
+      "to": "a",
+      "category": {
+        "below_interval": "Suficiente",
+        "above_interval": "Insuficiente"
+      }
+    },
+    "annual_target_coverage": {
+      "title": "Cobertura de la meta anual",
+      "info": "Número de metas convertido en capacidad de volumen (en litros). <br/><br/>La cobertura es la acumulación de la capacidad usada desde el inicio del año hasta hoy.",
+      "unit": "L",
+      "category": {
+        "achievement": "Logro",
+        "annual_target": "Meta anual"
+      }
+    }
+  }
+}

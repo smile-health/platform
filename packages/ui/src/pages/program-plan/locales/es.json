@@ -1,0 +1,70 @@
+{
+  "title": "Plan del programa",
+  "list_program_plan": "Lista de planes del programa",
+  "add_program_plan": "Agregar plan del programa",
+  "edit_program_plan": "Editar plan del programa",
+  "delete_program_plan": "Eliminar plan del programa",
+  "program_plan_name": "Nombre del plan del programa",
+  "confirm": "Confirmar",
+  "optional": "Opcional",
+  "message": {
+    "import_success": "Planes del programa importados correctamente",
+    "successfully_created": "Plan del programa creado correctamente"
+  },
+  "table": {
+    "year": "Año",
+    "year_plan": "Año del plan",
+    "previous_year": "Plan del programa",
+    "select_data_to_be_copied": "Seleccione los datos que desea copiar",
+    "type": "Tipo",
+    "status": "Estado",
+    "approach": "Enfoque"
+  },
+  "placeholder": {
+    "select_year": "Seleccione año",
+    "select_year_plan": "Seleccione año del plan",
+    "select_previous_year": "Seleccione plan del programa"
+  },
+  "tabs": {
+    "target_group": "Grupo objetivo",
+    "population": "Población",
+    "task": "Tarea",
+    "ratio": "Proporción",
+    "substitution": "Sustitución",
+    "needs_calculation": "Tarea",
+    "material_ratio": "Proporción",
+    "material_substitution": "Sustitución de insumos"
+  },
+  "status": {
+    "activate": "Activar",
+    "deactivate": "Desactivar",
+    "target_group": "Grupo objetivo",
+    "population": "Población",
+    "need_calculation": "Tarea",
+    "material_ratio": "Proporción",
+    "final": "Definitivo",
+    "draft": "Borrador",
+    "mark_as_final": {
+      "label": "Marcar como definitivo",
+      "confirmation": "¿Desea marcar este plan como definitivo?"
+    }
+  },
+  "mark_as_final": "Marcar como definitivo",
+  "deactivate": "Desactivar",
+  "activate": "Activar",
+  "detail_and_configure": "Detalle y configuración",
+  "cannot_modify_final_plan": "No puede modificar un plan definitivo.",
+  "confirmation_activation": {
+    "description": "¿Desea marcar este plan como definitivo?",
+    "subdescription_top": "Asegúrese de que todos los datos obligatorios de abajo estén completos antes de continuar.",
+    "subdescription_bottom": "No puede presionar «Sí» hasta que todos los datos obligatorios estén completos."
+  },
+  "use_data_from_prev_year": "Usar datos de otro plan del programa",
+  "required_when_using_data_from_prev_year": "Obligatorio al usar datos de otro plan del programa",
+  "toast": {
+    "activate_success": "Plan del programa activado correctamente",
+    "deactivate_success": "Plan del programa desactivado correctamente",
+    "create": "Plan del programa creado correctamente",
+    "mark_as_final_success": "Plan del programa marcado como definitivo correctamente"
+  }
+}

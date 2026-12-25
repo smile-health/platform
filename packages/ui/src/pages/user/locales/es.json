@@ -1,0 +1,168 @@
+{
+  "title": {
+    "index": "Configuración de usuarios",
+    "add": "Agregar usuario",
+    "edit": "Editar usuario",
+    "list": {
+      "index": "Lista de usuarios",
+      "management": "Configuración de usuarios"
+    },
+    "user": "Usuario",
+    "detail": "Detalle del usuario",
+    "main": "Información principal",
+    "additional": "Información adicional",
+    "status": "Estado del usuario",
+    "change_history": "Historial de cambios",
+    "log": "Información de actividad del usuario",
+    "entity": "Información de la entidad"
+  },
+  "column": {
+    "username": "Nombre de usuario",
+    "fullname": "Nombre completo",
+    "role": "Rol",
+    "firstname": "Nombre",
+    "lastname": "Apellido",
+    "location": "Ubicación",
+    "entity": {
+      "index": "Entidad",
+      "name": "Nombre de la entidad",
+      "address": "Dirección de la entidad"
+    },
+    "mobile_phone": "Teléfono",
+    "birthdate": "Fecha de nacimiento",
+    "gender": "Sexo",
+    "last": {
+      "login": "Último inicio de sesión",
+      "device": "Último dispositivo de acceso"
+    },
+    "status": "Estado",
+    "action": "Acción"
+  },
+  "form": {
+    "name": {
+      "placeholder": "Buscar nombre de usuario, nombre o apellido",
+      "label": "Buscar"
+    },
+    "role": {
+      "label": "Rol",
+      "placeholder": "Seleccione rol",
+      "validation": {
+        "required": "El rol es obligatorio"
+      }
+    },
+    "wms_role": {
+      "label": "Rol de WMS",
+      "placeholder": "Seleccione rol de WMS",
+      "validation": {
+        "required": "El rol de WMS es obligatorio"
+      }
+    },
+    "primary_vendor": {
+      "label": "Proveedor principal",
+      "placeholder": "Seleccione proveedor principal"
+    },
+    "date": {
+      "label": "Fecha"
+    },
+    "username": {
+      "label": "Nombre de usuario",
+      "placeholder": "Ingrese nombre de usuario",
+      "validation": {
+        "required": "El nombre de usuario es obligatorio",
+        "invalid": "El nombre de usuario solo puede contener letras, números, puntos y guiones bajos."
+      }
+    },
+    "firstname": {
+      "label": "Nombre",
+      "placeholder": "Ingrese nombre",
+      "validation": {
+        "required": "El nombre es obligatorio"
+      }
+    },
+    "lastname": {
+      "label": "Apellido",
+      "placeholder": "Ingrese apellido"
+    },
+    "email": {
+      "placeholder": "Ingrese correo electrónico",
+      "validation": {
+        "required": "El correo electrónico es obligatorio",
+        "invalid": "El correo electrónico no es válido"
+      },
+      "daily_recap_email": "Recibir correo electrónico con el resumen diario"
+    },
+    "password": {
+      "label": "Contraseña",
+      "placeholder": "Ingrese contraseña",
+      "validation": {
+        "required": "La contraseña es obligatoria",
+        "invalid": "La contraseña debe contener al menos 1 mayúscula, 1 minúscula, 1 número y 1 carácter especial"
+      }
+    },
+    "password_confirmation": {
+      "label": "Confirmación de contraseña",
+      "placeholder": "Ingrese la confirmación de contraseña",
+      "validation": {
+        "required": "La confirmación de contraseña es obligatoria",
+        "match": "Las contraseñas no coinciden"
+      }
+    },
+    "manufacturer": {
+      "label": "Fabricante/proveedor de IoT",
+      "placeholder": "Seleccione fabricante/proveedor de IoT",
+      "validation": {
+        "required": "El fabricante/proveedor de IoT es obligatorio"
+      }
+    },
+    "address": {
+      "label": "Dirección",
+      "placeholder": "Ingrese dirección",
+      "other_label": "Ubicación"
+    },
+    "mobile_phone": {
+      "label": "Teléfono",
+      "placeholder": "Ingrese número de teléfono"
+    },
+    "birthdate": {
+      "label": "Fecha de nacimiento",
+      "placeholder": "Ingrese fecha de nacimiento"
+    },
+    "gender": {
+      "label": "Sexo",
+      "male": "Masculino",
+      "female": "Femenino",
+      "validation": {
+        "required": "El sexo es obligatorio"
+      }
+    },
+    "view_only": {
+      "label": "Solo lectura",
+      "disabled_information": "El modo de solo lectura no está disponible para el superadministrador"
+    },
+    "entity": {
+      "program": "El espacio de trabajo estará disponible después de seleccionar una entidad.",
+      "validation": {
+        "required": "La entidad es obligatoria"
+      }
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "question": "¿Desea activar este elemento?"
+    },
+    "deactivate": {
+      "question": "¿Desea desactivar este elemento?",
+      "description": "Este usuario perderá el acceso a SMILE."
+    }
+  },
+  "action": {
+    "see_changes": "Ver cambios"
+  },
+  "history": {
+    "information": "Información actualizada",
+    "add": "Agregado",
+    "changed": "Cambiado a",
+    "removed": "Eliminado",
+    "password": "Su contraseña se actualizó el {{date}}"
+  }
+}

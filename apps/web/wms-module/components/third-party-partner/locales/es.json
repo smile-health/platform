@@ -1,0 +1,130 @@
+{
+  "list": {
+    "list": "Socio externo",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar número de contrato"
+      },
+      "healthcare_partner": {
+        "label": "Socio del establecimiento de salud",
+        "placeholder": "Seleccione socio del establecimiento de salud"
+      },
+      "third_party_patner": {
+        "label": "Socio externo",
+        "placeholder": "Seleccione socio externo"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "partnership_type": "Tipo de convenio",
+      "third_party_name": "Socio externo",
+      "healthcare_partner": "Socio del establecimiento de salud",
+      "company_name": "Nombre de la empresa",
+      "healthcare_facility": "Establecimiento de salud",
+      "entity_name": "Nombre de la entidad",
+      "contract_date": "Fecha del contrato",
+      "contract_start_date": "Fecha de inicio del contrato",
+      "contract_end_date": "Fecha de fin del contrato",
+      "contract_id": "Número de contrato",
+      "partnership_status": "Estado del convenio",
+      "pic_name": "Nombre del responsable",
+      "phone_number": "Teléfono",
+      "position": "Cargo",
+      "price_kg": "Precio/kg",
+      "province": "Provincia",
+      "city": "Ciudad/distrito",
+      "address": "Dirección",
+      "latitude": "Latitud",
+      "longitude": "Longitud",
+      "last_updated": "Última actualización",
+      "waste_characteristic": "Característica de residuo",
+      "nib": "NIB",
+      "action": "Acción"
+    },
+    "column_operator": {
+      "username ": "Nombre de usuario",
+      "name": "Nombre",
+      "role": "Rol",
+      "company_name": "Nombre de la empresa",
+      "email": "Correo electrónico",
+      "phone": "Teléfono"
+    },
+    "button": {
+      "add": "Agregar convenio",
+      "add_characteristic": "Agregar característica de residuo",
+      "edit_characteristic": "Editar característica de residuo"
+    }
+  },
+  "title": {
+    "partnership": "Socio externo",
+    "list": "Lista de socios externos",
+    "create": "Crear socio externo",
+    "edit": "Editar socio externo"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "¿Es la misma empresa?"
+    },
+    "partnership_type": {
+      "label": "Tipo de convenio",
+      "placeholder": "Seleccione tipo de convenio"
+    },
+    "company_name": {
+      "label": "Nombre de la empresa",
+      "placeholder": "Seleccione nombre de la empresa"
+    },
+    "healthcare_partner": {
+      "label": "Establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud"
+    },
+    "pic_name": {
+      "label": "Nombre del responsable",
+      "placeholder": "Ingrese nombre del responsable"
+    },
+    "phone_number": {
+      "label": "Teléfono",
+      "placeholder": "Ingrese teléfono"
+    },
+    "position": {
+      "label": "Cargo",
+      "placeholder": "Ingrese cargo"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "price_kg": {
+      "label": "Precio/kg",
+      "placeholder": "Ingrese precio/kg"
+    },
+    "contract_date": {
+      "label": "Fecha del contrato",
+      "placeholder": "Ingrese fecha del contrato"
+    },
+    "contract_id": {
+      "label": "Número de contrato",
+      "placeholder": "Ingrese número de contrato"
+    },
+    "partnership_status": {
+      "label": "Estado del convenio",
+      "placeholder": "Seleccione estado del convenio"
+    },
+    "waste_characteristic": {
+      "label": "Característica de residuo",
+      "placeholder": "Seleccione característica"
+    }
+  },
+  "detail": {
+    "third_party_info": "Información del convenio con terceros",
+    "operator_info": "Información del operador socio"
+  },
+  "classification_info": "Las características de residuo no aparecen si el tipo de convenio es transportista - operador de tratamiento, transportista - operador de relleno sanitario o transportista - reciclador",
+  "provider_type": {
+    "LANDFILLER": "Relleno sanitario",
+    "TREATMENT": "Tratamiento",
+    "RECYCLER": "Reciclador"
+  }
+}

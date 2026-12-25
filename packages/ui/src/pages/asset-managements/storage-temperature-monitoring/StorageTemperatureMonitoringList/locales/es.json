@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "Lista de monitoreo de temperatura de almacenamiento"
+  },
+  "filter": {
+    "search": {
+      "label": "Buscar",
+      "placeholder": "Buscar por número de serie"
+    },
+    "asset_type": {
+      "label": "Tipo de equipo",
+      "placeholder": "Seleccione tipo de equipo"
+    },
+    "manufacturer": {
+      "label": "Fabricante",
+      "placeholder": "Seleccione fabricante"
+    },
+    "asset_relation": {
+      "label": "Vínculo",
+      "placeholder": "Seleccione vínculo"
+    },
+    "operational_status": {
+      "label": "Estado operativo",
+      "placeholder": "Seleccione estado operativo"
+    },
+    "device_status": {
+      "label": "Estado del dispositivo",
+      "placeholder": "Seleccione estado del dispositivo"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "temperature_filter": {
+      "label": "Filtro de temperatura",
+      "placeholder": "Seleccione filtro de temperatura"
+    },
+    "asset_model": {
+      "label": "Modelo de equipo",
+      "placeholder": "Seleccione modelo de equipo"
+    }
+  },
+  "table": {
+    "title": "Lista de monitoreo de temperatura de almacenamiento",
+    "column": {
+      "no": "N.º",
+      "asset_name": "Nombre del equipo",
+      "asset_type": "Tipo de equipo",
+      "temperature_humidity": "Temperatura y humedad",
+      "temperature": "Temperatura",
+      "connection_power": "Conexión y alimentación",
+      "operational_status": "Estado operativo",
+      "not_related": "Aún sin vincular",
+      "not_detected": "No detectado",
+      "device_status": "Estado del dispositivo"
+    }
+  },
+  "temperature_status": {
+    "normal": "Normal",
+    "above_threshold": "Por encima del umbral",
+    "below_threshold": "Por debajo del umbral"
+  }
+}

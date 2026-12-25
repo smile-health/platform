@@ -1,0 +1,62 @@
+{
+  "title": {
+    "settings": "Protocolo",
+    "search": "Buscar protocolo"
+  },
+  "column": {
+    "name": "Nombre del protocolo"
+  },
+  "action": {
+    "configure": {
+      "button": "Detalle y configuración"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "success": "Protocolo desactivado correctamente."
+    },
+    "activate": {
+      "button": "Activar",
+      "success": "Protocolo activado correctamente."
+    }
+  },
+  "detail": {
+    "title": "Detalle del protocolo",
+    "material_activity": {
+      "title": "Gestión de actividades del insumo",
+      "search": "Nombre del insumo",
+      "relation": {
+        "add": {
+          "button": "Agregar vínculo",
+          "success": "Relación agregada correctamente."
+        },
+        "material": {
+          "label": "Insumo",
+          "placeholder": "Seleccione insumo"
+        },
+        "activity": {
+          "label": "Actividad",
+          "placeholder": "Seleccione actividad"
+        },
+        "confirmation": {
+          "cancel": {
+            "title": "¿Desea cancelar la relación de este insumo?",
+            "description": "Si cancela, se perderán los cambios realizados. ¿Desea continuar?"
+          },
+          "delete": {
+            "title": "¿Confirmar?",
+            "description": "¿Desea eliminar este insumo?",
+            "success": "Insumo eliminado correctamente."
+          },
+          "deactivate": {
+            "title": "¿Confirmar?",
+            "description": "¿Desea desactivar este protocolo?"
+          },
+          "activate": {
+            "title": "¿Confirmar?",
+            "description": "¿Desea activar este protocolo?"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "title": "Transacción de {{type}}",
+  "transaction_form": "Formulario de transacción",
+  "transaction_detail": "Detalle de la transacción",
+  "select_activity": "Seleccione actividad",
+  "placeholder_select_activity": "Seleccione actividad",
+  "caption_activity": "Solo se muestran las actividades que siguen activas en esta entidad.",
+  "entity_name": "Nombre de la entidad",
+  "select_entity": "Seleccione el nombre de la entidad",
+  "transaction_type": "Tipo de transacción",
+  "select_transaction_type": "Seleccione tipo de transacción",
+  "transaction_table": "Tabla de transacciones",
+  "send": "Enviar",
+  "reset": "Restablecer",
+  "search_material": "Buscar insumo",
+  "caption_choose_material": "Marque la casilla para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de transacciones a continuación.",
+  "table": {
+    "column": {
+      "material_name": "Nombre del insumo",
+      "activity": "Actividad",
+      "stock_on_hand": "Existencias actuales",
+      "available_stock": "Existencias disponibles",
+      "quantity": "Cantidad",
+      "action": "Acción",
+      "stock_on_acitvity": "Existencias en {{activity_name}}",
+      "total_available_stock": "Total de existencias disponibles",
+      "selection": "Selección"
+    },
+    "placeholder": {
+      "reason": "Seleccione motivo",
+      "material_status": "Seleccione el estado del insumo",
+      "add_material": "Agregar insumo"
+    }
+  },
+  "transaction_remove_stock": {
+    "title": "Transacción de reducción de existencias",
+    "batch_list": "Lista de lotes",
+    "material_detail": "Detalle del insumo",
+    "input_table": {
+      "column": {
+        "activity": "Actividad",
+        "material": "Insumo",
+        "material_info": "Información del insumo",
+        "stock_info": "Info. de existencias",
+        "stock_on_hand": "Existencias actuales",
+        "available_stock": "Existencias disponibles",
+        "quantity": "Cantidad",
+        "reason": "Motivo",
+        "action": "Acción",
+        "batch": "Lote",
+        "other": "Otro",
+        "placeholder": {
+          "reason": "Seleccione motivo",
+          "other": "Ingrese otro"
+        },
+        "validation": {
+          "min_qty": "Debe completar al menos 1 cantidad",
+          "max_input_qty": "La cantidad no puede superar las existencias disponibles.",
+          "quantity_must_multiply": "La cantidad debe ser múltiplo de {{number}}"
+        },
+        "toast": {
+          "success": {
+            "create": "Transacción de reducción de existencias guardada correctamente."
+          }
+        },
+        "reset": "Restablecer",
+        "budget_source": "Fuente de financiamiento",
+        "restricted_budget_source": "Fuente de financiamiento restringida"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{batchOrDetail}} de {{source}}",
+        "batch_code": "Número de lote",
+        "batch_info": "Información del lote",
+        "stock_info": "Info. de existencias",
+        "production_date": "Fecha de fabricación",
+        "manufacturer": "Fabricante",
+        "expired_date": "Fecha de vencimiento",
+        "allocated": "Asignado",
+        "material_status": "Estado del insumo",
+        "placeholder": {
+          "status": "Seleccione estado",
+          "qty": "Ingrese cantidad"
+        }
+      }
+    }
+  },
+  "transaction_return_from_facility": {
+    "title_table": "Devolución de última milla",
+    "batch_list": "Lista de lotes",
+    "material_detail": "Detalle del insumo",
+    "take_stock_from_ohter_activities": "Tomar existencias de otras actividades",
+    "taken_from": "Tomado de",
+    "transaction_date": "Fecha de transacción",
+    "taken_from_activity": "Tomado de la actividad",
+    "description_select_transaction": "Seleccione un filtro para mostrar las transacciones que desea devolver.",
+    "description_consumption_table": "Haga clic en una fila de la tabla para seleccionar las transacciones que desea devolver.",
+    "patient_part": {
+      "patient_id": "ID del paciente",
+      "vaccination_sequence": "Secuencia de vacunación",
+      "identity_type": "Tipo de identificación",
+      "phone_number": "Teléfono",
+      "nik": "NIK",
+      "passport": "Pasaporte",
+      "vaccination_info": "Datos de vacunación",
+      "type": "Tipo",
+      "method": "Método"
+    },
+    "input_table": {
+      "column": {
+        "activity": "Actividad",
+        "material": "Insumo",
+        "material_info": "Información del insumo",
+        "stock_info": "Info. de existencias",
+        "stock_on_hand": "Existencias actuales",
+        "available_stock": "Existencias disponibles",
+        "quantity": "Cantidad",
+        "quantity_info": "Datos de cantidad",
+        "max_return_qty": "Cant. máx. de devolución",
+        "max_consumption_qty": "Cant. máx. de última milla",
+        "returned_amount": "Cantidad devuelta",
+        "discarded_amount": "Cantidad descartada",
+        "discard_reason": "Motivo del descarte",
+        "number_or_returns_in_stock": "Cantidad de devoluciones en existencias",
+        "reason": "Motivo",
+        "action": "Acción",
+        "batch": "Lote",
+        "patient_info": "Datos del paciente",
+        "stock_from_activity": "Existencias de la actividad",
+        "other": "Otro",
+        "open_vial": "Vial abierto",
+        "close_vial": "Vial cerrado",
+        "placeholder": {
+          "reason": "Seleccione el motivo del descarte",
+          "other": "Ingrese otro"
+        },
+        "validation": {
+          "max_input_qty": "{{input}} no puede ser mayor que {{target}}.",
+          "quantity_must_multiply": "{{target}} debe ser múltiplo de {{number}}.",
+          "error_actual_date": "La fecha real no puede ser anterior a hoy.",
+          "minimum_1": "La cantidad debe ser mayor que 0.",
+          "cannot_more_than": "La cantidad no puede ser mayor que {{max}}.",
+          "must_less_than": "La cantidad debe ser menor que {{max}}.",
+          "must_equal_open_vial": "Los viales abiertos descartados deben ser iguales a la cantidad de viales abiertos devueltos."
+        },
+        "toast": {
+          "success": {
+            "create": "Devolución guardada correctamente."
+          }
+        },
+        "reset": "Restablecer"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{batchOrDetail}} de {{source}}",
+        "batch_code": "Número de lote",
+        "batch_info": "Información del lote",
+        "max_return": "Devolución máx.",
+        "return_amount": "Cantidad a devolver",
+        "close_vial": "Vial cerrado",
+        "open_vial": "Vial abierto",
+        "is_anything_discarded": "¿Hay algo descartado?",
+        "qty_discarded": "Cant. descartada",
+        "close_vial_discarded": "Viales cerrados descartados",
+        "discard_reason": "Motivo del descarte",
+        "number_of_returns_in_stock": "Cantidad de devoluciones en existencias",
+        "production_date": "Fecha de fabricación",
+        "manufacturer": "Fabricante",
+        "expired_date": "Fecha de vencimiento",
+        "allocated": "Asignado",
+        "material_status": "Estado del insumo",
+        "placeholder": {
+          "status": "Seleccione estado",
+          "qty": "Ingrese cantidad"
+        }
+      }
+    }
+  },
+  "transaction_discard": {
+    "detail": {
+      "title": "Lote de la actividad {{activity}} y {{material}}"
+    },
+    "form": {
+      "validation": {
+        "qty": {
+          "unit": "La cantidad debe ser múltiplo de {{amount}}",
+          "amount": "La cantidad debe ser mayor que 0.",
+          "max": "La cantidad no puede superar el máximo de devolución"
+        },
+        "open_vial": "Los viales abiertos deben ser iguales a la cantidad de viales abiertos en existencias.",
+        "close_vial": "Los viales cerrados deben ser múltiplo de {{value}}.",
+        "qty_cannot_more_than": "La cantidad no puede ser mayor que {{value}}.",
+        "close_vial_cannot_more_than": "Los viales cerrados no pueden ser más de {{value}}."
+      },
+      "table": {
+        "title": {
+          "detail": "Lista de detalles",
+          "batch": "Lista de lotes"
+        },
+        "column": {
+          "material": "Información del insumo",
+          "batch": "Información del lote",
+          "stock": "Info. de existencias",
+          "activity": "Actividad",
+          "quantity": "Cantidad",
+          "material_status": "Estado del insumo",
+          "reason": "Motivo",
+          "action": "Acción",
+          "open_vial": "Vial abierto",
+          "close_vial": "Vial cerrado",
+          "open_close_vial": "{{open}} (vial abierto) {{close}} (vial cerrado)"
+        },
+        "description": {
+          "stock": {
+            "on_hand": [
+              "Existencias actuales: {{value}}",
+              "Existencias actuales"
+            ],
+            "available": [
+              "Existencias disponibles: {{value}}",
+              "Existencias disponibles"
+            ],
+            "allocated": "Asignado: {{value}}"
+          },
+          "batch": {
+            "production_date": "Fecha de fabricación: {{value}}",
+            "manufacturer": "Fabricante: {{value}}",
+            "expired_date": "Fecha de vencimiento: {{value}}",
+            "code": "Número de lote: {{value}}",
+            "reason": "Motivo: {{value}}"
+          }
+        },
+        "placeholder": {
+          "qty": "Ingrese cantidad",
+          "status": "Seleccione estado",
+          "reason": "Seleccione motivo"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Transacción de descarte guardada correctamente."
+      }
+    }
+  },
+  "transaction_type_list": {
+    "stock_count": "Inventario físico",
+    "last_mile": "Última milla",
+    "receive": "Recepción",
+    "discard": "Descarte",
+    "return_of_health_facilities": "Devolución de última milla",
+    "open_vial_acceptance": "Recepción de vial abierto",
+    "add_stock": "Aumento de existencias",
+    "remove_stock": "Reducción de existencias",
+    "cancellation_of_discard": "Anulación de descarte",
+    "transfer_stock": "Reubicación entre programas"
+  },
+  "cancel_transaction_discard": {
+    "description": "Seleccione un filtro para mostrar las transacciones que desea anular.",
+    "table": {
+      "discard": {
+        "title": "Tabla de transacciones de descarte",
+        "description": "Haga clic en una fila de la tabla para seleccionar las transacciones que desea anular.",
+        "column": {
+          "transaction_date": "Fecha de transacción",
+          "activity": "Actividad",
+          "reason": "Motivo",
+          "quantity": "Cantidad",
+          "batch": "Información del lote",
+          "selection": "Selección",
+          "taken": "Tomado de: {{value}}",
+          "taken_activity": "Tomado de la actividad",
+          "manufacture": "Fabricante: {{value}}",
+          "expired_date": "Fecha de vencimiento: {{value}}",
+          "quantity_accumulation": "Cantidad acumulada",
+          "action": "Acción",
+          "detail": "Detalle",
+          "remove": "Quitar"
+        }
+      },
+      "cancel": {
+        "title": "Tabla de transacciones de anulación de descarte"
+      },
+      "detail": {
+        "title": [
+          "Número de lote",
+          "Fabricante",
+          "Fecha de vencimiento",
+          "Cantidad acumulada"
+        ]
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Transacción de anulación de descarte guardada correctamente."
+      }
+    }
+  },
+  "label_back": "Volver a la lista",
+  "title_material_select": "Insumos en {{entity_name}}",
+  "customer": "Destinatario",
+  "select_customer": "Seleccione destinatario",
+  "actual_last_mile_date": "Fecha real de última milla",
+  "actual_return_date": "Fecha real de devolución",
+  "remove_dialog": {
+    "question_one": "¿Desea quitar este elemento?",
+    "question_two": "Se perderá toda la información que ingresó en este insumo."
+  },
+  "reset_dialog": {
+    "title": "Confirmación",
+    "description": "¿Desea eliminar todos los datos ingresados?"
+  },
+  "alert_save_batch": "No hay ningún artículo seleccionado. Revise los insumos agregados y presione el botón Guardar del lote para guardar los cambios.",
+  "transaction_transfer_stock": {
+    "destination_program": {
+      "label": "Programa de destino",
+      "placeholder": "Buscar programa"
+    },
+    "table_material": {
+      "caption_table_material": "Seleccione primero la entidad y el programa de destino.",
+      "warning": "En la lista solo aparecerán los insumos disponibles en ambos programas seleccionados.",
+      "material_name": "Nombre del insumo",
+      "total_available_stock": "Total de existencias disponibles",
+      "selection": "Selección"
+    },
+    "validation": {
+      "quantity_must_multiply": "La cantidad debe ser múltiplo de {{number}}",
+      "required_materials": "Aún no se han agregado insumos",
+      "max_qty": "La cantidad no puede superar las existencias disponibles",
+      "min_qty": "La cantidad debe ser mayor que 0"
+    },
+    "table": {
+      "material_info": "Información del insumo",
+      "available_stock": "Existencias disponibles",
+      "quantity": "Cantidad",
+      "destination_activity": "Actividad de destino",
+      "action": "Acción"
+    },
+    "table_batch": {
+      "batch_info": "Información de {{type}}",
+      "activity": "Actividad",
+      "total_available_stock": "Total de existencias disponibles",
+      "budget_info": "Presupuesto",
+      "quantity": "Cantidad",
+      "production_date": "Fecha de fabricación",
+      "manufacturer": "Fabricante",
+      "expired_date": "Fecha de vencimiento",
+      "budget_source": "Fuente de financiamiento",
+      "price": "Precio",
+      "total_price": "Precio total"
+    },
+    "caption_detail_batch": "Lista de {{type}}",
+    "enter_qty": "Ingrese cantidad",
+    "stock_from_activity": "Existencias de la actividad",
+    "batch_code": "Número de lote",
+    "toast": {
+      "success": {
+        "create": "Transacción de reubicación entre programas guardada correctamente."
+      }
+    },
+    "empty_material": "Esta lista está vacía por el momento. No hay insumos que cumplan los requisitos.",
+    "empty_program": "Esta lista está vacía por el momento. Seleccione la entidad.",
+    "empty_transaction_table": "Esta lista está vacía por el momento. Seleccione el insumo.",
+    "empty_program_already_requested": "Esta lista está vacía por el momento. Comuníquese con el centro de ayuda para solicitar nuevos registros.",
+    "no_data_found": "No se encontraron datos",
+    "desc_acknowledge_one": "Verifique que el programa de destino esté al tanto de esta reubicación.",
+    "desc_acknowledge_two": "Todos los programas de destino ya están al tanto de esta reubicación."
+  },
+  "save": "Guardar"
+}

@@ -1,0 +1,174 @@
+{
+  "list": {
+    "list": "Imprimir etiqueta",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar origen o característica de residuos"
+      },
+      "activity": {
+        "label": "Actividad",
+        "placeholder": "Seleccione actividad"
+      },
+      "hierarchical": {
+        "label": "Jerarquía"
+      },
+      "source_type": {
+        "label": "Tipo de origen",
+        "placeholder": "Seleccione tipo de origen"
+      },
+      "material_type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "material_level": {
+        "label": "Nivel de insumo",
+        "placeholder": "Seleccione nivel de insumo",
+        "radio": {
+          "all": "Todos",
+          "active_substance": "Plantilla de producto",
+          "trademark": "Variante de producto",
+          "non_hierarchy": "Sin jerarquía"
+        }
+      },
+      "program": {
+        "label": "Programa",
+        "placeholder": "Seleccione programa"
+      },
+      "without_program": "Ningún programa asignado",
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "select": "Seleccione",
+      "source_type": "Tipo de origen",
+      "waste_source_group": "Grupo de origen de residuos",
+      "waste_source": "Origen de residuos",
+      "waste_classification": "Clasificación de residuos",
+      "waste_characteristic": "Característica de residuo",
+      "total_label": "Total de etiquetas",
+      "updated_at": "Actualizado el",
+      "updated_by": "Actualizado por",
+      "print": "Imprimir",
+      "action": "Acción"
+    },
+    "options": {
+      "tag": "Seleccione etiqueta",
+      "type": "Seleccione tipo"
+    },
+    "action": {
+      "activate": {
+        "title": "Activar"
+      },
+      "deactivate": {
+        "title": "Desactivar"
+      }
+    },
+    "button": {
+      "add": "Agregar impresión de etiquetas"
+    }
+  },
+  "title": {
+    "master_waste": "Imprimir etiqueta",
+    "list": "Lista de impresión de etiquetas",
+    "create": "Crear impresión de etiquetas",
+    "edit": "Editar impresión de etiquetas"
+  },
+  "detail": {
+    "title": "Detalle de la característica de residuo",
+    "waste_code": "Código de residuo",
+    "waste_characteristic": "Característica de residuo",
+    "waste_bag_color": "Color de la bolsa de residuos",
+    "use_cold_storage": "Usar almacenamiento en frío",
+    "cold_storage_max_processing": "Plazo máx. en almacenamiento en frío",
+    "temporary_storage_min_processing": "Plazo mín. en almacenamiento temporal",
+    "temporary_storage_max_processing": "Plazo máx. en almacenamiento temporal",
+    "internal_treatment": "Tratamiento interno",
+    "third_party_treatment": "Tratamiento por terceros",
+    "vehicle_type": "Tipo de vehículo",
+    "storage_rule": "Regla de almacenamiento",
+    "created_at": "Creado el",
+    "created_by": "Creado por",
+    "updated_at": "Actualizado el",
+    "updated_by": "Actualizado por"
+  },
+  "action": {
+    "activate": {
+      "button": "Activar",
+      "confirmation": "¿Desea activar este producto?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "confirmation": "¿Desea desactivar este producto?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Plantilla de producto",
+    "trademark": "Variante de producto",
+    "non_hierarchy": "Sin jerarquía",
+    "print": "Imprimir etiqueta",
+    "explain_waste_classification": "Explicación de la clasificación de residuos"
+  },
+  "form": {
+    "source_type": {
+      "label": "Tipo de origen",
+      "placeholder": "Seleccione tipo de origen",
+      "validation": {
+        "required": "El tipo de origen es obligatorio"
+      }
+    },
+    "waste_source": {
+      "label": "Origen de residuos",
+      "placeholder": "Seleccione origen de residuos",
+      "validation": {
+        "required": "El origen de residuos es obligatorio"
+      }
+    },
+    "waste_type": {
+      "label": "Tipo de residuo",
+      "placeholder": "Seleccione tipo de residuo",
+      "validation": {
+        "required": "El tipo de residuo es obligatorio"
+      }
+    },
+    "waste_group": {
+      "label": "Grupo de residuo",
+      "placeholder": "Seleccione grupo de residuo",
+      "validation": {
+        "required": "El grupo de residuo es obligatorio"
+      }
+    },
+    "waste_characteristic": {
+      "label": "Característica de residuo",
+      "placeholder": "Seleccione característica",
+      "validation": {
+        "required": "La característica de residuo es obligatoria"
+      }
+    },
+    "total_number": {
+      "label": "Total de impresiones",
+      "placeholder": "Ingrese total de impresiones",
+      "validation": {
+        "required": "El total es obligatorio"
+      }
+    }
+  },
+  "scroll_list": {
+    "title": "Insumo",
+    "description": "Seleccione primero la entidad y el tipo de transacción.",
+    "column": {
+      "material_name": "Nombre del insumo",
+      "available_stock": "Existencias disponibles",
+      "current_stock": "Existencias actuales"
+    }
+  },
+  "modal": {
+    "confirmation": "Confirmación",
+    "description": "Se imprimirá la etiqueta. Péguela en un lugar visible",
+    "copies": "Número de copias"
+  },
+  "message": {
+    "max_characteristics": "Puede imprimir un máximo de {{max}} características de residuo a la vez."
+  }
+}

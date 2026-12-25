@@ -1,0 +1,143 @@
+{
+  "title": {
+    "page": "Panel de monitoreo de temperatura",
+    "sub_title": "El panel de monitoreo de temperatura muestra datos de un período máximo de 1 mes.",
+    "number_of_cold_storages": "Número de equipos de almacenamiento en frío",
+    "number_of_rtmds": "Número de RTMD"
+  },
+  "form": {
+    "date": {
+      "label": "Fecha",
+      "placeholder": "Seleccione rango de fechas"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "city": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "entity": {
+      "label": "Establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "asset_model": {
+      "label": "Modelo de equipo",
+      "placeholder": "Seleccione modelo de equipo"
+    }
+  },
+  "summary": {
+    "total": "Total",
+    "relation_to_rtmd": "Con RTMD instalado",
+    "online": "En línea",
+    "last_updated_at": "Última actualización: {{time}}",
+    "cold_storages_info": {
+      "total": "Número de equipos de almacenamiento en frío registrados en la aplicación SMILE. Este número no incluye los equipos pasivos (caja fría y termo portavacunas).",
+      "relation_to_rtmd": "Número de equipos activos de almacenamiento en frío (refrigerador, refrigerador y congelador, refrigerador/congelador, congelador y cámara de congelación) registrados en la aplicación SMILE y conectados a dispositivos de monitoreo remoto de temperatura (RTMD) según la configuración actualizada por los usuarios."
+    },
+    "rtmds_info": {
+      "total": "Número de RTMD registrados en la aplicación SMILE.",
+      "online": "Número de RTMD con registros de temperatura enviados correctamente a la aplicación SMILE."
+    }
+  },
+  "filter": {
+    "active": {
+      "start_date": "Fecha de inicio",
+      "end_date": "Fecha de fin"
+    }
+  },
+  "rtmd_status": {
+    "title": "Estado de RTMD",
+    "info": "Estado de los RTMD, clasificados en línea/sin conexión según existan registros de temperatura enviados a la aplicación SMILE en el período seleccionado. Si un RTMD no tiene ningún registro de temperatura en ese período, se considera sin conexión.",
+    "online": "En línea",
+    "offline": "Sin conexión"
+  },
+  "offline_duration": {
+    "title": "Duración diaria promedio sin conexión",
+    "info": "Duración promedio sin conexión (sin registros de temperatura) de los RTMD en línea.",
+    "less_than_one_hour": "< 1 hora",
+    "one_to_ten_hours": "1-10 horas",
+    "more_than_ten_hours": "> 10 horas",
+    "x_axis": "Fecha de envío de datos",
+    "y_axis": "Duración diaria promedio sin conexión (horas)",
+    "number_of_rtmd": "Número de RTMD",
+    "hours_unit": "horas"
+  },
+  "temperature_excursion": {
+    "title": "Excursión de temperatura",
+    "info": "Episodio en el que la temperatura se desvía de los rangos recomendados para conservar vacunas, que se dividen en 2°C a 8°C y -25°C a -15°C. Una excursión de temperatura se define comparando las lecturas de temperatura enviadas por los RTMD con la temperatura ideal/recomendada para cada tipo de almacenamiento.\n\nLas excursiones se clasifican en:\nTemperatura por encima del rango: cuando la temperatura es superior a 8°C O superior a -15°C para temperaturas de congelación. En temperaturas de congelación, se clasifica además en:\n• Por encima de -15°C hasta -0,5°C, y\n• Por encima de -0,5°C.\nTemperatura por debajo del rango: cuando la temperatura es inferior a 2°C O inferior a -15°C. En el rango de 2°C a 8°C, se clasifica además en:\n• De -0,5°C a menos de 2°C, y\n• Por debajo de -0,5°C",
+    "filter": {
+      "duration": {
+        "label": "Duración de la excursión de temperatura",
+        "less_than_one_hour": "< 1 hora",
+        "one_to_ten_hours": "1-10 horas",
+        "more_than_ten_hours": "> 10 horas"
+      },
+      "temperature_range": {
+        "label": "Rango de temperatura",
+        "placeholder": "Seleccione rango de temperatura",
+        "2_to_8": "2°C a 8°C",
+        "minus_25_to_minus_15": "-25°C a -15°C"
+      },
+      "certification_status": {
+        "label": "Estado de certificación del almacenamiento en frío"
+      },
+      "who_pqs": {
+        "who_pqs": "PQS de la OMS",
+        "non_who_pqs": "Sin PQS de la OMS"
+      },
+      "reset": "Restablecer",
+      "hint": "Haga clic en cualquiera de las categorías de color del gráfico de abajo para ver los datos detallados."
+    },
+    "charts": {
+      "excursion_episodes": {
+        "title": "Número de episodios de excursión",
+        "subtitle": "Por categoría de excursión y semana del año",
+        "info": "Número de episodios o frecuencia de excursiones de temperatura por categoría y semana del año.",
+        "y_axis": "Número de episodios"
+      },
+      "cold_storages_excursion": {
+        "title": "Número de equipos de almacenamiento en frío con excursión de temperatura",
+        "subtitle": "Por categoría de excursión y semana del año",
+        "info": "Cantidad de equipos de almacenamiento en frío que tuvieron excursiones de temperatura, por categoría y semana del año.",
+        "y_axis": "Número de equipos de almacenamiento en frío"
+      },
+      "excursion_by_type": {
+        "title": "Número de episodios de excursión de temperatura",
+        "subtitle": "Por tipo de almacenamiento en frío",
+        "info": "Número de episodios o frecuencia de excursiones de temperatura de cada categoría por tipo de almacenamiento en frío. "
+      },
+      "entities_excursion": {
+        "title": "Número de entidades",
+        "subtitle": "Con equipos de almacenamiento en frío que tuvieron excursión de temperatura",
+        "info": "Número de entidades cuyos equipos de almacenamiento en frío tuvieron excursiones de temperatura, por cada categoría de excursión."
+      },
+      "readings_distribution": {
+        "title": "Distribución del estado de las lecturas de temperatura",
+        "subtitle": "Por provincia",
+        "info": "Distribución de la duración promedio del estado de las lecturas de temperatura enviadas por los RTMD. Según los registros de lecturas, el estado se agrupa en normal y excursión (específica para cada categoría de excursión de cada rango de temperatura recomendado). El estado sin conexión es el tiempo en que los RTMD no tienen registros de lecturas de temperatura. ",
+        "tooltip": {
+          "cold_storages_count": "Número de equipos de almacenamiento en frío: {{count}}",
+          "facilities_count": "Número de establecimientos: {{count}}"
+        }
+      },
+      "legend": {
+        "below": "Por debajo de -0,5°C",
+        "between": "-0,5°C a 2°C",
+        "above": "Por encima de 8°C",
+        "above_minus_half": "Por encima de -0,5°C",
+        "normal": "Normal (2°C a 8°C)",
+        "offline": "Sin conexión"
+      }
+    }
+  },
+  "charts": {
+    "week": "Semana {{week}}",
+    "temp_range": "{{min}}°C a {{max}}°C"
+  }
+}

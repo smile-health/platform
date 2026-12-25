@@ -1,0 +1,95 @@
+{
+  "list": {
+    "list": "Socio del establecimiento de salud",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar estado del convenio"
+      },
+      "healthcare_partner": {
+        "label": "Establecimiento de salud",
+        "placeholder": "Seleccione establecimiento de salud"
+      },
+      "partnership_status": {
+        "label": "Estado del convenio",
+        "placeholder": "Seleccione estado del convenio"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "partnership_type": "Tipo de convenio",
+      "healthcare_facility": "Establecimiento de salud",
+      "company_name": "Nombre de la empresa",
+      "entity_name": "Nombre de la entidad",
+      "contract_start_date": "Fecha de inicio del contrato",
+      "contract_end_date": "Fecha de fin del contrato",
+      "partnership_status": "Estado del convenio",
+      "pic_name": "Nombre del responsable",
+      "phone_number": "Teléfono",
+      "position": "Cargo",
+      "price_kg": "Precio/kg",
+      "province": "Provincia",
+      "city": "Ciudad/distrito",
+      "address": "Dirección",
+      "latitude": "Latitud",
+      "longitude": "Longitud",
+      "last_updated": "Última actualización",
+      "waste_characteristic": "Característica de residuo",
+      "action": "Acción"
+    }
+  },
+  "title": {
+    "partnership": "Socio del establecimiento de salud",
+    "list": "Lista de socios del establecimiento de salud"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "¿Es la misma empresa?"
+    },
+    "partnership_type": {
+      "label": "Tipo de convenio",
+      "placeholder": "Seleccione tipo de convenio"
+    },
+    "company_name": {
+      "label": "Nombre de la empresa",
+      "placeholder": "Seleccione nombre de la empresa"
+    },
+    "healthcare_partner": {
+      "label": "Establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud"
+    },
+    "pic_name": {
+      "label": "Nombre del responsable",
+      "placeholder": "Ingrese nombre del responsable"
+    },
+    "phone_number": {
+      "label": "Teléfono",
+      "placeholder": "Ingrese teléfono"
+    },
+    "position": {
+      "label": "Cargo",
+      "placeholder": "Ingrese cargo"
+    },
+    "price_kg": {
+      "label": "Precio/kg",
+      "placeholder": "Ingrese precio/kg"
+    },
+    "contract_start_date": {
+      "label": "Fecha de inicio del contrato",
+      "placeholder": "Ingrese fecha de inicio del contrato"
+    },
+    "contract_end_date": {
+      "label": "Fecha de fin del contrato",
+      "placeholder": "Ingrese fecha de fin del contrato"
+    },
+    "partnership_status": {
+      "label": "Estado del convenio",
+      "placeholder": "Seleccione estado del convenio"
+    }
+  },
+  "detail": {
+    "healthcare_partner_info": "Información del convenio del establecimiento de salud"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "list": {
+    "list": "Vehículo de transporte",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar matrícula"
+      },
+      "healthcare_partner": {
+        "label": "Socio del establecimiento de salud",
+        "placeholder": "Seleccione socio del establecimiento de salud"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "vehicle_type ": "Tipo de vehículo",
+      "vehicle_number": "Matrícula",
+      "capacity": "Capacidad (kg)",
+      "healthcare_consumer": "Establecimiento de salud",
+      "action": "Acción"
+    },
+    "button": {
+      "add": "Agregar vehículo del socio"
+    }
+  },
+  "title": {
+    "partnership_vehicle": "Vehículo de transporte",
+    "list": "Lista de vehículos de transporte",
+    "create": "Crear vehículo de transporte",
+    "edit": "Editar vehículo de transporte"
+  },
+  "form": {
+    "healthcare_consumer": {
+      "label": "Establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud"
+    },
+    "vehicle_number": {
+      "label": "Matrícula",
+      "placeholder": "Ingrese matrícula",
+      "validation": {
+        "duplicate": "La matrícula ya existe en esta entidad.",
+        "invalid_format": "Formato de matrícula no válido"
+      }
+    },
+    "capacity": {
+      "label": "Capacidad (kg)",
+      "placeholder": "Ingrese capacidad (kg)"
+    },
+    "vehicle_type": {
+      "label": "Tipo de vehículo",
+      "placeholder": "Ingrese tipo de vehículo"
+    }
+  }
+}

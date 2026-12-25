@@ -1,0 +1,63 @@
+{
+  "title": {
+    "notification": "Notificación"
+  },
+  "button": {
+    "mark_all_as_read": "Marcar todo como leído",
+    "contact_patient": "Contactar al paciente",
+    "mark_as_finished": "Marcar como finalizado",
+    "action": "Acción",
+    "download": "Descargar"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "Tipo de notificación",
+      "placeholder": "Seleccione tipo de notificación"
+    },
+    "program": {
+      "label": "Programa",
+      "placeholder": "Seleccione programa",
+      "without_program": "Sin programa"
+    },
+    "health_center": {
+      "label": "Centro de salud (Puskesmas)",
+      "placeholder": "Seleccione centro de salud"
+    },
+    "receive_date": {
+      "label": "Fecha de recepción de la notificación"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "¿Marcar todo como leído?"
+    },
+    "description": {
+      "mark_all": "Al hacer clic en Sí, usted acepta que todas las notificaciones se marcarán como leídas."
+    }
+  },
+  "information": {
+    "title": "Información",
+    "description": "Si bloquea las notificaciones, no recibirá notificaciones push en tiempo real. Si desea activarlas, configúrelas manualmente en los ajustes de su navegador.",
+    "button": {
+      "understand": "Sí, entiendo"
+    }
+  },
+  "finishedVaccine": {
+    "description": "El recordatorio de vacunación del paciente {{identityNumber}} se marcará como finalizado en la próxima fecha programada. Tenga en cuenta que esta acción detendrá el recordatorio.",
+    "description_with_next_schedule": "El recordatorio de vacunación del paciente {{identityNumber}} se marcará como finalizado en la próxima fecha programada <strong>({{nextSchedule}})</strong>. Tenga en cuenta que esta acción detendrá el recordatorio.",
+    "form": {
+      "reason": {
+        "label": "Motivo",
+        "placeholder": "Seleccione motivo",
+        "error": "El motivo es obligatorio"
+      }
+    },
+    "success": "La vacunación de este paciente ha finalizado",
+    "error": "Ocurrió un error al marcar la vacunación del paciente como finalizada",
+    "finished": "Finalizado"
+  }
+}

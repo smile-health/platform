@@ -1,0 +1,246 @@
+{
+  "title": "Cálculo de necesidades anuales",
+  "meta": "SMILE | Cálculo de necesidades anuales",
+  "list": {
+    "title": "Cálculo de necesidades anuales",
+    "create": "Crear cálculo de necesidades",
+    "min_max": {
+      "status_activation": "Estado de activación de mín. y máx.",
+      "status_min_max": "Estado de mín. y máx.",
+      "activated": "Activado",
+      "not_yet_activated": "Aún no activado",
+      "district_min_max_activation": "Activación de mín. y máx. de ciudad/distrito",
+      "item_selected": "{{value}} elementos seleccionados",
+      "activate_selected_item": "Activar elementos seleccionados",
+      "already_activated": "Activado",
+      "toast": {
+        "description": "¿Desea activar el mín. y máx. provincial para {{province}}?",
+        "success": "Mín. y máx. activados correctamente."
+      }
+    },
+    "min_max_level": {
+      "province": "Nivel provincial:",
+      "district": "Nivel de ciudad/distrito:"
+    },
+    "activate": "Activar",
+    "filter": {
+      "program_plan": {
+        "label": "Plan del programa",
+        "placeholder": "Seleccione plan del programa"
+      },
+      "status": {
+        "placeholder": "Seleccione estado"
+      }
+    },
+    "column": {
+      "program_plan": "Plan del programa",
+      "city_district": "Ciudad/distrito",
+      "approval_status": "Estado de aprobación",
+      "min_max_status": "Estado de mín. y máx."
+    },
+    "action": {
+      "review_entry": "Evaluar registro",
+      "continue_calculation": "Continuar cálculo",
+      "correct_data": "Corregir datos"
+    },
+    "empty": {
+      "title": "No se seleccionó ningún filtro",
+      "description": "No hay datos por el momento. Aplique un filtro para ver los resultados."
+    },
+    "status": {
+      "approved": "Aprobado",
+      "desk": "En revisión documental",
+      "draft": "Borrador",
+      "revision": "En revisión"
+    }
+  },
+  "detail": {
+    "title": "Detalle del cálculo de necesidades anuales",
+    "meta": "SMILE | Detalle del cálculo de necesidades anuales",
+    "section": {
+      "area_program_plan": "Área y plan del programa",
+      "population_adjustment": "Ajuste de población",
+      "define_ip": "Definir índice de uso de ciudad/distrito",
+      "result": "Resultados del cálculo de necesidades"
+    },
+    "export": {
+      "toast": {
+        "success": "Resultados del cálculo de necesidades exportados correctamente."
+      }
+    }
+  },
+  "table_title": {
+    "needs_calculation": "Tabla de cálculo de necesidades",
+    "material_list": "Lista de insumos",
+    "health_care_list": "Lista de establecimientos de salud"
+  },
+  "status": {
+    "draft": "Borrador",
+    "desk": "En revisión documental",
+    "revision": "En revisión",
+    "approved": "Aprobado"
+  },
+  "create": {
+    "title": "Crear cálculo de necesidades anuales",
+    "meta": "SMILE | Crear cálculo de necesidades anuales",
+    "step": "Paso",
+    "stepper": {
+      "step_3": [
+        "Ajuste de población",
+        "Definir índice de uso de ciudad/distrito",
+        "Resultados del cálculo de necesidades"
+      ],
+      "step_4": [
+        "Área y plan del programa",
+        "Ajuste de población",
+        "Definir índice de uso de ciudad/distrito",
+        "Resultados del cálculo de necesidades"
+      ]
+    },
+    "form": {
+      "area_program_plan": {
+        "program_plan": {
+          "label": "Plan del programa",
+          "placeholder": "Seleccione plan del programa"
+        }
+      },
+      "adjustment": "Ajuste",
+      "column": [
+        "Nombre del centro de salud",
+        "Ajuste de población",
+        "Última actualización por",
+        "Porcentaje",
+        "Cantidad (Pusdatin)",
+        "Ajuste de cantidad"
+      ],
+      "info_correction": "{{filled}} de {{total}} grupos objetivo guardados",
+      "info_data_column": {
+        "all_approved": "Todos aprobados",
+        "approved": "Aprobados: {{value}}",
+        "revision": "En revisión: {{value}}",
+        "revised": "{{revised}} de {{revision}} grupos objetivo corregidos"
+      },
+      "button": {
+        "process": "Procesar",
+        "correction": "Agregar ajuste",
+        "update_correction": "Actualizar ajuste",
+        "fix": "Corregir",
+        "update": "Actualizar"
+      },
+      "status": {
+        "placeholder": "Seleccione estado"
+      },
+      "drawer_correction_data": {
+        "title": "Agregar datos de ajuste",
+        "preview_title": "Vista previa del ajuste de población",
+        "health_care_list": "Lista de centros de salud",
+        "health_care_name": "Nombre del centro de salud",
+        "column": [
+          "Grupo objetivo",
+          "Porcentaje",
+          "Cantidad (Pusdatin)",
+          "Ajuste de cant."
+        ],
+        "qty_correction": {
+          "placeholder": "Ingrese cantidad"
+        },
+        "button": {
+          "preview": "Vista previa",
+          "save_and_next": "Guardar y continuar"
+        },
+        "revision": "Revisión"
+      },
+      "district_ip": {
+        "column": {
+          "material_name": "Nombre del insumo",
+          "activity": "Actividad",
+          "target_group": "Grupo objetivo",
+          "national_ip": "Índice de uso nacional",
+          "district_ip": "Índice de uso de ciudad/distrito",
+          "data_status": "Estado de los datos",
+          "latest_updated_by": "Última actualización por"
+        },
+        "drawer": {
+          "title": "Cambiar índice de uso de ciudad/distrito",
+          "approve_all": "Aprobar todo",
+          "revise_all": "Revisar todo",
+          "see_calculation_result": "Ver resultado del cálculo"
+        },
+        "validation": {
+          "district_ip": "El índice de uso de ciudad/distrito no puede superar el SKU"
+        }
+      },
+      "calculation_result": {
+        "column": {
+          "health_care_name": "Nombre del centro de salud",
+          "one_year": "1 año",
+          "one_month": "1 mes",
+          "one_week": "1 semana",
+          "monthly_distribution": "Distribución mensual",
+          "latest_updated_by": "Última actualización por",
+          "month": "Mes",
+          "quantity": "Cantidad",
+          "updated_by": "Actualizado por",
+          "needs": "Necesidades de {{material}} - {{activity}}",
+          "needs_empty": "Necesidades"
+        },
+        "dose": "dosis",
+        "dose_distribution": "{{dose}} (dosis) por mes",
+        "activity": {
+          "label": "Actividad",
+          "placeholder": "Seleccione actividad"
+        },
+        "material": {
+          "label": "Insumo",
+          "placeholder": "Seleccione insumo"
+        },
+        "health_care": {
+          "label": "Centro de salud (Puskesmas)",
+          "placeholder": "Seleccione centro de salud"
+        },
+        "drawer": {
+          "title": "Detalle de la distribución mensual"
+        },
+        "confirmation": {
+          "description": {
+            "submit": "¿Desea finalizar este proceso de cálculo?",
+            "review": {
+              "approved": "¿Desea finalizar este proceso de evaluación y aprobar todos los datos?",
+              "revised": "¿Desea finalizar este proceso de evaluación y solicitar la revisión de algunos datos?"
+            },
+            "revision": "¿Desea finalizar este proceso de revisión?"
+          }
+        },
+        "information": {
+          "title": "Cálculo de necesidades"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Cálculo de necesidades anuales creado correctamente.",
+        "update": "Cálculo de necesidades anuales actualizado correctamente.",
+        "create_population": "Ajuste de población creado correctamente.",
+        "update_population": "Ajuste de población actualizado correctamente.",
+        "create_district_ip": "Índice de uso de ciudad/distrito creado correctamente.",
+        "update_district_ip": "Índice de uso de ciudad/distrito actualizado correctamente.",
+        "update_status": "Estado del cálculo de necesidades anuales actualizado correctamente."
+      }
+    }
+  },
+  "review": {
+    "title": "Evaluación del cálculo de necesidades anuales",
+    "meta": "SMILE | Evaluación del cálculo de necesidades anuales"
+  },
+  "revision": {
+    "title": "Ajuste de datos del cálculo de necesidades",
+    "meta": "SMILE | Ajuste de datos del cálculo de necesidades"
+  },
+  "information": {
+    "description": {
+      "column": "<h6 class=\"ui-text-base ui-font-bold\">Descripción de las columnas</h6><ul class=\"ui-list-disc ui-ml-4\"><li><b>1 año:</b><div>Muestra la necesidad total de insumos para un año, calculada como la suma de las necesidades de todos los grupos objetivo.</div></li><li><b>1 mes:</b><div>Muestra la necesidad mensual promedio de insumos. Este valor es solo informativo y no debe usarse como base de un cálculo inverso para determinar las necesidades anuales.</div></li><li><b>1 semana:</b><div>Muestra la necesidad semanal promedio de insumos. Este valor es solo informativo y no debe usarse como base de un cálculo inverso para determinar las necesidades anuales.</div></li><li><b>Mín.:</b><div>Muestra el nivel mínimo de existencias que debe estar disponible en cada nivel de entidad, según las políticas de gestión logística, para evitar el desabastecimiento.</div></li><li><b>Máx.:</b><div>Muestra el nivel máximo de existencias que debe estar disponible en cada nivel de entidad, según las políticas de gestión logística.</div></li><li><b>Distribución mensual:</b><div>Muestra el desglose de las necesidades de insumos por mes. Para consultar la información detallada, haga clic en el botón «Detalle».</div></li></ul>",
+      "formula": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">Fórmula de necesidades anuales por tipo de insumo</h6><ol style=\"list-style: decimal\" class=\"ui-ml-4\"><li class=\"ui-font-bold\"><b>Vacuna</b><ol style=\"list-style: lower-alpha\" class=\"ui-font-normal ui-ml-4\"><li>Necesidad de viales<div>La cantidad necesaria de viales se calcula con la siguiente fórmula: (Población × Cobertura meta × Número de dosis) ÷ Índice de vacunación</div></li><li>Necesidad de dosis<div>La cantidad necesaria de dosis se calcula así: Viales necesarios × dosis por vial</div></li></ol></div></li><li class=\"ui-font-bold\"><b>Diluyente</b><div class=\"ui-font-normal\">La cantidad necesaria de diluyente se calcula así: Viales de vacuna necesarios × proporción × dosis por vial</div></li><li class=\"ui-font-bold\"><b>Juego de viales de vacuna (gotero)</b><div class=\"ui-font-normal\">La cantidad necesaria de juegos de viales de vacuna se calcula así: Viales de vacuna necesarios × proporción</div></li><li class=\"ui-font-bold\"><b>Dispositivo de inyección</b><div class=\"ui-font-normal\">La cantidad necesaria de dispositivos de inyección se calcula así: Viales de vacuna necesarios × proporción × índice de uso</div></li><li class=\"ui-font-bold\"><b>Caja de seguridad</b><div class=\"ui-font-normal\">La cantidad necesaria de cajas de seguridad se calcula así: Jeringas necesarias × proporción</div></li></ol>",
+      "note": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">Notas</h6><ul class=\"ui-list-disc ui-ml-4\"><li>Los valores mín. y máx. solo son pertinentes para los insumos de subprogramas que se usan durante todo el año.</li></ul>"
+    }
+  }
+}

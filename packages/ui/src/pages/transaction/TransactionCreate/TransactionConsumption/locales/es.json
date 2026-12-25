@@ -1,0 +1,313 @@
+{
+  "title": "Transacción",
+  "transaction_form": "Formulario de transacción",
+  "transaction_detail": "Detalle de la transacción",
+  "select_activity": "Seleccione actividad",
+  "placeholder_select_activity": "Seleccione actividad",
+  "caption_activity": "Solo se muestran las actividades que siguen activas en esta entidad",
+  "entity_name": "Nombre de la entidad",
+  "select_entity": "Seleccione el nombre de la entidad",
+  "transaction_type": "Tipo de transacción",
+  "select_transaction_type": "Seleccione tipo de transacción",
+  "transaction_table": "Tabla de transacciones",
+  "send": "Enviar",
+  "reset": "Restablecer",
+  "select_reason": "Seleccione motivo",
+  "enter_reason": "Ingrese el motivo",
+  "batch": "Lote",
+  "detail": "Detalle",
+  "add_material": "Agregar insumo",
+  "cancel": "Cancelar",
+  "save": "Guardar",
+  "from": "Desde",
+  "select_status": "Seleccione estado",
+  "delete": "Quitar",
+  "max": "máx.",
+  "close": "Cerrar",
+  "enter_qty": "Ingrese cantidad",
+  "caption_detail_batch": "Lista de {{type}}",
+  "table": {
+    "column": {
+      "activity": "Actividad",
+      "stock_on_hand": "Existencias actuales",
+      "available_stock": "Existencias disponibles",
+      "quantity": "Cantidad",
+      "reason": "Motivo",
+      "action": "Acción",
+      "batch_code": "Número de lote",
+      "production_date": "Fecha de fabricación",
+      "manufacturer": "Fabricante",
+      "expired_date": "Fecha de vencimiento",
+      "allocated": "Asignado",
+      "material_status": "Estado del insumo",
+      "unit": "Unidad",
+      "budget_source": "Fuente de financiamiento",
+      "budget_year": "Año presupuestario",
+      "total_price": "Precio total",
+      "purchase_per_unit": "Precio de compra",
+      "material_info": "Información del insumo",
+      "stock_info": "Info. de existencias",
+      "batch_info": "Información de {{type}}",
+      "budget_info": "Presupuesto",
+      "edit": "Editar",
+      "vaccine_type": {
+        "label": "Tipo de vacunación",
+        "placeholder": "Seleccione tipo"
+      },
+      "method": {
+        "label": "Método",
+        "placeholder": "Seleccione método"
+      },
+      "type": "Tipo",
+      "transactions": "Transacciones"
+    },
+    "button": {
+      "vaccination_patient": "Vacunación y paciente"
+    },
+    "content": {
+      "dengue": {
+        "gender": "Sexo",
+        "birthdate": "Fecha de nacimiento",
+        "had_dengue_fever_before": "Tuvo dengue anteriormente",
+        "history": "Antecedentes de la enfermedad",
+        "reaction": [
+          "Reacción",
+          "Reacción (otra)"
+        ]
+      }
+    }
+  },
+  "patient_identity": {
+    "label": "Vacunación y datos del paciente",
+    "description": "Complete todos los formularios del paciente.",
+    "tab": [
+      "Vacunación",
+      "Identidad",
+      "Antecedentes de la enfermedad"
+    ],
+    "form_completion": "Avance del formulario",
+    "patient": "Paciente {{counter}}",
+    "add_new_patient": "Agregar paciente",
+    "identity_type": {
+      "label": "Tipo de identificación",
+      "placeholder": "Seleccione el tipo de identificación"
+    },
+    "patient_id": {
+      "label": "Número de identificación",
+      "placeholder": "Ingrese el número de identificación"
+    },
+    "phone_number": "Teléfono",
+    "vaccination_sequence": {
+      "label": "Secuencia de vacunación",
+      "placeholder": "Seleccione secuencia"
+    },
+    "sequence": "Secuencia",
+    "warning_exist": "Los datos del paciente están disponibles en SMILE.",
+    "warning_unmatch_method": "Agregue otro paciente con {{type}} y método intradérmico.",
+    "warning_unmatch_method_new_patient": "El tipo y el método de vacunación no son correctos.",
+    "reaction_id": {
+      "label": "Reacción después de la vacunación",
+      "placeholder": "Seleccione la reacción después de la vacunación"
+    },
+    "other_reaction": {
+      "label": "Otra reacción",
+      "placeholder": "Ingrese otra reacción"
+    },
+    "dose": [
+      "dosis",
+      "Dosis"
+    ],
+    "dengue_sequence": [
+      "Dosis 1",
+      "Dosis 2"
+    ],
+    "identity": {
+      "generate_from_nik": "Datos de identidad según el NIK",
+      "full_name": {
+        "label": "Nombre completo",
+        "placeholder": "Ingrese el nombre completo"
+      },
+      "gender": {
+        "label": "Sexo",
+        "placeholder": "Seleccione sexo",
+        "options": [
+          "Masculino",
+          "Femenino"
+        ]
+      },
+      "birth_date": {
+        "label": "Fecha de nacimiento",
+        "placeholder": "Seleccione la fecha de nacimiento"
+      },
+      "status": {
+        "label": "Estado",
+        "placeholder": "Seleccione estado"
+      },
+      "last_education": {
+        "label": "Nivel educativo",
+        "placeholder": "Seleccione el nivel educativo"
+      },
+      "work": {
+        "label": "Ocupación",
+        "placeholder": "Seleccione ocupación"
+      },
+      "religion": {
+        "label": "Religión",
+        "placeholder": "Seleccione religión"
+      },
+      "ethnic": {
+        "label": "Grupo étnico",
+        "placeholder": "Seleccione el grupo étnico"
+      },
+      "phone_number": {
+        "label": "Teléfono",
+        "placeholder": "Ingrese el teléfono"
+      },
+      "province": {
+        "label": "Provincia",
+        "placeholder": "Seleccione provincia"
+      },
+      "district": {
+        "label": "Ciudad/distrito",
+        "placeholder": "Seleccione ciudad/distrito"
+      },
+      "registered_address": {
+        "label": "Dirección registrada completa",
+        "placeholder": "Ingrese la dirección registrada completa"
+      },
+      "is_matched_address": {
+        "label": "La dirección de residencia coincide con la registrada",
+        "placeholder": "Indique si la dirección de residencia coincide con la registrada"
+      },
+      "residential_address_description": {
+        "label": "Dirección de residencia completa",
+        "placeholder": "Ingrese la dirección de residencia"
+      },
+      "marital_status": [
+        "Soltero(a)",
+        "Casado(a)",
+        "Divorciado(a)",
+        "Viudo(a)"
+      ]
+    },
+    "history_medical": {
+      "is_dengue_before": {
+        "label": "¿El paciente ha tenido dengue anteriormente?",
+        "options": [
+          "Sí",
+          "No"
+        ]
+      },
+      "dengue_received_vaccine": {
+        "label": "¿El paciente ha recibido alguna vez la vacuna contra el dengue por cuenta propia?",
+        "options": [
+          "Sí",
+          "No"
+        ]
+      },
+      "month": [
+        "enero",
+        "febrero",
+        "marzo",
+        "abril",
+        "mayo",
+        "junio",
+        "julio",
+        "agosto",
+        "septiembre",
+        "octubre",
+        "noviembre",
+        "diciembre"
+      ],
+      "last_dengue_diagnosis": {
+        "label": "¿Cuándo tuvo dengue por última vez?",
+        "placeholder": [
+          "Mes",
+          "Año"
+        ]
+      }
+    },
+    "patient_has_record": {
+      "vaccination": "El paciente con NIK {{patient_no}} ya tiene datos de vacunación registrados:"
+    },
+    "warning_skip_sequence": {
+      "description": "El paciente con {{identity_type}} <strong>{{patient_id}}</strong> aún no tiene registrados los datos de vacunación de {{next_sequence}}. ¿Desea seleccionar la secuencia de vacunación {{skip_sequence}}?"
+    },
+    "warning_duplicate_sequence": {
+      "description": "El paciente con NIK <strong>{{patient_id}}</strong> ya tiene registrados los datos de vacunación de {{sequence}}. ¿Desea insertar la transacción de {{sequence}}?"
+    },
+    "at": "en"
+  },
+  "validation": {
+    "quantity_must_multiply": "La cantidad debe ser múltiplo de {{number}}",
+    "required_materials": "Aún no se han agregado insumos",
+    "max_qty": "La cantidad no puede superar las existencias disponibles",
+    "min_qty": "La cantidad debe ser mayor que 0",
+    "max_qty_rabies": "La cantidad no puede superar {{number}}.",
+    "min_qty_rabies": "La cantidad no puede ser menor que {{number}}.",
+    "patient_id": "El ID del paciente debe ser un número de 16 dígitos.",
+    "required": "Obligatorio",
+    "phone_min": "El teléfono debe tener al menos 8 caracteres.",
+    "phone_max": "El teléfono puede tener hasta 15 caracteres.",
+    "uniq_patient_id": "El ID del paciente ya está en uso.",
+    "max_open_vial_qty": "La cantidad no puede superar las existencias disponibles de viales abiertos.",
+    "max_close_vial_qty": "La cantidad no puede superar las existencias disponibles de viales cerrados.",
+    "generate_nik": {
+      "month_not_valid": "El mes del NIK no es válido.",
+      "date_not_valid": "El día del NIK no es válido.",
+      "birth_date_not_valid": "La fecha de nacimiento del NIK no es válida."
+    },
+    "close_qty_supporting_text": "Use viales cerrados solo después de agotar todos los viales abiertos.",
+    "open_vial_still_available": "Aún quedan viales abiertos. Utilícelos antes de agregar un vial cerrado.",
+    "history_medical": "La fecha de los antecedentes de la enfermedad no puede ser posterior a la fecha actual."
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "error_actual_date": "La fecha de última milla no puede ser anterior a hoy.",
+  "take_stock_from_others_activities": "Tomar existencias de otras actividades:",
+  "error_message_complete_data": "Complete todos los datos.",
+  "toast": {
+    "success": {
+      "create": "Transacción de última milla guardada correctamente."
+    }
+  },
+  "nik": "NIK",
+  "non_nik": "Sin NIK",
+  "add": "Agregar",
+  "completed_sequence": {
+    "confirmation": "Confirmación",
+    "second_title": {
+      "dengue": "El paciente {{patient_no}} no tiene registrados los datos de vacunación de {{dose}}. Complete los datos a continuación."
+    },
+    "description": {
+      "rabies": "La secuencia del número de identificación ingresado no es correcta. Agregue las fechas de vacunación si la secuencia de vacunación ingresada es correcta."
+    },
+    "validation": {
+      "date_sequence_not_valid": "La secuencia de fechas no es válida.",
+      "date_not_valid": "La fecha no es válida.",
+      "more_than_actual_date": "La primera fecha no puede ser posterior a la fecha real de última milla.",
+      "less_then_previous_date": "La fecha no puede ser anterior a la fecha previa."
+    },
+    "error": {
+      "date_sequence_empty": "Complete la fecha de vacunación anterior para continuar."
+    },
+    "information": {
+      "label": {
+        "entity": "Lugar de vacunación"
+      },
+      "placeholder": {
+        "date": "Fecha de vacunación de {{dose}}",
+        "entity": "Lugar de vacunación de {{dose}}"
+      },
+      "current": "Transacción actual",
+      "missing": "Confirme la fecha de vacunación registrada ",
+      "dose": [
+        "Primera dosis",
+        "Segunda dosis"
+      ]
+    }
+  },
+  "open_vial": "Vial abierto",
+  "close_vial": "Vial cerrado"
+}

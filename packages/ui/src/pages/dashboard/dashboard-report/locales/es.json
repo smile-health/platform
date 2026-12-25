@@ -1,0 +1,49 @@
+{
+  "title": {
+    "monthly": "Informe mensual",
+    "yearly": "Informe anual"
+  },
+  "form": {
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "subdistrict": {
+      "label": "Subdistrito",
+      "placeholder": "Seleccione subdistrito"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "entity": {
+      "label": "Entidad",
+      "placeholder": "Seleccione entidad"
+    },
+    "month-year": {
+      "label": "Mes y año",
+      "placeholder": "Seleccione mes y año"
+    },
+    "year": {
+      "label": "Año",
+      "placeholder": "Seleccione año"
+    }
+  },
+  "export_all_entities": "Exportar todas las entidades",
+  "column": {
+    "vaccine": "Vacunas/Logística",
+    "opening": "Existencias al inicio del mes",
+    "acceptance": "Recepción",
+    "stock": "Existencias + recepción",
+    "usage": "Consumo",
+    "disposal": "Descarte",
+    "closing": "Remanente logístico",
+    "total": "Cobertura total",
+    "vaccine_ip": "Índice de uso de vacunas",
+    "no": "N.º"
+  }
+}

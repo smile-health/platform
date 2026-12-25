@@ -1,0 +1,88 @@
+{
+  "page": {
+    "title": "Detalle de la instrucción de destrucción"
+  },
+  "item": {
+    "title": "Artículo"
+  },
+  "section": {
+    "handover_info": {
+      "title": "Información de entrega"
+    },
+    "sender": {
+      "title": "Proveedor"
+    },
+    "receiver": {
+      "title": "Destinatario"
+    },
+    "details": {
+      "title": "Detalles"
+    },
+    "comment": {
+      "title": "Comentario"
+    },
+    "view_qty_detail": {
+      "title": "Ver detalle de cant."
+    },
+    "view_wms_detail": {
+      "title": "Ver detalle de WMS"
+    },
+    "opening_and_closing_of_total_discard": {
+      "title": "Apertura y cierre del total de descartes"
+    },
+    "view_wms_status_history": {
+      "title": "Ver historial de estados de WMS"
+    }
+  },
+  "data": {
+    "name": "Nombre",
+    "unit": "Unidad",
+    "entity": "Entidad",
+    "address": "Dirección",
+    "bast_no": "Número de acta de entrega",
+    "instruction_type": "Tipo de instrucción de destrucción",
+    "activity": "Actividad",
+    "created_at": "Creado el",
+    "created_by": "Creado por",
+    "batch_info": "Información del lote",
+    "disposal_instruction_from_internal": "Instrucción de destrucción de origen interno",
+    "disposal_instruction_from_external": "Instrucción de destrucción de origen externo",
+    "opening_of_total_discard": "Apertura del total de descartes",
+    "closing_of_total_discard": "Cierre del total de descartes",
+    "total_weight": "Peso total (kg)",
+    "waste_bag_code": "Código de bolsa",
+    "waste_type": "Tipo de residuo",
+    "weight_per_bag": "Peso por bolsa (kg)",
+    "landfilled": "En relleno sanitario",
+    "ready_for_treatment": "Lista para tratamiento",
+    "in_transit": "En tránsito",
+    "incinerated": "Incinerada",
+    "in_temporary_storage": "En almacenamiento temporal",
+    "wms_status_history": "Historial de estados de WMS"
+  },
+  "form": {
+    "field": {
+      "comment": {
+        "label": "Comentario",
+        "placeholder": "Ingrese un comentario…",
+        "validation": {
+          "required": "El comentario no puede estar vacío"
+        }
+      }
+    }
+  },
+  "info": {
+    "wms_not_available": "Los datos de WMS aún no están disponibles"
+  },
+  "button": {
+    "submit_comment": "Enviar comentario",
+    "view_qty_detail": "Ver detalle de cant.",
+    "view_wms_detail": "Ver detalle de WMS",
+    "download_handover_report_letter": "Acta de entrega",
+    "view_history": "Ver historial"
+  },
+  "api_response": {
+    "comment_success": "Comentario enviado correctamente",
+    "comment_failed": "No se pudo enviar el comentario"
+  }
+}

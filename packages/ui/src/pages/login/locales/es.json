@@ -1,0 +1,64 @@
+{
+  "policy": "Política de privacidad",
+  "password": "Contraseña",
+  "forgot": "¿Olvidó su contraseña?",
+  "login": "Iniciar sesión",
+  "help": "¿Necesita ayuda?",
+  "processing": "Procesando",
+  "about": "Acerca de",
+  "success_login": "Sesión iniciada correctamente. Redirigiendo a la página de inicio",
+  "invalid_login": "El nombre de usuario o la contraseña no son válidos.",
+  "success_logout": "Sesión cerrada correctamente. Gracias por su visita",
+  "disclaimer": {
+    "title": "Aviso legal",
+    "desc": "SMILE (Sistema Electrónico de Monitoreo de Inventario de Logística de Salud) es una aplicación integrada diseñada por el Ministerio de Salud como herramienta de gestión en tiempo real de la cadena de suministro médico y la cadena de frío. SMILE es utilizada por trabajadores de salud y de salud ambiental, gestores de logística y responsables de políticas y programas de salud en Indonesia para brindar servicios de salud más eficientes, transparentes y asequibles.<br /> El PNUD Indonesia apoya al país en la construcción de SMILE, una solución digital más inclusiva, ética y sostenible."
+  },
+  "close": "Cerrar",
+  "privacy_policy": {
+    "title": "Política de privacidad",
+    "sub_title_one": "Política de privacidad de SMILE",
+    "effective_date": "Fecha de entrada en vigor: 12-09-2023",
+    "desc_one": "Esta Política de privacidad describe cómo operamos la aplicación móvil SMILE (la «Aplicación»), a qué datos accedemos y cuáles recopilamos, y cómo se utilizan, conservan y eliminan.",
+    "sub_title_two": "Datos que recopilamos",
+    "desc_two": "Para prestar servicios de gestión de salud a través de la Aplicación, accedemos a los siguientes datos y los recopilamos:",
+    "desc_two_list": [
+      "Datos de salud: incluidos, entre otros, historias clínicas, diagnósticos, historial de consultas, resultados de exámenes y otra información de salud que usted o el personal médico ingresen en la Aplicación.",
+      "Datos de identidad: nombre, fecha de nacimiento, número de identificación del paciente y otra información demográfica.",
+      "Datos de uso de la Aplicación: información no personal, como el tipo de dispositivo, la versión del sistema operativo y los registros de uso de funciones, utilizada únicamente para mejorar el rendimiento de la Aplicación."
+    ],
+    "sub_title_three": "Finalidad del uso de los datos",
+    "desc_three": "Los datos que recopilamos se utilizan para los siguientes fines:",
+    "desc_three_list": [
+      "Prestar servicios de gestión de salud a través de la Aplicación.",
+      "Apoyar al personal médico en la atención a los pacientes.",
+      "Mejorar el funcionamiento de la Aplicación y la experiencia del usuario.",
+      "Cumplir las obligaciones legales y normativas aplicables en el sector de la salud."
+    ],
+    "sub_title_four": "Conservación de los datos",
+    "desc_four": "Los datos de los usuarios se almacenan en servidores seguros mientras su cuenta permanezca activa y durante el tiempo necesario para cumplir los fines del servicio. Los datos de salud se conservan de acuerdo con las leyes y normas aplicables de Indonesia, incluidos los requisitos sobre historias clínicas, que exigen un plazo mínimo de conservación de 5 (cinco) años desde la fecha de la última consulta del paciente. Los datos de uso no personales se conservan durante un máximo de 2 (dos) años.",
+    "sub_title_five": "Eliminación de los datos",
+    "desc_five": "Usted tiene derecho a solicitar la eliminación de sus datos personales de la Aplicación. Para presentar una solicitud de eliminación de datos, comuníquese con nosotros mediante la información que figura más abajo. Procesaremos su solicitud en un plazo de 30 (treinta) días hábiles, salvo que una obligación legal nos exija conservar los datos por más tiempo. La eliminación de los datos de salud está sujeta a las normas aplicables sobre historias clínicas.",
+    "sub_title_six": "Servicios de terceros",
+    "desc_six": "La Aplicación puede utilizar servicios o bibliotecas de terceros que tienen sus propias políticas de privacidad. Nos aseguramos de que los terceros con los que trabajamos se comprometan a mantener la seguridad y la confidencialidad de los datos de los usuarios. Consulte las políticas de privacidad de los terceros correspondientes, si procede.",
+    "sub_title_seven": "Privacidad de los niños",
+    "desc_seven": "La Aplicación no está destinada a menores de 13 años. No recopilamos ni solicitamos deliberadamente información personal de niños. Si considera que hemos recopilado información personal de un menor de 13 años, comuníquese con nosotros de inmediato.",
+    "sub_title_eight": "Cambios en esta Política de privacidad",
+    "desc_eight": "Podemos actualizar esta Política de privacidad periódicamente. Le notificaremos cualquier cambio importante mediante la publicación de la Política de privacidad actualizada en la Aplicación. Los cambios entran en vigor a partir de la fecha de actualización indicada.",
+    "sub_title_nine": "Contacto",
+    "desc_nine": "Si tiene preguntas o inquietudes, o si desea presentar una solicitud de eliminación de datos en relación con esta Política de privacidad, comuníquese con nosotros en"
+  },
+  "help_center": {
+    "title": "Centro de ayuda",
+    "send_email": "Enviar correo",
+    "no_handphone": "Teléfono",
+    "whatsapp": "WhatsApp",
+    "smile_help_desk": "Mesa de ayuda de SMILE",
+    "desc": "Escanee este código para contactar a la mesa de ayuda"
+  },
+  "username": {
+    "validation": {
+      "invalid": "El nombre de usuario solo puede contener letras, números, puntos y guiones bajos."
+    }
+  },
+  "required": "Obligatorio"
+}
