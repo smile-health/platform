@@ -1,6 +1,7 @@
 import FlagAr from '#components/icons/FlagAr'
 import FlagId from '#components/icons/FlagId'
 import FlagRu from '#components/icons/FlagRu'
+import FlagSw from '#components/icons/FlagSw'
 import FlagUs from '#components/icons/FlagUs'
 import FlagJa from '#components/icons/FlagJa'
 import FlagZh from '#components/icons/FlagZh'
@@ -36,6 +37,11 @@ export const LANGUAGE = {
     value: 'ja',
     label: '日本語',
     icon: FlagJa,
+  },
+  sw: {
+    value: 'sw',
+    label: 'Kiswahili',
+    icon: FlagSw,
   },
 } satisfies Record<LanguageCode, unknown>
 

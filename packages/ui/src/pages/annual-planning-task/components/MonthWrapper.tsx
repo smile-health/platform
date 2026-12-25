@@ -46,6 +46,21 @@ const MONTHS_RU = [
   'ДЕК',
 ]
 
+const MONTHS_SW = [
+  'JAN',
+  'FEB',
+  'MAC',
+  'APR',
+  'MEI',
+  'JUN',
+  'JUL',
+  'AGO',
+  'SEP',
+  'OKT',
+  'NOV',
+  'DES',
+]
+
 // Cina dan Jepang sama-sama menulis nomor bulan.
 const MONTHS_NUMBERED = Array.from({ length: 12 }, (_, index) => `${index + 1}月`)
 
@@ -54,6 +69,7 @@ const MONTHS: Record<string, string[]> = {
   ru: MONTHS_RU,
   zh: MONTHS_NUMBERED,
   ja: MONTHS_NUMBERED,
+  sw: MONTHS_SW,
 }
 
 type MonthlyWrapperProps = {
