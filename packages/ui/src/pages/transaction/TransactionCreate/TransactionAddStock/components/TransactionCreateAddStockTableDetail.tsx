@@ -32,7 +32,7 @@ const TransactionCreateAddStockTableDetail: React.FC<ModalBatchDetail> = ({
   const {
     t,
     i18n: { language },
-  } = useTranslation('transactionCreateAddStock')
+  } = useTranslation(['transactionCreateAddStock', 'common'])
   const batches = item?.batches
   const { methods, resetBatch, checkValidity } =
     useTransactionCreateAddStockBatch()
@@ -66,7 +66,7 @@ const TransactionCreateAddStockTableDetail: React.FC<ModalBatchDetail> = ({
             <div />
             <h6 className="ui:text-xl ui:text-primary-800 ui:font-medium">
               {t('caption_detail_batch', {
-                type: item?.managed_in_batch ? 'Batch' : 'Detail',
+                type: item?.managed_in_batch ? t('batch') : t('detail'),
               })}
             </h6>
             <Button
@@ -88,7 +88,7 @@ const TransactionCreateAddStockTableDetail: React.FC<ModalBatchDetail> = ({
               <div className="ui:grid ui:grid-cols-[40%_40%_20%] ui:gap-4 ui:mb-1">
                 <div>
                   <h2 className="ui:text-sm ui:font-medium ui:text-neutral-500">
-                    Material
+                    {t('common:form.material.label')}
                   </h2>
                   <p className="ui:font-bold ui:text-primary-800 ui:mb-1">
                     {item?.material_name}

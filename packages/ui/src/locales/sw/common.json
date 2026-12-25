@@ -211,6 +211,9 @@
     "show": "Onyesha zote"
   },
   "active_filter": "Vichujio vinavyotumika",
+  "batch": "Bechi",
+  "qty": "Idadi",
+  "filter": "Vichujio",
   "filtered_at": "Imechujwa tarehe",
   "pagination": {
     "empty": "inaonyesha matokeo 0 kati ya 0",

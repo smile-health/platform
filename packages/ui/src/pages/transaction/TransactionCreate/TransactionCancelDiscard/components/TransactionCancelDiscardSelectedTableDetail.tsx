@@ -51,7 +51,7 @@ const TransactionCancelDiscardSelectedTableDetail: React.FC<Props> = (props) => 
             <div className="ui:grid ui:grid-cols-[20%_20%_20%_20%_20%] ui:gap-4 ui:mb-1">
               <div className="ui:w-max">
                 <h2 className="ui:text-sm ui:font-medium ui:text-neutral-500">
-                  Material
+                  {t('transaction_remove_stock.input_table.column.material')}
                 </h2>
                 <p className="ui:font-bold ui:text-primary-800 ui:mb-1 ui:break-normal">
                   {data?.material?.name || '-'}

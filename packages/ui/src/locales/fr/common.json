@@ -211,6 +211,9 @@
     "show": "Tout afficher"
   },
   "active_filter": "Filtres actifs",
+  "batch": "Lot",
+  "qty": "Qté",
+  "filter": "Filtres",
   "filtered_at": "Filtré le",
   "pagination": {
     "empty": "affichage de 0 résultat sur 0",

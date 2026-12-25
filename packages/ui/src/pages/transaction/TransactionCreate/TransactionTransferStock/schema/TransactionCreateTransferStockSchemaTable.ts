@@ -38,7 +38,7 @@ export const TransactionCreateTransferStockSchemaTable = () => {
     },
     {
       header: t('transaction_transfer_stock.table_batch.batch_info', {
-        type: managed_in_batch ? 'Batch' : 'Detail',
+        type: managed_in_batch ? t('transaction_remove_stock.input_table.column.batch') : t('cancel_transaction_discard.table.discard.column.detail'),
       }),
       id: 'batch_info',
     },

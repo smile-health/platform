@@ -312,7 +312,7 @@ export const useCreateMaterialSelect = ({ search }: { search: string }) => {
   const handleTitle = () =>
     entity?.label
       ? t('title_material_select', { entity_name: entity.label.toUpperCase() })
-      : 'Material'
+      : t('transaction_remove_stock.input_table.column.material')
   const stocks =
     (needCustomerValue && !!customer) || !needCustomerValue
       ? data?.pages.map((page) => page.data).flat()

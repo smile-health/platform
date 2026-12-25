@@ -264,7 +264,7 @@ export const ReceiveOrderItemsDrawerForm = ({
     >
       <div className="ui:grid ui:grid-cols-3 ui:gap-10">
         <FormControl className="ui:space-y-1">
-          <FormLabel className="text-sm">Material</FormLabel>
+          <FormLabel className="text-sm">{t('common:form.material.label')}</FormLabel>
           <div className="ui:text-dark-blue ui:font-bold">
             {orderItem?._order_item?.material.name}
           </div>

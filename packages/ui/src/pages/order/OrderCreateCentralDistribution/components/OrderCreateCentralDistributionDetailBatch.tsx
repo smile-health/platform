@@ -34,7 +34,7 @@ export default function OrderCreateCentralDistributionDetailBatch({
   setOpen,
   onSubmit,
 }: Props) {
-  const { t } = useTranslation('orderCentralDistribution')
+  const { t } = useTranslation(['orderCentralDistribution', 'common'])
   const {
     methods,
     modalBatch,
@@ -121,7 +121,7 @@ export default function OrderCreateCentralDistributionDetailBatch({
         <DrawerContent className="ui:p-4 ui:space-y-6 ui:border-y ui:border-zinc-200">
           <FormProvider {...methods}>
             <div>
-              <p className="ui:text-neutral-500">Material</p>
+              <p className="ui:text-neutral-500">{t('common:form.material.label')}</p>
               <p>
                 <strong>{data?.name ?? '-'}</strong>
               </p>

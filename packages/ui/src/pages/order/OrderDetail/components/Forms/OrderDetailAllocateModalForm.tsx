@@ -368,7 +368,7 @@ export const OrderDetailAllocateModalForm = ({
     >
       <div className="ui:grid ui:grid-cols-[100px_100px_1fr_1fr] ui:gap-10">
         <FormControl className="ui:space-y-1">
-          <FormLabel className="text-sm">Material</FormLabel>
+          <FormLabel className="text-sm">{t('common:form.material.label')}</FormLabel>
           <div className="ui:text-dark-blue ui:font-bold">
             {selectedRowData?.order_item?.material.name}
           </div>

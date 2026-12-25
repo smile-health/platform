@@ -27,7 +27,7 @@ import { getProgramStorage } from '#utils/storage/program'
 
 const SelfDisposalListPage = () => {
   usePermission('self-disposal-view')
-  const { t } = useTranslation('selfDisposal')
+  const { t } = useTranslation(['selfDisposal', 'common'])
   const router = useSmileRouter()
   const isHierarchical = getProgramStorage()?.config?.material?.is_hierarchy_enabled
   const filterSchema = useMemo<UseFilter>(

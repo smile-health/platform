@@ -211,6 +211,9 @@
     "show": "すべて表示"
   },
   "active_filter": "適用中の絞り込み",
+  "batch": "ロット",
+  "qty": "数量",
+  "filter": "絞り込み",
   "filtered_at": "絞り込み日時",
   "pagination": {
     "empty": "全0件中0件を表示",

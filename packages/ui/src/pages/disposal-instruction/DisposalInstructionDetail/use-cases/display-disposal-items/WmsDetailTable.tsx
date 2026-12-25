@@ -23,7 +23,7 @@ export const WmsDetailTable = () => {
     },
     {
       accessorKey: 'status',
-      header: 'Status',
+      header: t('common:status.label'),
       cell: ({ row }) => {
         const sortedWasteBagHistoriesByUpdatedAt =
           row.original.waste_bag_histories?.sort(

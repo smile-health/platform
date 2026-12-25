@@ -7,7 +7,7 @@ import { useDisposalItems } from './useDisposalItems'
 import { WmsDetailTable } from './WmsDetailTable'
 
 export const WmsDetailDrawer = () => {
-  const { t } = useTranslation(['disposalInstructionDetail'])
+  const { t } = useTranslation(['disposalInstructionDetail', 'common'])
   const disposalItems = useDisposalItems()
 
   return (
@@ -36,7 +36,7 @@ export const WmsDetailDrawer = () => {
       <DrawerContent className="ui:border-y ui:border-b-zinc-300">
         <div className="ui:flex ui:gap-10 ui:mt-3 ui:mb-6">
           <div className="ui:flex ui:flex-col">
-            <h2 className="ui:text-sm ui:text-neutral-500">Material</h2>
+            <h2 className="ui:text-sm ui:text-neutral-500">{t('common:form.material.label')}</h2>
             <h3 className="ui:text-base ui:text-primary-800 ui:font-bold">
               {disposalItems.selectedDisposalItem?.master_material?.name}
             </h3>

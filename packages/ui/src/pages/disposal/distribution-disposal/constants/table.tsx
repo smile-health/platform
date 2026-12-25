@@ -72,7 +72,7 @@ export const columns = ({
     },
   },
   {
-    header: 'Status',
+    header: t('common:status.label'),
     accessorKey: 'status',
     cell: ({
       row: {
@@ -177,7 +177,7 @@ export const MaterialItemColumns = ({
   const previewColumns: ColumnDef<DetailDistributionDisposalItem>[] = [
     {
       accessorKey: 'master_material.name',
-      header: 'Material',
+      header: t('common:form.material.label'),
     },
     {
       accessorKey: 'qty',

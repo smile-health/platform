@@ -47,7 +47,7 @@ export const createColumnDiscard = ({
       },
     },
     {
-      header: 'Material',
+      header: t('transaction_remove_stock.input_table.column.material'),
       accessorKey: 'material.name',
       meta: {
         cellClassName: ({ original }) =>
@@ -204,7 +204,7 @@ export const createColumnCancelDiscard = ({ t }: CreateColumnCancelDiscard) => [
     size: 50,
   },
   {
-    header: 'Material',
+    header: t('transaction_remove_stock.input_table.column.material'),
     id: 'material-name',
     minSize: 220,
   },

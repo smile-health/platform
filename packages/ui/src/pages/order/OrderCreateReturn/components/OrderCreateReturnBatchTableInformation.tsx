@@ -35,7 +35,7 @@ export const OrderCreateReturnBatchTableInformation: React.FC<Props> = ({
     <div className="ui:flex ui:items-center ui:gap-10">
       <div className="ui:max-w-60">
         <h2 className="ui:text-sm ui:font-medium ui:text-neutral-500">
-          Material
+          {t('common:form.material.label')}
         </h2>
         <p className="ui:font-bold ui:text-primary-800 ui:mb-1 ui:truncate">
           {order_items?.[indexRow]?.material_name}

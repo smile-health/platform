@@ -29,7 +29,7 @@ export const TableSchemaTransactionDetail = (
       accessorKey: 'activity',
     },
     {
-      header: 'Material',
+      header: t('transaction_remove_stock.input_table.column.material'),
       accessorKey: 'material',
     },
     {

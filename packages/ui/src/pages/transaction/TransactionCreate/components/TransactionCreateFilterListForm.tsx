@@ -104,7 +104,7 @@ const TransactionCreateFilterListForm: React.FC = () => {
     <div className="ui:w-full ui:border ui:border-gray-300 ui:rounded">
       <div className={cx('ui:border ui:rounded ui:p-6 space-y-4')}>
         <div className="space-y-4">
-          <div className={cx('ui:text-dark-blue ui:font-bold')}>Filter</div>
+          <div className={cx('ui:text-dark-blue ui:font-bold')}>{t('common:filter')}</div>
           <div className={cx('ui:text-gray-500')}>
             {Number(transactionType) ===
             TRANSACTION_TYPE.CANCELLATION_OF_DISCARD

@@ -211,6 +211,9 @@
     "show": "Show All"
   },
   "active_filter": "Active Filter",
+  "batch": "Batch",
+  "qty": "Qty",
+  "filter": "Filter",
   "filtered_at": "Filtered At",
   "pagination": {
     "empty": "showing 0 of 0 result",
