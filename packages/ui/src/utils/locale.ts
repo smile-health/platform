@@ -13,7 +13,7 @@ export const isLanguageCode = (language?: string | null): boolean =>
   (LANGUAGE_CODES as readonly string[]).includes(language ?? '')
 
 /** Bahasa selain id dan en: teks dan format tanggal/angka ikut bahasa aktif. */
-const followsActiveLanguage = (language?: string | null) => {
+export const followsActiveLanguage = (language?: string | null) => {
   const base = baseLanguage(language)
   return isLanguageCode(base) && base !== 'id' && base !== 'en'
 }

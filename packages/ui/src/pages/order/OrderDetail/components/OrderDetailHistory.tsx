@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Button } from '#components/button'
 import { Skeleton } from '#components/skeleton'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import { useOrderDetailHistory } from '../hooks/useOrderDetailHistory'
@@ -39,7 +39,7 @@ export const OrderDetailHistory = () => {
                     <div className="ui:text-primary-500">{history.action}</div>
                     <div className="ui:text-gray-500">
                       {history.created_at
-                        ? dayjs(history.created_at).format('DD MMMM YYYY HH:mm')
+                        ? parseDateTime(history.created_at, 'DD MMMM YYYY HH:mm')
                         : '-'}{' '}
                       {t('common:by')} {history.source}
                     </div>

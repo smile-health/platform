@@ -2,6 +2,9 @@
   "page": {
     "title": "Disposal Instruction Details"
   },
+  "item": {
+    "title": "Item"
+  },
   "section": {
     "handover_info": {
       "title": "Handover Info"

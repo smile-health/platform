@@ -40,6 +40,12 @@ describe('dayjs year-first locales', () => {
     expect(date.format('YYYY-MM-DD')).toBe('2026-11-05')
   })
 
+  it('writes year first for slash and year-leading patterns', () => {
+    const date = dayjs('2026-11-05 09:30').locale('ja')
+    expect(date.format('DD/MMM/YYYY HH:mm')).toBe('2026年11月5日 09:30')
+    expect(date.format('YYYY MMM DD HH:mm')).toBe('2026年11月5日 09:30')
+  })
+
   it('leaves other languages day first', () => {
     const date = dayjs('2026-11-05')
     expect(date.locale('ru').format('DD MMMM YYYY')).toBe('05 ноября 2026')

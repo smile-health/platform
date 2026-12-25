@@ -1,5 +1,5 @@
 import { RenderDetailValue } from '#components/modules/RenderDetailValue'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import useOrderDetailStore from '../../order-detail.store'
@@ -28,7 +28,7 @@ export const OrderDetailCustomer = () => {
             label: t('data.required_by_date'),
             value:
               data?.required_date &&
-              dayjs(data?.required_date).format('DD MMM YYYY'),
+              parseDateTime(data?.required_date, 'DD MMM YYYY'),
             valueClassName: 'ui:uppercase',
           },
         ]}

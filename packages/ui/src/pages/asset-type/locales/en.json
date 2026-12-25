@@ -67,7 +67,7 @@
         "temp_treshold_max": "ex: 20"
       },
       "validation": {
-        "max_greater_min": "Maximum temperature must be less than or equal to minimum temperature",
+        "max_greater_min": "Maximum temperature must be greater than or equal to minimum temperature",
         "min_greater_max": "Minimum temperature must be less than or equal to maximum temperature"
       },
       "is_warehouse": {

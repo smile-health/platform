@@ -2,7 +2,7 @@ import { Badge } from '#components/badge'
 import { Skeleton } from '#components/skeleton'
 import { Color } from '#types/component'
 import { getFullName } from '#utils/strings'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import { useOrder } from '../../hooks/useOrder'
@@ -46,7 +46,7 @@ export const OrderDetailStatusPipeline = () => {
       [Cancelled]: data?.cancelled_at,
     }
 
-    return date[value] ? dayjs(date[value]).format('DD MMM YYYY HH:mm') : null
+    return date[value] ? parseDateTime(date[value], 'DD MMM YYYY HH:mm') : null
   }
 
   const getStatusUser = (value: OrderStatusEnum) => {

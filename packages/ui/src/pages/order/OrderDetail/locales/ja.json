@@ -25,6 +25,9 @@
   "details": {
     "title": "詳細"
   },
+  "item": {
+    "title": "品目"
+  },
   "comment": {
     "title": "コメント"
   },

@@ -2,6 +2,9 @@
   "page": {
     "title": "処分指示の詳細"
   },
+  "item": {
+    "title": "品目"
+  },
   "section": {
     "handover_info": {
       "title": "引き渡し情報"

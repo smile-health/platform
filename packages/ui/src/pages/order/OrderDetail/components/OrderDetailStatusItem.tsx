@@ -1,7 +1,7 @@
 import { Badge } from '#components/badge'
 import { Color } from '#types/component'
 import { getFullName } from '#utils/strings'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import { useOrder } from '../../hooks/useOrder'
@@ -50,7 +50,7 @@ const OrderDetailStatusItem = ({
       </Badge>
       <div className="ui:p-2 ui:text-center ui:text-sm">
         <div className="ui:text-gray-500 ui:uppercase">
-          {date ? dayjs(date).format('YYYY MMM DD HH:mm') : '-'}
+          {date ? parseDateTime(date, 'YYYY MMM DD HH:mm') : '-'}
         </div>
         <div className="ui:text-dark-blue">
           {user

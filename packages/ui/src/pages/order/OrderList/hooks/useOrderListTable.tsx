@@ -29,7 +29,7 @@ export default function useOrderListTable(params: UseOrderListTableParams) {
   const {
     t,
     i18n: { language },
-  } = useTranslation(['common', 'orderList'])
+  } = useTranslation(['common', 'orderList', 'orderDetail'])
 
   const [{ page, paginate, cursor }, setPagination] = useQueryStates(
     isCursor
@@ -108,7 +108,7 @@ export default function useOrderListTable(params: UseOrderListTableParams) {
       },
     },
     {
-      header: 'Item',
+      header: t('orderDetail:item.title'),
       accessorKey: 'total_order_item',
       size: 50,
       minSize: 50,

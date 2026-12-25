@@ -107,8 +107,8 @@
     },
     "percent": {
       "availability": "可用百分比",
-      "entity": "物资可用百分比",
-      "material": "机构可用百分比"
+      "entity": "机构可用百分比",
+      "material": "物资可用百分比"
     }
   },
   "stock": "库存",

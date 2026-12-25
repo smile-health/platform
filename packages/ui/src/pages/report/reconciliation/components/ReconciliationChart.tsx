@@ -14,7 +14,7 @@ import { useQuery } from '@tanstack/react-query'
 import { BarChart } from '#components/chart'
 import { GlobalSpinner } from '#components/spinner'
 import cx from '#lib/cx'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { Values } from 'nuqs'
 import { useTranslation } from 'react-i18next'
 
@@ -42,7 +42,7 @@ export default function ReconciliationChart({ filter }: Props) {
     select: (res) => {
       return res?.data?.map((item) => ({
         ...item,
-        label: dayjs(item?.label).format('MMM YYYY'),
+        label: parseDateTime(item?.label, 'MMM YYYY'),
       }))
     },
   })

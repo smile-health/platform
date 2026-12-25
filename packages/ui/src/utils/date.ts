@@ -1,11 +1,23 @@
 import { CalendarDate, parseDate } from '@internationalized/date'
 import dayjs from 'dayjs'
 import utc from 'dayjs/plugin/utc'
+import { getI18n } from 'react-i18next'
+
+import { followsActiveLanguage } from './locale'
+
+// Bahasa tanggal kalau pemanggil tidak menyebutnya: ikut bahasa aktif, kecuali id dan en
+// yang sejak dulu memakai nama bulan Inggris.
+const defaultDateLanguage = () => {
+  const language = getI18n()?.language
+  return language && followsActiveLanguage(language)
+    ? language.toLowerCase().split('-')[0]
+    : 'en'
+}
 
 export const parseDateTime = (
   date?: string,
   format: string = 'DD/MM/YYYY HH:mm',
-  lang: string = 'en',
+  lang: string = defaultDateLanguage(),
   isWithoutUTC?: boolean,
 ) => {
   if (!date) return '-'

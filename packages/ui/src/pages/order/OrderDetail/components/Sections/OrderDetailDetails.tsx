@@ -2,7 +2,7 @@ import i18next from 'i18next'
 import { getLocalizedMasterName } from '#utils/localized-name'
 import { RenderDetailValue } from '#components/modules/RenderDetailValue'
 import { getFullName } from '#utils/strings'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import { OrderTypeEnum } from '../../../order.constant'
@@ -60,19 +60,19 @@ export const OrderDetailDetails = () => {
               label: t('data.created_at'),
               value:
                 data?.created_at &&
-                dayjs(data.created_at).format('DD MMM YYYY HH:mm'),
+                parseDateTime(data.created_at, 'DD MMM YYYY HH:mm'),
             },
             {
               label: t('data.actual_shipment_date'),
               value:
                 data?.actual_shipment_date &&
-                dayjs(data.actual_shipment_date).format('DD MMM YYYY'),
+                parseDateTime(data.actual_shipment_date, 'DD MMM YYYY'),
             },
             {
               label: t('data.actual_receipt_date'),
               value:
                 data?.fulfilled_at &&
-                dayjs(data.fulfilled_at).format('DD MMM YYYY'),
+                parseDateTime(data.fulfilled_at, 'DD MMM YYYY'),
             },
           ]}
         />

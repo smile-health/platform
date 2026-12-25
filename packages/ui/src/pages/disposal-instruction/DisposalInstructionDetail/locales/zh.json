@@ -2,6 +2,9 @@
   "page": {
     "title": "销毁指令详情"
   },
+  "item": {
+    "title": "物资"
+  },
   "section": {
     "handover_info": {
       "title": "交接信息"

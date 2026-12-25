@@ -25,6 +25,9 @@
   "details": {
     "title": "Details"
   },
+  "item": {
+    "title": "Item"
+  },
   "comment": {
     "title": "Comment"
   },

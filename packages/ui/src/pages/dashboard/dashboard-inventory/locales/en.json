@@ -107,8 +107,8 @@
     },
     "percent": {
       "availability": "Availability Percentage",
-      "entity": "Material Availability Percentage",
-      "material": "Entity Availability Percentage"
+      "entity": "Entity Availability Percentage",
+      "material": "Material Availability Percentage"
     }
   },
   "stock": "Stock",
