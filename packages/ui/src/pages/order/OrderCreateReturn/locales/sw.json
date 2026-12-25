@@ -53,7 +53,7 @@
           "label": "Idadi",
           "button": {
             "batch": {
-              "qty": "Idadi ya bechi",
+              "qty": "Idadi kwa kila bechi",
               "update": "Sasisha bechi"
             },
             "non_batch": {
