@@ -1,0 +1,104 @@
+{
+  "meta": "SMILE | Jumla ya utupaji",
+  "title": "Jumla ya utupaji",
+  "filter": {
+    "label": {
+      "activity": "Shughuli",
+      "material_type": "Aina ya bidhaa",
+      "material_hirearchy": "Kiolezo cha bidhaa",
+      "expired_date": "Mwisho wa matumizi",
+      "expired_from": "Mwisho wa matumizi kuanzia",
+      "expired_to": "Mwisho wa matumizi hadi",
+      "entity": "Taasisi",
+      "entity_tag": "Lebo ya taasisi",
+      "province": "Mkoa",
+      "city": "Wilaya/Jiji",
+      "primary_health_care": "Kituo cha afya (Puskesmas)",
+      "primary_vendor": "Msambazaji mkuu"
+    },
+    "placeholder": {
+      "activity": "Tafuta shughuli",
+      "material_type": "Chagua aina ya bidhaa",
+      "material": "Chagua bidhaa",
+      "expired_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "expired_from": "dd/mm/yyyy",
+      "expired_to": "dd/mm/yyyy",
+      "entity": "Tafuta jina la taasisi",
+      "entity_tag": "Chagua lebo ya taasisi",
+      "province": "Chagua mkoa",
+      "city": "Chagua wilaya/jiji",
+      "primary_health_care": "Chagua kituo cha afya (Puskesmas)",
+      "primary_vendor": "Chagua msambazaji mkuu",
+      "batch": "Chagua bechi"
+    },
+    "button": {
+      "close_all_filters": "Funga vichujio vyote"
+    },
+    "value": {
+      "material_type": [
+        "Chanjo",
+        "Vifaa vya matumizi (BHP)"
+      ]
+    }
+  },
+  "table": {
+    "column": {
+      "si_no": "Na.",
+      "enitity_name": "Jina la taasisi",
+      "stock_from_discard": "Utupaji kutoka ndani",
+      "stock_from_received": "Utupaji kutoka nje",
+      "action": "Kitendo",
+      "updated_at": "Imesasishwa mwisho",
+      "activity_name": "Shughuli",
+      "production_date": "Tarehe ya kutengenezwa",
+      "expired_date": "Mwisho wa matumizi",
+      "manufacture_name": "Jina la mtengenezaji"
+    },
+    "action": {
+      "detail": "Maelezo",
+      "reason": "Angalia sababu"
+    }
+  },
+  "modal": {
+    "batch_detail_title": "Angalia maelezo ya bechi",
+    "batch_disposal_history": "Historia ya utupaji",
+    "batch_total_shipment": "Jumla ya usafirishaji wa uteketezaji",
+    "batch_total_self_disposal": "Jumla ya uteketezaji wa ndani"
+  },
+  "detail": {
+    "title": "Maelezo ya utupaji",
+    "meta": "SMILE | Maelezo ya utupaji",
+    "entity": {
+      "title": "Taasisi",
+      "name": "Jina la taasisi",
+      "address": "Anwani",
+      "updated_at": "Imesasishwa tarehe"
+    },
+    "material": {
+      "title": "Bidhaa",
+      "active_ingredient": "Kiolezo cha bidhaa",
+      "total_stock_disposal": "Jumla ya utupaji",
+      "stock_from_discard_transaction": "Utupaji kutoka ndani",
+      "stock_from_received_disposal": "Utupaji kutoka nje",
+      "stock_from_discard": "Utupaji kutoka ndani",
+      "stock_from_received": "Utupaji kutoka nje"
+    },
+    "trademark": {
+      "title": "Aina mahususi ya bidhaa",
+      "table": {
+        "column": {
+          "sl_no": "Na.",
+          "material": "Bidhaa",
+          "stock_from_discard": "Utupaji kutoka ndani",
+          "stock_from_received": "Utupaji kutoka nje",
+          "updated_at": "Imesasishwa tarehe",
+          "action": "Kitendo",
+          "batch_info": "Taarifa za bechi"
+        },
+        "action": {
+          "view_detail": "Angalia maelezo"
+        }
+      }
+    }
+  }
+}

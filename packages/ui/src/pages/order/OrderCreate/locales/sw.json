@@ -1,0 +1,111 @@
+{
+  "title": {
+    "form": "Maelezo ya agizo",
+    "list": "Jedwali la maagizo",
+    "material_in": "Bidhaa katika",
+    "meta": "Fomu ya agizo",
+    "create": "Unda agizo jipya",
+    "new_order": "Agizo jipya"
+  },
+  "form": {
+    "customer_id": {
+      "label": "Mpokeaji",
+      "placeholder": "Chagua mpokeaji"
+    },
+    "activity_id": {
+      "label": "Chagua shughuli",
+      "placeholder": "Chagua shughuli",
+      "activity_entity_relation_info": "Shughuli zinazoonyeshwa ni zile tu ambazo bado zinatumika katika taasisi hii"
+    },
+    "vendor_id": {
+      "label": "Msambazaji",
+      "placeholder": "Chagua msambazaji"
+    },
+    "required_date": {
+      "label": "Inahitajika kufikia tarehe",
+      "placeholder": "Chagua tarehe"
+    },
+    "order_comment": {
+      "label": "Maoni",
+      "placeholder": "Tafadhali weka maoni"
+    },
+    "search": {
+      "placeholder": "Tafuta bidhaa"
+    }
+  },
+  "material_table": {
+    "click_to_select": "Bofya kisanduku tiki ili kuchagua bidhaa. Bidhaa zilizochaguliwa zitaonekana kwenye jedwali la maagizo hapa chini",
+    "complete_detail_transaction": "Kamilisha maelezo ya muamala kwanza"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "Shughuli",
+        "material_info": {
+          "label": "Bidhaa",
+          "activity": "Shughuli: {{activity}}"
+        },
+        "stock_on_hand": "Akiba iliyopo",
+        "stock_available": {
+          "label": "Akiba inayopatikana"
+        },
+        "quantity": {
+          "label": "Idadi",
+          "recommendation": "Inayopendekezwa {{value}}",
+          "input": "Weka idadi kama ilivyopendekezwa",
+          "error": {
+            "zero": "Idadi lazima iwe kubwa kuliko 0",
+            "multiply": "Idadi lazima iwe kigawe cha {{value}}",
+            "required": "Tafadhali weka idadi"
+          },
+          "detail": {
+            "material_name": "Bidhaa: {{name}}",
+            "qty": "Idadi: {{value}}"
+          }
+        },
+        "add_material": "Ongeza bidhaa",
+        "reason": {
+          "label": "Sababu",
+          "placeholder": "Chagua sababu"
+        },
+        "other_reason": {
+          "placeholder": "Weka sababu"
+        },
+        "action": "Kitendo"
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "Jina la bidhaa",
+        "available_stock": "Jumla ya akiba inayopatikana",
+        "stock_on_activity": "Akiba ya {{activity_name}}",
+        "selection": "Uteuzi"
+      }
+    }
+  },
+  "button": {
+    "send": "Tuma",
+    "reset": "Weka upya",
+    "trademark": {
+      "add": "Aina mahususi ya bidhaa",
+      "update": "Sasisha aina mahususi ya bidhaa"
+    }
+  },
+  "modal": {
+    "reset": {
+      "title": "Uthibitisho",
+      "description": "Ungependa kufuta data yote iliyojazwa?"
+    },
+    "save": {
+      "title": "Uthibitisho",
+      "description": "Ungependa kuhifadhi data hii?"
+    }
+  },
+  "drawer": {
+    "header": "Aina mahususi ya bidhaa",
+    "stock_on_hand": "Akiba iliyopo",
+    "available_stock": "Akiba inayopatikana",
+    "min": "Chini",
+    "max": "Juu"
+  }
+}

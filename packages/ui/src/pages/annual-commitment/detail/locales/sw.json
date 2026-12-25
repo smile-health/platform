@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Maelezo ya ahadi ya mwaka"
+  },
+  "section": {
+    "detail": {
+      "title": "Maelezo ya ahadi ya mwaka"
+    },
+    "centralAllocation": {
+      "title": "Mgao wa kitaifa"
+    },
+    "buffer": {
+      "title": "Akiba ya tahadhari"
+    }
+  },
+  "field": {
+    "contract_number": "Namba ya mkataba",
+    "contractDate": "Tarehe ya mkataba",
+    "contract_end_date": "Tarehe ya mwisho wa mkataba",
+    "year": "Mwaka",
+    "supplier": "Muuzaji",
+    "information": "Taarifa"
+  },
+  "table": {
+    "column": {
+      "no": "Na.",
+      "material": "Bidhaa",
+      "materialName": "Jina la bidhaa",
+      "provinceReceiver": "Mkoa unaopokea",
+      "numberVial": "Idadi (Kichupa/Kipimo)",
+      "numberDose": "Idadi (Dozi/Kipimo)",
+      "action": "Kitendo"
+    }
+  },
+  "button": {
+    "edit": "Hariri"
+  }
+}

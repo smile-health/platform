@@ -1,0 +1,44 @@
+{
+  "monitoring_device": "kifaa cha kufuatilia halijoto",
+  "text": {
+    "online": "Mtandaoni",
+    "offline": "Nje ya mtandao"
+  },
+  "data": {
+    "asset_type": "Aina ya mali",
+    "temperature_threshold": "Kikomo cha halijoto",
+    "asset_model_name": "Jina la modeli ya mali",
+    "capacity": "Uwezo",
+    "manufacturer": "Mtengenezaji",
+    "vendor": "Muuzaji",
+    "serial_number": "Namba ya mfululizo",
+    "production_year": "Mwaka wa kutengenezwa",
+    "operational_status": "Hali ya uendeshaji",
+    "entity": "Taasisi",
+    "person_in_charge": "Mhusika",
+    "budget_year": "Mwaka wa bajeti",
+    "budget_source": "Chanzo cha bajeti",
+    "communication_provider": "Mtoa huduma wa mawasiliano",
+    "device_status": "Hali ya kifaa"
+  },
+  "table": {
+    "column": {
+      "no": "Na.",
+      "asset_name": "Jina la mali",
+      "device_status": "Hali ya kifaa",
+      "operational_status": "Hali ya uendeshaji",
+      "updated_by": "Imesasishwa na",
+      "action": "Kitendo",
+      "operational_asset_name": "Jina la mali inayotumika",
+      "sensor": "Vihisi",
+      "asset_temperature": "Halijoto ya mali"
+    }
+  },
+  "field": {
+    "serial_number": {
+      "label": "Namba ya mfululizo",
+      "placeholder": "Weka namba ya mfululizo",
+      "maxLength": 255
+    }
+  }
+}

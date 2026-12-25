@@ -1,0 +1,130 @@
+{
+  "title": "Uwezo wa hifadhi baridi",
+  "info": {
+    "colorCoding": "Matumizi ya uwezo wa hifadhi baridi yanaonyeshwa kwa rangi: njano kwa <20%, kijani kwa 20%-80%, na nyekundu kwa >80%."
+  },
+  "detail": {
+    "title": "Maelezo ya uwezo wa hifadhi baridi",
+    "program": {
+      "label": "Programu",
+      "placeholder": "Chagua programu"
+    },
+    "headerInfo": {
+      "entityName": "Jina la taasisi",
+      "program": "Programu"
+    },
+    "realCapacity": {
+      "title": "Uwezo halisi wa jumla",
+      "totalVolumeStock": "Jumla ya ujazo wa akiba (lita)",
+      "assetNetoCapacity": "Uwezo halisi wa mali (lita)",
+      "usedPercentage": "Asilimia iliyotumika"
+    },
+    "projectedCapacity": {
+      "title": "Makadirio ya uwezo wa jumla kulingana na kiwango cha juu",
+      "totalStockVolume": "Makadirio ya jumla ya ujazo wa akiba (lita)",
+      "assetNettoCapacity": "Makadirio ya uwezo halisi wa mali (lita)",
+      "percentageUsed": "Makadirio ya asilimia iliyotumika (lita)"
+    },
+    "warning": {
+      "message": "Ikiwa asilimia iliyotumika inazidi 100%, tafadhali ihakiki na taasisi husika."
+    },
+    "material": {
+      "title": "Bidhaa",
+      "subtitle": "Imehifadhiwa kwenye jokofu"
+    },
+    "temperatureStorage": {
+      "assetName": "Jina la mali",
+      "capacity": "Uwezo",
+      "temperature": "Halijoto",
+      "totalVolumeStock": "Jumla ya ujazo wa akiba (lita)",
+      "assetNetoCapacity": "Uwezo halisi wa mali (lita)",
+      "usedPercentage": "Asilimia iliyotumika",
+      "table": {
+        "no": "Na.",
+        "material": "Bidhaa",
+        "stockDose": "Akiba (dozi)",
+        "stockVial": "Akiba (kichupa)",
+        "stockBox": "Akiba (boksi)",
+        "stockVolume": "Ujazo wa akiba (L)",
+        "maxFillBox": "Kiwango cha juu kinachoweza kujazwa kwa mojawapo ya bidhaa (boksi)",
+        "maxDose": "Dozi za juu",
+        "orderRecommendation": "Mapendekezo ya agizo kulingana na kiwango cha juu (dozi)",
+        "stockQuantityProjection": "Makadirio ya idadi ya akiba",
+        "tooltip": "Bidhaa hii inatoka kwa watengenezaji zaidi ya mmoja. Kila mtengenezaji anaweza kutumia aina tofauti ya ufungashaji, ujazo wa dozi na hesabu ya uwezo. Mfumo hutumia hesabu kulingana na bechi iliyorekodiwa sasa kwenye akiba."
+      },
+      "emptyState": {
+        "title": "Hakuna vifaa vya hifadhi vyenye halijoto vilivyopatikana",
+        "description": "Hakuna vifaa vya hifadhi vyenye halijoto vinavyopatikana kwa taasisi hii."
+      }
+    }
+  },
+  "table": {
+    "title": "Orodha ya uwezo wa hifadhi baridi",
+    "column": {
+      "no": "Na.",
+      "entityName": "Jina la taasisi",
+      "totalUtilizationVolume": "Jumla ya ujazo uliotumika (lita)",
+      "coldStorageNetCapacity": "Uwezo halisi wa hifadhi baridi (lita)",
+      "capacityUtilization": "Matumizi ya uwezo (%)",
+      "action": "Kitendo"
+    }
+  },
+  "field": {
+    "capacityStatus": {
+      "label": "Hali ya uwezo",
+      "placeholder": "Chagua hali ya uwezo"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "cityDistrict": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "healthFacility": {
+      "label": "Kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya"
+    },
+    "entityTag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "period": {
+      "label": "Kipindi",
+      "placeholder": "Chagua kipindi"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "materialType": {
+      "label": "Aina ya bidhaa",
+      "placeholder": "Chagua aina ya bidhaa"
+    },
+    "materialName": {
+      "label": "Jina la bidhaa",
+      "placeholder": "Chagua jina la bidhaa"
+    },
+    "batch": {
+      "label": "Bechi",
+      "placeholder": "Chagua bechi"
+    },
+    "expiredDate": {
+      "label": "Mwisho wa matumizi",
+      "placeholder": "Chagua tarehe ya mwisho wa matumizi"
+    }
+  },
+  "button": {
+    "export": "Hamisha data",
+    "reset": "Weka upya",
+    "showReport": "Onyesha ripoti",
+    "detail": "Maelezo"
+  },
+  "tooltip": {
+    "capacityWarning": "Ikiwa asilimia iliyotumika inazidi 100%, tafadhali ihakiki na taasisi husika."
+  },
+  "activeFilter": {
+    "filteredAt": "Imechujwa tarehe"
+  }
+}

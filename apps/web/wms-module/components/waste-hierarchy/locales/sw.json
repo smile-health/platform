@@ -1,0 +1,129 @@
+{
+  "list": {
+    "list": "Ngazi za taka",
+    "tab": {
+      "waste_type": "Aina ya taka",
+      "waste_group": "Kundi la taka",
+      "waste_characteristic": "Sifa ya taka"
+    },
+    "filter": {
+      "waste_type": {
+        "search": {
+          "label": "Tafuta",
+          "placeholder": "Tafuta aina ya taka"
+        },
+        "waste_type": {
+          "label": "Aina ya taka",
+          "placeholder": "Chagua aina ya taka"
+        }
+      },
+      "waste_group": {
+        "search": {
+          "label": "Tafuta",
+          "placeholder": "Tafuta kundi la taka"
+        },
+        "waste_group": {
+          "label": "Kundi la taka",
+          "placeholder": "Chagua kundi la taka"
+        }
+      },
+      "waste_characteristic": {
+        "search": {
+          "label": "Tafuta",
+          "placeholder": "Tafuta sifa ya taka"
+        }
+      },
+      "is_active": {
+        "label": "Hali",
+        "placeholder": "Chagua hali"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "waste_type": "Aina ya taka",
+      "waste_group": "Kundi la taka",
+      "waste_characteristic": "Sifa ya taka",
+      "residue": "Mabaki",
+      "description": "Ufafanuzi",
+      "status": "Hali",
+      "updated_at": "Imesasishwa tarehe",
+      "updated_by": "Imesasishwa na",
+      "action": "Kitendo",
+      "is_active": {
+        "0": "Haitumiki",
+        "1": "Inatumika"
+      }
+    },
+    "action": {
+      "activate": {
+        "title": "Washa"
+      },
+      "deactivate": {
+        "title": "Zima"
+      }
+    },
+    "button": {
+      "add_waste_type": "Ongeza aina ya taka",
+      "add_waste_group": "Ongeza kundi la taka",
+      "add_waste_characteristic": "Ongeza sifa ya taka"
+    }
+  },
+  "title": {
+    "waste_type": "Aina ya taka",
+    "waste_group": "Kundi la taka",
+    "waste_characteristic": "Sifa ya taka",
+    "list_waste_type": "Orodha ya aina za taka",
+    "list_waste_group": "Orodha ya makundi ya taka",
+    "list_waste_characteristic": "Orodha ya sifa za taka",
+    "create_waste_type": "Aina ya taka",
+    "create_waste_group": "Kundi la taka",
+    "create_waste_characteristic": "Sifa ya taka",
+    "explain_waste_classification": "Ufafanuzi wa uainishaji wa taka"
+  },
+  "action": {
+    "activate": {
+      "button": "Washa",
+      "confirmation": "Ungependa kuwasha bidhaa hii?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "confirmation": "Ungependa kuzima bidhaa hii?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Kiolezo cha bidhaa",
+    "trademark": "Aina mahususi ya bidhaa",
+    "non_hierarchy": "Bila ngazi"
+  },
+  "form": {
+    "waste_group": {
+      "label": "Kundi la taka",
+      "placeholder": "Weka kundi la taka",
+      "placeholder_select": "Chagua kundi la taka"
+    },
+    "waste_type": {
+      "label": "Aina ya taka",
+      "placeholder": "Weka aina ya taka",
+      "placeholder_select": "Chagua aina ya taka"
+    },
+    "waste_characteristic": {
+      "label": "Sifa ya taka",
+      "placeholder": "Weka sifa ya taka"
+    },
+    "status": {
+      "label": "Hali",
+      "active": "Inatumika",
+      "non_active": "Haitumiki"
+    },
+    "description": {
+      "label": "Ufafanuzi",
+      "placeholder": "Weka ufafanuzi"
+    }
+  },
+  "information": {
+    "title": "Ngazi za taka",
+    "description": "Ngazi za taka huainisha, hurekodi, hufuatilia, na husimamia data ya taka kulingana na aina, kundi, na sifa."
+  }
+}

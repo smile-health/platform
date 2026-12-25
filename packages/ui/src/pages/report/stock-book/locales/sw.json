@@ -1,0 +1,33 @@
+{
+  "title": {
+    "page": "Ripoti ya daftari la akiba"
+  },
+  "action": {
+    "export": "Hamisha data",
+    "export_all": "Hamisha data zote"
+  },
+  "form": {
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli",
+      "required": "Tafadhali chagua shughuli"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa",
+      "required": "Tafadhali chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "period": {
+      "label": "Kipindi",
+      "placeholder": "Chagua kipindi cha mwezi na mwaka"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": {
+    "pqs": "Mipangilio ya msimbo wa WHO PQS",
+    "list": "Msimbo wa WHO PQS",
+    "add": "Ongeza msimbo wa PQS",
+    "detail": "Maelezo ya msimbo wa PQS",
+    "edit": "Hariri msimbo wa PQS"
+  },
+  "detail": {
+    "title": "Maelezo ya msimbo wa PQS",
+    "section": {
+      "detail": {
+        "header": "Maelezo",
+        "warning": "Mabadiliko hayaruhusiwi. Msimbo huu wa PQS tayari una uhusiano na modeli ya mali.",
+        "label": {
+          "pqs_code": "Msimbo wa PQS",
+          "pqs_type": "Aina ya PQS",
+          "cceigat_desc": "Ufafanuzi wa CCEIGAT",
+          "last_updated_at": "Imesasishwa mwisho tarehe",
+          "last_updated_by": "Imesasishwa mwisho na"
+        }
+      },
+      "capacity": {
+        "header": "Uwezo kulingana na kikomo cha halijoto",
+        "label": {
+          "net_capacity": "Uwezo halisi {{ temperature }}"
+        },
+        "column": {
+          "category": "Kategoria",
+          "net_capacity": "Uwezo halisi",
+          "litre": "Lita {{ value }}"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "search": "Tafuta"
+      },
+      "placeholder": {
+        "search": "Tafuta msimbo wa PQS"
+      }
+    },
+    "column": {
+      "pqs_code": "Msimbo wa PQS",
+      "net_capacity": {
+        "label": "Uwezo halisi {{ temperature }}"
+      },
+      "last_updated_at": "Imesasishwa mwisho tarehe",
+      "action": "Kitendo"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "Futa msimbo wa PQS",
+      "confirmation": "Ungependa kufuta msimbo huu wa PQS?"
+    }
+  },
+  "form": {
+    "pqs_code": {
+      "label": "Msimbo wa PQS",
+      "placeholder": "Weka msimbo wa PQS",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    },
+    "pqs_type": {
+      "label": "Aina ya PQS",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    },
+    "cceigat_desc": {
+      "label": "Ufafanuzi wa CCEIGAT",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    },
+    "capacity": {
+      "label": "Uwezo halisi {{ temperature }}",
+      "placeholder": "Mfano: 3,14",
+      "validation": {
+        "at_least_one_capacity_required": "Tafadhali jaza angalau uwezo mmoja"
+      }
+    }
+  }
+}

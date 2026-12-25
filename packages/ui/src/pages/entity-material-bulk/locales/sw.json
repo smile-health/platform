@@ -1,0 +1,61 @@
+{
+  "title": "Mipangilio ya kuingiza bidhaa za taasisi",
+  "list": {
+    "column": {
+      "import": "Imeingizwa na",
+      "entities": "Taasisi",
+      "file": "Jina la faili",
+      "date": "Tarehe na saa",
+      "notes": "Madokezo"
+    },
+    "filter": {
+      "label": {
+        "date": "Tarehe ya kuingizwa"
+      }
+    }
+  },
+  "export": {
+    "title": "Pakua kiolezo cha maandalizi ya kuingiza bidhaa za taasisi",
+    "description": "Kiolezo kitachuja data kulingana na chaguo zako ili kurahisisha upakuaji. Tafadhali hakikisha vichujio ulivyochagua ni sahihi.",
+    "form": {
+      "title": {
+        "entity": "Vichujio vya taasisi",
+        "material": "Vichujio vya bidhaa"
+      },
+      "label": {
+        "entity": "Tafuta jina la taasisi",
+        "entity_type": "Aina",
+        "entity_tag": "Lebo",
+        "material": "Tafuta jina la bidhaa",
+        "material_type": "Aina ya bidhaa",
+        "activity": "Shughuli",
+        "level_material": "Ngazi ya bidhaa",
+        "option_level_material": [
+          "Kiolezo cha bidhaa",
+          "Aina mahususi ya bidhaa"
+        ],
+        "city": "Wilaya/Jiji"
+      },
+      "placeholder": {
+        "entity": "Jina la taasisi",
+        "entity_type": "Aina zote",
+        "entity_tag": "Lebo zote",
+        "province": "Mikoa yote",
+        "regency": "Wilaya na majiji yote",
+        "subdistrict": "Tarafa zote",
+        "village": "Vijiji vyote",
+        "material": "Jina la bidhaa",
+        "material_type": "Aina zote za bidhaa",
+        "activity": "Shughuli zote"
+      },
+      "result": {
+        "entity": "Matokeo ya data ya taasisi:",
+        "material": "Matokeo ya data ya bidhaa:"
+      }
+    },
+    "toast": {
+      "success": "Kiolezo cha bidhaa za taasisi kimehamishwa",
+      "import": "Data ya bidhaa za taasisi imeingizwa"
+    }
+  }
+}

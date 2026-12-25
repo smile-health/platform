@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Maelezo ya kifaa cha kufuatilia halijoto"
+  },
+  "section": {
+    "device_info": {
+      "title": "Taarifa za kifaa"
+    },
+    "operational_details": {
+      "title": "Maelezo ya uendeshaji"
+    },
+    "entity": {
+      "title": "Taasisi"
+    },
+    "budget": {
+      "title": "Bajeti"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "Uhusiano wa mali ya uendeshaji na kifaa cha kufuatilia halijoto"
+    }
+  },
+  "button": {
+    "more_details": "Maelezo zaidi"
+  },
+  "modal": {
+    "delete_confirmation": "Ungependa kufuta kifaa hiki?"
+  },
+  "data": {
+    "asset_name": "Jina la mali",
+    "serial_number": "Namba ya mfululizo",
+    "device_status": "Hali ya kifaa",
+    "operational_status": "Hali ya uendeshaji",
+    "updated_by": "Imesasishwa na",
+    "updated_at": "Imesasishwa tarehe",
+    "created_by": "Imeundwa na",
+    "created_at": "Imeundwa tarehe"
+  }
+}

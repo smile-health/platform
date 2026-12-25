@@ -1,0 +1,97 @@
+{
+  "title": {
+    "page": "Dashibodi ya muhtasari wa akiba",
+    "ema": "Bidhaa-taasisi-shughuli kwa hali ya akiba",
+    "temperature": "Majokofu ya chanjo kwa hali ya halijoto",
+    "activity": "Taasisi kwa hali ya shughuli za watumiaji",
+    "location": "Mahali",
+    "material": "Bidhaa ya shughuli"
+  },
+  "information": {
+    "ema": {
+      "description": "<b>Chati ya duara</b> inayoonyesha hali ya bidhaa katika taasisi na shughuli mbalimbali kulingana na hali ya sasa ya akiba:",
+      "detail": [
+        "<b>Kawaida</b>: Akiba iko kati ya kiwango cha chini na kiwango cha juu",
+        "<b>Chini ya kiwango cha chini</b>: Akiba iko chini ya kiwango cha chini lakini ni zaidi ya sifuri",
+        "<b>Juu ya kiwango cha juu</b>: Akiba inazidi kiwango cha juu",
+        "<b>Akiba imeisha</b>: Akiba ni sifuri"
+      ]
+    },
+    "temperature": {
+      "description": "<b>Chati ya duara</b> inayoonyesha hali ya majokofu ya chanjo kulingana na hali ya halijoto ya hivi karibuni:",
+      "detail": [
+        "<b>Kawaida</b>: Halijoto iko ndani ya kikomo cha chini na cha juu kilichowekwa",
+        "<b>Chini</b>: Halijoto iko chini ya kikomo cha chini",
+        "<b>Juu</b>: Halijoto iko juu ya kikomo cha juu",
+        "<b>Haijulikani</b>: Hakuna data ya halijoto iliyopokelewa kutoka kwenye kirekodi"
+      ]
+    },
+    "activity": {
+      "description": "<b>Chati ya pau za mlalo zilizopangwa kwa tabaka</b> inayoonyesha mgawanyo wa taasisi kulingana na hali ya shughuli za watumiaji ndani ya siku 7 zilizopita kuanzia “Hadi tarehe” iliyochaguliwa:",
+      "detail": [
+        "<b>Kijani</b>: Idadi ya taasisi zinazotumia mfumo",
+        "<b>Nyekundu</b>: Idadi ya taasisi zisizotumia mfumo"
+      ]
+    }
+  },
+  "form": {
+    "date": {
+      "period": {
+        "start": {
+          "label": "Mwanzo wa kipindi"
+        },
+        "end": {
+          "label": "Mwisho wa kipindi"
+        }
+      }
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "name": {
+        "label": "Jina la bidhaa",
+        "placeholder": "Chagua jina la bidhaa"
+      }
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "operational_status": {
+      "label": "Hali ya uendeshaji",
+      "placeholder": "Chagua hali ya uendeshaji"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "information_type": {
+      "label": "Aina ya taarifa"
+    }
+  },
+  "all": "Zote",
+  "last_updated": "Imesasishwa mwisho",
+  "last_updated_at": "Ilisasishwa mwisho tarehe",
+  "entity_tooltip": "{{value}}, {{count}} kati ya 1",
+  "functional": "Inafanya kazi",
+  "with_relation": "Yenye uhusiano",
+  "no_access_asset_management": "Huna ruhusa ya kufungua ukurasa huo.",
+  "temperature": {
+    "above": "Juu ya kikomo",
+    "below": "Chini ya kikomo"
+  }
+}

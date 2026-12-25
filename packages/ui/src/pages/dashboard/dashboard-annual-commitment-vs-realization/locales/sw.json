@@ -1,0 +1,54 @@
+{
+  "title": "Dashibodi ya ahadi ya mwaka dhidi ya utekelezaji",
+  "information": {
+    "title": "Ahadi ya mwaka dhidi ya utekelezaji",
+    "description": "Ahadi na utekelezaji hufuatilia ufikiaji wa kiidadi wa ahadi za mgao wa bidhaa na akiba ya tahadhari zilizowekwa na Wizara ya Afya kwa kila mkoa katika mwaka mzima wa bajeti."
+  },
+  "filter": {
+    "label": {
+      "year": "Mwaka",
+      "material_type": "Aina ya bidhaa",
+      "material": "Bidhaa",
+      "contract_number": "Namba ya mkataba"
+    },
+    "placeholder": {
+      "year": "Chagua mwaka",
+      "material_type": "Chagua aina ya bidhaa",
+      "material": "Chagua bidhaa",
+      "contract_number": "Chagua namba ya mkataba"
+    },
+    "default_value": {
+      "vaccine": "Chanjo"
+    }
+  },
+  "box_title": {
+    "total_annual_needs": "Jumla ya mahitaji ya mwaka",
+    "total_annual_commitment": "Jumla ya ahadi ya mwaka",
+    "annual_requirements_and_remaining_stock": "Mahitaji ya mwaka na akiba iliyobaki",
+    "annual_commitment_vs_realization_national": "Ahadi ya mwaka dhidi ya utekelezaji - ngazi ya taifa",
+    "realization_and_target": "Utekelezaji na lengo",
+    "annual_commitment_vs_realization_province": "Ahadi ya mwaka dhidi ya utekelezaji - ngazi ya mkoa"
+  },
+  "box_description": {
+    "total_annual_needs": "Jumla ya mahitaji ya bidhaa yanayotokana na data ya mipango ya mwaka, kwa kuzingatia idadi ya walengwa, dozi kwa kila mlengwa, lengo la ufikiaji na kielezo cha matumizi.",
+    "total_annual_commitment": "Jumla ya ahadi kutoka kwenye mikataba yote na wauzaji wa bidhaa kwa mwaka uliochaguliwa. Kiasi cha ahadi ni jumla ya mgao na akiba ya tahadhari vilivyoainishwa kwenye mikataba.",
+    "annual_requirements_and_remaining_stock": "Inaonyesha maendeleo ya jumla ya utimizaji wa bidhaa kulingana na jumla ya mahitaji, akiba ya sasa na utoaji wa matumizi.",
+    "annual_commitment_vs_realization_national": "Inaonyesha maendeleo ya jumla ya utekelezaji wa ununuzi wa bidhaa kwa mgao na akiba ya tahadhari, kulingana na thamani za ahadi zilizotajwa kwenye mikataba. Thamani za ahadi za ununuzi wa bidhaa zinatokana na mikataba ya mwaka iliyoidhinishwa. Thamani za ahadi za mkataba zinaonyeshwa kwa mgao na akiba ya tahadhari. Utimizaji/utekelezaji ni thamani ya ahadi ya mkataba ambayo tayari imetumwa. Thamani ambayo bado haijatumwa ni tofauti kati ya thamani ya ahadi iliyotajwa kwenye mkataba na thamani ya ahadi iliyotekelezwa.",
+    "realization_and_target": "Inaonyesha maendeleo ya jumla ya utekelezaji wa ununuzi wa bidhaa kwa mgao uliokwisha kutumwa na akiba ya tahadhari iliyokwisha kutumwa. Ahadi ambayo bado haijatumwa ni ununuzi unaohusu mgao ulio kwenye mkataba ambao bado haujatumwa.",
+    "annual_commitment_vs_realization_province": "Inaonyesha maendeleo ya utekelezaji wa ununuzi wa bidhaa kwa mgao na akiba ya tahadhari, kulingana na thamani za ahadi zilizotajwa kwenye mikataba kwa kila mkoa."
+  },
+  "label": {
+    "last_updated": "Imesasishwa mwisho",
+    "regency_city": "Wilaya/Jiji",
+    "stage": "Hatua"
+  },
+  "columns": {
+    "province": "Mkoa",
+    "total_commitment": "Jumla ya ahadi",
+    "central_buffer_receipt": "Upokeaji wa akiba ya tahadhari ya kitaifa",
+    "allocation_shipped": "Mgao uliotumwa",
+    "allocation_not_shipped_yet": "Mgao usiotumwa",
+    "total_needs": "Jumla ya mahitaji",
+    "no": "Na."
+  }
+}

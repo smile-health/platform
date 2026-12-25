@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "Ufuatiliaji wa taka zinazotoka",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta namba ya kundi la taka"
+      },
+      "date_range": {
+        "label": "Kipindi cha tarehe",
+        "placeholder": "Chagua kipindi cha tarehe"
+      },
+      "healthcare_facility_name": {
+        "label": "Jina la kituo cha huduma za afya",
+        "placeholder": "Chagua jina la kituo cha huduma za afya"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "waste_group_number": "Namba ya kundi la taka",
+      "healthcare_facility": "Kituo cha huduma za afya",
+      "weight": "Uzito ({{ unit }})",
+      "third_party": "Mtoa huduma wa nje",
+      "transport_officer": "Afisa usafirishaji",
+      "vehicle_number": "Namba ya gari",
+      "pickup_time": "Muda wa kuchukuliwa",
+      "drop_time": "Muda wa kutolewa",
+      "process_time": "Muda wa kuchakatwa",
+      "landfill_time": "Muda wa kufukiwa",
+      "recycle_time": "Muda wa kurejelezwa",
+      "action": "Kitendo"
+    },
+    "column_detail": {
+      "waste_bag": "Namba ya mfuko wa taka",
+      "waste_group": "Namba ya kundi la taka",
+      "waste_characteristic": "Aina / Kundi / Sifa za taka",
+      "weight": "Uzito wa taka ({{ unit }})"
+    }
+  },
+  "modal": {
+    "title": "Kundi la taka"
+  }
+}

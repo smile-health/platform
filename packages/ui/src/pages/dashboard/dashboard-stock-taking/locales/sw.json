@@ -1,0 +1,100 @@
+{
+  "title": {
+    "page": "Dashibodi ya hesabu ya akiba"
+  },
+  "tab": {
+    "entity": "Uzingatiaji wa taasisi",
+    "result": "Matokeo ya hesabu ya akiba",
+    "material": "Hesabu ya akiba kwa kiolezo cha bidhaa"
+  },
+  "information": {
+    "title": "Dashibodi ya hesabu ya akiba",
+    "description": "Ripoti ya dashibodi ya hesabu ya akiba inaeleza taarifa kuhusu uzingatiaji wa taasisi na matokeo ya akiba katika kufanya hesabu ya akiba katika kipindi fulani.",
+    "item": {
+      "title": "Jedwali",
+      "description": [
+        "<bold>Akiba katika SMILE iliyokwisha kuhesabiwa:</bold> jumla ya akiba iliyorekodiwa kwenye mfumo wa SMILE.",
+        "<bold>Akiba iliyoisha muda katika SMILE:</bold> jumla ya akiba ambayo muda wake ulikuwa umeisha wakati wa hesabu ya akiba.",
+        "<bold>Akiba iliyo njiani:</bold> jumla ya akiba ya usambazaji ambayo haijapokelewa wakati wa hesabu ya akiba + jumla ya akiba ya urejeshaji ambayo haijapokelewa wakati wa hesabu ya akiba.",
+        "<bold>Akiba halisi katika hesabu ya akiba:</bold> jumla ya akiba halisi ya bidhaa iliyopo wakati wa hesabu ya akiba.",
+        "<bold>Tofauti:</bold> tofauti ya idadi kati ya akiba iliyo katika SMILE na akiba halisi wakati wa hesabu ya akiba."
+      ]
+    }
+  },
+  "form": {
+    "period": {
+      "label": "Kipindi cha hesabu ya akiba",
+      "placeholder": "Chagua kipindi cha hesabu ya akiba"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "name": {
+        "label": "Jina la bidhaa",
+        "placeholder": "Chagua jina la bidhaa"
+      },
+      "level": {
+        "label": "Ngazi ya bidhaa ya KFA",
+        "placeholder": "Chagua ngazi ya bidhaa ya KFA"
+      }
+    },
+    "expired": {
+      "label": "Mwisho wa matumizi"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "information_type": {
+      "label": "Aina ya taarifa"
+    },
+    "batch": {
+      "label": "Bechi",
+      "placeholder": "Bechi"
+    }
+  },
+  "column": {
+    "entity": {
+      "main": "Taasisi",
+      "condition": "Hali ya taasisi",
+      "have_transaction": "Ina miamala",
+      "not_yet": "Haijakamilisha hesabu ya akiba",
+      "done": "Imefanya hesabu ya akiba",
+      "total": "Jumla ya taasisi"
+    },
+    "result": {
+      "difference": "Tofauti",
+      "stock": {
+        "taking": "Akiba katika SMILE iliyokwisha kuhesabiwa",
+        "expired": "Akiba iliyoisha muda katika SMILE",
+        "in_transit": "Akiba iliyo njiani",
+        "real": "Akiba halisi katika hesabu ya akiba"
+      }
+    },
+    "material": {
+      "real": "Halisi"
+    },
+    "opname_recap": "Maendeleo ya bidhaa za lazima",
+    "display_in_dashboard": "Onyesho kwenye dashibodi",
+    "no": "Na."
+  },
+  "last_updated_at": "Ilisasishwa mwisho tarehe"
+}

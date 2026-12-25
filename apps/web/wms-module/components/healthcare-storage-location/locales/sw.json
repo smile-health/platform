@@ -1,0 +1,60 @@
+{
+  "index": {
+    "title": "Mahali pa kuhifadhi taka",
+    "edit": "Hariri mahali pa kuhifadhi taka"
+  },
+  "filter": {
+    "search": {
+      "label": "Tafuta",
+      "placeholder": "Tafuta jina la mahali"
+    }
+  },
+  "form": {
+    "facility_name": {
+      "label": "Jina la kituo",
+      "placeholder": "Weka jina la kituo"
+    },
+    "location_name": {
+      "label": "Jina la mahali",
+      "placeholder": "Weka jina la mahali"
+    },
+    "latitude": {
+      "label": "Latitudo",
+      "placeholder": "Weka latitudo"
+    },
+    "longitude": {
+      "label": "Longitudo",
+      "placeholder": "Weka longitudo"
+    },
+    "address": {
+      "label": "Anwani",
+      "placeholder": "Weka anwani"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "city": {
+      "label": "Jiji",
+      "placeholder": "Chagua jiji"
+    },
+    "distance_limit": {
+      "label": "Kikomo cha umbali",
+      "placeholder": "Weka kikomo cha umbali (kwa mita)"
+    }
+  },
+  "column": {
+    "facility_name": "Jina la kituo",
+    "location_name": "Jina la mahali",
+    "latitude": "Latitudo",
+    "longitude": "Longitudo",
+    "address": "Anwani",
+    "province": "Mkoa",
+    "city": "Jiji",
+    "action": "Kitendo"
+  },
+  "information": {
+    "title": "Mahali pa kuhifadhi taka",
+    "description": "Mahali pa kuhifadhi taka hufuatilia na kusimamia data ya maeneo ya hifadhi ya muda ya taka za matibabu katika vituo vya huduma za afya."
+  }
+}

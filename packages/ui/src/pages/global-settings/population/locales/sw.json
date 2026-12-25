@@ -1,0 +1,40 @@
+{
+  "title": "Idadi ya watu",
+  "import": {
+    "form": {
+      "year": {
+        "label": "Mwaka wa mpango",
+        "placeholder": "Chagua mwaka wa mpango",
+        "error": "Tafadhali chagua mwaka wa mpango"
+      },
+      "file": {
+        "error": "Tafadhali chagua faili"
+      }
+    }
+  },
+  "toast": {
+    "download": {
+      "success": "Kiolezo cha idadi ya watu kimepakuliwa"
+    },
+    "import": {
+      "success": "Data ya idadi ya watu imeingizwa",
+      "error": "Imeshindikana kuingiza data ya idadi ya watu"
+    },
+    "export": {
+      "success": "Data ya idadi ya watu imehamishwa",
+      "error": "Imeshindikana kuhamisha data ya idadi ya watu"
+    }
+  },
+  "empty": {
+    "no_filter": {
+      "title": "Hakuna kichujio kilichochaguliwa",
+      "description": "Hakuna data kwa sasa. Tafadhali tumia kichujio ili kuona matokeo."
+    }
+  },
+  "active": {
+    "confirmation": {
+      "description": "Ungependa kuwasha data hii ya idadi ya watu?",
+      "success": "Data ya idadi ya watu imewashwa"
+    }
+  }
+}

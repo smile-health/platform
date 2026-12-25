@@ -1,0 +1,231 @@
+{
+  "global": {
+    "title": "Mipangilio ya taasisi"
+  },
+  "list": {
+    "list": "Mipangilio ya taasisi",
+    "tab": {
+      "list": "Orodha ya taasisi",
+      "create": "Ongeza taasisi"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Andika jina la taasisi"
+      },
+      "type": {
+        "label": "Aina",
+        "placeholder": "Chagua aina"
+      },
+      "tag": {
+        "placeholder": "Chagua lebo"
+      },
+      "button": {
+        "search": "Tafuta"
+      },
+      "program": {
+        "placeholder": "Chagua programu"
+      },
+      "without_program": "Hakuna programu"
+    },
+    "column": {
+      "name": "Jina la taasisi",
+      "location": "Mahali",
+      "tag": "Lebo za taasisi",
+      "code": "Msimbo wa taasisi",
+      "update": "Imesasishwa mwisho",
+      "action": "Kitendo",
+      "configuration": "Maelezo na usanidi"
+    },
+    "options": {
+      "tag": "Chagua lebo",
+      "type": "Chagua aina"
+    },
+    "action": {
+      "activate": {
+        "title": "Washa"
+      },
+      "deactivate": {
+        "title": "Zima"
+      }
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ongeza taasisi",
+      "detail": "Maelezo ya taasisi",
+      "edit": "Hariri taasisi"
+    },
+    "information": {
+      "title": "Taarifa za taasisi",
+      "label": {
+        "code": "Msimbo wa taasisi",
+        "name": "Jina la taasisi",
+        "type": "Aina",
+        "vendor": "Je, ni msambazaji?",
+        "hc": "Je, ni kituo cha afya (Puskesmas)?",
+        "asik": "Je, imeunganishwa na ASIK?"
+      },
+      "placeholder": {
+        "code": "Msimbo wa taasisi",
+        "name": "Jina la taasisi",
+        "type": "Chagua aina",
+        "tag": "Chagua lebo"
+      }
+    },
+    "location": {
+      "title": "Mahali",
+      "label": {
+        "province": "Mkoa",
+        "city": "Wilaya/Jiji",
+        "district": "Tarafa",
+        "subdistrict": "Kijiji",
+        "postal": "Msimbo wa posta",
+        "address": "Anwani"
+      },
+      "placeholder": {
+        "select": "Chagua"
+      }
+    },
+    "time": {
+      "title": "Muda wa utekelezaji wa shughuli",
+      "label": {
+        "start": "Tarehe ya kuanza",
+        "end": "Tarehe ya mwisho"
+      },
+      "setup_data": "Sanidi data"
+    },
+    "programs": {
+      "description": "Programu zilizochaguliwa haziwezi kutenguliwa (kuondolewa alama) baada ya data kuhifadhiwa.",
+      "search": "Tafuta jina la programu",
+      "selected": "Zilizochaguliwa",
+      "logistics": "Logistiki"
+    },
+    "users": {
+      "search": "Jina la mtumiaji"
+    },
+    "errors": {
+      "at_least_one_required": "Imeshindikana kuhifadhi data. Tafadhali weka angalau tarehe moja ya kuanza.",
+      "invalid_date_format": "Muundo wa tarehe si sahihi.",
+      "invalid_only_end_date": "Tarehe ya kuanza lazima ijazwe ikiwa tarehe ya mwisho imejazwa.",
+      "invalid_end_date": "Tarehe ya mwisho lazima iwe baada ya tarehe ya kuanza",
+      "invalid_start_date": "Tarehe ya kuanza lazima iwe kabla ya tarehe ya mwisho",
+      "invalid_current_start_date": "Tarehe ya kuanza lazima iwe baada ya tarehe ya mwisho iliyotangulia",
+      "prev_end_date_required": "Kama kuna tarehe ya kuanza inayofuata, lazima ujaze tarehe ya mwisho iliyotangulia",
+      "max_greater_than_min": "Kiwango cha juu lazima kiwe kikubwa kuliko kiwango cha chini",
+      "min_less_than_max": "Kiwango cha chini lazima kiwe kidogo kuliko kiwango cha juu",
+      "insert_with_number": "Tafadhali weka namba",
+      "error_fetching_data": "Imeshindikana kupata data"
+    },
+    "success": {
+      "activity_implementation_time": "Data ya muda wa utekelezaji wa shughuli imesasishwa",
+      "success_update_customer": "Data ya {{customerType}} imesasishwa",
+      "success_import_customer": "Data ya wapokeaji imeingizwa",
+      "success_delete_customer": "Data ya mpokeaji imefutwa",
+      "success_update_material_entity": "Uhusiano wa data ya bidhaa za taasisi umehaririwa",
+      "success_add_material_entity": "Uhusiano wa data ya bidhaa za taasisi umeongezwa",
+      "success_delete_material_entity": "Uhusiano wa data ya bidhaa za taasisi umefutwa",
+      "save": "Taasisi imehifadhiwa",
+      "update": "Taasisi imesasishwa",
+      "import": "Data ya taasisi imeingizwa"
+    }
+  },
+  "detail": {
+    "title": "Maelezo ya taasisi",
+    "details": {
+      "title": "Maelezo",
+      "tag": "Lebo za taasisi",
+      "last_update": "Imesasishwa mwisho"
+    },
+    "users": {
+      "title": "Watumiaji",
+      "placeholder": "Tafuta jina la mtumiaji"
+    },
+    "tabs_title": {
+      "detail": "Maelezo",
+      "activity_implementation_time": "Muda wa utekelezaji wa shughuli",
+      "customer_vendor": "Mpokeaji na msambazaji",
+      "entity_material_activity_relation": "Usimamizi wa bidhaa za taasisi"
+    },
+    "information": {
+      "table_title": {
+        "distribution_customer": "Mpokeaji wa usambazaji",
+        "consumption_customer": "Mpokeaji wa usambazaji wa mwisho",
+        "vendor": "Msambazaji"
+      },
+      "entity_type": "Aina ya taasisi"
+    },
+    "additional": {
+      "title": "Maelezo ya ziada",
+      "vendor": "Ni msambazaji",
+      "is_primary_health_care": "Ni kituo cha afya (Puskesmas)",
+      "asik": "Muunganisho wa ASIK",
+      "relocation": "Ruhusa ya uhamisho",
+      "active_transaction": "Taasisi yenye miamala inayoendelea"
+    },
+    "customer_vendor": {
+      "customer_add": "Ongeza {{type}}",
+      "activity": "Shughuli",
+      "customer": "Mpokeaji",
+      "add_customer": "Ongeza mpokeaji",
+      "customer_name": "Jina la mpokeaji",
+      "edit_activity": "Hariri shughuli",
+      "delete_confirmation": "Ungependa kumfuta mpokeaji huyu?",
+      "delete_description": "Kilichofutwa hakiwezi kurejeshwa.",
+      "edit_activity_on_customer": "Hariri shughuli ya {{type}}",
+      "are_you_sure_discard_customer": "Ungependa kughairi mipangilio ya mpokeaji?",
+      "your_change_will_not_saved": "Mabadiliko yako yatapotea ukighairi. Ungependa kuendelea kughairi?",
+      "import_data_customer": "Ingiza data ya wapokeaji",
+      "vendor_name": "Jina la msambazaji",
+      "customer_cannot_same": "Mpokeaji hawezi kurudiwa",
+      "select_customer": "Chagua mpokeaji",
+      "select_activity": "Chagua shughuli"
+    },
+    "material_entity": {
+      "title": "Usimamizi wa bidhaa za taasisi",
+      "add_relation": "Ongeza uhusiano",
+      "temp_min": "Halijoto ya chini",
+      "temp_max": "Halijoto ya juu",
+      "view_details": "Angalia maelezo",
+      "confirmation_ensure_save": "Ungependa kuhifadhi data hii?",
+      "edit_material_entity": "Hariri bidhaa za taasisi",
+      "detail_of_material_on_activities": "Maelezo ya bidhaa za taasisi",
+      "consumption_rate": "Kiwango cha matumizi",
+      "retailer_price": "Bei ya rejareja",
+      "tax": "Kodi",
+      "min": "Chini",
+      "max": "Juu",
+      "edit_data": "Hariri data",
+      "delete_confirmation": "Ungependa kufuta bidhaa hii ya taasisi?",
+      "delete_material_activity_warning": "Bidhaa [{{materialName}}] kwenye shughuli [{{activityName}}] haitaonekana hapa",
+      "edit_relation": "Hariri uhusiano",
+      "go_to_material_bulk": "Nenda kwenye uingizaji wa pamoja wa bidhaa za taasisi",
+      "select_material": "Chagua bidhaa"
+    }
+  },
+  "action": {
+    "activate": {
+      "button": "Washa",
+      "confirmation": "Ungependa kuiwasha?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "confirmation": "Ungependa kuizima?"
+    },
+    "description": "Ufafanuzi au athari ya kitendo"
+  },
+  "message": {
+    "data_currently_empty": "Hakuna data kwa sasa. Tafadhali weka mipangilio ili kukamilisha data hii."
+  },
+  "import": {
+    "description": "Pakia faili ya .xls au .xlsx (isiyozidi 10MB)"
+  },
+  "modal_relocation": {
+    "title": "Ungependa kuzima hali ya msambazaji?",
+    "description": "Kitendo hiki pia kitazima <strong>ruhusa ya uhamisho</strong> wa bidhaa.<br />Kwa kuwa taasisi haitakuwa tena msambazaji, ruhusa za uhamisho zitazimwa kiotomatiki.",
+    "submit": "Ndiyo, zima msambazaji"
+  },
+  "satu_sehat_code": "Msimbo wa SATUSEHAT",
+  "placeholder_satu_sehat_code": "Msimbo wa SATUSEHAT",
+  "filter_placeholder_satu_sehat_code": "Weka msimbo wa SATUSEHAT"
+}

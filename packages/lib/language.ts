@@ -1,2 +1,2 @@
 /** Bahasa yang didukung untuk teks yang dibuat server. */
-export const SUPPORTED_LANGUAGES = ["en", "id", "ar", "ru", "zh", "ja", "fr"] as const;
+export const SUPPORTED_LANGUAGES = ["en", "id", "ar", "ru", "zh", "ja", "fr", "sw"] as const;

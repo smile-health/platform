@@ -1,0 +1,36 @@
+{
+  "list": {
+    "list": "Opereta wa mtumiaji",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta opereta"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "username": "Jina la mtumiaji",
+      "healthcare_facility_consumer": "Kituo cha huduma za afya",
+      "action": "Kitendo"
+    },
+    "button": {
+      "add": "Ongeza opereta"
+    }
+  },
+  "title": {
+    "create": "Unda opereta wa mtumiaji",
+    "edit": "Hariri opereta wa mtumiaji"
+  },
+  "form": {
+    "operator": {
+      "label": "Chagua jina la mtumiaji la opereta",
+      "placeholder": "Chagua opereta"
+    },
+    "healthcare_facility": {
+      "label": "Chagua kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya"
+    }
+  }
+}

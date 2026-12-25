@@ -1,0 +1,187 @@
+{
+  "list": {
+    "list": "Ushirikiano",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta namba ya mkataba"
+      },
+      "company_name": {
+        "label": "Jina la kampuni",
+        "placeholder": "Chagua jina la kampuni"
+      },
+      "waste_characteristic": {
+        "label": "Sifa ya taka",
+        "placeholder": "Chagua sifa ya taka"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "partnership_type": "Aina ya ushirikiano",
+      "company_name": "Jina la kampuni",
+      "entitas_name": "Jina la taasisi",
+      "entity_name": "Jina la taasisi",
+      "contract_date": "Tarehe ya mkataba",
+      "contract_start_date": "Tarehe ya kuanza kwa mkataba",
+      "contract_end_date": "Tarehe ya mwisho wa mkataba",
+      "contract_id": "Namba ya mkataba",
+      "partnership_status": "Hali ya ushirikiano",
+      "pic_name": "Jina la mhusika",
+      "phone_number": "Namba ya simu",
+      "position": "Cheo",
+      "price_kg": "Bei/Kg",
+      "province": "Mkoa",
+      "city": "Wilaya/Jiji",
+      "address": "Anwani ya ofisi",
+      "latitude": "Latitudo",
+      "longitude": "Longitudo",
+      "waste_type": "Aina ya taka",
+      "waste_group": "Kundi la taka",
+      "waste_characteristic": "Sifa ya taka",
+      "last_updated": "Imesasishwa mwisho",
+      "waste_code": "Msimbo wa KLHK",
+      "nib": "NIB",
+      "action": "Kitendo"
+    },
+    "column_third_party": {
+      "treatment_company ": "Kampuni ya uchakataji",
+      "landfill_company": "Kampuni ya ufukiaji",
+      "recycle_company": "Kampuni ya urejelezaji"
+    },
+    "column_vehicle": {
+      "vehicle_type ": "Aina ya gari",
+      "vehicle_number": "Namba ya gari",
+      "capacity": "Uwezo (Kg)"
+    },
+    "column_operator": {
+      "username ": "Jina la mtumiaji",
+      "name": "Jina",
+      "role": "Jukumu",
+      "company_name": "Jina la kampuni",
+      "company_type": "Aina ya kampuni",
+      "email": "Barua pepe",
+      "phone": "Namba ya simu"
+    },
+    "column_classification_partnership": {
+      "waste_characteristics": "Sifa ya taka",
+      "waste_code": "Msimbo wa KLHK",
+      "price": "Bei/Kg",
+      "partnership_type": "Aina ya ushirikiano",
+      "contract_date": "Tarehe ya mkataba",
+      "contract_start_date": "Tarehe ya kuanza kwa mkataba",
+      "contract_end_date": "Tarehe ya mwisho wa mkataba",
+      "contract_id": "Namba ya mkataba",
+      "partnership_status": "Hali ya ushirikiano"
+    },
+    "button": {
+      "add": "Ongeza ushirikiano",
+      "add_specification": "Ongeza vipimo mahususi vya taka",
+      "edit_specification": "Hariri vipimo mahususi vya taka"
+    }
+  },
+  "title": {
+    "partnership": "Ushirikiano",
+    "list": "Orodha ya ushirikiano",
+    "create": "Unda ushirikiano",
+    "edit": "Hariri ushirikiano"
+  },
+  "form": {
+    "waste_specification": {
+      "label": "Vipimo mahususi vya taka",
+      "placeholder": "Chagua vipimo mahususi vya taka"
+    },
+    "waste_type": {
+      "label": "Aina ya taka",
+      "placeholder": "Chagua aina ya taka"
+    },
+    "waste_group": {
+      "label": "Kundi la taka",
+      "placeholder": "Chagua kundi la taka"
+    },
+    "waste_characteristic": {
+      "label": "Sifa ya taka",
+      "placeholder": "Chagua sifa"
+    },
+    "partnership_type": {
+      "label": "Aina ya ushirikiano",
+      "placeholder": "Chagua aina ya ushirikiano"
+    },
+    "waste_category": {
+      "label": "Kategoria ya taka",
+      "placeholder": "Chagua kategoria ya taka"
+    },
+    "company_name": {
+      "label": "Jina la kampuni",
+      "placeholder": "Weka jina la kampuni"
+    },
+    "pic_name": {
+      "label": "Jina la mhusika",
+      "placeholder": "Weka jina la mhusika"
+    },
+    "nib": {
+      "label": "Namba ya NIB",
+      "placeholder": "Namba ya NIB"
+    },
+    "phone_number": {
+      "label": "Namba ya simu",
+      "placeholder": "Weka namba ya simu"
+    },
+    "position": {
+      "label": "Cheo",
+      "placeholder": "Weka cheo"
+    },
+    "price_kg": {
+      "label": "Bei/Kg (Rp)",
+      "placeholder": "Weka bei/Kg"
+    },
+    "contract_date": {
+      "label": "Tarehe ya mkataba",
+      "placeholder": "Weka tarehe ya mkataba"
+    },
+    "contract_id": {
+      "label": "Namba ya mkataba",
+      "placeholder": "Weka namba ya mkataba"
+    },
+    "partnership_status": {
+      "label": "Hali ya ushirikiano",
+      "placeholder": "Chagua hali ya ushirikiano"
+    },
+    "help_text_characteristic": "Acha wazi ili kuchagua sifa zote katika kundi hili"
+  },
+  "detail": {
+    "healthcare_info": "Taarifa za ushirikiano wa kituo cha huduma za afya",
+    "operator_info": "Taarifa za opereta wa mshirika",
+    "vehicle_info": "Taarifa za gari la mshirika",
+    "third_party_info": "Taarifa za ushirikiano na mtoa huduma wa nje",
+    "classification_partnership_info": "Taarifa za sifa"
+  },
+  "status_partnership": {
+    "ACTIVE": "Inatumika",
+    "SUSPENDED": "Imesimamishwa",
+    "PENDING": "Inasubiri idhini",
+    "TERMINATED": "Imesitishwa",
+    "EXPIRED": "Muda umeisha"
+  },
+  "status_partnership_info": {
+    "ACTIVE": "Mkataba unatumika kwa sasa",
+    "SUSPENDED": "Mkataba umesimamishwa kwa muda",
+    "PENDING": "Mkataba unasubiri idhini",
+    "TERMINATED": "Mkataba umesitishwa au haujaongezwa muda",
+    "EXPIRED": "Muda wa mkataba umeisha"
+  },
+  "provider_type": {
+    "TRANSPORTER": "Msafirishaji pekee",
+    "TRANSPORTER_TREATMENT": "Msafirishaji - Mchakataji",
+    "TRANSPORTER_LANDFILL": "Msafirishaji - Mfukiaji",
+    "TRANSPORTER_RECYCLER": "Msafirishaji - Mrejelezaji",
+    "SPECIALIZED_TREATMENT_PROVIDER": "Msafirishaji - Mchakataji maalumu",
+    "TRANSPORTER_GOVERNMENT": "Msafirishaji wa serikali - Dampo",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Msafirishaji wa serikali - Benki ya taka"
+  },
+  "information": {
+    "title": "Ushirikiano",
+    "description": "Ushirikiano hufuatilia na kusimamia data ya watoa huduma wa nje wanaoshiriki katika usimamizi wa taka"
+  }
+}

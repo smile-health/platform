@@ -1,0 +1,150 @@
+{
+  "title": "Unda usambazaji mpya",
+  "section": {
+    "detail": "Maelezo ya agizo",
+    "material": "Bidhaa katika {{form}}",
+    "distribution_table": "Jedwali la usambazaji",
+    "batch": "Orodha ya bechi"
+  },
+  "info": {
+    "confirmation": {
+      "reset": "Ungependa kufuta data iliyojazwa?",
+      "submit": "Ungependa kuhifadhi data hii?"
+    },
+    "material": {
+      "empty": "Kamilisha maelezo ya agizo kwanza",
+      "available": "Bofya kisanduku tiki ili kuchagua bidhaa. Bidhaa zilizochaguliwa zitaonekana kwenye jedwali la usambazaji hapa chini"
+    },
+    "empty": {
+      "title": "Hakuna data",
+      "description": {
+        "material": "Orodha hii haina kitu kwa sasa. Tafadhali chagua bidhaa.",
+        "stock": "Orodha hii haina kitu kwa sasa. Tafadhali chukua akiba kutoka shughuli nyingine."
+      }
+    },
+    "message": {
+      "new_distribution": "usambazaji mpya"
+    }
+  },
+  "action": {
+    "save": "Hifadhi",
+    "remove": "Ondoa",
+    "quantity": {
+      "batch": {
+        "add": "Idadi ya bechi",
+        "update": "Sasisha idadi ya bechi"
+      },
+      "non_batch": {
+        "add": "Idadi",
+        "update": "Sasisha idadi"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "Msambazaji",
+      "placeholder": "Chagua msambazaji",
+      "validation": {
+        "required": "Tafadhali chagua msambazaji"
+      }
+    },
+    "customer": {
+      "label": "Mpokeaji",
+      "placeholder": "Chagua mpokeaji",
+      "validation": {
+        "required": "Tafadhali chagua mpokeaji"
+      }
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli",
+      "info": "Shughuli zinazoonyeshwa ni zile tu ambazo bado zinatumika katika taasisi hii",
+      "other": "Chukua akiba kutoka shughuli nyingine",
+      "validation": {
+        "required": "Tafadhali chagua shughuli"
+      }
+    },
+    "date": {
+      "label": "Inahitajika kufikia tarehe",
+      "validation": {
+        "invalid": "Tarehe lazima iwe ya leo au baadaye"
+      }
+    },
+    "comment": {
+      "label": "Maoni",
+      "placeholder": "Tafadhali weka maoni"
+    },
+    "material": {
+      "search": {
+        "placeholder": "Tafuta bidhaa"
+      },
+      "add": {
+        "placeholder": "Ongeza bidhaa"
+      }
+    },
+    "status": {
+      "placeholder": "Chagua hali"
+    },
+    "order_items": {
+      "validation": {
+        "required": "Hujachagua bidhaa yoyote"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "Data ya bechi haiwezi kuwa tupu",
+        "empty": "Idadi haiwezi kuwa tupu"
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "Weka idadi",
+      "validation": {
+        "required": "Tafadhali weka idadi",
+        "min": "Idadi ya chini lazima iwe angalau 0",
+        "multiple": "Idadi lazima iwe kigawe cha {{value}}",
+        "max": "Idadi haiwezi kuzidi akiba inayopatikana"
+      }
+    },
+    "order_stock_status": {
+      "validation": {
+        "required": "Tafadhali chagua hali ya bidhaa"
+      }
+    }
+  },
+  "column": {
+    "material": {
+      "name": "Jina la bidhaa",
+      "info": "Taarifa za bidhaa",
+      "status": "Hali ya bidhaa"
+    },
+    "selection": "Uteuzi",
+    "stock": {
+      "activity": "Akiba katika {{activity}}",
+      "available": "Jumla ya akiba inayopatikana",
+      "info": "Taarifa za akiba"
+    },
+    "batch_info": "Taarifa za bechi",
+    "activity": "Shughuli",
+    "quantity": "Idadi",
+    "action": "Kitendo"
+  },
+  "label": {
+    "activity": "Shughuli",
+    "stock": {
+      "on_hand": "Akiba iliyopo",
+      "available": "Akiba inayopatikana",
+      "from_activity": "Akiba kutoka shughuli"
+    },
+    "batch_code": "Namba ya bechi",
+    "manufacturer": "Mtengenezaji",
+    "allocated": "Imetengwa",
+    "date": {
+      "expired": "Mwisho wa matumizi",
+      "production": "Tarehe ya kutengenezwa"
+    },
+    "material_batch": {
+      "valid": "Bechi ya bidhaa",
+      "expired": "Bechi ya bidhaa iliyoisha muda"
+    }
+  }
+}

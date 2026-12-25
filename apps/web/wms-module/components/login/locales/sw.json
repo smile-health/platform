@@ -1,0 +1,13 @@
+{
+  "policy": "Sera ya faragha",
+  "password": "Nenosiri",
+  "forgot": "Umesahau nenosiri",
+  "login": "Ingia",
+  "help": "Unahitaji msaada?",
+  "processing": "Inachakata",
+  "about": "Kuhusu",
+  "success_login": "Umeingia. Unaelekezwa kwenye ukurasa wa mwanzo",
+  "invalid_login": "Jina la mtumiaji au nenosiri si sahihi.",
+  "success_logout": "Umetoka. Asante kwa kututembelea",
+  "success_back_to_smile": "Inakuelekeza kwenye ukurasa wa mwanzo wa SMILE"
+}

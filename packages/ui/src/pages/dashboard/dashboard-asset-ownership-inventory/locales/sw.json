@@ -1,0 +1,168 @@
+{
+  "title": {
+    "page": "Dashibodi ya orodha ya umiliki wa mali",
+    "sub_title": "Ufuatiliaji bora wa mali zinazomilikiwa na taasisi husika kuhusu idadi, utendaji n.k.",
+    "expired_date": "Mwisho wa matumizi",
+    "month": "Mwezi",
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "sort_by": "Panga kwa ID ya {{type}}",
+    "total_asset": "Jumla ya mali",
+    "asset_ownership_by_entity": {
+      "total": "Jumla ya umiliki wa mali kwa {{type}}",
+      "detail": "Maelezo ya umiliki wa mali kwa {{type}}"
+    },
+    "entity": {
+      "level": "Ngazi ya taasisi",
+      "tag": "Lebo ya taasisi"
+    },
+    "tabs": {
+      "all": "Zote",
+      "kemenkes": "Wizara ya Afya",
+      "warehouse": "Ghala la chanjo",
+      "province": "Ofisi ya Afya ya Mkoa",
+      "regency": "Ofisi ya Afya ya Wilaya/Jiji",
+      "entity": "Kituo cha afya (Puskesmas)",
+      "hospital": "Hospitali/Ofisi za Afya Bandarini/Jeshi/Polisi"
+    },
+    "summary": {
+      "vaccine_refrigerator": "Jumla ya majokofu ya chanjo",
+      "freezer": "Jumla ya friza",
+      "cold_room": "Jumla ya vyumba baridi",
+      "freezer_room": "Jumla ya vyumba vya kugandisha",
+      "ultra_low_temperature": "Jumla ya friza za halijoto ya chini sana",
+      "total_asset": "Jumla ya mali"
+    }
+  },
+  "description": {
+    "stock": {
+      "remaining": "Data ya akiba iliyobaki inayoonyeshwa imejumlishwa kulingana na {{title}}",
+      "in_transit": "Data ya akiba iliyo njiani inayoonyeshwa imejumlishwa kulingana na {{title}}"
+    },
+    "information_month": "Inaonyesha idadi ya akiba ya mwisho ya kila bechi ya bidhaa kulingana na mwezi wa muamala wa mwisho wa bechi hiyo. Kila nukta kwenye chati inawakilisha akiba ya mwisho ya bechi katika mwezi ambao bechi hiyo ilifanyiwa muamala mara ya mwisho ndani ya kipindi kilichochaguliwa."
+  },
+  "form": {
+    "status": {
+      "label": "Je, imeshaondolewa?",
+      "yes": "Ndiyo",
+      "no": "Hapana"
+    },
+    "ownership_status": {
+      "label": "Hali ya umiliki",
+      "placeholder": "Chagua hali ya umiliki",
+      "option": {
+        "owned": "Inayomilikiwa",
+        "borrowed": "Iliyoazimwa"
+      }
+    },
+    "power_availability": {
+      "label": "Upatikanaji wa umeme (kwa siku)",
+      "placeholder": "Chagua upatikanaji wa umeme (kwa siku)"
+    },
+    "communication_provider": {
+      "label": "Mtoa huduma wa mawasiliano",
+      "placeholder": "Chagua mtoa huduma wa mawasiliano"
+    },
+    "vendor": {
+      "label": "Muuzaji",
+      "placeholder": "Chagua muuzaji"
+    },
+    "capacity_data": {
+      "label": "Data ya uwezo",
+      "placeholder": "Chagua data ya uwezo",
+      "option": {
+        "exist": "Ipo",
+        "not_exist": "Haipo",
+        "need_clarification": "Inahitaji ufafanuzi"
+      }
+    },
+    "budget_year": {
+      "label": "Mwaka wa bajeti",
+      "placeholder": "Chagua mwaka wa bajeti"
+    },
+    "asset_model": {
+      "label": "Modeli ya mali",
+      "placeholder": "Chagua modeli ya mali"
+    },
+    "asset_type": {
+      "label": "Aina ya mali",
+      "placeholder": "Chagua aina ya mali"
+    },
+    "working_status": {
+      "label": "Hali ya uendeshaji",
+      "placeholder": "Chagua hali ya uendeshaji"
+    },
+    "manufacture": {
+      "label": "Mtengenezaji",
+      "placeholder": "Chagua mtengenezaji"
+    },
+    "production_year": {
+      "label": "Mwaka wa kutengenezwa",
+      "placeholder": "Chagua mwaka wa kutengenezwa"
+    },
+    "date": {
+      "periode": {
+        "start": {
+          "label": "Tarehe ya kuanza kuingiza"
+        },
+        "end": {
+          "label": "Tarehe ya mwisho ya kuingiza"
+        }
+      },
+      "expired": {
+        "label": "Mwisho wa matumizi"
+      }
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Kituo cha afya (Puskesmas)",
+      "placeholder": "Chagua kituo cha afya (Puskesmas)"
+    },
+    "information_type": {
+      "label": "Aina ya taarifa"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "Aina mahususi ya bidhaa"
+    },
+    "information_type": {
+      "remaining_stock": "Akiba iliyobaki",
+      "in_transit_stock": "Akiba iliyo njiani"
+    }
+  },
+  "column": {
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "activity": "Shughuli",
+    "material": "Jina la bidhaa",
+    "unit": "Kipimo",
+    "entity": {
+      "name": "Jina la taasisi",
+      "tag": "Lebo ya taasisi"
+    },
+    "batch": {
+      "code": "Namba ya bechi",
+      "expired": "Mwisho wa matumizi wa bechi"
+    },
+    "stock": {
+      "remaining": "Jumla ya akiba iliyobaki",
+      "in_transit": "Jumla ya akiba iliyo njiani",
+      "min": "Kiwango cha chini cha akiba",
+      "max": "Kiwango cha juu cha akiba"
+    },
+    "no": "Na.",
+    "total": "Jumla"
+  }
+}

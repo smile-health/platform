@@ -1,0 +1,132 @@
+{
+  "title": {
+    "index": "Kumbukumbu za ukaguzi"
+  },
+  "tab": {
+    "smile": "SMILE",
+    "wms": "WMS"
+  },
+  "column": {
+    "created_at": "Muda",
+    "actor": "Mtendaji",
+    "module": "Moduli",
+    "action": "Kitendo",
+    "description": "Ufafanuzi",
+    "wms_waste_bag": "ID ya mfuko wa taka",
+    "wms_status": "Hali",
+    "wms_source": "Chanzo",
+    "service": "Huduma",
+    "detail": "Maelezo"
+  },
+  "form": {
+    "module": {
+      "label": "Moduli",
+      "placeholder": "Chagua moduli"
+    },
+    "actor": {
+      "label": "Mtendaji",
+      "placeholder": "Tafuta mtendaji"
+    },
+    "program": {
+      "label": "Programu",
+      "placeholder": "Chagua programu"
+    },
+    "date_range": {
+      "label": "Tarehe"
+    },
+    "wms_search": {
+      "placeholder": "Tafuta ID ya mfuko wa taka"
+    },
+    "service": {
+      "label": "Huduma",
+      "placeholder": "Chagua huduma"
+    },
+    "action": {
+      "label": "Kitendo",
+      "placeholder": "Chagua kitendo"
+    }
+  },
+  "empty_state": {
+    "title": "Hakuna kumbukumbu za ukaguzi"
+  },
+  "action": {
+    "view_detail": "Angalia maelezo"
+  },
+  "detail": {
+    "title": "Maelezo ya kumbukumbu ya ukaguzi",
+    "metadata": "Metadata",
+    "no_metadata": "Hakuna metadata iliyorekodiwa",
+    "ip": "Anwani ya IP",
+    "role": "Jukumu",
+    "changes": "Muhtasari wa mabadiliko",
+    "entity_id": "ID ya rekodi"
+  },
+  "retention": {
+    "title": "Muda wa kuhifadhi kumbukumbu",
+    "description": "Kumbukumbu za ukaguzi zilizozidi idadi hii ya siku hufutwa kiotomatiki.",
+    "label": "Muda wa kuhifadhi (siku)",
+    "hint": "Kati ya siku 1 na 90",
+    "save": "Hifadhi",
+    "success": "Mpangilio wa muda wa kuhifadhi umehifadhiwa.",
+    "error": "Imeshindikana kuhifadhi mpangilio wa muda wa kuhifadhi.",
+    "invalid": "Weka namba kamili kati ya 1 na 90"
+  },
+  "description": {
+    "create": "Ameunda {{module}}",
+    "create_labeled": "Ameunda {{module}} “{{label}}”",
+    "update": "Amesasisha {{module}}",
+    "update_labeled": "Amesasisha {{module}} “{{label}}”",
+    "delete": "Amefuta {{module}}",
+    "delete_labeled": "Amefuta {{module}} “{{label}}”",
+    "update_status": "Amebadilisha hali ya {{module}}",
+    "update_status_labeled": "Amebadilisha hali ya {{module}} “{{label}}”",
+    "activate": "Amebadilisha hali ya matumizi ya {{module}}",
+    "activate_labeled": "Amebadilisha hali ya matumizi ya {{module}} “{{label}}”",
+    "login": "Ameingia",
+    "login_labeled": "Ameingia",
+    "logout": "Ametoka",
+    "logout_labeled": "Ametoka",
+    "export": "Amehamisha data ya {{module}}",
+    "export_labeled": "Amehamisha data ya {{module}}",
+    "refresh": "Amesasisha upya {{module}}",
+    "refresh_labeled": "Amesasisha upya {{module}} “{{label}}”",
+    "more": "+{{count}} zaidi",
+    "items": "(vipengee {{count}})",
+    "no_changes": "Hakuna maelezo ya mabadiliko"
+  },
+  "info": {
+    "title": "Kuhusu data ya kumbukumbu za ukaguzi",
+    "source_title": "Chanzo cha data",
+    "source": [
+      "Kila ombi lililofanikiwa la kuunda, kusasisha na kufuta kwenye moduli zilizoorodheshwa katika huduma za SMILE (core, main, auth, interop, WMS), pamoja na kuingia, kutoka na kuhamisha data.",
+      "Thamani ya “baada” ni data iliyowasilishwa na mtumiaji.",
+      "Thamani ya “kabla” husomwa kutoka kwenye hifadhidata muda mfupi kabla ya mabadiliko, kwa data kuu za core pekee (watumiaji, akaunti za watendaji wakuu, programu, bidhaa, taasisi, watengenezaji, vyanzo vya bajeti, aina/modeli/wauzaji wa mali), ufutaji wa bidhaa za taasisi, na mabadiliko ya hali ya agizo (kutenga, kughairi, kuthibitisha, kutuma, kukamilisha, kusubirisha, kuhakiki).",
+      "Nenosiri na tokeni hufichwa; data binafsi kama vile simu, barua pepe, anwani na namba za kitambulisho hufichwa kwa sehemu.",
+      "Kumbukumbu huhifadhiwa kulingana na mpangilio wa muda wa kuhifadhi ulio hapa chini, kisha hufutwa kiotomatiki."
+    ],
+    "excluded_title": "Visivyojumuishwa",
+    "excluded": [
+      "Kuangalia data (isipokuwa kuhamisha data), maombi yaliyoshindikana na majaribio ya kuingia yaliyoshindikana.",
+      "Moduli ambazo hazipo kwenye chaguo za kichujio cha Moduli.",
+      "Thamani ya “kabla” kwa rekodi mpya, kwa auth, interop na WMS, na kwa mabadiliko ambayo ID yake hutumwa ndani ya mwili wa ombi (mf. uhusiano wa mpokeaji/msambazaji).",
+      "Majedwali mengine yanayobadilishwa na ombi hilohilo (mf. historia, uhusiano wa workspace, bidhaa ndogo) na data ya watumiaji katika Keycloak.",
+      "Mabadiliko yanayofanywa moja kwa moja kwenye hifadhidata, na kazi za chinichini au na cron."
+    ],
+    "wms": "Data ya kichupo hiki inatoka kwenye historia ya mifuko ya taka ya WMS yenyewe, si kwenye kumbukumbu za ukaguzi za SMILE. Mabadiliko ya mipangilio na data kuu za WMS hurekodiwa kwenye kichupo cha SMILE chini ya huduma ya WMS."
+  },
+  "field": {
+    "order_status_id": "Hali ya agizo"
+  },
+  "value": {
+    "order_status_id": {
+      "1": "Inasubiri",
+      "2": "Imethibitishwa",
+      "3": "Imetengwa",
+      "4": "Imetumwa",
+      "5": "Imekamilika",
+      "6": "Imeghairiwa",
+      "7": "Uteketezaji wa ndani",
+      "8": "Rasimu"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "title": {
+    "form": "Maelezo ya agizo",
+    "list": "Jedwali la maagizo",
+    "material_in": "Bidhaa katika",
+    "meta": "Fomu ya agizo",
+    "create": "Unda urejeshaji mpya",
+    "new_return": "Urejeshaji"
+  },
+  "form": {
+    "customer_id": {
+      "label": "Mpokeaji",
+      "placeholder": "Chagua mpokeaji"
+    },
+    "activity_id": {
+      "label": "Chagua shughuli",
+      "placeholder": "Chagua shughuli",
+      "activity_entity_relation_info": "Shughuli zinazoonyeshwa ni zile tu ambazo bado zinatumika katika taasisi hii"
+    },
+    "vendor_id": {
+      "label": "Msambazaji",
+      "placeholder": "Chagua msambazaji"
+    },
+    "required_date": {
+      "label": "Tarehe ya urejeshaji",
+      "placeholder": "Chagua tarehe"
+    },
+    "order_comment": {
+      "label": "Maoni",
+      "placeholder": "Tafadhali weka maoni"
+    },
+    "search": {
+      "placeholder": "Tafuta bidhaa"
+    }
+  },
+  "material_table": {
+    "click_to_select": "Bofya kisanduku tiki ili kuchagua bidhaa. Bidhaa zilizochaguliwa zitaonekana kwenye jedwali la urejeshaji hapa chini",
+    "complete_detail_transaction": "Kamilisha maelezo ya muamala kwanza"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "Shughuli: {{activity}}",
+        "material_info": "Taarifa za bidhaa",
+        "stock_info": {
+          "label": "Taarifa za akiba",
+          "stock_on_hand": "Akiba iliyopo: {{stock_on_hand}}",
+          "available_stock": "Akiba inayopatikana: {{available_stock}}",
+          "min": "chini: {{value}}",
+          "max": "juu: {{value}}"
+        },
+        "quantity": {
+          "label": "Idadi",
+          "button": {
+            "batch": {
+              "qty": "Idadi ya bechi",
+              "update": "Sasisha bechi"
+            },
+            "non_batch": {
+              "qty": "Idadi",
+              "update": "Sasisha idadi"
+            }
+          },
+          "recommendation": "Inayopendekezwa {{value}}",
+          "input": "Weka idadi kama ilivyopendekezwa",
+          "error": {
+            "zero": "Idadi lazima iwe kubwa kuliko 0",
+            "multiply": "Idadi lazima iwe kigawe cha {{value}}",
+            "required": "Tafadhali weka idadi"
+          },
+          "detail": {
+            "batch_code": "Msimbo wa bechi: {{ code }}",
+            "expired_date": "Mwisho wa matumizi: {{ date }}",
+            "stock_from_activity": "Akiba kutoka shughuli: {{ activity }}",
+            "qty": "Idadi: {{ value }}"
+          }
+        },
+        "add_material": "Ongeza bidhaa",
+        "reason": {
+          "placeholder": "Chagua sababu"
+        },
+        "other_reason": {
+          "placeholder": "Weka sababu"
+        },
+        "action": {
+          "label": "Kitendo",
+          "remove": "Ondoa"
+        }
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "Jina la bidhaa",
+        "available_stock": "Jumla ya akiba inayopatikana",
+        "stock_on_activity": "Akiba ya {{activity_name}}",
+        "selection": "Uteuzi"
+      }
+    }
+  },
+  "button": {
+    "send": "Tuma",
+    "reset": "Weka upya"
+  },
+  "modal": {
+    "companion": {
+      "title": "Ungependa kuagiza bila bidhaa ambatani?",
+      "description": "Kwa kubofya Ndiyo, unakubali kwamba unaagiza bidhaa hii bila bidhaa ambatani zifuatazo?",
+      "button": {
+        "order": "Ndiyo, endelea kuagiza"
+      }
+    },
+    "reset": {
+      "title": "Uthibitisho",
+      "description": "Ungependa kufuta data yote iliyojazwa?"
+    },
+    "save": {
+      "title": "Uthibitisho",
+      "description": "Ungependa kuhifadhi data hii?"
+    }
+  },
+  "drawer": {
+    "header": "Orodha ya bechi",
+    "stock_on_hand": "Akiba iliyopo",
+    "available_stock": "Akiba inayopatikana",
+    "take_stock_from_other_activities": {
+      "label": "Chukua akiba kutoka shughuli nyingine:",
+      "placeholder": "Chagua shughuli"
+    },
+    "table": {
+      "valid_material": "Bechi ya bidhaa",
+      "expired_material": "Bechi ya bidhaa iliyoisha muda",
+      "column": {
+        "batch_info": {
+          "label": "Taarifa za bechi",
+          "production_date": "Tarehe ya kutengenezwa: {{date}}",
+          "manufacturer": "Mtengenezaji: {{manufacturer}}",
+          "expired_date": "Mwisho wa matumizi:"
+        },
+        "stock_info": {
+          "label": "Taarifa za akiba",
+          "stock_on_hand": "Akiba iliyopo: {{value}}",
+          "available_stock": "Akiba inayopatikana: {{value}}",
+          "allocated": "Iliyotengwa: {{value}}"
+        },
+        "activity": {
+          "label": "Shughuli"
+        },
+        "quantity": {
+          "label": "Idadi",
+          "placeholder": "Weka idadi",
+          "validation": {
+            "max": "Idadi haiwezi kuzidi akiba inayopatikana",
+            "multiply": "Idadi lazima iwe kigawe cha {{value}}"
+          }
+        },
+        "material_status": {
+          "label": "Hali ya bidhaa",
+          "placeholder": "Chagua hali"
+        }
+      },
+      "validation": "Hakuna bidhaa iliyochaguliwa. Tafadhali kagua bidhaa zilizoongezwa na ubonyeze kitufe cha kuhifadhi kwenye bechi ili kuhifadhi mabadiliko.",
+      "empty": "Orodha hii haina kitu kwa sasa. Tafadhali chukua akiba kutoka shughuli nyingine."
+    }
+  }
+}

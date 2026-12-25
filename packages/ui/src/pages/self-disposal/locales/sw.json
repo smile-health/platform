@@ -1,0 +1,161 @@
+{
+  "title": "Uteketezaji wa ndani",
+  "create_title": "Unda uteketezaji wa ndani",
+  "tab": {
+    "list": "Orodha ya uteketezaji wa ndani",
+    "create": "Unda mpya"
+  },
+  "filter": {
+    "all_placeholder": "Zote",
+    "activity": "Shughuli",
+    "material_type": "Aina ya bidhaa",
+    "material_hirearchy": "Kiolezo cha bidhaa",
+    "transaction_type": "Aina ya muamala",
+    "transaction_reason": "Sababu ya muamala",
+    "created_from": "Imeundwa kuanzia",
+    "created_to": "Imeundwa hadi",
+    "created_at": "Imeundwa tarehe",
+    "entity_tag": "Lebo ya taasisi",
+    "primary_vendor": "Msambazaji mkuu",
+    "province": "Mkoa",
+    "city": "Wilaya/Jiji",
+    "primary_health_care": "Kituo cha afya (Puskesmas)",
+    "flow": "Mbinu ya uteketezaji",
+    "search": "Tafuta",
+    "reason": "Sababu"
+  },
+  "placeholder": {
+    "activity": "Tafuta shughuli",
+    "material_type": "Tafuta aina ya bidhaa",
+    "material": "Tafuta jina la bidhaa",
+    "entity": "Tafuta jina la taasisi",
+    "entity_tag": "Chagua lebo ya taasisi",
+    "province": "Chagua mkoa",
+    "city": "Chagua wilaya/jiji",
+    "primary_health_care": "Chagua kituo cha afya (Puskesmas)",
+    "primary_vendor": "Chagua msambazaji mkuu",
+    "reason": "Chagua sababu",
+    "flow": "Chagua mbinu ya uteketezaji"
+  },
+  "table": {
+    "entity": "Taasisi",
+    "activity": "Shughuli",
+    "material_info": "Taarifa za bidhaa",
+    "transaction_reason": "Sababu ya muamala",
+    "opening_stock": "Akiba ya mwanzo (dozi/vipande)",
+    "operation": "Operesheni",
+    "self_disposal_info": "Taarifa za uteketezaji wa ndani",
+    "disposal_number": "Namba ya uteketezaji",
+    "quantity": "Idadi (dozi/vipande)",
+    "self_disposal_qty": "Idadi ya uteketezaji wa ndani (dozi/vipande)",
+    "disposal_method": "Mbinu ya uteketezaji",
+    "closing_stock": "Akiba ya mwisho (dozi/vipande)",
+    "created_at": "Imeundwa tarehe",
+    "created_by": "Imeundwa na",
+    "device_type": "Aina ya kifaa",
+    "batch_of": "Bechi kutoka",
+    "detail_of": "Maelezo kutoka",
+    "take_activity_from": "Imechukuliwa kutoka shughuli",
+    "batch_id": "ID ya bechi",
+    "production_date": "Tarehe ya kutengenezwa (dd/mm/yyyy)",
+    "manufacturer": "Mtengenezaji",
+    "expired_date": "Mwisho wa matumizi (dd/mm/yyyy)",
+    "description": "Madokezo",
+    "disposal_report_number": "Namba ya ripoti ya uteketezaji",
+    "comment": "Maoni",
+    "see_batch": "Angalia bechi",
+    "close": "Funga"
+  },
+  "material_type": {
+    "vaccine": "Chanjo",
+    "logistic_bhp": "Vifaa vya matumizi (BHP)"
+  },
+  "order_status": {
+    "shipped": "Imetumwa",
+    "fulfilled": "Imekamilika",
+    "cancelled": "Imeghairiwa",
+    "not_yet_received": "Bado haijapokelewa"
+  },
+  "to": "Hadi",
+  "from": "Kuanzia",
+  "mobile_phone": "Simu ya mkononi",
+  "web": "Wavuti",
+  "create": {
+    "disposal_detail": "Maelezo ya uteketezaji",
+    "entity": {
+      "label": "Taasisi",
+      "placeholder": "Chagua taasisi"
+    },
+    "activity": {
+      "label": "Chagua shughuli",
+      "placeholder": "Chagua shughuli",
+      "note": "Shughuli zinazoonyeshwa ni zile ambazo bado zinatumika katika taasisi hii pekee"
+    },
+    "flow": {
+      "label": "Mbinu ya uteketezaji",
+      "placeholder": "Chagua mbinu ya uteketezaji"
+    },
+    "title_material_select": "Bidhaa katika {{entity_name}}",
+    "caption_choose_material": "Bofya safu ya jedwali ili kuchagua bidhaa",
+    "search_material": "Tafuta bidhaa",
+    "material_table": {
+      "material_name": "Jina la bidhaa",
+      "stock_of_disposal": "Akiba ya {{value}}"
+    },
+    "disposal_table": {
+      "material_info": "Taarifa za bidhaa",
+      "title": "Jedwali la uteketezaji",
+      "activity": "Shughuli",
+      "stock_of_disposal": "Jumla ya utupaji",
+      "quantity": "Idadi",
+      "action": "Kitendo"
+    },
+    "disposal_batch_table": {
+      "title": "Idadi",
+      "title_batch": "Idadi ya bechi",
+      "batch_info": "Taarifa za bechi",
+      "batch_id": "ID ya bechi",
+      "production_date": "Tarehe ya kutengenezwa",
+      "manufacturer": "Mtengenezaji",
+      "expired_date": "Mwisho wa matumizi",
+      "stock_from_discard": "Utupaji kutoka ndani",
+      "qty_stock_from_discard": "Idadi ya uteketezaji wa ndani kutoka chanzo cha ndani",
+      "quantity": "Idadi",
+      "stock_from_received": "Utupaji kutoka nje",
+      "qty_stock_from_received": "Idadi ya uteketezaji wa ndani kutoka chanzo cha nje",
+      "take_from_another_activity": "Chukua kutoka shughuli nyingine",
+      "enter_qty": "Weka idadi"
+    },
+    "validation": {
+      "material_items": "Hakuna bidhaa iliyochaguliwa. Tafadhali kagua bidhaa zilizoongezwa na ubonyeze kitufe cha kuhifadhi kwenye bechi ili kuhifadhi mabadiliko.",
+      "quantity_must_multiply": "Idadi lazima iwe kigawe cha {{number}}",
+      "required_materials": "Bado hakuna bidhaa zilizoongezwa",
+      "max_qty": "Idadi haiwezi kuzidi akiba inayopatikana",
+      "min_qty": "Idadi lazima iwe kubwa kuliko 0"
+    },
+    "warning_changes": [
+      "Ungependa kuondoa data hii?",
+      "Taarifa zote ulizoweka kwenye bidhaa hii zitapotea."
+    ],
+    "comment": "Maoni",
+    "placeholder_comment": "Tafadhali weka maoni...",
+    "disposal_report_number": "Namba ya ripoti ya uteketezaji",
+    "placeholder_disposal_report_number": "Weka namba ya ripoti ya uteketezaji",
+    "send": "Tuma",
+    "cancel": "Ghairi",
+    "save": "Hifadhi",
+    "add": "Ongeza",
+    "action": {
+      "add_batch_quantity": "Idadi ya bechi",
+      "update_batch_quantity": "Sasisha idadi ya bechi",
+      "add_detail_quantity": "Maelezo",
+      "update_detail_quantity": "Sasisha maelezo"
+    }
+  },
+  "reset": {
+    "description": "Ungependa kufuta data yote iliyojazwa?"
+  },
+  "toast": {
+    "create_success": "Uteketezaji wa ndani umeundwa"
+  }
+}

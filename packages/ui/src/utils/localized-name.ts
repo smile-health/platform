@@ -2,6 +2,7 @@ import { EN_NAMES } from './localized-name.en'
 import { RU_NAMES } from './localized-name.ru'
 import { FR_NAMES } from './localized-name.fr'
 import { JA_NAMES } from './localized-name.ja'
+import { SW_NAMES } from './localized-name.sw'
 import { ZH_NAMES } from './localized-name.zh'
 import type { NameDictionary } from './localized-name.types'
 
@@ -23,6 +24,7 @@ export const PROGRAM_NAMES: Record<string, NameDictionary> = {
   zh: ZH_NAMES.programs,
   ja: JA_NAMES.programs,
   fr: FR_NAMES.programs,
+  sw: SW_NAMES.programs,
   ar: {
     byKey: {
       waste_management: 'إدارة النفايات',
@@ -86,6 +88,7 @@ export const ROLE_NAMES: Record<string, NameDictionary> = {
   zh: ZH_NAMES.roles,
   ja: JA_NAMES.roles,
   fr: FR_NAMES.roles,
+  sw: SW_NAMES.roles,
   ar: {
     byLabel: {
       super_admin: 'المسؤول العام',
@@ -171,6 +174,7 @@ export const STATIC_LABELS: Record<string, Record<string, string>> = {
   zh: ZH_NAMES.staticLabels,
   ja: JA_NAMES.staticLabels,
   fr: FR_NAMES.staticLabels,
+  sw: SW_NAMES.staticLabels,
   ar: {
     no: 'رقم',
     si_no: 'رقم',
@@ -228,6 +232,7 @@ export const ACTIVITY_NAMES: Record<string, Record<string, string>> = {
   zh: ZH_NAMES.activities,
   ja: JA_NAMES.activities,
   fr: FR_NAMES.activities,
+  sw: SW_NAMES.activities,
   // Istilah mengikuti terminologi WHO EMRO (EPI, Global TB Programme, malaria).
   ar: {
     malaria_rutin: 'الملاريا - روتيني',
@@ -286,6 +291,7 @@ export const MASTER_NAMES: Record<string, Record<string, string>> = {
   zh: ZH_NAMES.masters,
   ja: JA_NAMES.masters,
   fr: FR_NAMES.masters,
+  sw: SW_NAMES.masters,
   ar: {
     // Tipe transaksi
     pengeluaran: 'صرف',

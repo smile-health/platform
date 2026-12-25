@@ -1,0 +1,621 @@
+{
+  "item": "Bidhaa",
+  "action": "Kitendo",
+  "all": "Zote",
+  "name": "Jina",
+  "address": "Anwani",
+  "at": "Tarehe",
+  "on_for_date": "tarehe",
+  "at_for_time": "saa",
+  "attach_file": "Ambatisha faili",
+  "back": "Rudi",
+  "back_to_list": "Rudi kwenye orodha",
+  "by": "Na",
+  "cancel": "Ghairi",
+  "confirmation": "Uthibitisho",
+  "contact_name": "Jina la mawasiliano",
+  "delete": "Futa",
+  "remove": "Ondoa",
+  "description": "Ufafanuzi",
+  "detail": "Maelezo",
+  "details": "Maelezo",
+  "download_template": "Pakua kiolezo",
+  "edit": "Hariri",
+  "update": "Sasisha",
+  "add": "Ongeza",
+  "view": "Angalia",
+  "empty": "Tupu",
+  "delete_all_selected": "Futa zote zilizochaguliwa",
+  "data_has_been_selected": "Data {{selectedRows}} zimechaguliwa",
+  "created_at": "Imeundwa tarehe",
+  "updated_at": "Imesasishwa tarehe",
+  "created_by": "Imeundwa na",
+  "updated_by": "Imesasishwa na",
+  "see_detail": "Angalia maelezo",
+  "see_more": "Onyesha zaidi",
+  "see_less": "Onyesha chache",
+  "submit": "Wasilisha",
+  "example": "Mfano",
+  "send": "Tuma",
+  "add_item": "Ongeza bidhaa",
+  "view_detail": "Angalia maelezo",
+  "finish": "Maliza",
+  "form": {
+    "location_levels": [
+      "mkoa",
+      "jiji",
+      "tarafa",
+      "kijiji"
+    ],
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "city": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "subdistrict": {
+      "label": "Tarafa",
+      "placeholder": "Chagua tarafa"
+    },
+    "primary_health_care": {
+      "label": "Kituo cha afya (Puskesmas)",
+      "placeholder": "Chagua kituo cha afya (Puskesmas)"
+    },
+    "village": {
+      "label": "Kijiji",
+      "placeholder": "Chagua kijiji"
+    },
+    "entity": {
+      "label": "Taasisi",
+      "placeholder": "Chagua taasisi"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "label": "Bidhaa",
+      "placeholder": "Chagua bidhaa"
+    },
+    "material_type": {
+      "label": "Aina ya bidhaa",
+      "placeholder": "Chagua aina ya bidhaa"
+    },
+    "entity_type": {
+      "label": "Aina ya taasisi",
+      "placeholder": "Chagua aina ya taasisi"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "integrated_healthcare": {
+      "label": "Kituo cha afya (Puskesmas)",
+      "placeholder": "Chagua kituo cha afya (Puskesmas)"
+    },
+    "program": {
+      "title": "Programu",
+      "information": "Programu zilizochaguliwa haziwezi kuondolewa (kutolewa alama) baada ya data kuhusishwa.",
+      "no_program": "Hakuna programu",
+      "placeholder": {
+        "name": "Tafuta jina la programu",
+        "select": "Chagua programu"
+      },
+      "logistics": "Logistiki"
+    },
+    "date_range": {
+      "label": "Kipindi cha tarehe",
+      "placeholder": "Chagua kipindi cha tarehe"
+    },
+    "color": {
+      "placeholder": "Chagua rangi"
+    }
+  },
+  "validation": {
+    "min": "Kiwango cha chini ni {{value}} ",
+    "max": "Kiwango cha juu ni {{value}} ",
+    "char": {
+      "min": "Angalau herufi {{char}}",
+      "max": "Herufi zisizozidi {{char}}"
+    },
+    "phone_start_with": "Lazima ianze na {{local}} au {{international}}.",
+    "numeric_only": "Namba pekee",
+    "required": "Lazima ijazwe",
+    "numeric_cannot_negative": "Thamani haiwezi kuwa hasi.",
+    "message_invalid_date": "Muundo wa tarehe si sahihi, tafadhali weka tarehe sahihi.",
+    "satu_sehat": "Msimbo wa SATUSEHAT lazima uwe na tarakimu 10.",
+    "greater_or_equal_than": "Thamani ya {{first_value}} lazima iwe kubwa kuliko au sawa na {{second_value}}.",
+    "lesser_or_equal_than": "Thamani ya {{first_value}} lazima iwe ndogo kuliko au sawa na {{second_value}}.",
+    "greater_than_zero": "Thamani ya {{ value }} lazima iwe kubwa kuliko sifuri."
+  },
+  "export": "Hamisha data",
+  "export_all": "Hamisha data zote",
+  "gender": {
+    "male": "Mwanaume",
+    "female": "Mwanamke"
+  },
+  "import": "Ingiza data",
+  "litre": "Lita",
+  "logistic": "Logistiki",
+  "message": {
+    "common": {
+      "error": "Samahani, hitilafu imetokea. Tafadhali jaribu tena baada ya muda mfupi."
+    },
+    "empty": {
+      "title": "Hakuna data",
+      "description": "Orodha hii ni tupu kwa sasa. Tafadhali wasiliana na dawati la msaada ili kuomba data mpya.",
+      "description_empty_list_only": "Orodha hii ni tupu kwa sasa."
+    },
+    "success": {
+      "add": "Imefanikiwa kuongeza {{type}}.",
+      "create": "Imefanikiwa kuunda {{type}}.",
+      "update": "Imefanikiwa kusasisha {{type}}.",
+      "update_status": "Imefanikiwa kusasisha hali ya {{type}}.",
+      "delete": "Imefanikiwa kufuta {{type}}."
+    },
+    "failed": {
+      "add": "Imeshindikana kuongeza {{type}}.",
+      "create": "Imeshindikana kuunda {{type}}.",
+      "update": "Imeshindikana kusasisha {{type}}.",
+      "update_status": "Imeshindikana kusasisha hali ya {{type}}.",
+      "delete": "Imeshindikana kufuta {{type}}."
+    },
+    "confirm": {
+      "delete": "Ungependa kufuta data hii?"
+    }
+  },
+  "phone_number": "Namba ya simu",
+  "reference": "Rejea",
+  "refrigerator": "Jokofu",
+  "to": "Hadi",
+  "from": "Kuanzia",
+  "other": "Nyingine",
+  "save": "Hifadhi",
+  "reset": "Weka upya",
+  "search": "Tafuta",
+  "search_by": "Tafuta kwa",
+  "search_by_keyword": "Tafuta kwa neno kuu",
+  "select_activity": "Chagua shughuli",
+  "select_type": "Chagua aina",
+  "status": {
+    "label": "Hali",
+    "active": "Inatumika",
+    "inactive": "Haitumiki",
+    "activate": "Washa",
+    "deactivate": "Zima",
+    "success": "Imefanikiwa",
+    "failed": "Imeshindikana"
+  },
+  "temperature": {
+    "min": "Halijoto ya chini",
+    "max": "Halijoto ya juu"
+  },
+  "type": "Aina",
+  "vaccine": "Chanjo",
+  "yes": "Ndiyo",
+  "no": "Hapana",
+  "close": "Funga",
+  "selected": "Zilizochaguliwa",
+  "updated": {
+    "by": "Imesasishwa na",
+    "at": "Imesasishwa tarehe"
+  },
+  "expand_filter": {
+    "hide": "Funga vichujio vyote",
+    "show": "Angalia vichujio vyote"
+  },
+  "expand_active_filter": {
+    "less": "Onyesha chache",
+    "show": "Onyesha zote"
+  },
+  "active_filter": "Vichujio vinavyotumika",
+  "filtered_at": "Imechujwa tarehe",
+  "pagination": {
+    "empty": "inaonyesha matokeo 0 kati ya 0",
+    "data": "inaonyesha {{start}} hadi {{end}} kati ya matokeo {{result}}",
+    "previous": "Iliyotangulia",
+    "next": "Inayofuata",
+    "first": "Ya kwanza",
+    "showing": "Inaonyesha",
+    "items_per_page": "kwa kila ukurasa"
+  },
+  "show_report": "Onyesha ripoti",
+  "tab": {
+    "audit_trail": "Kumbukumbu za ukaguzi",
+    "annual_planning_target_group": "Kundi lengwa",
+    "population": "Idadi ya watu",
+    "assets": {
+      "label": "Mali",
+      "tabs": {
+        "asset_type": "Aina ya mali",
+        "asset_model": "Modeli ya mali",
+        "asset_vendor": "Muuzaji wa mali",
+        "pqs_code": "Msimbo wa PQS"
+      }
+    },
+    "material": {
+      "tabs": {
+        "material_data": "Data ya bidhaa",
+        "material_volume": "Ujazo wa kifungashio cha bidhaa"
+      }
+    },
+    "entity": "Taasisi",
+    "user": "Mtumiaji",
+    "budget_source": "Chanzo cha bajeti",
+    "manufacturer": "Mtengenezaji",
+    "model_asset_management": "Modeli ya mali",
+    "asset_vendor": "Muuzaji wa mali",
+    "global_asset_managements": {
+      "managements": {
+        "label": "Usimamizi",
+        "tabs": {
+          "asset_inventory": "Orodha ya mali za uendeshaji",
+          "remote_temperature_monitoring_device": "Orodha ya vifaa vya kufuatilia halijoto",
+          "storage_temperature_monitoring": {
+            "label": "Ufuatiliaji wa halijoto ya hifadhi",
+            "tabs": {
+              "cold_chain_equipment": "Vifaa vya mnyororo baridi",
+              "warehouse": "Ghala"
+            }
+          }
+        }
+      },
+      "dashboards": {
+        "label": "Dashibodi",
+        "tabs": {
+          "asset_ownership_inventory": "Dashibodi ya orodha ya umiliki wa mali",
+          "cold_storage_capacity": "Dashibodi ya uwezo wa hifadhi baridi",
+          "temperature_monitoring": "Dashibodi ya ufuatiliaji wa halijoto"
+        }
+      }
+    }
+  },
+  "dropdown_setting": {
+    "view_profile": "Angalia wasifu",
+    "global_settings": "Mipangilio ya jumla",
+    "global_asset_managements": "Usimamizi wa mali",
+    "logout": "Toka"
+  },
+  "file": {
+    "title": "Chagua faili",
+    "placeholder": "Hakuna faili iliyochaguliwa",
+    "file_size": "Ukubwa wa faili lazima uwe chini ya au sawa na MB {{size}}.",
+    "cannot_file_type": "Aina ya faili hairuhusiwi."
+  },
+  "error": {
+    "403": {
+      "title": "Huruhusiwi kufikia ukurasa huu",
+      "description": "Huna ruhusa ya kufikia ukurasa huu <strong>(Hitilafu 403).</strong>",
+      "list": {
+        "title": "Tafadhali jaribu yafuatayo:",
+        "description": "",
+        "content": [
+          "Hakikisha umeweka URL sahihi.",
+          "Wasiliana na msimamizi wa mfumo ikiwa unaamini hili ni kosa."
+        ]
+      },
+      "button": "Rudi mwanzo"
+    },
+    "500": {
+      "title": "Mfumo umepata hitilafu ya ndani ya seva",
+      "description": "Kwa sasa, mfumo haufanyi kazi ipasavyo <strong>(Hitilafu 500).</strong> Timu yetu inafanya kazi ya kurekebisha tatizo hili.",
+      "list": {
+        "title": "Kwa sasa, unaweza kujaribu:",
+        "description": "Asante kwa uelewa na uvumilivu wako.",
+        "content": [
+          "<strong>Pakia ukurasa upya</strong> mara kadhaa.",
+          "<strong>Jaribu tena</strong> baada ya muda mfupi."
+        ]
+      },
+      "button": "Pakia upya"
+    },
+    "502": {
+      "title": "Mfumo umepata hitilafu ya lango la mtandao",
+      "description": "Kwa sasa, kuna tatizo la mawasiliano kati ya seva <strong>(Hitilafu 502).</strong> Timu yetu inafanya kazi ya kurekebisha tatizo hili.",
+      "list": {
+        "title": "Kwa sasa, unaweza kujaribu:",
+        "description": "Asante kwa uelewa na uvumilivu wako.",
+        "content": [
+          "<strong>Pakia ukurasa upya</strong> mara kadhaa.",
+          "<strong>Jaribu tena</strong> baada ya muda mfupi."
+        ]
+      },
+      "button": "Pakia upya"
+    },
+    "504": {
+      "title": "Mfumo umefikia kikomo cha uwezo wake",
+      "description": "Kwa sasa, mfumo una ongezeko kubwa la maombi, hivyo kupata data kunachukua muda mrefu kuliko kawaida <strong>(Hitilafu 504).</strong> Timu yetu inafanya kazi ya kurekebisha tatizo hili.",
+      "list": {
+        "title": "Kwa sasa, unaweza kujaribu:",
+        "description": "Asante kwa uelewa na uvumilivu wako.",
+        "content": [
+          "<strong>Pakia ukurasa upya</strong> mara kadhaa.",
+          "<strong>Jaribu tena</strong> baada ya muda mfupi.",
+          "Tumia vipengele vingine."
+        ]
+      },
+      "button": "Pakia upya"
+    },
+    "404_pages": {
+      "title": "Ukurasa huu haupo",
+      "description": "Ukurasa unaoutafuta huenda umeondolewa, umebadilishwa jina, au haupatikani kwa muda <strong>(Hitilafu 404).</strong>",
+      "list": {
+        "title": "Tafadhali jaribu yafuatayo:",
+        "description": "",
+        "content": [
+          "Hakikisha umeweka URL sahihi.",
+          "Tumia menyu ya urambazaji kurudi kwenye ukurasa unaoufahamu."
+        ]
+      },
+      "button": "Rudi mwanzo"
+    },
+    "404_data": {
+      "title": "Data hii haipo",
+      "description": "Data unayoitafuta huenda imeondolewa au haipatikani kwa muda <strong>(Hitilafu 404).</strong>",
+      "list": {
+        "title": "Tafadhali jaribu yafuatayo:",
+        "description": "",
+        "content": [
+          "Hakikisha umeweka URL sahihi.",
+          "Tumia menyu ya urambazaji kurudi kwenye ukurasa unaoufahamu."
+        ]
+      },
+      "button": "Rudi mwanzo"
+    },
+    "connection": {
+      "title": "Hakuna muunganisho wa intaneti",
+      "description": "Inaonekana uko nje ya mtandao kwa sasa.",
+      "list": {
+        "title": "Tafadhali jaribu yafuatayo:",
+        "description": "",
+        "content": [
+          "Angalia muunganisho wako wa intaneti kisha ujaribu tena.",
+          "Angalia mipangilio ya mtandao ya kifaa chako."
+        ]
+      },
+      "button": "Pakia upya"
+    }
+  },
+  "modal_import_error": {
+    "title": "Safu mlalo {{total}} zimeshindikana kuingizwa",
+    "description": "Baada ya kurekebisha hitilafu, jaribu kuingiza faili tena.",
+    "list": {
+      "title": "Safu mlalo {{row}}"
+    }
+  },
+  "loading_popup": {
+    "title": "Subiri kidogo!",
+    "description": "Ombi lako linashughulikiwa"
+  },
+  "download_async_popup": {
+    "title": "Ombi lako linashughulikiwa",
+    "description": "Angalia kengele ya arifa mara kwa mara.",
+    "action": "Angalia historia ya uhamishaji data"
+  },
+  "modal_export_async_popup": {
+    "title": "Ombi lako linashughulikiwa",
+    "description": "Angalia historia ya uhamishaji data mara kwa mara.",
+    "action": "Angalia historia ya uhamishaji data"
+  },
+  "up_to_abbr": "hadi",
+  "programs": "Programu",
+  "item_selected": "zilizochaguliwa",
+  "order": {
+    "type": {
+      "order": "Agizo",
+      "distribution": "Usambazaji",
+      "return": "Urejeshaji",
+      "central_distribution": "Usambazaji wa kitaifa",
+      "relocation": "Uhamisho"
+    }
+  },
+  "date": {
+    "year": "Mwaka",
+    "preset": {
+      "today": "Leo",
+      "this": {
+        "week": "Wiki hii",
+        "month": "Mwezi huu",
+        "year": "Mwaka huu"
+      },
+      "last": {
+        "days": "Siku {{day}} zilizopita",
+        "month": "Mwezi uliopita",
+        "months": "Miezi {{month}} iliyopita",
+        "year": "Mwaka uliopita"
+      }
+    }
+  },
+  "menu": {
+    "dashboard": {
+      "title": "Dashibodi",
+      "item": {
+        "inventory_overview": "Muhtasari wa akiba ya bidhaa",
+        "in_transit": "Njiani",
+        "stock_taking": "Hesabu ya akiba",
+        "asset_ownership": "Umiliki wa mali",
+        "download": "Pakua ripoti",
+        "storage_capacity": "Uwezo wa hifadhi",
+        "monitoring": "Ufuatiliaji wa miamala",
+        "planning": "Mipango",
+        "stock": "Akiba",
+        "compliance_transaction_input": "Uzingatiaji wa uingizaji wa miamala",
+        "transaction": {
+          "title": "Muamala",
+          "item": {
+            "general": "Miamala ya jumla",
+            "detail": "Miamala ya kina"
+          }
+        },
+        "consumed": {
+          "item": {
+            "asik": "Dashibodi ya SMILE dhidi ya ASIK"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "title": "Akiba ya bidhaa",
+      "item": {
+        "transaction": "Orodha ya miamala",
+        "reconciliation": "Ulinganisho",
+        "stock": {
+          "view": "Angalia akiba",
+          "opname": "Hesabu ya akiba"
+        }
+      }
+    },
+    "order": {
+      "title": "Agizo",
+      "item": {
+        "list": "Orodha ya maagizo",
+        "ticketing": "Ripoti za matukio"
+      }
+    },
+    "disposal": {
+      "title": "Uteketezaji",
+      "item": {
+        "view": "Angalia jumla ya utupaji",
+        "distribution": "Usafirishaji wa uteketezaji",
+        "self": "Uteketezaji wa ndani"
+      }
+    },
+    "report": {
+      "title": "Ripoti",
+      "item": {
+        "monthly": "Ripoti ya kila mwezi",
+        "yearly": "Ripoti ya kila mwaka",
+        "stock_book": "Ripoti ya daftari la akiba",
+        "activity": {
+          "title": "Shughuli",
+          "item": {
+            "user": "Shughuli za mtumiaji",
+            "immunization": "Shughuli za kituo cha chanjo",
+            "count_transaction": "Idadi ya miamala",
+            "adjust_stock": "Ongeza/Punguza akiba",
+            "reconciliation": "Shughuli za ulinganisho"
+          }
+        },
+        "inventory": {
+          "title": "Akiba ya bidhaa",
+          "item": {
+            "supply_consumption": "Upokeaji na usambazaji",
+            "discard": "Utupaji",
+            "stock": {
+              "abnormal": "Akiba isiyo ya kawaida",
+              "zero": "Ujazaji wa akiba sifuri",
+              "filling": "Ujazaji wa akiba",
+              "availability": "Upatikanaji wa akiba"
+            }
+          }
+        },
+        "order": {
+          "title": "Agizo",
+          "item": {
+            "time": "Muda wa kujibu agizo",
+            "difference": "Tofauti ya maagizo"
+          }
+        },
+        "asset": {
+          "title": "Mali",
+          "item": {
+            "excursion": "Ukiukaji wa halijoto"
+          }
+        },
+        "planning": {
+          "title": "Mipango",
+          "item": {
+            "annual": "Mipango ya mwaka"
+          }
+        }
+      }
+    },
+    "asset": {
+      "title": "Mali",
+      "item": {
+        "temperature": "Halijoto",
+        "inventory": "Orodha ya mali",
+        "storage_capacity_dashboard": "Angalia dashibodi ya uwezo wa hifadhi baridi ya chanjo",
+        "capacity_annual_planning": "Uwezo kwa mipango ya mwaka"
+      }
+    },
+    "setting": {
+      "title": "Mipangilio",
+      "item": {
+        "account": "Akaunti yangu",
+        "user": "Mtumiaji",
+        "activity": "Shughuli",
+        "entity": "Taasisi",
+        "material_volume": "Ujazo wa bidhaa",
+        "manufacturer": "Mtengenezaji",
+        "communication_provider": "Mtoa huduma wa mawasiliano",
+        "temperature_device": "Kifaa cha kufuatilia halijoto kwa mbali (RTMD)",
+        "budget_source": "Chanzo cha bajeti",
+        "stocktacking_period": "Kipindi cha hesabu ya akiba",
+        "freeze_transaction": "Sitisha miamala",
+        "import_material_entity": "Ingiza data ya bidhaa za taasisi",
+        "protocol": "Itifaki",
+        "parameter_category": "Kategoria ya kigezo",
+        "parameter_analysis": "Vigezo vya uchambuzi",
+        "test_method": "Mbinu ya upimaji",
+        "environmental_health_history": "Historia ya upimaji"
+      }
+    },
+    "bmhp": {
+      "title": "BMHP",
+      "description": "Usimamizi wa vifaa tiba vya matumizi (BMHP)",
+      "item": {
+        "master_pemeriksaan": "Data kuu ya uchunguzi"
+      }
+    },
+    "immunization": {
+      "title": "Mipango",
+      "description": "Usimamizi wa vifaa tiba vya matumizi (BMHP)",
+      "item": {
+        "master_pemeriksaan_label": "Mpango wa programu",
+        "bmhp_history": "Mipango ya mwaka",
+        "master_pemeriksaan": "Data kuu ya uchunguzi",
+        "sub_kategori": "Aina ya uchunguzi",
+        "master_method": "Data kuu ya mbinu",
+        "master_parameter": "Data kuu ya vigezo",
+        "master_material": "Data kuu ya bidhaa",
+        "master_target_group": "Data kuu ya makundi lengwa",
+        "master_variant": "Data kuu ya aina mahususi",
+        "annual_needs_calculation": "Ukokotoaji wa mahitaji ya mwaka"
+      }
+    },
+    "annual": {
+      "title": "Mipango"
+    },
+    "analysis": {
+      "title": "Uchambuzi",
+      "lplpo": "Ripoti ya matumizi na fomu ya maombi ya dawa (LPLPO)"
+    }
+  },
+  "no_filter_selected": "Hakuna kichujio kilichochaguliwa",
+  "please_apply_filter": "Hakuna data kwa sasa. Tafadhali tumia kichujio ili kuona matokeo.",
+  "notification": {
+    "title": "Arifa",
+    "no_data": "Hakuna arifa",
+    "more": "Angalia zaidi",
+    "mark_all_as_read": "Weka alama zote zimesomwa",
+    "loading": "Inapakia...",
+    "error": "Hitilafu imetokea",
+    "refreshing": "Inaonyesha upya..."
+  },
+  "text_direction": {
+    "label": "Mwelekeo wa maandishi",
+    "auto": "Otomatiki",
+    "ltr": "Kushoto kwenda kulia",
+    "rtl": "Kulia kwenda kushoto"
+  },
+  "username": "Jina la mtumiaji",
+  "back_to_home": "Rudi mwanzo",
+  "total_count": "Jumla",
+  "role_management": {
+    "title": "Usimamizi wa majukumu",
+    "placeholder": "Ukurasa wa majukumu wa mipangilio ya jumla"
+  }
+}

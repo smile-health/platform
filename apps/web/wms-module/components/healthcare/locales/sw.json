@@ -1,0 +1,165 @@
+{
+  "list": {
+    "list": "Usimamizi wa mali za huduma za afya",
+    "tab": {
+      "list": "Orodha ya taasisi",
+      "create": "Ongeza taasisi"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta modeli"
+      },
+      "healthcare_facility": {
+        "label": "Kituo cha huduma za afya",
+        "placeholder": "Chagua kituo cha huduma za afya"
+      },
+      "asset_type": {
+        "label": "Aina ya mali",
+        "placeholder": "Chagua aina ya mali"
+      },
+      "manufacture": {
+        "label": "Mtengenezaji",
+        "placeholder": "Chagua mtengenezaji"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "healthcare_facility": "Kituo cha huduma za afya",
+      "asset_type": "Aina ya mali",
+      "manufacture": "Mtengenezaji",
+      "model": "Modeli",
+      "asset_id": "ID ya mali",
+      "sync_status": "Usawazishaji",
+      "last_maintenance": "Matengenezo ya mwisho",
+      "last_calibration": "Ulinganifu wa mwisho wa vipimo",
+      "asset_status": "Hali",
+      "year_production": "Mwaka wa kutengenezwa",
+      "warranty_start": "Tarehe ya kuanza kwa dhamana",
+      "warranty_end": "Tarehe ya mwisho wa dhamana",
+      "action": "Kitendo"
+    },
+    "column_maintenance": {
+      "operator_name": "Jina la opereta",
+      "maintenance_date": "Tarehe ya matengenezo"
+    },
+    "column_calibration": {
+      "operator_name": "Jina la opereta",
+      "calibration_start_date": "Tarehe ya kuanza ulinganifu wa vipimo",
+      "calibration_end_date": "Tarehe ya kumaliza ulinganifu wa vipimo"
+    },
+    "button": {
+      "add": "Ongeza mali ya huduma za afya"
+    }
+  },
+  "title": {
+    "healthcare": "Mali za huduma za afya",
+    "list": "Orodha ya mali za huduma za afya",
+    "create": "Unda mali ya huduma za afya",
+    "edit": "Hariri mali ya huduma za afya"
+  },
+  "title_asset_activity": {
+    "maintenance": "Shughuli ya matengenezo",
+    "calibration": "Shughuli ya ulinganifu wa vipimo"
+  },
+  "action": {
+    "activate": {
+      "button": "Washa",
+      "confirmation": "Ungependa kuwasha bidhaa hii?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "confirmation": "Ungependa kuzima bidhaa hii?"
+    }
+  },
+  "button": {
+    "add_maintenance": "Ongeza matengenezo",
+    "add_calibration": "Ongeza ulinganifu wa vipimo"
+  },
+  "form": {
+    "healthcare_facility": {
+      "label": "Kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya",
+      "validation": {
+        "required": "Tafadhali chagua kituo cha huduma za afya"
+      }
+    },
+    "asset_type": {
+      "label": "Aina ya mali",
+      "placeholder": "Chagua aina ya mali",
+      "validation": {
+        "required": "Tafadhali chagua aina ya mali."
+      }
+    },
+    "manufacture": {
+      "label": "Mtengenezaji",
+      "placeholder": "Chagua mtengenezaji",
+      "validation": {
+        "required": "Tafadhali chagua mtengenezaji"
+      }
+    },
+    "model": {
+      "label": "Modeli",
+      "placeholder": "Chagua modeli",
+      "validation": {
+        "required": "Tafadhali chagua modeli"
+      }
+    },
+    "asset_id": {
+      "label": "ID ya mali",
+      "placeholder": "Weka ID ya mali"
+    },
+    "asset_status": {
+      "label": "Hali ya mali",
+      "placeholder": "Weka hali ya mali"
+    },
+    "sync": {
+      "label": "Usawazishaji"
+    },
+    "year_production": {
+      "label": "Mwaka wa kutengenezwa",
+      "placeholder": "Weka mwaka wa kutengenezwa (mfano: 2024)"
+    },
+    "warranty_start": {
+      "label": "Tarehe ya kuanza kwa dhamana",
+      "placeholder": "Weka tarehe ya kuanza kwa dhamana"
+    },
+    "warranty_end": {
+      "label": "Tarehe ya mwisho wa dhamana",
+      "placeholder": "Weka tarehe ya mwisho wa dhamana"
+    }
+  },
+  "form_asset_activity": {
+    "operator_name": {
+      "label": "Jina la opereta",
+      "placeholder": "Weka jina la opereta"
+    },
+    "calibration_start_date": {
+      "label": "Tarehe ya kuanza ulinganifu wa vipimo",
+      "placeholder": "Chagua tarehe"
+    },
+    "calibration_end_date": {
+      "label": "Tarehe ya kumaliza ulinganifu wa vipimo",
+      "placeholder": "Chagua tarehe"
+    },
+    "maintenance_date": {
+      "label": "Tarehe ya matengenezo",
+      "placeholder": "Chagua tarehe"
+    }
+  },
+  "detail": {
+    "title": "Kuhusu mali ya huduma za afya",
+    "calibration_act": "Shughuli ya ulinganifu wa vipimo",
+    "maintenance_act": "Shughuli ya matengenezo"
+  },
+  "asset_status": {
+    "OPERATIONAL": "Inafanya kazi",
+    "UNDER_MAINTAINENCE": "Inakarabatiwa",
+    "OUT_OF_SERVICE": "Imeharibika",
+    "IDLE": "Tayari kutumika",
+    "NEED_REPAIR": "Inahitaji ukarabati",
+    "RETIRED": "Imetupwa"
+  }
+}

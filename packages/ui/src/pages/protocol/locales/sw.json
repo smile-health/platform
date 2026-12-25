@@ -1,0 +1,62 @@
+{
+  "title": {
+    "settings": "Itifaki",
+    "search": "Tafuta itifaki"
+  },
+  "column": {
+    "name": "Jina la itifaki"
+  },
+  "action": {
+    "configure": {
+      "button": "Maelezo na usanidi"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "success": "Itifaki imezimwa"
+    },
+    "activate": {
+      "button": "Washa",
+      "success": "Itifaki imewashwa"
+    }
+  },
+  "detail": {
+    "title": "Maelezo ya itifaki",
+    "material_activity": {
+      "title": "Usimamizi wa shughuli za bidhaa",
+      "search": "Jina la bidhaa",
+      "relation": {
+        "add": {
+          "button": "Ongeza uhusiano",
+          "success": "Uhusiano umeongezwa"
+        },
+        "material": {
+          "label": "Bidhaa",
+          "placeholder": "Chagua bidhaa"
+        },
+        "activity": {
+          "label": "Shughuli",
+          "placeholder": "Chagua shughuli"
+        },
+        "confirmation": {
+          "cancel": {
+            "title": "Ungependa kughairi uhusiano wa bidhaa hii na shughuli?",
+            "description": "Mabadiliko uliyofanya yatapotea ukighairi. Ungependa kuendelea?"
+          },
+          "delete": {
+            "title": "Unathibitisha?",
+            "description": "Ungependa kufuta bidhaa hii?",
+            "success": "Bidhaa imefutwa"
+          },
+          "deactivate": {
+            "title": "Unathibitisha?",
+            "description": "Ungependa kuzima itifaki hii?"
+          },
+          "activate": {
+            "title": "Unathibitisha?",
+            "description": "Ungependa kuwasha itifaki hii?"
+          }
+        }
+      }
+    }
+  }
+}

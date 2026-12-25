@@ -367,3 +367,19 @@ describe('French names', () => {
     )
   })
 })
+
+describe('Swahili names', () => {
+  it('translates names from Indonesian or English labels', () => {
+    expect(
+      getLocalizedProgramName({ key: 'immunization', name: 'IMUNISASI' }, 'sw')
+    ).toBe('Chanjo')
+    expect(getLocalizedRoleName('Operator Pengangkut', 'sw')).toBe('Opereta wa usafirishaji')
+    expect(getLocalizedActivityName('Rutin', 'sw-KE')).toBe('Chanjo ya kawaida')
+    expect(getLocalizedMasterName('Pembuangan', 'sw')).toBe('Utupaji')
+    expect(getLocalizedMasterName('Last Mile', 'sw')).toBe('Usambazaji wa mwisho')
+    expect(getLocalizedStaticLabel('Select regency', 'sw')).toBe('Chagua wilaya/jiji')
+    expect(getLocalizedCompositeName('Domestic - Inorganic - Metal', 'sw')).toBe(
+      'Za kawaida - Zisizo za kikaboni - Metali'
+    )
+  })
+})
