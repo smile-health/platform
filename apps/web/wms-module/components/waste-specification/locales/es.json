@@ -1,0 +1,208 @@
+{
+  "list": {
+    "list": "Especificación de residuos",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Ingrese palabra clave"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "waste_code": "Código de residuo",
+      "waste_type": "Tipo de residuo",
+      "waste_group": "Grupo de residuo",
+      "waste_characteristic": "Característica de residuo",
+      "multiple_transporters": "Más de un tercero",
+      "use_cold_storage": "Usar almacenamiento en frío",
+      "internal_treatment": "Tratamiento interno",
+      "external_treatment": "Tratamiento externo",
+      "vehicle_type": "Tipo de vehículo",
+      "updated_at": "Actualizado el",
+      "updated_by": "Actualizado por",
+      "action": "Acción"
+    },
+    "options": {
+      "tag": "Seleccione etiqueta",
+      "type": "Seleccione tipo"
+    },
+    "action": {
+      "activate": {
+        "title": "Activar"
+      },
+      "deactivate": {
+        "title": "Desactivar"
+      }
+    }
+  },
+  "title": {
+    "waste_specification": "Especificación de residuos",
+    "list": "Lista de especificaciones de residuos",
+    "create": "Especificación de residuos",
+    "edit": "Editar especificación de residuos"
+  },
+  "detail": {
+    "title": "Detalle de especificación de residuos",
+    "waste_code": "Código de residuo",
+    "waste_type": "Tipo de residuo",
+    "waste_group": "Grupo de residuo",
+    "waste_characteristic": "Característica de residuo",
+    "waste_bag_color": "Color de la bolsa de residuos",
+    "minimum_decay_time_process": "Tiempo mínimo de decaimiento",
+    "multiple_transporters": "Más de un tercero",
+    "use_cold_storage": "Usar almacenamiento en frío",
+    "cold_storage_max_processing": "Duración máx. del almacenamiento en frío",
+    "temporary_storage_max_processing": "Duración máx. del almacenamiento temporal",
+    "internal_treatment": "Tratamiento interno",
+    "external_treatment": "Tratamiento por terceros",
+    "vehicle_type": "Tipo de vehículo",
+    "created_at": "Creado el",
+    "created_by": "Creado por",
+    "updated_at": "Actualizado el",
+    "updated_by": "Actualizado por"
+  },
+  "action": {
+    "activate": {
+      "button": "Activar",
+      "confirmation": "¿Desea activar este producto?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "confirmation": "¿Desea desactivar este producto?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Plantilla de producto",
+    "trademark": "Variante de producto",
+    "non_hierarchy": "Sin jerarquía"
+  },
+  "form": {
+    "waste_type": {
+      "label": "Tipo de residuo",
+      "placeholder": "Seleccione tipo de residuo",
+      "validation": {
+        "required": "El tipo de residuo es obligatorio"
+      }
+    },
+    "waste_group": {
+      "label": "Grupo de residuo",
+      "placeholder": "Seleccione grupo de residuo",
+      "validation": {
+        "required": "El grupo de residuo es obligatorio"
+      }
+    },
+    "waste_characteristic": {
+      "label": "Característica de residuo",
+      "placeholder": "Seleccione característica",
+      "validation": {
+        "required": "La característica de residuo es obligatoria"
+      }
+    },
+    "waste_code": {
+      "label": "Código de residuo",
+      "placeholder": "Ingrese código de residuo"
+    },
+    "waste_bag_color": {
+      "label": "Color de la bolsa de residuos",
+      "placeholder": "Seleccione color de bolsa de residuos",
+      "validation": {
+        "required": "La bolsa de residuos es obligatoria"
+      }
+    },
+    "use_cold_storage": {
+      "label": "Usar almacenamiento en frío",
+      "validation": {
+        "required": "El uso de almacenamiento en frío es obligatorio"
+      }
+    },
+    "multiple_transporters": {
+      "label": "Más de un tercero"
+    },
+    "storage_rule": {
+      "label": "Regla de almacenamiento",
+      "placeholder": "Ingrese regla de almacenamiento"
+    },
+    "cold_storage_max_processing_type": {
+      "label": "Duración máx. del almacenamiento en frío (días)"
+    },
+    "cold_storage_max_processing_time": {
+      "placeholder": "Ingrese duración máxima del almacenamiento en frío"
+    },
+    "temporary_storage_min_processing_type": {
+      "label": "Duración mín. del almacenamiento temporal"
+    },
+    "temporary_storage_min_processing_time": {
+      "placeholder": "Ingrese duración mínima del almacenamiento temporal"
+    },
+    "temporary_storage_max_processing_type": {
+      "label": "Duración máx. del almacenamiento temporal (días)"
+    },
+    "minimum_decay_time_process": {
+      "label": "Tiempo mínimo de decaimiento (días)",
+      "placeholder": "Ingrese tiempo mínimo de decaimiento"
+    },
+    "temporary_storage_max_processing_time": {
+      "placeholder": "Ingrese duración máxima del almacenamiento temporal"
+    },
+    "waste_internal_treatment": {
+      "label": "Tratamiento interno de residuos",
+      "placeholder": "Seleccione tratamiento interno"
+    },
+    "waste_external_treatment": {
+      "label": "Tratamiento externo de residuos",
+      "placeholder": "Seleccione tratamiento externo",
+      "transport_auto_selected": "El transporte se selecciona automáticamente al elegir tratamiento, reciclaje o relleno sanitario",
+      "validation": {
+        "required": "El tratamiento externo de residuos es obligatorio"
+      }
+    },
+    "vehicle_type": {
+      "label": "Tipo de vehículo",
+      "placeholder": "Seleccione tipo de vehículo",
+      "validation": {
+        "required": "El tipo de vehículo es obligatorio"
+      }
+    }
+  },
+  "master_waste_create": "Agregar especificación de residuos",
+  "internal_treatment": {
+    "PYROLYSIS": "Incineración/pirólisis",
+    "DISINFECTION": "Esterilización/desinfección",
+    "INTERNAL_LANDFILL": "Relleno sanitario"
+  },
+  "external_treatment": {
+    "TRANSPORTER_TREATMENT": "Transporte - Tratamiento",
+    "TRANSPORTER_LANDFILL": "Transporte - Relleno sanitario",
+    "TRANSPORTER_RECYCLER": "Transporte - Reciclaje",
+    "SPECIALIZED_TREATMENT_PROVIDER": "Tratamiento especializado",
+    "TRANSPORTER_GOVERNMENT": "Transporte - Gobierno",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Transporte - Banco de residuos público"
+  },
+  "waste_bag_color": {
+    "BLACK": "Negro",
+    "GRAY": "Gris",
+    "PURPLE": "Morado",
+    "BROWN": "Marrón",
+    "RED": "Rojo",
+    "YELLOW": "Amarillo",
+    "NONE": "Ninguno"
+  },
+  "vehicle_type": {
+    "BOX_TRUCK": "Camión caja",
+    "REFRIGERATED_BOX_TRUCK": "Camión caja refrigerado",
+    "OPEN_BODY_TRUCK": "Camión de caja abierta",
+    "TANKER": "Camión cisterna",
+    "HAZARDOUS_MATERIAL_TRUCK": "Camión de materiales peligrosos",
+    "RADIOACTIVE_MATERIAL_TRUCK": "Camión de materiales radiactivos",
+    "FLATBED_TRUCK": "Camión de plataforma",
+    "LOADER_TRUCK": "Camión cargador",
+    "TRAILER": "Remolque",
+    "VAN": "Furgoneta"
+  },
+  "information": {
+    "title": "Especificación de residuos",
+    "description": "Las especificaciones de residuos registran, monitorean y gestionan los datos de clasificación y especificación de residuos según su tipo, grupo, características y métodos de almacenamiento y tratamiento."
+  }
+}

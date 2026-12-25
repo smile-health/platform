@@ -1,0 +1,130 @@
+{
+  "title": "Capacidad de almacenamiento en frío",
+  "info": {
+    "colorCoding": "El uso de la capacidad de almacenamiento en frío se representa con colores: amarillo para <20%, verde para 20%-80% y rojo para >80%."
+  },
+  "detail": {
+    "title": "Detalle de la capacidad de almacenamiento en frío",
+    "program": {
+      "label": "Programa",
+      "placeholder": "Seleccione programa"
+    },
+    "headerInfo": {
+      "entityName": "Nombre de la entidad",
+      "program": "Programa"
+    },
+    "realCapacity": {
+      "title": "Capacidad total real",
+      "totalVolumeStock": "Volumen total de existencias (litros)",
+      "assetNetoCapacity": "Capacidad neta del equipo (litros)",
+      "usedPercentage": "Porcentaje utilizado"
+    },
+    "projectedCapacity": {
+      "title": "Capacidad total proyectada según el valor máximo",
+      "totalStockVolume": "Proyección del volumen total de existencias (litros)",
+      "assetNettoCapacity": "Proyección de la capacidad neta del equipo (litros)",
+      "percentageUsed": "Proyección del porcentaje utilizado (litros)"
+    },
+    "warning": {
+      "message": "Si el porcentaje utilizado supera el 100%, valídelo con la entidad correspondiente."
+    },
+    "material": {
+      "title": "Insumo",
+      "subtitle": "Almacenado en el refrigerador"
+    },
+    "temperatureStorage": {
+      "assetName": "Nombre del equipo",
+      "capacity": "Capacidad",
+      "temperature": "Temperatura",
+      "totalVolumeStock": "Volumen total de existencias (litros)",
+      "assetNetoCapacity": "Capacidad neta del equipo (litros)",
+      "usedPercentage": "Porcentaje utilizado",
+      "table": {
+        "no": "N.º",
+        "material": "Insumo",
+        "stockDose": "Existencias (dosis)",
+        "stockVial": "Existencias (vial)",
+        "stockBox": "Existencias (caja)",
+        "stockVolume": "Volumen de existencias (L)",
+        "maxFillBox": "Capacidad máxima si se llena con uno solo de los insumos (caja)",
+        "maxDose": "Dosis máx.",
+        "orderRecommendation": "Pedido recomendado según el máx. (dosis)",
+        "stockQuantityProjection": "Proyección de la cantidad de existencias",
+        "tooltip": "Más de un fabricante suministra este insumo. Cada fabricante puede usar distintos tipos de empaque, volúmenes por dosis y cálculos de capacidad. El sistema aplica el cálculo según el lote registrado actualmente en el inventario."
+      },
+      "emptyState": {
+        "title": "No se encontraron equipos de almacenamiento con temperatura",
+        "description": "No hay equipos de almacenamiento con temperatura disponibles para esta entidad."
+      }
+    }
+  },
+  "table": {
+    "title": "Lista de capacidad de almacenamiento en frío",
+    "column": {
+      "no": "N.º",
+      "entityName": "Nombre de la entidad",
+      "totalUtilizationVolume": "Volumen total utilizado (litros)",
+      "coldStorageNetCapacity": "Capacidad neta de almacenamiento en frío (litros)",
+      "capacityUtilization": "Uso de la capacidad (%)",
+      "action": "Acción"
+    }
+  },
+  "field": {
+    "capacityStatus": {
+      "label": "Estado de la capacidad",
+      "placeholder": "Seleccione estado de la capacidad"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "cityDistrict": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "healthFacility": {
+      "label": "Establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud"
+    },
+    "entityTag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "period": {
+      "label": "Período",
+      "placeholder": "Seleccione período"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "materialType": {
+      "label": "Tipo de insumo",
+      "placeholder": "Seleccione tipo de insumo"
+    },
+    "materialName": {
+      "label": "Nombre del insumo",
+      "placeholder": "Seleccione nombre de insumo"
+    },
+    "batch": {
+      "label": "Lote",
+      "placeholder": "Seleccione lote"
+    },
+    "expiredDate": {
+      "label": "Fecha de vencimiento",
+      "placeholder": "Seleccione fecha de vencimiento"
+    }
+  },
+  "button": {
+    "export": "Exportar",
+    "reset": "Restablecer",
+    "showReport": "Mostrar informe",
+    "detail": "Detalle"
+  },
+  "tooltip": {
+    "capacityWarning": "Si el porcentaje utilizado supera el 100%, valídelo con la entidad correspondiente."
+  },
+  "activeFilter": {
+    "filteredAt": "Filtrado el"
+  }
+}

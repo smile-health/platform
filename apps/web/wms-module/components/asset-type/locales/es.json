@@ -1,0 +1,49 @@
+{
+  "list": {
+    "list": "Gestión de tipos de equipo",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar tipo de equipo"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "name": "Tipo de equipo",
+      "description": "Descripción",
+      "max_temperature": "Umbral máx. de temperatura (°C)",
+      "min_temperature": "Umbral mín. de temperatura (°C)",
+      "updated_by": "Actualizado por",
+      "action": "Acción"
+    },
+    "button": {
+      "add": "Agregar tipo de equipo"
+    }
+  },
+  "title": {
+    "asset_type": "Tipo de equipo",
+    "list": "Lista de tipos de equipo",
+    "create": "Tipo de equipo",
+    "edit": "Editar tipo de equipo"
+  },
+  "form": {
+    "asset_type": {
+      "label": "Tipo de equipo",
+      "placeholder": "Ingrese nombre del tipo de equipo"
+    },
+    "description": {
+      "label": "Descripción",
+      "placeholder": "Ingrese descripción"
+    },
+    "min_temperature": {
+      "label": "Umbral mín. de temperatura (°C)",
+      "placeholder": "ej.: 10"
+    },
+    "max_temperature": {
+      "label": "Umbral máx. de temperatura (°C)",
+      "placeholder": "ej.: 20"
+    }
+  }
+}

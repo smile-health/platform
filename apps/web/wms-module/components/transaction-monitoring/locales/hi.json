@@ -1,0 +1,110 @@
+{
+  "title": {
+    "page": "अपशिष्ट बैग निगरानी डैशबोर्ड",
+    "month": "महीना",
+    "province": "प्रांत",
+    "regency": "ज़िला/शहर",
+    "total": "कुल अपशिष्ट बैग ({{informationType}})",
+    "waste_bag_group": "प्रति समूह अपशिष्ट बैग ({{informationType}})",
+    "waste_bag_characteristic": "अपशिष्ट विशेषता के अनुसार उत्पन्न अपशिष्ट ({{informationType}})",
+    "trend_waste_bag_month": "मासिक उत्पन्न अपशिष्ट का रुझान ({{informationType}})",
+    "characteristic": "अपशिष्ट विशेषता",
+    "by": "{{title}} के अनुसार उत्पन्न अपशिष्ट ({{informationType}})",
+    "sort": {
+      "id": "{{type}} ID के अनुसार क्रमबद्ध करें",
+      "name": "{{type}} के नाम के अनुसार क्रमबद्ध करें",
+      "title": "{{type}} के शीर्षक के अनुसार क्रमबद्ध करें"
+    },
+    "sort_province": "प्रांत ID के अनुसार क्रमबद्ध करें",
+    "entity": {
+      "main": "संस्था",
+      "group": "संस्था अपशिष्ट समूह",
+      "complete": "पूर्ण संस्था"
+    }
+  },
+  "description": {
+    "information": "दिखाया गया उत्पन्न अपशिष्ट का डेटा {{title}} के आधार पर संचयित है"
+  },
+  "data": {
+    "information_type": {
+      "bag": "बैग",
+      "weight": "वज़न"
+    }
+  },
+  "column": {
+    "province": "प्रांत",
+    "regency": "ज़िला/शहर",
+    "activity": "गतिविधि",
+    "material": "सामग्री का नाम",
+    "manufacturer": "निर्माता का नाम",
+    "vendor": "आपूर्तिकर्ता",
+    "customer": "प्राप्तकर्ता",
+    "created_at": "बनाने का समय",
+    "transaction_type": "लेनदेन प्रकार",
+    "unit": "इकाई",
+    "total": "कुल उत्पन्न अपशिष्ट",
+    "waste_group": "अपशिष्ट समूह",
+    "waste_characteristic": "अपशिष्ट प्रकार / समूह / विशेषता",
+    "projection_waste_bag": "अनुमानित उत्पन्न अपशिष्ट (माह)",
+    "max_waste_bag": "अधिकतम उत्पन्न अपशिष्ट (माह)",
+    "gap_waste_bag": "उत्पन्न अपशिष्ट में अंतर",
+    "entity": {
+      "tag": "संस्था टैग",
+      "id": "संस्था ID",
+      "name": "संस्था का नाम"
+    },
+    "batch": {
+      "code": "बैच नंबर",
+      "expired": "बैच एक्सपायरी तिथि"
+    },
+    "no": "क्रमांक"
+  },
+  "filter": {
+    "date_range": {
+      "label": "तिथि सीमा"
+    },
+    "waste_type": {
+      "label": "अपशिष्ट प्रकार",
+      "placeholder": "अपशिष्ट प्रकार चुनें"
+    },
+    "waste_group": {
+      "label": "अपशिष्ट समूह",
+      "placeholder": "अपशिष्ट समूह चुनें"
+    },
+    "waste_characteristic": {
+      "label": "अपशिष्ट विशेषता",
+      "placeholder": "अपशिष्ट विशेषता चुनें"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "regency": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "health_facilities": {
+      "label": "स्वास्थ्य सुविधाएँ",
+      "placeholder": "स्वास्थ्य सुविधाएँ चुनें"
+    },
+    "information_type": {
+      "label": "जानकारी का प्रकार"
+    }
+  },
+  "all_regions": "सभी क्षेत्र",
+  "empty": "डेटा नहीं मिला",
+  "export_as": "{{type}} के रूप में एक्सपोर्ट करें",
+  "last_updated_at": "पिछले अपडेट का समय",
+  "sort": {
+    "asc": "आरोही क्रम",
+    "desc": "अवरोही क्रम"
+  },
+  "information": {
+    "title": "अपशिष्ट बैग निगरानी डैशबोर्ड",
+    "description": "उत्पन्न अपशिष्ट निगरानी डैशबोर्ड समयावधि, स्थान और स्रोत श्रेणी के आधार पर उत्पन्न अपशिष्ट का डेटा (अपशिष्ट की मात्रा और प्रकार) दृश्य, इंटरैक्टिव और रियल-टाइम रूप में दिखाता है।"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": {
+    "page": "मिलान गतिविधि",
+    "tab": {
+      "all": "सभी",
+      "entity": "प्रति संस्था"
+    },
+    "chart": "मिलान गतिविधि रिपोर्ट",
+    "yLabel": "कुल गतिविधि",
+    "xLabel": "महीना"
+  },
+  "export": "एक्सपोर्ट",
+  "export_as": "{{type}} के रूप में एक्सपोर्ट करें",
+  "form": {
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "period": {
+      "label": "अवधि",
+      "placeholder": "महीने और वर्ष की अवधि चुनें"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "regency": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "health_facilities": {
+      "label": "स्वास्थ्य सुविधाएँ",
+      "placeholder": "स्वास्थ्य सुविधाएँ चुनें"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "created_data": {
+      "label": "बनाने की तिथि",
+      "placeholder": "बनाने की तिथि चुनें"
+    }
+  },
+  "columns": {
+    "entity": "संस्था",
+    "frequency": {
+      "total": "कुल आवृत्ति",
+      "average": "औसत आवृत्ति"
+    }
+  }
+}

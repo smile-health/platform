@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "Seguimiento de salida de residuos",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar número de grupo de residuos"
+      },
+      "date_range": {
+        "label": "Rango de fechas",
+        "placeholder": "Seleccione rango de fechas"
+      },
+      "healthcare_facility_name": {
+        "label": "Nombre del establecimiento de salud",
+        "placeholder": "Seleccione nombre del establecimiento de salud"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "waste_group_number": "Número de grupo de residuos",
+      "healthcare_facility": "Establecimiento de salud",
+      "weight": "Peso ({{ unit }})",
+      "third_party": "Tercero",
+      "transport_officer": "Responsable de transporte",
+      "vehicle_number": "Matrícula",
+      "pickup_time": "Hora de recogida",
+      "drop_time": "Hora de salida",
+      "process_time": "Hora de tratamiento",
+      "landfill_time": "Hora de relleno",
+      "recycle_time": "Hora de reciclaje",
+      "action": "Acción"
+    },
+    "column_detail": {
+      "waste_bag": "Número de bolsa de residuos",
+      "waste_group": "Número de grupo de residuos",
+      "waste_characteristic": "Tipo / grupo / características de residuo",
+      "weight": "Peso de residuos ({{ unit }})"
+    }
+  },
+  "modal": {
+    "title": "Grupo de residuo"
+  }
+}

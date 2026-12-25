@@ -1,0 +1,174 @@
+{
+  "list": {
+    "list": "लेबल प्रिंट करें",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "अपशिष्ट स्रोत / अपशिष्ट विशेषता खोजें"
+      },
+      "activity": {
+        "label": "गतिविधि",
+        "placeholder": "गतिविधि चुनें"
+      },
+      "hierarchical": {
+        "label": "पदानुक्रम"
+      },
+      "source_type": {
+        "label": "स्रोत प्रकार",
+        "placeholder": "स्रोत प्रकार चुनें"
+      },
+      "material_type": {
+        "label": "सामग्री प्रकार",
+        "placeholder": "सामग्री प्रकार चुनें"
+      },
+      "material_level": {
+        "label": "सामग्री स्तर",
+        "placeholder": "सामग्री स्तर चुनें",
+        "radio": {
+          "all": "सभी",
+          "active_substance": "उत्पाद टेम्पलेट",
+          "trademark": "उत्पाद वैरिएंट",
+          "non_hierarchy": "पदानुक्रम रहित"
+        }
+      },
+      "program": {
+        "label": "कार्यक्रम",
+        "placeholder": "कार्यक्रम चुनें"
+      },
+      "without_program": "कोई कार्यक्रम लागू नहीं",
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "select": "चुनें",
+      "source_type": "स्रोत प्रकार",
+      "waste_source_group": "अपशिष्ट स्रोत समूह",
+      "waste_source": "अपशिष्ट स्रोत",
+      "waste_classification": "अपशिष्ट वर्गीकरण",
+      "waste_characteristic": "अपशिष्ट विशेषता",
+      "total_label": "कुल लेबल",
+      "updated_at": "अपडेट का समय",
+      "updated_by": "अपडेट करने वाला",
+      "print": "प्रिंट करें",
+      "action": "कार्रवाई"
+    },
+    "options": {
+      "tag": "टैग चुनें",
+      "type": "प्रकार चुनें"
+    },
+    "action": {
+      "activate": {
+        "title": "सक्रिय करें"
+      },
+      "deactivate": {
+        "title": "निष्क्रिय करें"
+      }
+    },
+    "button": {
+      "add": "प्रिंट लेबल जोड़ें"
+    }
+  },
+  "title": {
+    "master_waste": "लेबल प्रिंट करें",
+    "list": "प्रिंट लेबल सूची",
+    "create": "प्रिंट लेबल बनाएँ",
+    "edit": "प्रिंट लेबल संपादित करें"
+  },
+  "detail": {
+    "title": "अपशिष्ट विशेषता विवरण",
+    "waste_code": "अपशिष्ट कोड",
+    "waste_characteristic": "अपशिष्ट विशेषता",
+    "waste_bag_color": "अपशिष्ट बैग का रंग",
+    "use_cold_storage": "कोल्ड स्टोरेज का उपयोग",
+    "cold_storage_max_processing": "कोल्ड स्टोरेज में अधिकतम समय",
+    "temporary_storage_min_processing": "अस्थायी भंडारण में न्यूनतम समय",
+    "temporary_storage_max_processing": "अस्थायी भंडारण में अधिकतम समय",
+    "internal_treatment": "आंतरिक उपचार",
+    "third_party_treatment": "तृतीय पक्ष उपचार",
+    "vehicle_type": "वाहन प्रकार",
+    "storage_rule": "भंडारण नियम",
+    "created_at": "बनाने का समय",
+    "created_by": "बनाने वाला",
+    "updated_at": "अपडेट का समय",
+    "updated_by": "अपडेट करने वाला"
+  },
+  "action": {
+    "activate": {
+      "button": "सक्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "button": "निष्क्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद निष्क्रिय करना चाहते हैं?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "उत्पाद टेम्पलेट",
+    "trademark": "उत्पाद वैरिएंट",
+    "non_hierarchy": "पदानुक्रम रहित",
+    "print": "लेबल प्रिंट करें",
+    "explain_waste_classification": "अपशिष्ट वर्गीकरण की जानकारी"
+  },
+  "form": {
+    "source_type": {
+      "label": "स्रोत प्रकार",
+      "placeholder": "स्रोत प्रकार चुनें",
+      "validation": {
+        "required": "स्रोत प्रकार आवश्यक है।"
+      }
+    },
+    "waste_source": {
+      "label": "अपशिष्ट स्रोत",
+      "placeholder": "अपशिष्ट स्रोत चुनें",
+      "validation": {
+        "required": "अपशिष्ट स्रोत आवश्यक है।"
+      }
+    },
+    "waste_type": {
+      "label": "अपशिष्ट प्रकार",
+      "placeholder": "अपशिष्ट प्रकार चुनें",
+      "validation": {
+        "required": "अपशिष्ट प्रकार आवश्यक है।"
+      }
+    },
+    "waste_group": {
+      "label": "अपशिष्ट समूह",
+      "placeholder": "अपशिष्ट समूह चुनें",
+      "validation": {
+        "required": "अपशिष्ट समूह आवश्यक है।"
+      }
+    },
+    "waste_characteristic": {
+      "label": "अपशिष्ट विशेषता",
+      "placeholder": "विशेषता चुनें",
+      "validation": {
+        "required": "अपशिष्ट विशेषता आवश्यक है।"
+      }
+    },
+    "total_number": {
+      "label": "कुल प्रिंट संख्या",
+      "placeholder": "कुल प्रिंट संख्या दर्ज करें",
+      "validation": {
+        "required": "कुल संख्या आवश्यक है।"
+      }
+    }
+  },
+  "scroll_list": {
+    "title": "सामग्री",
+    "description": "कृपया पहले संस्था और लेनदेन प्रकार चुनें।",
+    "column": {
+      "material_name": "सामग्री का नाम",
+      "available_stock": "उपलब्ध स्टॉक",
+      "current_stock": "वर्तमान स्टॉक"
+    }
+  },
+  "modal": {
+    "confirmation": "पुष्टि",
+    "description": "लेबल प्रिंट किया जाएगा, कृपया इसे ऐसी जगह चिपकाएँ जहाँ यह आसानी से दिखे।",
+    "copies": "प्रतियों की संख्या"
+  },
+  "message": {
+    "max_characteristics": "आप एक बार में अधिकतम {{max}} अपशिष्ट विशेषताएँ प्रिंट कर सकते हैं।"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "last_login_info": "अंतिम लॉग इन: {{info}}",
+  "via": "{{device}} से",
+  "information_updated": "अपडेट की गई जानकारी",
+  "see_changes": "बदलाव देखें",
+  "title": {
+    "edit_profile": "प्रोफ़ाइल संपादित करें",
+    "edit_password": "पासवर्ड बदलें",
+    "profile_detail": "उपयोगकर्ता जानकारी",
+    "info_login_device": "उपयोगकर्ता गतिविधि जानकारी",
+    "entity": "संस्था",
+    "history_change_data": "बदलाव इतिहास",
+    "workspace_entity_info": "कार्यक्रम और संस्था जानकारी",
+    "profile_title": "मेरा खाता",
+    "main_info": "मुख्य जानकारी",
+    "additional_info": "अतिरिक्त जानकारी"
+  },
+  "button": {
+    "edit_profile": "प्रोफ़ाइल संपादित करें",
+    "edit_password": "पासवर्ड बदलें"
+  },
+  "change_history": {
+    "firstname": "पहला नाम",
+    "lastname": "अंतिम नाम",
+    "gender": "लिंग",
+    "phone_number": "फ़ोन नंबर",
+    "password": {
+      "label": "पासवर्ड",
+      "changed": "आपका पासवर्ड {{date}} को अपडेट किया गया।"
+    }
+  },
+  "form": {
+    "label": {
+      "mobile_phone": "फ़ोन नंबर",
+      "email": "ईमेल",
+      "password": "पुराना पासवर्ड",
+      "new_password": "नया पासवर्ड",
+      "password_confirmation": "नए पासवर्ड की पुष्टि",
+      "firstname": "पहला नाम",
+      "lastname": "अंतिम नाम",
+      "gender": "लिंग",
+      "date_of_birth": "जन्म तिथि",
+      "address": "पता"
+    },
+    "placeholder": {
+      "mobile_phone": "फ़ोन नंबर",
+      "email": "ईमेल",
+      "password": "पुराना पासवर्ड",
+      "new_password": "नया पासवर्ड",
+      "password_confirmation": "नए पासवर्ड की पुष्टि",
+      "firstname": "पहला नाम",
+      "lastname": "अंतिम नाम",
+      "gender": "लिंग",
+      "address": "पता दर्ज करें"
+    },
+    "validation": {
+      "empty_field": "सभी फ़ील्ड आवश्यक हैं। कृपया अपना वर्तमान पासवर्ड, नया पासवर्ड और पुष्टि पासवर्ड दर्ज करें।",
+      "empty_old_password": "पुराना पासवर्ड आवश्यक है।",
+      "empty_new_password": "नया पासवर्ड आवश्यक है।",
+      "empty_confirmation_password": "पुष्टि पासवर्ड आवश्यक है।",
+      "password_validation_text": "पासवर्ड: 8+ अक्षर, A-Z, a-z, 0-9, चिह्न, बिना स्पेस।",
+      "password_confirmation_validation": "नया पासवर्ड और पुष्टि पासवर्ड मेल नहीं खाते।",
+      "old_password_same_with_new": "नया पासवर्ड वर्तमान पासवर्ड से अलग होना चाहिए।",
+      "first_name_required": "पहला नाम आवश्यक है।",
+      "email_required": "ईमेल आवश्यक है।",
+      "email": "ईमेल मान्य नहीं है।",
+      "phone_number": "फ़ोन नंबर कम से कम 10 अंकों का होना चाहिए और 08 या 628 से शुरू होना चाहिए।"
+    },
+    "message": {
+      "change_profile_success": "प्रोफ़ाइल डेटा सफलतापूर्वक अपडेट किया गया।"
+    }
+  },
+  "field": {
+    "firstname": "पहला नाम",
+    "lastname": "अंतिम नाम",
+    "username": "उपयोगकर्ता नाम",
+    "name": "नाम",
+    "role": "भूमिका",
+    "gender": "लिंग",
+    "birth_date": "जन्म तिथि",
+    "phone_number": "फ़ोन नंबर",
+    "address": "पता",
+    "last_login": "पिछला लॉग इन",
+    "last_device_access": "पिछले लॉग इन का डिवाइस",
+    "entity": {
+      "name": "नाम",
+      "address": "पता",
+      "type": "प्रकार"
+    },
+    "workspace": {
+      "entity_name": "संस्था",
+      "entity_address": "संस्था का पता",
+      "entity_type": "प्रकार"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "stock_opname": "Inventario físico",
+  "stock_opname_list": "Lista de inventarios físicos",
+  "stock_opname_create": "Crear inventario físico",
+  "form": {
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material_type": {
+      "label": "Tipo de insumo",
+      "placeholder": "Seleccione tipo de insumo"
+    },
+    "material": {
+      "label": "Insumo",
+      "placeholder": "Seleccione insumo"
+    },
+    "batch": {
+      "label": "Lote",
+      "placeholder": "Buscar por lote"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "stock_taking_period": {
+      "label": "Período de inventario físico",
+      "placeholder": "Seleccione período de inventario físico",
+      "required": "El campo Período de inventario físico es obligatorio."
+    },
+    "expired_date": {
+      "label": "Fecha de vencimiento",
+      "start": "Vence desde",
+      "end": "Vence hasta"
+    },
+    "do_from": {
+      "label": "Realizado desde",
+      "start": "Realizado desde",
+      "end": "Realizado hasta"
+    },
+    "show_stock_zero": {
+      "label": "Mostrar sin existencias"
+    },
+    "integrated_healthcare": {
+      "label": "Centro de salud (Puskesmas)",
+      "placeholder": "Seleccione el centro de salud (Puskesmas)"
+    },
+    "material_kfa_level": {
+      "label": "Nivel KFA de insumo",
+      "placeholder": "Seleccione nivel KFA de insumo",
+      "required": "El campo Nivel de insumo KFA es obligatorio."
+    },
+    "created_at": {
+      "label": "Fecha de creación"
+    }
+  },
+  "columns": {
+    "entity_name": "Nombre de la entidad",
+    "material_name": "Nombre del insumo",
+    "material_info": "Información del insumo",
+    "activity": "Actividad",
+    "batch": "Lote",
+    "expired_date": "Fecha de vencimiento",
+    "remaining_stock_in_smile": "Existencias restantes en SMILE",
+    "stock_in_transit": "Existencias en tránsito",
+    "remaining_stock_real": "Existencias restantes reales",
+    "stock_taking_period": "Período",
+    "compliance": "Cumplimiento",
+    "stock_opname_new_has_opnamed": "Realizado",
+    "stock_opname_new_has_not_opnamed": "Pendiente",
+    "do_at": "Realizado el",
+    "created_by": "Creado por",
+    "last_stocktaken_by": "Último inventario por"
+  },
+  "others": {
+    "active_substance_and_strength": "Plantilla de producto",
+    "trademark": "Variante de producto"
+  },
+  "cut_off_time": "Hora de corte de existencias"
+}

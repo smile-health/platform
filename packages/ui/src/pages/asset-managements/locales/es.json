@@ -1,0 +1,272 @@
+{
+  "asset_inventory": "Inventario de dispositivos de monitoreo",
+  "asset_inventory_list": "Lista de dispositivos de monitoreo",
+  "disable": "Desactivar",
+  "enable": "Activar",
+  "create_inventory_asset": "Agregar dispositivo de monitoreo",
+  "create": "Crear",
+  "working_status": {
+    "unsubscribed": "Sin suscripción",
+    "not_used": "Sin usar",
+    "defrosting": "Descongelación",
+    "unrepairable": "Irreparable",
+    "damaged": "Dañado",
+    "repair": "En reparación",
+    "standby": "En espera",
+    "function": "Operativo",
+    "need_repair": "Requiere reparación"
+  },
+  "form": {
+    "title": {
+      "asset_specifications": "Especificaciones del equipo",
+      "working_status": "Estado del registrador",
+      "entity": "Entidad",
+      "ownership": "Propiedad",
+      "budget": "Presupuesto",
+      "electricity": "Electricidad",
+      "warranty": "Garantía",
+      "calibration": "Calibración",
+      "maintenance": "Mantenimiento"
+    },
+    "validation": {
+      "group_validation": "Complete todos los campos de esta sección",
+      "not_same": "{{ field_1 }} no debe ser igual a {{ field_2 }}.",
+      "must_be_higher_or_same": "{{ field_1 }} debe ser mayor o igual que {{ field_2 }}.",
+      "must_be_lower_or_same": "{{ field_1 }} debe ser menor o igual que {{ field_2 }}."
+    }
+  },
+  "columns": {
+    "other_option": "(Otro: {{ option }})",
+    "asset_name": "Nombre del equipo",
+    "asset_type": {
+      "label": "Tipo de equipo",
+      "placeholder": "Seleccione tipo de equipo",
+      "other_option": "Otro tipo de equipo"
+    },
+    "temperature_threshold": "Umbral de temperatura",
+    "other_asset_type": "Otro tipo de equipo",
+    "other_temperature_threshold": "Otro umbral de temperatura",
+    "production_year": "Año de fabricación",
+    "manufacture": {
+      "label": "Fabricante",
+      "placeholder": "Seleccione fabricante"
+    },
+    "other_manufacture": "Otro fabricante",
+    "relation": "Vínculo",
+    "working_status": {
+      "label": "Estado del registrador",
+      "placeholder": "Seleccione estado del registrador"
+    },
+    "entity_tag": "Etiqueta de entidad",
+    "entity": "Entidad",
+    "contact_person": {
+      "label": "Responsable {{ number }}",
+      "placeholder": "Ej.: Juan Pérez"
+    },
+    "phone_number": {
+      "label": "Teléfono {{ number }}",
+      "placeholder": "Ej.: 081234567890"
+    },
+    "temperature_filter": "Filtro de temperatura",
+    "vendor": "Proveedor",
+    "communication_provider": "Proveedor de comunicación",
+    "asset_model": "Modelo de equipo",
+    "asset_model_name": "Nombre del modelo de equipo",
+    "other_asset_model": "Otro modelo de equipo",
+    "temperature": "Temperatura",
+    "view_temperature": "Ver temperatura",
+    "device_status": "Estado del dispositivo",
+    "online": "En línea",
+    "offline": "Sin conexión",
+    "connected": "Conectado",
+    "disconnected": "Desconectado",
+    "done": "Realizado",
+    "not_yet": "Pendiente",
+    "verified": "Verificado",
+    "capacity": "Capacidad",
+    "pqs_code": "Código PQS",
+    "netto_capacity": "Capacidad neta {{temperature}}",
+    "serial_number": "Número de serie",
+    "owned_amount": {
+      "label": "Cantidad {{ type }}",
+      "placeholder": "ej.: 10",
+      "type": {
+        "owned": "propia",
+        "borrowed": "en préstamo"
+      }
+    },
+    "electricity": "Tiempo de disponibilidad de electricidad (por día)",
+    "own_status": "Estado de propiedad",
+    "borrowed_from": "Prestado por",
+    "borrowed_from_others": "Prestado por (otros)",
+    "maintainers": "Resp. de mantenimiento",
+    "budget_year": "Año presupuestario",
+    "budget_source": "Fuente de financiamiento",
+    "other_budget_source": "Otra fuente de financiamiento",
+    "asset_temperature": "Temperatura del equipo",
+    "asset_status": "Estado de funcionamiento",
+    "ownership_qty": "Cantidad en propiedad",
+    "electricity_available": "Disponibilidad de electricidad",
+    "status": {
+      "label": "Estado",
+      "placeholder": "Seleccione estado"
+    },
+    "warranty": {
+      "start_date": "Fecha de inicio de la garantía",
+      "end_date": "Fecha de fin de la garantía"
+    },
+    "calibration": {
+      "last_calibration_date": "Fecha de la última calibración",
+      "schedule": {
+        "label": "Programación de calibración",
+        "placeholder": "Seleccione programación de calibración"
+      }
+    },
+    "maintenance": {
+      "last_maintenance_date": "Fecha del último mantenimiento",
+      "schedule": {
+        "label": "Programación de mantenimiento",
+        "placeholder": "Seleccione programación de mantenimiento"
+      }
+    }
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "Refrigerador de vacunas",
+    "cold_room": "Cámara fría",
+    "freezer": "Congelador"
+  },
+  "relationship": {
+    "with_relation": "Con vínculo",
+    "without_relation": "Sin vínculo"
+  },
+  "ownership": {
+    "owned": "Propio",
+    "borrowed": "En préstamo",
+    "status": "Estado"
+  },
+  "temperature_logger": {
+    "normal": "Normal",
+    "above_maximum": "Por encima del máximo",
+    "below_minimum": "Por debajo del mínimo",
+    "maximum": "Máximo",
+    "minimum": "Mínimo"
+  },
+  "capacity": {
+    "netto_capacity": "Capacidad neta",
+    "gross_capacity": "Capacidad bruta",
+    "litres": "Litros"
+  },
+  "deletion": {
+    "delete_confirmation": "¿Desea eliminar este equipo?",
+    "send_it": "Enviar",
+    "reason": "Motivo",
+    "reason_placeholder": "Escriba el motivo aquí"
+  },
+  "asset_inventory_detail": "Detalle del dispositivo de monitoreo",
+  "detail": {
+    "asset_type": "Tipo de equipo",
+    "production_year": "Año de fabricación",
+    "maintainer": "Resp. de mantenimiento",
+    "asset_status": "Estado del registrador",
+    "temperature_threshold": "Umbral de temperatura",
+    "asset_inventory": "Temperatura del equipo",
+    "change_status": "Cambiar estado",
+    "asset_logger_name": "Nombre del equipo/registrador",
+    "asset_logger_relation": "Vínculo entre equipo y registrador",
+    "sensor": "Sensor",
+    "logger": "Registrador",
+    "from_date": "Desde",
+    "to_date": "Hasta",
+    "date": "Fecha",
+    "status": "Estado",
+    "cold_chain_equipment_status": "Estado del equipo de cadena de frío",
+    "pqs_code": "Código PQS",
+    "net_capacity": "Capacidad neta {{ temperature }}",
+    "more_details": "Más detalles"
+  },
+  "disable_confirmation": "¿Desea desactivar este equipo?",
+  "toast": {
+    "change_status_success": "El estado del equipo se cambió correctamente.",
+    "change_status_failed": "No se pudo cambiar el estado del equipo.",
+    "create_success": "El dispositivo de monitoreo se creó correctamente.",
+    "create_failed": "No se pudo crear el dispositivo de monitoreo.",
+    "update_success": "El dispositivo de monitoreo se actualizó correctamente.",
+    "update_failed": "No se pudo actualizar el dispositivo de monitoreo.",
+    "delete_success": "El dispositivo de monitoreo se eliminó correctamente.",
+    "delete_failed": "No se pudo eliminar el dispositivo de monitoreo."
+  },
+  "type_to_search": "Escriba para buscar",
+  "input_qty": "Ingrese la cantidad",
+  "back_to_detail": "Volver al detalle del inventario de equipos",
+  "add_another_option": "Agregar otra opción",
+  "other_inputs": {
+    "other_asset_type": "Otro tipo de equipo",
+    "other_manufacture": "Otro fabricante",
+    "other_asset_model": "Otro modelo de equipo",
+    "other_budget_source": "Otra fuente de financiamiento",
+    "asset_type_name": "Nombre del tipo de equipo",
+    "minimum_temperature": "Umbral mín. de temperatura",
+    "maximum_temperature": "Umbral máx. de temperatura",
+    "manufacture_name": "Nombre del fabricante",
+    "asset_model_name": "Nombre del modelo de equipo",
+    "gross_capacity": "Capacidad bruta",
+    "netto_capacity": "Capacidad neta",
+    "budget_source_name": "Nombre de la fuente de financiamiento",
+    "cannot_more_than": "No puede ser mayor que {{max}}",
+    "cannot_less_than": "No puede ser menor que {{min}}",
+    "must_more_than": "Debe ser mayor que {{min}}",
+    "borrowed_from_entity_name": "Nombre de la entidad"
+  },
+  "add_relation_asset_logger": "Agregar vínculo entre equipo y registrador",
+  "input_sensor": "Ingrese el número de sensores (1 a 10)",
+  "relation": {
+    "delete_relation_confirmation": "¿Desea eliminar este vínculo?",
+    "yes_sure": "Sí, confirmar",
+    "toast": {
+      "success_delete": "El vínculo se eliminó correctamente.",
+      "failed_delete": "No se pudo eliminar el vínculo.",
+      "success_create": "El vínculo se creó correctamente.",
+      "create_failed": "No se pudo crear el vínculo."
+    },
+    "sensor_1_10": "Solo se admiten números del 1 al 10"
+  },
+  "filter": {
+    "primary_health_care": {
+      "label": "Centro de salud (Puskesmas)",
+      "placeholder": "Seleccione centro de salud (Puskesmas)"
+    }
+  },
+  "device_relation": {
+    "title": {
+      "table": "Vínculo entre equipo operativo y dispositivo de monitoreo",
+      "form": "Agregar vínculo"
+    },
+    "form": {
+      "asset_type": {
+        "label": "Tipo de equipo",
+        "placeholder": "Seleccione tipo de equipo"
+      },
+      "sensor": {
+        "label": "Sensor",
+        "placeholder": "Seleccione sensor"
+      },
+      "monitoring_device_name": {
+        "label": "Nombre del dispositivo de monitoreo",
+        "placeholder": "Seleccione dispositivo de monitoreo"
+      }
+    },
+    "table": {
+      "no": "N.º",
+      "name": "Nombre",
+      "sensor": "Sensor",
+      "asset_type": "Tipo de equipo",
+      "asset_temperature": "Temperatura del equipo",
+      "action": "Acción"
+    },
+    "button": {
+      "add": "Agregar vínculo",
+      "delete": "Eliminar",
+      "save_relation": "Guardar vínculo"
+    }
+  }
+}

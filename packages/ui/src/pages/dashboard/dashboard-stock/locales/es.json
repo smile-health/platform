@@ -1,0 +1,118 @@
+{
+  "title": {
+    "page": "Panel de existencias",
+    "expired_date": "Fecha de vencimiento",
+    "month": "Mes",
+    "province": "Provincia",
+    "regency": "Ciudad/distrito",
+    "sort_by": "Ordenar por ID de {{type}}",
+    "stock": {
+      "number": "Cantidad de existencias",
+      "by": "Existencias por {{title}}",
+      "month": "Existencias finales por lote"
+    },
+    "entity": {
+      "main": "Entidad",
+      "tag": "Etiqueta de entidad",
+      "material": "Insumos por entidad",
+      "stock": "Existencias por entidad"
+    },
+    "material": "Insumo",
+    "kfa_material_level": "Nivel KFA de insumo: {{level}}"
+  },
+  "description": {
+    "stock": {
+      "remaining": "Los datos de existencias restantes se acumulan por {{title}}",
+      "in_transit": "Los datos de existencias en tránsito se acumulan por {{title}}"
+    },
+    "information_month": "Muestra la cantidad de existencias finales de cada lote de insumo según el mes de su última transacción. Cada punto del gráfico representa las existencias finales del lote en el mes de su última transacción dentro del período seleccionado."
+  },
+  "form": {
+    "date": {
+      "periode": {
+        "start": {
+          "label": "Inicio del período"
+        },
+        "end": {
+          "label": "Fin del período"
+        }
+      },
+      "expired": {
+        "label": "Fecha de vencimiento"
+      }
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "level": {
+        "label": "Nivel KFA de insumo",
+        "placeholder": "Seleccione nivel KFA de insumo"
+      },
+      "name": {
+        "label": "Nombre del insumo",
+        "placeholder": "Seleccione nombre de insumo"
+      }
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "information_type": {
+      "label": "Tipo de información"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "Variante de producto"
+    },
+    "information_type": {
+      "remaining_stock": "Existencias restantes",
+      "in_transit_stock": "Existencias en tránsito"
+    },
+    "default_activity": {
+      "routine": "Rutina",
+      "ori": "ORI"
+    }
+  },
+  "column": {
+    "province": "Provincia",
+    "regency": "Ciudad/distrito",
+    "activity": "Actividad",
+    "material": "Nombre del insumo",
+    "unit": "Unidad",
+    "entity": {
+      "name": "Nombre de la entidad",
+      "tag": "Etiqueta de entidad"
+    },
+    "batch": {
+      "code": "Número de lote",
+      "expired": "Fecha de vencimiento del lote"
+    },
+    "stock": {
+      "remaining": "Total de existencias restantes",
+      "in_transit": "Total en tránsito",
+      "min": "Existencias mín.",
+      "max": "Existencias máx."
+    },
+    "no": "N.º",
+    "kfa_level": "Nivel KFA"
+  }
+}

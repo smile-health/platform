@@ -1,0 +1,78 @@
+{
+  "list": {
+    "title": "Configuración de proveedores de equipos",
+    "list": "Configuración de proveedores de equipos",
+    "add": "Agregar proveedor de equipos",
+    "status": "Estado del proveedor de equipos",
+    "tab": {
+      "list": "Lista de proveedores de equipos",
+      "create": "Agregar proveedor de equipos"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar proveedor de equipos"
+      },
+      "program": {
+        "label": "Programa",
+        "placeholder": "Seleccione programa"
+      },
+      "type": {
+        "label": "Tipo de proveedor de equipos",
+        "placeholder": "Seleccione tipo"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "name": "Nombre del proveedor de equipos",
+      "type": "Tipo de proveedor de equipos",
+      "workspace": "Programa",
+      "last_updated_at": "Última actualización",
+      "last_updated_by": "Última actualización por",
+      "action": "Acción"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Agregar proveedor de equipos",
+      "detail": "Detalle del proveedor de equipos",
+      "edit": "Editar proveedor de equipos"
+    },
+    "detail": {
+      "label": {
+        "name": "Nombre del proveedor de equipos",
+        "type": "Tipo de proveedor de equipos",
+        "description": "Descripción",
+        "last_updated_at": "Última actualización",
+        "last_updated_by": "Última actualización por"
+      },
+      "placeholder": {
+        "name": "Nombre del proveedor de equipos",
+        "type": "Escriba para buscar",
+        "description": "Descripción"
+      }
+    },
+    "program": {
+      "title": "Programas",
+      "without_program": "Ningún programa asignado"
+    }
+  },
+  "detail": {
+    "title": "Detalle del proveedor de equipos"
+  },
+  "action": {
+    "delete": {
+      "button": "Eliminar",
+      "confirmation": "¿Desea eliminar este proveedor de equipos?",
+      "description": "El elemento eliminado no se puede recuperar"
+    },
+    "activate": {
+      "confirmation": "¿Desea activar este proveedor de equipos?"
+    },
+    "deactivate": {
+      "confirmation": "¿Desea desactivar este proveedor de equipos?"
+    }
+  }
+}

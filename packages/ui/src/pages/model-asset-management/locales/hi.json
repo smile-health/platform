@@ -1,0 +1,130 @@
+{
+  "list": {
+    "title": "परिसंपत्ति मॉडल सेटिंग्स",
+    "list": "परिसंपत्ति मॉडल सेटिंग्स",
+    "add": "परिसंपत्ति मॉडल जोड़ें",
+    "status": "परिसंपत्ति मॉडल स्थिति",
+    "tab": {
+      "list": "परिसंपत्ति मॉडल सूची",
+      "create": "परिसंपत्ति मॉडल जोड़ें"
+    },
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "परिसंपत्ति मॉडल खोजें"
+      },
+      "asset_type": {
+        "label": "परिसंपत्ति प्रकार",
+        "placeholder": "परिसंपत्ति प्रकार चुनें"
+      },
+      "manufacturer": {
+        "label": "निर्माता",
+        "placeholder": "निर्माता चुनें"
+      },
+      "program": {
+        "label": "कार्यक्रम",
+        "placeholder": "कार्यक्रम चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "name": "परिसंपत्ति मॉडल का नाम",
+      "type": "प्रकार: {{ type }}",
+      "manufacturer": "निर्माता: {{ manufacturer }}",
+      "workspace": "कार्यक्रम",
+      "update_at": "अपडेट का समय",
+      "update_by": "अपडेट करने वाला",
+      "action": "कार्रवाई",
+      "asset_gross_capacity": "परिसंपत्ति की सकल क्षमता (लीटर)",
+      "asset_netto_capacity": "परिसंपत्ति की शुद्ध क्षमता (लीटर)",
+      "capacity": "{{ 1st_value }} क्षमता {{ 2nd_value }} "
+    },
+    "import": {
+      "model_asset_cce_with_pqs": "PQS वाला परिसंपत्ति मॉडल",
+      "model_asset_cce_without_pqs": "बिना PQS वाला परिसंपत्ति मॉडल",
+      "model_asset_non_cce": "बिना CCE वाला परिसंपत्ति मॉडल",
+      "model_asset_warehouse": "गोदाम परिसंपत्ति मॉडल"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "परिसंपत्ति मॉडल जोड़ें",
+      "detail": "परिसंपत्ति मॉडल विवरण",
+      "edit": "परिसंपत्ति मॉडल संपादित करें",
+      "capacity": "परिसंपत्ति मॉडल क्षमता"
+    },
+    "detail": {
+      "capacity": {
+        "header": "क्षमता",
+        "warning": "बदलाव की अनुमति नहीं है। यह परिसंपत्ति मॉडल पहले से परिसंपत्ति से जुड़ा है।",
+        "header_pqs": "WHO PQS क्षमता",
+        "column": {
+          "gross_capacity": "सकल क्षमता",
+          "net_capacity": "शुद्ध क्षमता",
+          "category": "श्रेणी"
+        }
+      },
+      "label": {
+        "name": "परिसंपत्ति मॉडल का नाम",
+        "type": "परिसंपत्ति प्रकार",
+        "manufacturer": "निर्माता",
+        "gross_capacity": "सकल क्षमता (लीटर)",
+        "netto_capacity": "शुद्ध क्षमता (लीटर)",
+        "last_updated_at": "पिछले अपडेट का समय",
+        "last_updated_by": "पिछला अपडेट करने वाला",
+        "pqs_code": "PQS कोड",
+        "is_capacity_required": "क्या क्षमता डेटा आवश्यक है?",
+        "add_more": "और क्षमता जोड़ें",
+        "asset_utilization": {
+          "label": "परिसंपत्ति उपयोग",
+          "is_warehouse": "गोदाम",
+          "is_cce": "कोल्ड चेन उपकरण",
+          "other": "सामान्य परिसंपत्ति"
+        }
+      },
+      "placeholder": {
+        "name": "उदा: परीक्षण मशीन",
+        "type": "प्रकार चुनें",
+        "manufacturer": "निर्माता चुनें",
+        "gross_capacity": "उदा: 3.14",
+        "netto_capacity": "उदा: 3.14",
+        "pqs_code": "PQS कोड चुनें"
+      },
+      "validation": {
+        "gross_capacity": {
+          "greater_than": "सकल क्षमता शुद्ध क्षमता से अधिक होनी चाहिए।",
+          "min": "सकल क्षमता {{ min }} से अधिक होनी चाहिए।"
+        },
+        "net_capacity": {
+          "less_than": "शुद्ध क्षमता सकल क्षमता से कम होनी चाहिए।",
+          "min": "शुद्ध क्षमता {{ min }} से अधिक होनी चाहिए।"
+        },
+        "name": {
+          "duplicate": "इस नाम का परिसंपत्ति मॉडल पहले से मौजूद है। सहेजना जारी रखने के लिए दूसरा परिसंपत्ति प्रकार और निर्माता चुनें।"
+        }
+      }
+    },
+    "program": {
+      "title": "कार्यक्रम",
+      "without_program": "कोई कार्यक्रम लागू नहीं"
+    }
+  },
+  "detail": {
+    "title": "परिसंपत्ति मॉडल विवरण"
+  },
+  "action": {
+    "delete": {
+      "button": "हटाएँ",
+      "confirmation": "क्या आप यह परिसंपत्ति मॉडल हटाना चाहते हैं?",
+      "description": "हटाया गया आइटम वापस नहीं लाया जा सकता।"
+    },
+    "activate": {
+      "confirmation": "क्या आप यह परिसंपत्ति मॉडल सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "confirmation": "क्या आप यह परिसंपत्ति मॉडल निष्क्रिय करना चाहते हैं?"
+    }
+  }
+}

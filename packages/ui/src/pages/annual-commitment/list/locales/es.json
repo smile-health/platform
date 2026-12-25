@@ -1,0 +1,43 @@
+{
+  "title": "Compromiso anual",
+  "table": {
+    "title": "Lista de compromisos anuales",
+    "column": {
+      "no": "N.º",
+      "contract_number": "Número de contrato",
+      "year": "Año",
+      "material": "Insumo",
+      "supplier": "Proveedor",
+      "lastUpdatedAt": "Última actualización",
+      "action": "Acción"
+    }
+  },
+  "button": {
+    "create": "Agregar compromiso anual",
+    "import": "Importar",
+    "export": "Exportar",
+    "downloadTemplate": "Descargar plantilla"
+  },
+  "field": {
+    "contract_number": {
+      "label": "Número de contrato",
+      "placeholder": "Seleccione número de contrato"
+    },
+    "year": {
+      "label": "Año",
+      "placeholder": "Escriba para buscar"
+    },
+    "materialName": {
+      "label": "Nombre del insumo",
+      "placeholder": "Seleccione nombre de insumo"
+    },
+    "supplier": {
+      "label": "Proveedor",
+      "placeholder": "Seleccione proveedor"
+    },
+    "provinceReceiver": {
+      "label": "Provincia destinataria",
+      "placeholder": "Seleccione provincia destinataria"
+    }
+  }
+}

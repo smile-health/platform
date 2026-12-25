@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "Ubicación de tratamiento",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar nombre de la ubicación"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "location_name": "Nombre de la ubicación",
+      "latitude": "Latitud",
+      "longitude": "Longitud",
+      "address": "Dirección",
+      "province": "Provincia",
+      "city": "Ciudad",
+      "action": "Acción"
+    },
+    "button": {
+      "add": "Agregar ubicación",
+      "distance_limit": "Definir límite de distancia"
+    }
+  },
+  "title": {
+    "create": "Crear ubicación de tratamiento",
+    "edit": "Editar ubicación de tratamiento"
+  },
+  "form": {
+    "location_name": {
+      "label": "Nombre de la ubicación",
+      "placeholder": "Ingrese nombre de la ubicación"
+    },
+    "latitude": {
+      "label": "Latitud",
+      "placeholder": "Ingrese latitud"
+    },
+    "longitude": {
+      "label": "Longitud",
+      "placeholder": "Ingrese longitud"
+    },
+    "address": {
+      "label": "Dirección",
+      "placeholder": "Ingrese dirección"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "city": {
+      "label": "Ciudad",
+      "placeholder": "Seleccione ciudad"
+    },
+    "distance_limit": {
+      "label": "Límite de distancia",
+      "placeholder": "Ingrese límite de distancia (en metros)"
+    }
+  },
+  "information": {
+    "title": "Ubicación de tratamiento",
+    "description": "La ubicación de tratamiento permite monitorear y gestionar los datos de los operadores de residuos, incluido el estado de los convenios."
+  }
+}

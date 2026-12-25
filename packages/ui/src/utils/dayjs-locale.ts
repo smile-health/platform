@@ -1,9 +1,11 @@
 import dayjs, { type PluginFunc } from 'dayjs'
 import arLocale from 'dayjs/locale/ar'
 import frLocale from 'dayjs/locale/fr'
+import hiLocale from 'dayjs/locale/hi'
 import jaLocale from 'dayjs/locale/ja'
 import ruLocale from 'dayjs/locale/ru'
 import swLocale from 'dayjs/locale/sw'
+import esLocale from 'dayjs/locale/es'
 import zhLocale from 'dayjs/locale/zh-cn'
 
 // Nama bulan/hari bahasa Arab untuk dayjs. Locale `ar` bawaan dayjs mengubah
@@ -18,6 +20,11 @@ const {
   preparse?: unknown
   postformat?: unknown
 }
+
+// Locale `hi` memakai digit Latin (tanpa preparse/postformat, lihat tes). Nama bulan
+// ditulis dengan anusvara supaya sama dengan Intl (सितंबर, bukan सितम्बर).
+const HI_MONTHS =
+  'जनवरी_फ़रवरी_मार्च_अप्रैल_मई_जून_जुलाई_अगस्त_सितंबर_अक्टूबर_नवंबर_दिसंबर'.split('_')
 
 // Pola tanggal di aplikasi ditulis berurutan hari-bulan-tahun (`DD MMM YYYY`).
 // Bahasa Cina dan Jepang menulis tahun dulu, jadi polanya disusun ulang di satu tempat.
@@ -49,6 +56,8 @@ export function registerDayjsLocales() {
   dayjs.locale(jaLocale, undefined, true)
   dayjs.locale(frLocale, undefined, true)
   dayjs.locale(swLocale, undefined, true)
+  dayjs.locale(esLocale, undefined, true)
+  dayjs.locale({ ...hiLocale, months: HI_MONTHS }, undefined, true)
   // Bernama `zh-cn` di dayjs, sedangkan kode bahasa aplikasi `zh`.
   dayjs.locale({ ...zhLocale, name: 'zh' }, undefined, true)
 }

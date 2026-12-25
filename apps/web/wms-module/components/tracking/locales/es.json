@@ -1,0 +1,72 @@
+{
+  "list": {
+    "list": "Seguimiento de residuos",
+    "waste_source": "Resumen por origen de residuos",
+    "waste_bag": "Resumen por bolsa de residuos",
+    "waste_characteristic": "Resumen por característica de residuos",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar código de transacción"
+      },
+      "date_range": {
+        "label": "Rango de fechas",
+        "placeholder": "Seleccione rango de fechas"
+      },
+      "healthcare_facility_name": {
+        "label": "Nombre del establecimiento de salud",
+        "placeholder": "Seleccione nombre del establecimiento de salud"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column_waste_source": {
+      "source_type": "Tipo de origen",
+      "waste_source_name": "Nombre del origen de residuos",
+      "total_waste_bag": "Total de bolsas de residuos",
+      "total_weight_in_kgs": "Peso total ({{ unit }})"
+    },
+    "column_waste_bag": {
+      "waste_bag_code": "Código de bolsa",
+      "healthcare_facility": "Establecimiento de salud",
+      "carrier": "Transportista",
+      "waste_treatment_facilitator": "Operador de tratamiento de residuos",
+      "waste_characteristic": "Tipo / grupo / características de residuo",
+      "waste_source": "Origen de residuos",
+      "waste_in_date": "Fecha de ingreso",
+      "storage_date_limit": "Límite de almacenamiento (días)",
+      "status": "Estado",
+      "weight_kg": "Peso ({{ unit }})",
+      "healthcare_facility_operator": "Operador del establecimiento de salud",
+      "action": "Acción"
+    },
+    "column_waste_characteristics": {
+      "healthcare_facility": "Establecimiento de salud",
+      "waste_characteristic": "Tipo / grupo / características de residuo",
+      "waste_action": "Seguimiento",
+      "total_weight": "Peso total ({{ unit }})",
+      "average_weight": "Peso promedio por día ({{ unit }})",
+      "total_bag": "Total de bolsas (bolsas)",
+      "average_bag": "Promedio de bolsas por día (bolsas)"
+    },
+    "emptyDescription": "Seleccione rango de fechas para el seguimiento de residuos"
+  },
+  "modal": {
+    "title": "Historial de transacciones",
+    "info": {
+      "transaction_code": "Código de transacción",
+      "healthcare_facility": "Nombre del establecimiento de salud",
+      "waste_characteristic": "Característica de residuo"
+    },
+    "column": {
+      "updated_status": "Fecha de cambio de estado",
+      "waste_action": "Acción sobre el residuo",
+      "waste_status": "Estado de residuos"
+    }
+  },
+  "information": {
+    "title": "Seguimiento de residuos",
+    "description": "El seguimiento de residuos monitorea y registra los datos por origen de residuos, incluidos el total de bolsas y el peso total de los residuos."
+  }
+}

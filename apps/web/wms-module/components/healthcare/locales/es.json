@@ -1,0 +1,165 @@
+{
+  "list": {
+    "list": "Gestión de equipos del establecimiento de salud",
+    "tab": {
+      "list": "Lista de entidades",
+      "create": "Agregar entidad"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar modelo"
+      },
+      "healthcare_facility": {
+        "label": "Establecimiento de salud",
+        "placeholder": "Seleccione establecimiento de salud"
+      },
+      "asset_type": {
+        "label": "Tipo de equipo",
+        "placeholder": "Seleccione tipo de equipo"
+      },
+      "manufacture": {
+        "label": "Fabricante",
+        "placeholder": "Seleccione fabricante"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "healthcare_facility": "Establecimiento de salud",
+      "asset_type": "Tipo de equipo",
+      "manufacture": "Fabricante",
+      "model": "Modelo",
+      "asset_id": "ID del equipo",
+      "sync_status": "Sincronización",
+      "last_maintenance": "Último mantenimiento",
+      "last_calibration": "Última calibración",
+      "asset_status": "Estado",
+      "year_production": "Año de fabricación",
+      "warranty_start": "Fecha de inicio de la garantía",
+      "warranty_end": "Fecha de fin de la garantía",
+      "action": "Acción"
+    },
+    "column_maintenance": {
+      "operator_name": "Nombre del operador",
+      "maintenance_date": "Fecha de mantenimiento"
+    },
+    "column_calibration": {
+      "operator_name": "Nombre del operador",
+      "calibration_start_date": "Fecha de inicio de la calibración",
+      "calibration_end_date": "Fecha de fin de la calibración"
+    },
+    "button": {
+      "add": "Agregar equipo del establecimiento de salud"
+    }
+  },
+  "title": {
+    "healthcare": "Equipo del establecimiento de salud",
+    "list": "Lista de equipos del establecimiento de salud",
+    "create": "Crear equipo del establecimiento de salud",
+    "edit": "Editar equipo del establecimiento de salud"
+  },
+  "title_asset_activity": {
+    "maintenance": "Actividad de mantenimiento",
+    "calibration": "Actividad de calibración"
+  },
+  "action": {
+    "activate": {
+      "button": "Activar",
+      "confirmation": "¿Desea activar este producto?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "confirmation": "¿Desea desactivar este producto?"
+    }
+  },
+  "button": {
+    "add_maintenance": "Agregar mantenimiento",
+    "add_calibration": "Agregar calibración"
+  },
+  "form": {
+    "healthcare_facility": {
+      "label": "Establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud",
+      "validation": {
+        "required": "El establecimiento de salud es obligatorio"
+      }
+    },
+    "asset_type": {
+      "label": "Tipo de equipo",
+      "placeholder": "Seleccione tipo de equipo",
+      "validation": {
+        "required": "El tipo de equipo es obligatorio"
+      }
+    },
+    "manufacture": {
+      "label": "Fabricante",
+      "placeholder": "Seleccione fabricante",
+      "validation": {
+        "required": "El campo fabricante es obligatorio"
+      }
+    },
+    "model": {
+      "label": "Modelo",
+      "placeholder": "Seleccione modelo",
+      "validation": {
+        "required": "El modelo es obligatorio"
+      }
+    },
+    "asset_id": {
+      "label": "ID del equipo",
+      "placeholder": "Ingrese ID del equipo"
+    },
+    "asset_status": {
+      "label": "Estado del equipo",
+      "placeholder": "Ingrese estado del equipo"
+    },
+    "sync": {
+      "label": "Sincronización"
+    },
+    "year_production": {
+      "label": "Año de fabricación",
+      "placeholder": "Ingrese año de fabricación (ejemplo: 2024)"
+    },
+    "warranty_start": {
+      "label": "Fecha de inicio de la garantía",
+      "placeholder": "Ingrese fecha de inicio de la garantía"
+    },
+    "warranty_end": {
+      "label": "Fecha de fin de la garantía",
+      "placeholder": "Ingrese fecha de fin de la garantía"
+    }
+  },
+  "form_asset_activity": {
+    "operator_name": {
+      "label": "Nombre del operador",
+      "placeholder": "Ingrese nombre del operador"
+    },
+    "calibration_start_date": {
+      "label": "Fecha de inicio de la calibración",
+      "placeholder": "Seleccione fecha"
+    },
+    "calibration_end_date": {
+      "label": "Fecha de fin de la calibración",
+      "placeholder": "Seleccione fecha"
+    },
+    "maintenance_date": {
+      "label": "Fecha de mantenimiento",
+      "placeholder": "Seleccione fecha"
+    }
+  },
+  "detail": {
+    "title": "Acerca del equipo del establecimiento de salud",
+    "calibration_act": "Actividad de calibración",
+    "maintenance_act": "Actividad de mantenimiento"
+  },
+  "asset_status": {
+    "OPERATIONAL": "Operativo",
+    "UNDER_MAINTAINENCE": "En reparación",
+    "OUT_OF_SERVICE": "Dañado",
+    "IDLE": "En espera",
+    "NEED_REPAIR": "Requiere reparación",
+    "RETIRED": "Dado de baja"
+  }
+}

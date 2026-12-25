@@ -1,0 +1,410 @@
+{
+  "title": {
+    "request": "ऑर्डर विवरण",
+    "distribution": "वितरण विवरण",
+    "return": "वापसी विवरण",
+    "central_distribution": "केंद्रीय वितरण विवरण",
+    "relocation": "स्थानांतरण ऑर्डर विवरण",
+    "allocate_request": "ऑर्डर आवंटित करें",
+    "allocate_relocation": "स्थानांतरण आवंटित करें",
+    "receive_order": "ऑर्डर प्राप्त करें",
+    "receive_distribution": "वितरण प्राप्त करें",
+    "receive_return": "वापसी प्राप्त करें",
+    "receive_central_distribution": "केंद्रीय वितरण प्राप्त करें",
+    "receive_relocation": "स्थानांतरण प्राप्त करें"
+  },
+  "order_status": {
+    "title": "ऑर्डर स्थिति"
+  },
+  "customer": {
+    "title": "प्राप्तकर्ता"
+  },
+  "vendor": {
+    "title": "आपूर्तिकर्ता"
+  },
+  "details": {
+    "title": "विवरण"
+  },
+  "item": {
+    "title": "आइटम"
+  },
+  "comment": {
+    "title": "टिप्पणी"
+  },
+  "history": {
+    "title": "ऑर्डर इतिहास"
+  },
+  "modal": {
+    "hierarchy": {
+      "button": {
+        "show": "बैच मात्रा दिखाएँ",
+        "hide": "बैच मात्रा छिपाएँ"
+      }
+    },
+    "add_item": {
+      "title": "आइटम जोड़ें",
+      "empty_data_title": "कोई डेटा उपलब्ध नहीं",
+      "empty_data_desc": "यह सूची अभी खाली है। कृपया पहले सामग्री चुनें।"
+    },
+    "edit_item": {
+      "title": "आइटम संपादित करें"
+    },
+    "cancel_order": {
+      "title": "ऑर्डर रद्द करें"
+    },
+    "validate_order": {
+      "title": "ऑर्डर सत्यापित करें"
+    },
+    "confirm_order": {
+      "title": "ऑर्डर की पुष्टि करें",
+      "trademark_popup": {
+        "title": "उत्पाद वैरिएंट सामग्री",
+        "button": {
+          "save": "सहेजें"
+        }
+      },
+      "product_template": "उत्पाद टेम्पलेट"
+    },
+    "cancel_confirmation": {
+      "title": "पुष्टि रद्द करें",
+      "description": "पुष्टि रद्द करने के लिए आगे बढ़ें। ऑर्डर लंबित हो जाएगा।",
+      "submit_button": "हाँ, पुष्टि रद्द करें"
+    },
+    "allocate": {
+      "title_batch": "बैच मात्रा जोड़ें",
+      "title_non_batch": "मात्रा जोड़ें",
+      "add_stock_from_other_activity": "अन्य गतिविधियों से स्टॉक लें"
+    },
+    "quantity_detail": {
+      "title": "मात्रा विवरण",
+      "title_hierarchy": "उत्पाद वैरिएंट सामग्री का मात्रा विवरण"
+    },
+    "ship_order": {
+      "title": "ऑर्डर भेजें"
+    },
+    "order_history_detail": {
+      "title": "ऑर्डर इतिहास विवरण"
+    },
+    "input_qty": "मात्रा दर्ज करें"
+  },
+  "drawer": {
+    "hierarchy": {
+      "allocate": {
+        "button": {
+          "add_trademark": "उत्पाद वैरिएंट सामग्री"
+        }
+      }
+    },
+    "validate_order": {
+      "title": "ऑर्डर सत्यापित करें"
+    },
+    "confirm_order": {
+      "title": "ऑर्डर की पुष्टि करें"
+    },
+    "allocate": {
+      "title": "ऑर्डर आवंटित करें"
+    },
+    "batch_list": {
+      "title": "उत्पाद वैरिएंट"
+    }
+  },
+  "info": {
+    "receive": "यदि आइटमों की संख्या और बैच नंबर मेल नहीं खाते, तो प्राप्त करें पर क्लिक न करें और कृपया हेल्पडेस्क को सूचित करें।"
+  },
+  "data": {
+    "customer_name": "प्राप्तकर्ता का नाम",
+    "address": "पता",
+    "required_by_date": "आवश्यकता तिथि",
+    "vendor_name": "आपूर्तिकर्ता का नाम",
+    "delivery_number": "DO नंबर",
+    "do_number": "DO नंबर",
+    "request_number": "ऑर्डर नंबर",
+    "distribution_number": "वितरण नंबर",
+    "return_number": "वापसी नंबर",
+    "central_distribution_number": "केंद्रीय वितरण नंबर",
+    "relocation_number": "स्थानांतरण ऑर्डर नंबर",
+    "activity": "गतिविधि",
+    "stock_from_activity": "स्टॉक की स्रोत गतिविधि",
+    "delivery_type": "डिलीवरी प्रकार",
+    "contract_number": "अनुबंध नंबर",
+    "created_by": "बनाने वाला",
+    "created_at": "बनाने का समय",
+    "release_date": "जारी करने की तिथि",
+    "actual_shipment_date": "वास्तविक प्रेषण तिथि",
+    "actual_receipt_date": "वास्तविक प्राप्ति तिथि",
+    "submit_comment": "टिप्पणी भेजें",
+    "status_at_posting": "पोस्ट करते समय स्थिति",
+    "batch_code": "बैच नंबर",
+    "expired_date": "एक्सपायरी तिथि",
+    "service_type": "सेवा प्रकार",
+    "quantity": "मात्रा"
+  },
+  "button": {
+    "letter_report": "ऑर्डर पत्र",
+    "var_report": "माल प्राप्ति रिपोर्ट",
+    "batch_note": "आवंटन नोट",
+    "sbbk": "डिलीवरी नोट (SBBK)",
+    "confirmation_note": "पुष्टि नोट",
+    "view_shipment_detail": "प्रेषण विवरण देखें",
+    "cancel_order": "ऑर्डर रद्द करें",
+    "cancel_confirmation": "पुष्टि रद्द करें",
+    "allocate": "आवंटित करें",
+    "ship_order": "ऑर्डर भेजें",
+    "confirm_order": "ऑर्डर की पुष्टि करें",
+    "receive": "प्राप्ति सबमिट करें",
+    "receive_order": "ऑर्डर प्राप्त करें",
+    "submit_comment": "टिप्पणी भेजें",
+    "submit_validation": "सत्यापन सबमिट करें",
+    "submit_confirmation": "पुष्टि सबमिट करें",
+    "submit_allocation": "आवंटन सबमिट करें",
+    "quantity": "मात्रा",
+    "batch_quantity": "बैच मात्रा",
+    "update_quantity": "मात्रा अपडेट करें",
+    "update_batch_quantity": "बैच मात्रा अपडेट करें",
+    "validate": "सत्यापित करें",
+    "copy_history": "इतिहास कॉपी करें",
+    "update_product_variant": "उत्पाद वैरिएंट अपडेट करें"
+  },
+  "table": {
+    "title": {
+      "item": "ऑर्डर के आइटम"
+    },
+    "column": {
+      "si_number": "क्रमांक",
+      "material_name": "सामग्री",
+      "product_variant": "उत्पाद वैरिएंट",
+      "ordered": "ऑर्डर किया गया",
+      "validated": "सत्यापित",
+      "confirmed": "पुष्ट",
+      "allocated": "आवंटित",
+      "shipped": "भेजा गया",
+      "received": "प्राप्त",
+      "total_available_stock": "कुल उपलब्ध स्टॉक",
+      "available_stock": "उपलब्ध स्टॉक",
+      "available_stock_at": "{{ name }} में उपलब्ध स्टॉक",
+      "stock_on_hand": "मौजूदा स्टॉक",
+      "allocation": "आवंटन",
+      "batch_info": "बैच जानकारी",
+      "batch_detail": "बैच विवरण",
+      "activity": "गतिविधि",
+      "quantity": "मात्रा",
+      "total_quantity": "कुल मात्रा",
+      "material_status": "सामग्री की स्थिति",
+      "reason": "कारण",
+      "trademark_material": "उत्पाद वैरिएंट सामग्री"
+    },
+    "trademark": {
+      "batch": {
+        "production_date": "उत्पादन तिथि: {{ date }}",
+        "expired_date": "एक्सपायरी तिथि: {{ date }}",
+        "manufacturer": "निर्माता: {{ name }}"
+      },
+      "column": {
+        "received_qty": {
+          "placeholder": "उदा: 100",
+          "validation": {
+            "multiply": "मात्रा {{value}} के गुणज में होनी चाहिए।"
+          }
+        },
+        "allocated_qty": {
+          "placeholder": "उदा: 100",
+          "validation": {
+            "multiply": "मात्रा {{value}} के गुणज में होनी चाहिए।",
+            "less_than": "मात्रा {{value}} से कम होनी चाहिए।"
+          }
+        },
+        "batch_from": "संबंधित बैच",
+        "non_batch": "संबंधित गैर-बैच",
+        "material_active_substance": "उत्पाद टेम्पलेट सामग्री",
+        "stock_on_hand_at": "{{ name }} में मौजूदा स्टॉक",
+        "available_stock_at": "{{ name }} में उपलब्ध स्टॉक",
+        "activity_name": "गतिविधि {{ activity_name }}",
+        "material_name": "सामग्री {{ material_name }} "
+      },
+      "validation": {
+        "min_qty": "कम से कम 1 मात्रा भरना आवश्यक है।",
+        "required": "मात्रा आवश्यक है।"
+      },
+      "button": {
+        "close": "बंद करें",
+        "save": "सहेजें"
+      }
+    },
+    "view_product_variant": "उत्पाद वैरिएंट देखें",
+    "product_variant": "उत्पाद वैरिएंट",
+    "enter_product_variant_qty": "उत्पाद वैरिएंट की मात्रा दर्ज करें"
+  },
+  "form": {
+    "allocated_qty": {
+      "validation": {
+        "less_than": "मात्रा {{value}} से कम होनी चाहिए।",
+        "multiply": "मात्रा {{value}} के गुणज में होनी चाहिए।",
+        "total_must_same_as_confirmed_qty": "कुल आवंटित मात्रा पुष्ट मात्रा ({{value}}) के बराबर होनी चाहिए।"
+      }
+    },
+    "received_qty": {
+      "placeholder": "उदा: 100",
+      "validation": {
+        "multiply": "मात्रा {{value}} के गुणज में होनी चाहिए।"
+      }
+    },
+    "material": {
+      "label": "सामग्री जोड़ें",
+      "placeholder": "सामग्री चुनें",
+      "validation": {
+        "required": "सामग्री आवश्यक है।"
+      }
+    },
+    "letter_number": {
+      "label": "पत्र नंबर",
+      "placeholder": "पत्र नंबर दर्ज करें",
+      "validation": {
+        "required": "पत्र नंबर खाली नहीं हो सकता।"
+      }
+    },
+    "comment": {
+      "label": "टिप्पणी",
+      "placeholder": "कृपया टिप्पणी दर्ज करें",
+      "validation": {
+        "required": "टिप्पणी खाली नहीं हो सकती।"
+      }
+    },
+    "ordered_qty": {
+      "label": "ऑर्डर मात्रा",
+      "placeholder": "कृपया ऑर्डर मात्रा दर्ज करें",
+      "helper": "अनुशंसित मात्रा",
+      "validation": {
+        "zero": "मात्रा 0 से अधिक होनी चाहिए।",
+        "required": "मात्रा आवश्यक है।",
+        "multiply": "मात्रा {{value}} के गुणज में होनी चाहिए।",
+        "must_lesser_than_vendor_stock": "मात्रा आपूर्तिकर्ता के स्टॉक {{value}} से अधिक नहीं होनी चाहिए।"
+      },
+      "button": {
+        "update_trademark_material": "उत्पाद वैरिएंट सामग्री अपडेट करें",
+        "add_trademark_material": "उत्पाद वैरिएंट सामग्री"
+      }
+    },
+    "reason": {
+      "label": "कारण",
+      "placeholder": "कारण चुनें",
+      "validation": {
+        "required": "कारण आवश्यक है।"
+      }
+    },
+    "other_reason": {
+      "label": "अन्य कारण",
+      "placeholder": "कृपया अन्य कारण दर्ज करें",
+      "validation": {
+        "required": "अन्य कारण आवश्यक है।"
+      }
+    },
+    "validated_qty": {
+      "placeholder": "कृपया मात्रा दर्ज करें",
+      "validation": {
+        "required": "मात्रा आवश्यक है।",
+        "multiply": "मात्रा {{value}} के गुणज में होनी चाहिए।",
+        "max": "उपलब्ध स्टॉक से अधिक मात्रा दर्ज नहीं की जा सकती।"
+      }
+    },
+    "confirmed_qty": {
+      "placeholder": "कृपया मात्रा दर्ज करें",
+      "validation": {
+        "required": "मात्रा आवश्यक है।",
+        "multiply": "मात्रा {{value}} के गुणज में होनी चाहिए।",
+        "max": "उपलब्ध स्टॉक से अधिक मात्रा दर्ज नहीं की जा सकती।"
+      }
+    },
+    "receive_qty": {
+      "placeholder": "कृपया मात्रा दर्ज करें",
+      "validation": {
+        "required": "मात्रा आवश्यक है।",
+        "equal": "मात्रा भेजी गई मात्रा ({{ value }}) के बराबर होनी चाहिए।"
+      }
+    },
+    "material_status": {
+      "label": "सामग्री की स्थिति",
+      "placeholder": "स्थिति चुनें"
+    },
+    "allocations": {
+      "validation": {
+        "at_least_one": "कम से कम एक आवंटन आवश्यक है।",
+        "is_match_with_confirmed_qty": "आवंटन मेल नहीं खाता।"
+      }
+    },
+    "sales_ref": {
+      "label": "संदर्भ नंबर",
+      "placeholder": "संदर्भ नंबर दर्ज करें",
+      "validation": {
+        "required": "संदर्भ नंबर आवश्यक है।"
+      }
+    },
+    "estimated_date": {
+      "label": "अनुमानित आगमन तिथि",
+      "placeholder": "अनुमानित आगमन तिथि दर्ज करें",
+      "validation": {
+        "required": "अनुमानित आगमन तिथि आवश्यक है।"
+      }
+    },
+    "taken_by_customer": {
+      "label": "क्या प्राप्तकर्ता ने स्वयं लिया?",
+      "validation": {
+        "required": "बताएँ कि प्राप्तकर्ता ने स्वयं लिया या नहीं।"
+      }
+    },
+    "actual_shipment_date": {
+      "label": "वास्तविक प्रेषण तिथि",
+      "placeholder": "वास्तविक प्रेषण तिथि दर्ज करें",
+      "validation": {
+        "required": "वास्तविक प्रेषण तिथि आवश्यक है।",
+        "max": "वास्तविक प्रेषण तिथि आज या उससे पहले की होनी चाहिए।"
+      }
+    },
+    "received_date": {
+      "label": "प्राप्ति तिथि",
+      "placeholder": "प्राप्ति तिथि दर्ज करें",
+      "validation": {
+        "required": "प्राप्ति तिथि आवश्यक है।",
+        "format": "प्राप्ति तिथि का प्रारूप मान्य नहीं है।",
+        "future_date": "प्राप्ति तिथि आज या उससे पहले की होनी चाहिए।",
+        "past_date": "चुनी गई तिथि वास्तविक प्रेषण तिथि से बहुत दूर है।"
+      }
+    }
+  },
+  "text": {
+    "zero_stock": "शून्य स्टॉक"
+  },
+  "message": {
+    "add_item_success": "आइटम सफलतापूर्वक जोड़ा गया।",
+    "add_item_failed": "आइटम नहीं जोड़ा जा सका।",
+    "edit_item_success": "ऑर्डर सफलतापूर्वक संपादित किया गया।",
+    "edit_item_failed": "ऑर्डर संपादित नहीं किया जा सका।",
+    "comment_success": "टिप्पणी सफलतापूर्वक भेजी गई।",
+    "comment_failed": "टिप्पणी नहीं भेजी जा सकी।",
+    "cancel_order_success": "ऑर्डर सफलतापूर्वक रद्द किया गया।",
+    "cancel_order_failed": "ऑर्डर रद्द नहीं किया जा सका।",
+    "validate_order_success": "ऑर्डर सफलतापूर्वक सत्यापित किया गया।",
+    "validate_order_failed": "ऑर्डर सत्यापित नहीं किया जा सका।",
+    "confirm_order_success": "ऑर्डर की पुष्टि सफलतापूर्वक की गई।",
+    "confirm_order_failed": "ऑर्डर की पुष्टि नहीं की जा सकी।",
+    "cancel_confirmation_success": "पुष्टि सफलतापूर्वक रद्द की गई।",
+    "cancel_confirmation_failed": "पुष्टि रद्द नहीं की जा सकी।",
+    "allocate_order_success": "ऑर्डर सफलतापूर्वक आवंटित किया गया।",
+    "allocate_order_failed": "ऑर्डर आवंटित नहीं किया जा सका।",
+    "ship_order_success": "ऑर्डर सफलतापूर्वक भेजा गया।",
+    "ship_order_failed": "ऑर्डर नहीं भेजा जा सका।",
+    "receive_order_success": "ऑर्डर सफलतापूर्वक प्राप्त किया गया।",
+    "receive_order_failed": "ऑर्डर प्राप्त नहीं किया जा सका।",
+    "status_not_eligible": "इस स्थिति की पुष्टि करने से पहले पिछली स्थिति पूरी करें।",
+    "status_already_fulfilled": "स्थिति पहले से पूर्ण है।",
+    "status_already_allocated": "स्थिति पहले से आवंटित है।"
+  },
+  "capacity_projection": {
+    "title": "अनुमानित कोल्ड स्टोरेज क्षमता",
+    "projection_of_total_stock_volume": "अनुमानित कुल ऑर्डर आयतन (लीटर)",
+    "storage_net_capacity": "कोल्ड स्टोरेज शुद्ध क्षमता (लीटर)",
+    "projection_of_percentage_used": "अनुमानित क्षमता उपयोग (%)",
+    "based_on_ordered_qty": "ऑर्डर की गई मात्रा के आधार पर",
+    "based_on_confirmed_qty": "पुष्ट मात्रा के आधार पर",
+    "based_on_allocated_qty": "आवंटित मात्रा के आधार पर"
+  }
+}

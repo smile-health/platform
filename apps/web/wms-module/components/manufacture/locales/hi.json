@@ -1,0 +1,123 @@
+{
+  "list": {
+    "list": "निर्माता परिसंपत्ति प्रबंधन",
+    "tab": {
+      "list": "संस्था सूची",
+      "create": "संस्था जोड़ें"
+    },
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "परिसंपत्ति मॉडल खोजें"
+      },
+      "asset_type": {
+        "label": "परिसंपत्ति प्रकार",
+        "placeholder": "परिसंपत्ति प्रकार चुनें"
+      },
+      "manufacture": {
+        "label": "निर्माता",
+        "placeholder": "निर्माता चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "asset_type": "परिसंपत्ति प्रकार",
+      "manufacture": "निर्माता",
+      "asset_model": "परिसंपत्ति मॉडल",
+      "description": "विवरण",
+      "updated_at": "अपडेट का समय",
+      "updated_by": "अपडेट करने वाला",
+      "action": "कार्रवाई"
+    },
+    "options": {
+      "tag": "टैग चुनें",
+      "type": "प्रकार चुनें"
+    },
+    "action": {
+      "activate": {
+        "title": "सक्रिय करें"
+      },
+      "deactivate": {
+        "title": "निष्क्रिय करें"
+      }
+    },
+    "button": {
+      "add": "निर्माता परिसंपत्ति जोड़ें"
+    }
+  },
+  "title": {
+    "manufacture": "निर्माता परिसंपत्ति",
+    "list": "निर्माता परिसंपत्ति सूची",
+    "create": "निर्माता परिसंपत्ति",
+    "edit": "निर्माता परिसंपत्ति संपादित करें"
+  },
+  "detail": {
+    "title": "अपशिष्ट विशेषता विवरण",
+    "waste_code": "अपशिष्ट कोड",
+    "waste_characteristic": "अपशिष्ट विशेषता",
+    "waste_bag_color": "अपशिष्ट बैग का रंग",
+    "use_cold_storage": "कोल्ड स्टोरेज का उपयोग",
+    "cold_storage_max_processing": "कोल्ड स्टोरेज की अधिकतम अवधि",
+    "temporary_storage_min_processing": "अस्थायी भंडारण की न्यूनतम अवधि",
+    "temporary_storage_max_processing": "अस्थायी भंडारण की अधिकतम अवधि",
+    "internal_treatment": "आंतरिक उपचार",
+    "third_party_treatment": "तृतीय पक्ष उपचार",
+    "vehicle_type": "वाहन प्रकार",
+    "storage_rule": "भंडारण नियम",
+    "created_at": "बनाने का समय",
+    "created_by": "बनाने वाला",
+    "updated_at": "अपडेट का समय",
+    "updated_by": "अपडेट करने वाला"
+  },
+  "action": {
+    "activate": {
+      "button": "सक्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "button": "निष्क्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद निष्क्रिय करना चाहते हैं?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "उत्पाद टेम्पलेट",
+    "trademark": "उत्पाद वैरिएंट",
+    "non_hierarchy": "पदानुक्रम रहित"
+  },
+  "form": {
+    "asset_type": {
+      "label": "परिसंपत्ति प्रकार",
+      "placeholder": "परिसंपत्ति प्रकार चुनें",
+      "validation": {
+        "required": "परिसंपत्ति प्रकार आवश्यक है।"
+      }
+    },
+    "manufacture": {
+      "label": "निर्माता कंपनी का नाम",
+      "placeholder": "निर्माता का नाम चुनें",
+      "validation": {
+        "required": "निर्माता आवश्यक है।"
+      },
+      "description": "आप मौजूदा निर्माता कंपनी चुन सकते हैं या नई बना सकते हैं। पहले कंपनी का नाम लिखें। अगर वह नहीं मिलता, तो “लिखा गया नाम” बनाएँ का विकल्प दिखाई देगा।"
+    },
+    "model": {
+      "label": "मॉडल",
+      "placeholder": "मॉडल दर्ज करें"
+    },
+    "description": {
+      "label": "विवरण",
+      "placeholder": "विवरण दर्ज करें"
+    }
+  },
+  "scroll_list": {
+    "title": "सामग्री",
+    "description": "कृपया पहले संस्था और लेनदेन प्रकार चुनें।",
+    "column": {
+      "material_name": "सामग्री का नाम",
+      "available_stock": "उपलब्ध स्टॉक",
+      "current_stock": "वर्तमान स्टॉक"
+    }
+  }
+}

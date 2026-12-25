@@ -1,0 +1,73 @@
+{
+  "list": {
+    "title": "Fuente de financiamiento",
+    "list": "Configuración de fuentes de financiamiento",
+    "add": "Agregar fuente de financiamiento",
+    "status": "Estado de la fuente de financiamiento",
+    "tab": {
+      "list": "Lista de fuentes de financiamiento",
+      "create": "Agregar fuente de financiamiento"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar fuente de financiamiento"
+      },
+      "program": {
+        "label": "Programa",
+        "placeholder": "Seleccione programa"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "name": "Nombre de la fuente de financiamiento",
+      "workspace": "Programa",
+      "update_at": "Actualizado el",
+      "update_by": "Actualizado por",
+      "action": "Acción"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Agregar fuente de financiamiento",
+      "detail": "Detalle de la fuente de financiamiento",
+      "edit": "Editar fuente de financiamiento"
+    },
+    "detail": {
+      "label": {
+        "name": "Nombre de la fuente de financiamiento",
+        "description": "Descripción",
+        "restricted_usage": "Uso restringido"
+      },
+      "placeholder": {
+        "name": "Nombre de la fuente de financiamiento",
+        "description": "Descripción",
+        "restricted_usage": "Los lotes relacionados no permitirán aumentar ni reducir existencias"
+      }
+    },
+    "program": {
+      "title": "Programas",
+      "without_program": "Ningún programa asignado"
+    }
+  },
+  "detail": {
+    "title": "Detalle de la fuente de financiamiento"
+  },
+  "action": {
+    "delete": {
+      "button": "Eliminar",
+      "confirmation": "¿Desea eliminar esta fuente de financiamiento?",
+      "description": "El elemento eliminado no se puede recuperar"
+    },
+    "activate": {
+      "confirmation": "¿Desea activar esta fuente de financiamiento?"
+    },
+    "deactivate": {
+      "confirmation": "¿Desea desactivar esta fuente de financiamiento?"
+    }
+  },
+  "yes": "Sí",
+  "no": "No"
+}

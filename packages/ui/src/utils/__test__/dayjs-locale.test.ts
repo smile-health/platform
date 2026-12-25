@@ -20,6 +20,15 @@ describe('dayjs Arabic locale', () => {
   })
 })
 
+describe('dayjs Hindi locale', () => {
+  it('uses Hindi month names with Latin digits', () => {
+    const date = dayjs('2026-11-05 09:30').locale('hi')
+    expect(date.format('DD MMMM YYYY HH:mm')).toBe('05 नवंबर 2026 09:30')
+    expect(date.format('DD MMM YYYY')).toBe('05 नव. 2026')
+    expect(date.format('YYYY-MM-DD')).toBe('2026-11-05')
+  })
+})
+
 describe('dayjs year-first locales', () => {
   it('writes Chinese dates year first', () => {
     const date = dayjs('2026-11-05 09:30').locale('zh')
@@ -51,6 +60,7 @@ describe('dayjs year-first locales', () => {
     expect(date.locale('ru').format('DD MMMM YYYY')).toBe('05 ноября 2026')
     expect(date.locale('fr').format('DD MMMM YYYY')).toBe('05 novembre 2026')
     expect(date.locale('sw').format('DD MMMM YYYY')).toBe('05 Novemba 2026')
+    expect(date.locale('es').format('DD MMMM YYYY')).toBe('05 noviembre 2026')
     expect(date.locale('en').format('DD MMM YYYY')).toBe('05 Nov 2026')
   })
 })

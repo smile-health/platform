@@ -1,0 +1,156 @@
+{
+  "page": {
+    "title": "CCE तापमान विवरण",
+    "title_warehouse": "गोदाम तापमान विवरण"
+  },
+  "section": {
+    "device_info": {
+      "title": "उपकरण की जानकारी"
+    },
+    "operational_details": {
+      "title": "संचालन विवरण"
+    },
+    "entity": {
+      "title": "संस्था"
+    },
+    "budget": {
+      "title": "बजट"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "परिचालन परिसंपत्ति और निगरानी उपकरण का संबंध"
+    }
+  },
+  "button": {
+    "more_details": "और विवरण",
+    "change_status": "परिचालन स्थिति बदलें"
+  },
+  "modal": {
+    "change_status": {
+      "title": "परिचालन स्थिति बदलें",
+      "fields": {
+        "operational_status": {
+          "label": "परिचालन स्थिति",
+          "placeholder": "परिचालन स्थिति चुनें"
+        }
+      },
+      "button": {
+        "cancel": "रद्द करें",
+        "save": "बदलें"
+      }
+    },
+    "change_threshold": {
+      "title": "चेतावनी की पुष्टि",
+      "description": "क्या आप वाकई यह तापमान सीमा बदलना चाहते हैं?",
+      "warning": "तापमान सीमा बदलने से क्षमता अनुमान डैशबोर्ड की गणना पर असर पड़ेगा।",
+      "button": {
+        "cancel": "रद्द करें",
+        "yes": "हाँ, मुझे यकीन है"
+      }
+    }
+  },
+  "message": {
+    "storage_temperature_monitoring": "भंडारण तापमान निगरानी",
+    "temperature_threshold": "तापमान सीमा"
+  },
+  "data": {
+    "asset_type": "परिसंपत्ति प्रकार",
+    "budget_source": "बजट स्रोत",
+    "budget_year": "बजट वर्ष",
+    "temperature_threshold": {
+      "label": "तापमान सीमा",
+      "minimum": "न्यूनतम",
+      "maximum": "अधिकतम",
+      "button": {
+        "change_threshold": "तापमान सीमा बदलें",
+        "cancel": "रद्द करें",
+        "save": "बदलाव सहेजें"
+      }
+    },
+    "humidity_threshold": {
+      "label": "आर्द्रता सीमा",
+      "minimum": "न्यूनतम",
+      "maximum": "अधिकतम"
+    },
+    "operational_status": "परिचालन स्थिति",
+    "contact_person": "प्रभारी {{ number }}",
+    "production_year": "उत्पादन वर्ष"
+  },
+  "relation_table": {
+    "title_cce": "परिसंपत्ति तापमान",
+    "title_warehouse": "परिसंपत्ति का तापमान और आर्द्रता",
+    "columns": {
+      "description": {
+        "label": "विवरण"
+      },
+      "sensor": {
+        "label": "सेंसर"
+      },
+      "asset_temperature": {
+        "label": "तापमान",
+        "label_warehouse": "तापमान और आर्द्रता",
+        "temperature": "तापमान",
+        "humidity": "आर्द्रता",
+        "description": "विवरण"
+      },
+      "connection_and_power": {
+        "label": "उपकरण की स्थिति",
+        "connection_status": {
+          "online": "ऑनलाइन",
+          "offline": "ऑफ़लाइन"
+        },
+        "power_status": {
+          "connected": "कनेक्टेड",
+          "disconnected": "डिस्कनेक्टेड",
+          "on": "बिजली चालू",
+          "off": "बिजली बंद"
+        }
+      }
+    }
+  },
+  "logger_activity": {
+    "title": "तापमान लॉगर गतिविधि",
+    "tabs": {
+      "temperature": "तापमान निगरानी",
+      "humidity": "आर्द्रता निगरानी"
+    },
+    "export": {
+      "title": "{{ type }} लॉगर गतिविधि - {{ device_information }}",
+      "type": {
+        "temperature": "तापमान",
+        "humidity": "आर्द्रता"
+      }
+    },
+    "chart": {
+      "temperature": "तापमान",
+      "humidity": "आर्द्रता",
+      "threshold": "{{ type }} सीमा ({{ metric }})",
+      "lower_threshold": "निचली सीमा ({{ metric }})",
+      "upper_threshold": "ऊपरी सीमा ({{ metric }})"
+    },
+    "filters": {
+      "logger": {
+        "label": "लॉगर",
+        "placeholder": "लॉगर चुनें"
+      },
+      "date_range": {
+        "label": "तिथि अवधि",
+        "placeholder": "तिथि सीमा चुनें"
+      }
+    },
+    "button": {
+      "search": "खोजें",
+      "export": "एक्सपोर्ट"
+    },
+    "activity_table": {
+      "columns": {
+        "date": "तिथि",
+        "temperature": "तापमान (°C)",
+        "humidity": "आर्द्रता (%)",
+        "cold_chain_status": "कोल्ड चेन उपकरण की स्थिति",
+        "room_status": "कमरे की स्थिति",
+        "temperature_threshold": "तापमान सीमा",
+        "humidity_threshold": "आर्द्रता सीमा"
+      }
+    }
+  }
+}

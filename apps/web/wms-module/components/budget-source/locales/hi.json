@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "बजट स्रोत प्रबंधन",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "बजट स्रोत खोजें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "name": "बजट स्रोत",
+      "description": "विवरण",
+      "updated_at": "अपडेट का समय",
+      "updated_by": "अपडेट करने वाला",
+      "action": "कार्रवाई"
+    },
+    "button": {
+      "add": "बजट स्रोत जोड़ें"
+    }
+  },
+  "title": {
+    "budget_source": "बजट स्रोत",
+    "list": "बजट स्रोत सूची",
+    "create": "बजट स्रोत",
+    "edit": "बजट स्रोत संपादित करें"
+  },
+  "form": {
+    "budget_source": {
+      "label": "बजट स्रोत",
+      "placeholder": "बजट स्रोत दर्ज करें"
+    },
+    "description": {
+      "label": "विवरण",
+      "placeholder": "विवरण दर्ज करें"
+    }
+  }
+}

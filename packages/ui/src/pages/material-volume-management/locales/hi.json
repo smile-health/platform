@@ -1,0 +1,129 @@
+{
+  "title": {
+    "material_volume": "सामग्री पैकेजिंग आयतन सेटिंग",
+    "list": "सामग्री पैकेजिंग आयतन सूची",
+    "add": "सामग्री पैकेजिंग आयतन जोड़ें",
+    "detail": "सामग्री पैकेजिंग आयतन विवरण",
+    "edit": "सामग्री पैकेजिंग आयतन संपादित करें"
+  },
+  "column": {
+    "material_name": "सामग्री का नाम",
+    "dimension": "बॉक्स का माप (लंबाई x चौड़ाई x ऊँचाई)",
+    "last_updated_at": "पिछले अपडेट का समय",
+    "action": "कार्रवाई"
+  },
+  "detail": {
+    "title": "सामग्री पैकेजिंग आयतन विवरण",
+    "section": {
+      "detail": {
+        "header": "विवरण",
+        "label": {
+          "material_name": "सामग्री का नाम",
+          "manufacturer": "निर्माता",
+          "dose_per_unit": "प्रति वायल/इकाई खुराक",
+          "unit_per_box": "प्रति बॉक्स इकाई",
+          "last_updated_at": "पिछले अपडेट का समय",
+          "last_updated_by": "पिछला अपडेट करने वाला"
+        }
+      },
+      "box_dimension": {
+        "header": "सेकेंडरी बॉक्स का माप",
+        "label": {
+          "length": "लंबाई (cm)",
+          "width": "चौड़ाई (cm)",
+          "height": "ऊँचाई (cm)"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "material": "सामग्री",
+        "manufacturer": "निर्माता",
+        "material_type": "सामग्री प्रकार"
+      },
+      "placeholder": {
+        "material": "सामग्री चुनें",
+        "manufacturer": "निर्माता चुनें",
+        "material_type": "सामग्री प्रकार चुनें"
+      }
+    },
+    "column": {
+      "material_name": "सामग्री का नाम",
+      "manufacturer_name": "निर्माता",
+      "material_type": "सामग्री प्रकार",
+      "box_dimension": {
+        "label": "सेकेंडरी बॉक्स का माप",
+        "length": "लंबाई",
+        "width": "चौड़ाई",
+        "height": "ऊँचाई",
+        "cm": " {{value}} cm",
+        "unit": " {{value}} इकाई",
+        "doses": " {{value}} खुराक"
+      },
+      "last_updated_at": "पिछले अपडेट का समय",
+      "action": "कार्रवाई"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "सामग्री पैकेजिंग आयतन हटाएँ",
+      "confirmation": "क्या आप वाकई यह सामग्री पैकेजिंग आयतन हटाना चाहते हैं?"
+    }
+  },
+  "form": {
+    "material": {
+      "label": "सामग्री का नाम",
+      "placeholder": "सामग्री का नाम चुनें",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    },
+    "unit_per_box": {
+      "label": "प्रति बॉक्स इकाई",
+      "placeholder": "उदाहरण: 10",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    },
+    "pieces_per_unit": {
+      "label": "प्रति वायल/इकाई खुराक",
+      "placeholder": "सामग्री चुनें"
+    },
+    "dimension": {
+      "label": "बॉक्स का माप (लंबाई x चौड़ाई x ऊँचाई)"
+    },
+    "dose_per_vial_unit": {
+      "label": "प्रति वायल/इकाई खुराक"
+    },
+    "manufacturer": {
+      "label": "निर्माता",
+      "placeholder": "निर्माता चुनें",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    },
+    "box_length": {
+      "label": "लंबाई (cm)",
+      "placeholder": "उदाहरण: 10.5cm",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    },
+    "box_width": {
+      "label": "चौड़ाई (cm)",
+      "placeholder": "उदाहरण: 10.5cm",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    },
+    "box_height": {
+      "label": "ऊँचाई (cm)",
+      "placeholder": "उदाहरण: 10.5cm",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    }
+  }
+}

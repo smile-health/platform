@@ -22,4 +22,6 @@ export const languageNames: Record<LanguageCode, string> = {
   ja: '日本語',
   fr: 'Français',
   sw: 'Kiswahili',
+  es: 'Español',
+  hi: 'हिन्दी',
 }

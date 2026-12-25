@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "परिचय"
+  },
+  "title": {
+    "list": "जानकारी",
+    "edit": "संस्था जानकारी संपादित करें"
+  },
+  "info": {
+    "title": "यह फ़ॉर्म केवल अपशिष्ट उत्पन्न करने वाली संस्थाओं का अतिरिक्त डेटा बदलने के लिए है",
+    "body": "खाता डेटा बदलने के लिए कृपया SMILE होमपेज से “प्रोफ़ाइल देखें” मेनू खोलें"
+  },
+  "button": {
+    "edit": "संपादित करें"
+  },
+  "detail": {
+    "registration_code": "WMS पंजीकरण कोड",
+    "satu_sehat_code": "SATUSEHAT कोड",
+    "entity_name": "संस्था का नाम",
+    "entity_tag": "संस्था टैग",
+    "head_name": "प्रमुख का नाम",
+    "gender": "लिंग",
+    "email": "ईमेल पता",
+    "phone": "फ़ोन नंबर",
+    "province": "प्रांत",
+    "city": "ज़िला/शहर",
+    "address": "पता",
+    "latitude": "अक्षांश",
+    "longitude": "देशांतर",
+    "nib": "NIB",
+    "last_updated": "अंतिम अपडेट",
+    "total_bad_room": "बिस्तरों की संख्या",
+    "percentage_bad_room": "बिस्तर उपयोग प्रतिशत (%)"
+  },
+  "form": {
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB दर्ज करें"
+    },
+    "head_name": {
+      "label": "प्रमुख का नाम",
+      "placeholder": "प्रमुख का नाम दर्ज करें"
+    },
+    "gender": {
+      "label": "लिंग",
+      "placeholder": "लिंग दर्ज करें"
+    },
+    "email": {
+      "label": "ईमेल पता",
+      "placeholder": "ईमेल पता दर्ज करें"
+    },
+    "phone": {
+      "label": "फ़ोन नंबर",
+      "placeholder": "फ़ोन नंबर दर्ज करें"
+    },
+    "total_bad_room": {
+      "label": "बिस्तरों की संख्या",
+      "placeholder": "बिस्तरों की संख्या दर्ज करें"
+    },
+    "percentage_bad_room": {
+      "label": "बिस्तर उपयोग प्रतिशत (%)",
+      "placeholder": "बिस्तर उपयोग प्रतिशत दर्ज करें"
+    }
+  }
+}

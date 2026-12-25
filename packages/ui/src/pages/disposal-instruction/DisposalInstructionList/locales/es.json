@@ -1,0 +1,15 @@
+{
+  "page": {
+    "title": "Instrucción de destrucción"
+  },
+  "table": {
+    "title": "Instrucción de destrucción",
+    "column": {
+      "no": "N.º",
+      "action": "Acción"
+    }
+  },
+  "button": {
+    "create": "Crear"
+  }
+}

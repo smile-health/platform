@@ -1,0 +1,220 @@
+{
+  "title": "Crear distribución central",
+  "section": {
+    "detail": "Detalle del pedido",
+    "material": "Insumos en {{form}}",
+    "distribution_table": "Tabla de distribución central",
+    "batch": {
+      "list": "Lista de lotes",
+      "add": "Agregar lote nuevo",
+      "edit": "Editar lote"
+    }
+  },
+  "info": {
+    "confirmation": {
+      "reset": "¿Desea eliminar los datos ingresados?",
+      "submit": "¿Desea guardar estos datos?"
+    },
+    "material": {
+      "empty": "Complete primero el detalle del pedido",
+      "available": "Haga clic en la casilla para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de distribución central de abajo"
+    },
+    "empty": {
+      "title": "No hay datos disponibles",
+      "description": {
+        "material": "Esta lista está vacía. Seleccione los insumos.",
+        "batch": "Esta lista está vacía. Agregue un lote nuevo"
+      }
+    },
+    "message": {
+      "new_distribution": "nueva distribución central"
+    }
+  },
+  "action": {
+    "save": "Guardar",
+    "remove": "Quitar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "new_batch": "Lote nuevo",
+    "quantity": {
+      "batch": {
+        "add": "Lote",
+        "update": "Actualizar lote"
+      },
+      "non_batch": {
+        "add": "Cantidad",
+        "update": "Actualizar cantidad"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "Proveedor",
+      "placeholder": "Seleccione proveedor",
+      "validation": {
+        "required": "El proveedor es obligatorio"
+      }
+    },
+    "customer": {
+      "label": "Destinatario",
+      "placeholder": "Seleccione destinatario",
+      "validation": {
+        "required": "El destinatario es obligatorio"
+      }
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad",
+      "info": "Solo se muestran las actividades que siguen activas en esta entidad",
+      "validation": {
+        "required": "La actividad es obligatoria"
+      }
+    },
+    "delivery": {
+      "label": "Tipo de entrega",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "El tipo de entrega es obligatorio"
+      }
+    },
+    "date": {
+      "required": {
+        "label": "Fecha requerida",
+        "validation": {
+          "invalid": "La fecha debe ser hoy o posterior"
+        }
+      },
+      "expired": {
+        "label": "Fecha de vencimiento",
+        "validation": {
+          "required": "La fecha de vencimiento es obligatoria",
+          "expired_date_can_not_be_in_past": "La fecha de vencimiento no puede ser anterior a hoy"
+        }
+      },
+      "production": {
+        "label": "Fecha de fabricación",
+        "validation": {
+          "required": "La fecha de fabricación es obligatoria"
+        }
+      }
+    },
+    "do": {
+      "label": "Número de entrega (DO)",
+      "placeholder": "Ingrese número de entrega (DO)",
+      "validation": {
+        "required": "El número de entrega (DO) es obligatorio"
+      }
+    },
+    "po": {
+      "label": "Número de contrato",
+      "placeholder": "Escriba o elija de la lista",
+      "validation": {
+        "required": "El número de contrato es obligatorio"
+      }
+    },
+    "comment": {
+      "label": "Comentario",
+      "placeholder": "Ingrese un comentario"
+    },
+    "material": {
+      "search": {
+        "placeholder": "Buscar insumo"
+      },
+      "add": {
+        "placeholder": "Agregar insumo"
+      }
+    },
+    "order_items": {
+      "validation": {
+        "required": "No ha seleccionado ningún insumo"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "Los datos del lote no pueden estar vacíos"
+      },
+      "id": {
+        "label": "ID de lote",
+        "placeholder": "Ingrese ID de lote",
+        "validation": {
+          "required": "El ID de lote es obligatorio"
+        }
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "Ingrese cantidad",
+      "validation": {
+        "required": "La cantidad es obligatoria",
+        "min": "La cantidad mínima debe ser al menos 0",
+        "pieces": "La cantidad debe ser múltiplo de {{value}}"
+      }
+    },
+    "price": {
+      "total": {
+        "placeholder": "Ingrese precio total"
+      },
+      "unit": {
+        "placeholder": "Precio/{{unit}}"
+      }
+    },
+    "manufacturer": {
+      "label": "Fabricante",
+      "placeholder": "Seleccione fabricante",
+      "validation": {
+        "required": "El fabricante es obligatorio"
+      }
+    },
+    "plan": {
+      "year": {
+        "label": "Año presupuestario",
+        "placeholder": "Seleccione año presupuestario",
+        "validation": {
+          "required": "El año presupuestario es obligatorio"
+        }
+      },
+      "source": {
+        "label": "Fuente de financiamiento",
+        "placeholder": "Seleccione fuente de financiamiento",
+        "validation": {
+          "required": "La fuente de financiamiento es obligatoria"
+        }
+      }
+    }
+  },
+  "column": {
+    "material_name": "Nombre del insumo",
+    "selection": "Selección",
+    "batch_info": "Información del lote",
+    "quantity": "Cantidad",
+    "quantity_unit": "Cantidad (unidad: {{unit}})",
+    "plan": {
+      "year": "Año presupuestario",
+      "source": "Fuente de financiamiento"
+    },
+    "price": {
+      "total": "Precio total",
+      "unit": "Precio/{{unit}}"
+    },
+    "action": "Acción"
+  },
+  "label": {
+    "batch_code": "Número de lote",
+    "manufacturer": "Fabricante",
+    "allocated": "Asignado",
+    "plan": {
+      "year": "Año presupuestario",
+      "source": "Fuente de financiamiento"
+    },
+    "date": {
+      "expired": "Fecha de vencimiento",
+      "production": "Fecha de fabricación"
+    },
+    "option": {
+      "create": "Crear {{ value }}"
+    }
+  },
+  "validation": {
+    "batch_code_alread_exist": "El ID de lote ya existe con el mismo fabricante",
+    "manufacturer_alread_exist": "No se puede agregar un lote nuevo con el mismo fabricante"
+  }
+}

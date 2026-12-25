@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "Configuración de balanzas de residuos",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar nombre de entidad"
+      },
+      "type": {
+        "label": "Tipo",
+        "placeholder": "Seleccione tipo"
+      }
+    },
+    "button": {
+      "search": "Buscar",
+      "add_asset_dongle": "Agregar ID de dongle IoT"
+    },
+    "column": {
+      "entity_name": "Nombre de la entidad",
+      "location": "Ubicación",
+      "province": "Provincia",
+      "regency": "Ciudad/distrito",
+      "amount_of_dongle": "Cantidad de dongles IoT",
+      "dongle_id": "ID del dongle IoT",
+      "created_at": "Creado el",
+      "action": "Acción"
+    }
+  },
+  "title": {
+    "list": "Configuración de ID de dongle IoT",
+    "create": "Crear configuración de ID de dongle IoT",
+    "dongle_id": "ID del dongle IoT"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "ID del dongle IoT",
+      "placeholder": "Ingrese ID del dongle IoT"
+    }
+  }
+}

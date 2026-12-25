@@ -1,0 +1,163 @@
+{
+  "title": {
+    "page": "Panel de monitoreo de transacciones",
+    "month": "Mes",
+    "province": "Provincia",
+    "regency": "Ciudad/distrito",
+    "receipts_by": "Recepción por {{title}}",
+    "accept_return_by": "Recepción de devolución por {{title}}",
+    "issues_by": "Distribución por {{title}}",
+    "return_by": "Devolución por {{title}}",
+    "consumption_by": "Consumo por {{title}}",
+    "discards_by": "Descarte por {{title}}",
+    "number": "Cantidad de {{type}}",
+    "by": "{{type}} por {{title}}",
+    "reason": "Motivo",
+    "transaction_reason": "Motivo de la transacción",
+    "transaction_by": "Transacciones por {{section}}",
+    "transaction_by_type": "Transacciones de {{type}} por {{section}}",
+    "endpoint_transactions": "Transacciones en el punto final de distribución",
+    "order_transactions": "Transacciones relacionadas con pedidos",
+    "total_transactions": "Total de transacciones: {{type}}",
+    "sort": {
+      "id": "Ordenar por ID de {{type}}",
+      "name": "Ordenar por nombre de {{type}}",
+      "title": "Ordenar por título de {{type}}"
+    },
+    "entity": {
+      "main": "Entidad",
+      "tag": "Etiqueta de entidad",
+      "complete": "Lista completa de entidades"
+    },
+    "total": "Total",
+    "material": "Insumo"
+  },
+  "description": {
+    "page": [
+      {
+        "title": "Distribución",
+        "description": "Envío de insumos de entidades de nivel superior a entidades de nivel inferior según el código de pedido."
+      },
+      {
+        "title": "Recepción de distribución",
+        "description": "Confirmación de los insumos recibidos en el proceso de distribución según el código de pedido."
+      },
+      {
+        "title": "Devolución",
+        "description": "Envío de devolución de insumos de entidades de nivel inferior a entidades de nivel superior según el código de pedido."
+      },
+      {
+        "title": "Recepción de devolución",
+        "description": "Confirmación de los insumos devueltos recibidos según el código de pedido."
+      },
+      {
+        "title": "Última milla",
+        "description": "Distribución neta de insumos a las entidades receptoras para la prestación de servicios (total de la distribución final menos las devoluciones)."
+      },
+      {
+        "title": "Descarte",
+        "description": "El descarte es una transacción para separar los insumos no aptos para el uso, como los vencidos, dañados o rotos, y retirarlos de las existencias activas."
+      },
+      {
+        "title": "Aumento de existencias",
+        "description": "El aumento de existencias es una transacción para agregar insumos que no provienen de la distribución del nivel central (APBN), de modo que las existencias registradas reflejen la situación real, por ejemplo, los procedentes del APBD o de compras independientes."
+      },
+      {
+        "title": "Reducción de existencias",
+        "description": "La reducción de existencias es una transacción para disminuir la cantidad de insumos en existencias por correcciones de registro. Solo se puede realizar presentando evidencia válida."
+      }
+    ],
+    "information": "Los datos de {{type}} mostrados se acumulan por {{title}}"
+  },
+  "form": {
+    "period": {
+      "label": "Período"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "level": {
+        "label": "Nivel KFA de insumo",
+        "placeholder": "Seleccione nivel KFA de insumo"
+      },
+      "name": {
+        "label": "Nombre del insumo",
+        "placeholder": "Seleccione nombre de insumo"
+      }
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "transaction_type": {
+      "label": "Tipo de transacción",
+      "placeholder": "Seleccione tipo de transacción"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "information_type": {
+      "label": "Tipo de información"
+    }
+  },
+  "data": {
+    "material_level": {
+      "active_subtance": "Plantilla de producto"
+    },
+    "information_type": {
+      "frequency": "Frecuencia",
+      "quantity": "Cantidad"
+    },
+    "transaction_type": {
+      "receipts": "Recepción",
+      "accept_return": "Recepción de devolución",
+      "issues": "Distribución",
+      "return": "Devolución",
+      "consumption": "Última milla",
+      "discards": "Descarte",
+      "stock": {
+        "add": "Aumento de existencias",
+        "reduce": "Reducción de existencias"
+      }
+    }
+  },
+  "column": {
+    "province": "Provincia",
+    "regency": "Ciudad/distrito",
+    "activity": "Actividad",
+    "material": "Nombre del insumo",
+    "manufacturer": "Nombre del fabricante",
+    "vendor": "Proveedor",
+    "customer": "Destinatario",
+    "created_at": "Creado el",
+    "transaction_type": "Tipo de transacción",
+    "unit": "Unidad",
+    "total": "Total de {{type}}",
+    "entity": {
+      "tag": "Etiqueta de entidad",
+      "id": "ID de entidad",
+      "name": "Nombre de la entidad"
+    },
+    "batch": {
+      "code": "Número de lote",
+      "expired": "Fecha de vencimiento del lote"
+    },
+    "no": "N.º",
+    "material_level": "Insumo {{level}}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Lista de sustituciones",
+  "material": "Insumo",
+  "select_material": "Seleccione insumo",
+  "add_substitution": "Agregar sustitución",
+  "edit_substitution": "Editar sustitución",
+  "substitute_material": "Insumo sustituto",
+  "add_material": "Agregar insumo",
+  "actual_distribution_material": "Insumo distribuido real",
+  "select_actual_distribution_material": "Seleccione el insumo distribuido real",
+  "select_planned_material": "Seleccione el insumo planificado",
+  "table": {
+    "planned_material": "Insumo planificado",
+    "substitute_material": "Insumo sustituto"
+  },
+  "deletion": {
+    "description": "¿Desea eliminar esta sustitución de la planificación anual?",
+    "subdescription": "Las sustituciones de la planificación anual eliminadas no se pueden recuperar."
+  },
+  "toast": {
+    "create_success": "Sustitución de la planificación anual creada correctamente.",
+    "update_success": "Sustitución de la planificación anual actualizada correctamente.",
+    "delete_success": "Sustitución de la planificación anual eliminada correctamente.",
+    "download_template_success": "Plantilla de sustitución de la planificación anual descargada correctamente.",
+    "download_template_error": "No se pudo descargar la plantilla de sustitución de la planificación anual.",
+    "import_success": "Sustitución de la planificación anual importada correctamente.",
+    "import_error": "No se pudo importar la sustitución de la planificación anual.",
+    "validation_error": "El archivo importado contiene errores de validación."
+  }
+}

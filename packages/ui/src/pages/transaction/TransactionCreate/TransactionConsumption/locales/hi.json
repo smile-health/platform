@@ -1,0 +1,313 @@
+{
+  "title": "लेनदेन",
+  "transaction_form": "लेनदेन फ़ॉर्म",
+  "transaction_detail": "लेनदेन विवरण",
+  "select_activity": "गतिविधि चुनें",
+  "placeholder_select_activity": "गतिविधि चुनें",
+  "caption_activity": "केवल वे गतिविधियाँ दिखाई गई हैं जो इस संस्था में अभी सक्रिय हैं।",
+  "entity_name": "संस्था का नाम",
+  "select_entity": "संस्था का नाम चुनें",
+  "transaction_type": "लेनदेन प्रकार",
+  "select_transaction_type": "लेनदेन प्रकार चुनें",
+  "transaction_table": "लेनदेन तालिका",
+  "send": "भेजें",
+  "reset": "रीसेट करें",
+  "select_reason": "कारण चुनें",
+  "enter_reason": "कारण दर्ज करें",
+  "batch": "बैच",
+  "detail": "विवरण",
+  "add_material": "सामग्री जोड़ें",
+  "cancel": "रद्द करें",
+  "save": "सहेजें",
+  "from": "से",
+  "select_status": "स्थिति चुनें",
+  "delete": "हटाएँ",
+  "max": "अधिकतम",
+  "close": "बंद करें",
+  "enter_qty": "कृपया मात्रा दर्ज करें",
+  "caption_detail_batch": "{{type}} सूची",
+  "table": {
+    "column": {
+      "activity": "गतिविधि",
+      "stock_on_hand": "मौजूदा स्टॉक",
+      "available_stock": "उपलब्ध स्टॉक",
+      "quantity": "मात्रा",
+      "reason": "कारण",
+      "action": "कार्रवाई",
+      "batch_code": "बैच नंबर",
+      "production_date": "उत्पादन तिथि",
+      "manufacturer": "निर्माता",
+      "expired_date": "एक्सपायरी तिथि",
+      "allocated": "आवंटित",
+      "material_status": "सामग्री की स्थिति",
+      "unit": "इकाई",
+      "budget_source": "बजट स्रोत",
+      "budget_year": "बजट वर्ष",
+      "total_price": "कुल मूल्य",
+      "purchase_per_unit": "खरीद मूल्य",
+      "material_info": "सामग्री जानकारी",
+      "stock_info": "स्टॉक जानकारी",
+      "batch_info": "{{type}} जानकारी",
+      "budget_info": "बजट जानकारी",
+      "edit": "संपादित करें",
+      "vaccine_type": {
+        "label": "टीकाकरण प्रकार",
+        "placeholder": "प्रकार चुनें"
+      },
+      "method": {
+        "label": "विधि",
+        "placeholder": "विधि चुनें"
+      },
+      "type": "प्रकार",
+      "transactions": "लेनदेन"
+    },
+    "button": {
+      "vaccination_patient": "टीकाकरण और रोगी"
+    },
+    "content": {
+      "dengue": {
+        "gender": "लिंग",
+        "birthdate": "जन्म तिथि",
+        "had_dengue_fever_before": "पहले डेंगू हो चुका है",
+        "history": "रोग का इतिहास",
+        "reaction": [
+          "प्रतिक्रिया",
+          "प्रतिक्रिया (अन्य)"
+        ]
+      }
+    }
+  },
+  "patient_identity": {
+    "label": "टीकाकरण और रोगी डेटा",
+    "description": "कृपया सभी रोगी फ़ॉर्म पूरे भरें।",
+    "tab": [
+      "टीकाकरण",
+      "पहचान",
+      "रोग का इतिहास"
+    ],
+    "form_completion": "फ़ॉर्म की पूर्णता",
+    "patient": "रोगी {{counter}}",
+    "add_new_patient": "नया रोगी जोड़ें",
+    "identity_type": {
+      "label": "पहचान प्रकार",
+      "placeholder": "पहचान प्रकार चुनें"
+    },
+    "patient_id": {
+      "label": "पहचान नंबर",
+      "placeholder": "पहचान नंबर दर्ज करें"
+    },
+    "phone_number": "फ़ोन नंबर",
+    "vaccination_sequence": {
+      "label": "टीकाकरण क्रम",
+      "placeholder": "क्रम चुनें"
+    },
+    "sequence": "क्रम",
+    "warning_exist": "रोगी का डेटा SMILE में उपलब्ध है।",
+    "warning_unmatch_method": "{{type}} और इंट्राडर्मल विधि वाला दूसरा रोगी जोड़ें",
+    "warning_unmatch_method_new_patient": "टीकाकरण का प्रकार और विधि मेल नहीं खाते।",
+    "reaction_id": {
+      "label": "टीकाकरण के बाद प्रतिक्रिया",
+      "placeholder": "टीकाकरण के बाद की प्रतिक्रिया चुनें"
+    },
+    "other_reaction": {
+      "label": "अन्य प्रतिक्रिया",
+      "placeholder": "अन्य प्रतिक्रिया दर्ज करें"
+    },
+    "dose": [
+      "खुराक",
+      "खुराक"
+    ],
+    "dengue_sequence": [
+      "खुराक 1",
+      "खुराक 2"
+    ],
+    "identity": {
+      "generate_from_nik": "NIK के आधार पर पहचान डेटा",
+      "full_name": {
+        "label": "पूरा नाम",
+        "placeholder": "पूरा नाम लिखें"
+      },
+      "gender": {
+        "label": "लिंग",
+        "placeholder": "लिंग चुनें",
+        "options": [
+          "पुरुष",
+          "महिला"
+        ]
+      },
+      "birth_date": {
+        "label": "जन्म तिथि",
+        "placeholder": "जन्म तिथि चुनें"
+      },
+      "status": {
+        "label": "स्थिति",
+        "placeholder": "स्थिति चुनें"
+      },
+      "last_education": {
+        "label": "अंतिम शिक्षा",
+        "placeholder": "अंतिम शिक्षा चुनें"
+      },
+      "work": {
+        "label": "पेशा",
+        "placeholder": "पेशा चुनें"
+      },
+      "religion": {
+        "label": "धर्म",
+        "placeholder": "धर्म चुनें"
+      },
+      "ethnic": {
+        "label": "जातीय समूह",
+        "placeholder": "जातीय समूह चुनें"
+      },
+      "phone_number": {
+        "label": "फ़ोन नंबर",
+        "placeholder": "फ़ोन नंबर दर्ज करें"
+      },
+      "province": {
+        "label": "प्रांत",
+        "placeholder": "प्रांत चुनें"
+      },
+      "district": {
+        "label": "ज़िला/शहर",
+        "placeholder": "ज़िला/शहर चुनें"
+      },
+      "registered_address": {
+        "label": "पूरा पंजीकृत पता",
+        "placeholder": "पूरा पंजीकृत पता दर्ज करें"
+      },
+      "is_matched_address": {
+        "label": "निवास का पता पंजीकृत पते के समान है",
+        "placeholder": "पंजीकृत पते के समान निवास का पता दर्ज करें"
+      },
+      "residential_address_description": {
+        "label": "निवास का पूरा पता",
+        "placeholder": "निवास का पता दर्ज करें"
+      },
+      "marital_status": [
+        "अविवाहित",
+        "विवाहित",
+        "तलाकशुदा",
+        "विधवा/विधुर"
+      ]
+    },
+    "history_medical": {
+      "is_dengue_before": {
+        "label": "क्या रोगी को पहले कभी डेंगू हुआ है?",
+        "options": [
+          "हाँ",
+          "नहीं"
+        ]
+      },
+      "dengue_received_vaccine": {
+        "label": "क्या रोगी ने कभी स्वयं डेंगू का टीका लगवाया है?",
+        "options": [
+          "हाँ",
+          "नहीं"
+        ]
+      },
+      "month": [
+        "जनवरी",
+        "फ़रवरी",
+        "मार्च",
+        "अप्रैल",
+        "मई",
+        "जून",
+        "जुलाई",
+        "अगस्त",
+        "सितंबर",
+        "अक्टूबर",
+        "नवंबर",
+        "दिसंबर"
+      ],
+      "last_dengue_diagnosis": {
+        "label": "पिछली बार डेंगू कब हुआ था?",
+        "placeholder": [
+          "महीना",
+          "वर्ष"
+        ]
+      }
+    },
+    "patient_has_record": {
+      "vaccination": "NIK {{patient_no}} वाले रोगी का टीकाकरण डेटा पहले से दर्ज है:"
+    },
+    "warning_skip_sequence": {
+      "description": "{{identity_type}} <strong>{{patient_id}}</strong> वाले रोगी का {{next_sequence}} टीकाकरण डेटा अभी दर्ज नहीं है। क्या आप वाकई टीकाकरण क्रम {{skip_sequence}} चुनना चाहते हैं?"
+    },
+    "warning_duplicate_sequence": {
+      "description": "NIK <strong>{{patient_id}}</strong> वाले रोगी का {{sequence}} टीकाकरण डेटा पहले से दर्ज है। क्या आप वाकई {{sequence}} का लेनदेन दर्ज करना चाहते हैं?"
+    },
+    "at": "में"
+  },
+  "validation": {
+    "quantity_must_multiply": "मात्रा {{number}} के गुणज में होनी चाहिए।",
+    "required_materials": "अभी तक कोई सामग्री नहीं जोड़ी गई है।",
+    "max_qty": "मात्रा उपलब्ध स्टॉक से अधिक नहीं हो सकती।",
+    "min_qty": "मात्रा 0 से अधिक होनी चाहिए।",
+    "max_qty_rabies": "मात्रा {{number}} से अधिक नहीं हो सकती।",
+    "min_qty_rabies": "मात्रा {{number}} से कम नहीं हो सकती।",
+    "patient_id": "रोगी ID 16 अंकों की संख्या होनी चाहिए।",
+    "required": "आवश्यक",
+    "phone_min": "फ़ोन नंबर कम से कम 8 अंकों का होना चाहिए।",
+    "phone_max": "फ़ोन नंबर अधिकतम 15 अंकों का हो सकता है।",
+    "uniq_patient_id": "यह रोगी ID पहले से उपयोग में है।",
+    "max_open_vial_qty": "मात्रा खुली वायल के उपलब्ध स्टॉक से अधिक नहीं हो सकती।",
+    "max_close_vial_qty": "मात्रा बंद वायल के उपलब्ध स्टॉक से अधिक नहीं हो सकती।",
+    "generate_nik": {
+      "month_not_valid": "NIK में माह मान्य नहीं है।",
+      "date_not_valid": "NIK में तिथि मान्य नहीं है।",
+      "birth_date_not_valid": "NIK में जन्म तिथि मान्य नहीं है।"
+    },
+    "close_qty_supporting_text": "सभी खुली वायल पूरी तरह उपयोग होने के बाद ही बंद वायल का उपयोग करें।",
+    "open_vial_still_available": "अभी खुली वायल बची हैं। बंद वायल जोड़ने से पहले कृपया उनका उपयोग करें।",
+    "history_medical": "रोग के इतिहास की तिथि आज के बाद की नहीं हो सकती।"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "error_actual_date": "अंतिम छोर वितरण की तिथि आज से पहले की नहीं हो सकती।",
+  "take_stock_from_others_activities": "अन्य गतिविधियों से स्टॉक लें:",
+  "error_message_complete_data": "सारा डेटा भरें।",
+  "toast": {
+    "success": {
+      "create": "अंतिम छोर वितरण लेनदेन सफलतापूर्वक सहेजा गया।"
+    }
+  },
+  "nik": "इंडोनेशियाई पहचान नंबर (NIK)",
+  "non_nik": "गैर-NIK",
+  "add": "जोड़ें",
+  "completed_sequence": {
+    "confirmation": "पुष्टि",
+    "second_title": {
+      "dengue": "रोगी {{patient_no}} का {{dose}} टीकाकरण डेटा दर्ज नहीं है। कृपया नीचे दिया गया डेटा भरें।"
+    },
+    "description": {
+      "rabies": "आपके द्वारा दर्ज पहचान नंबर का टीकाकरण क्रम सही नहीं है। यदि दर्ज किया गया क्रम सही है, तो टीकाकरण तिथि का डेटा जोड़ें।"
+    },
+    "validation": {
+      "date_sequence_not_valid": "तिथियों का क्रम अमान्य है।",
+      "date_not_valid": "तिथि अमान्य है।",
+      "more_than_actual_date": "पहली तिथि अंतिम छोर वितरण की वास्तविक तिथि के बाद की नहीं हो सकती।",
+      "less_then_previous_date": "तिथि पिछली तिथि से पहले की नहीं हो सकती।"
+    },
+    "error": {
+      "date_sequence_empty": "आगे बढ़ने के लिए कृपया पहले की टीकाकरण तिथि भरें।"
+    },
+    "information": {
+      "label": {
+        "entity": "टीकाकरण स्थान"
+      },
+      "placeholder": {
+        "date": "{{dose}} टीकाकरण तिथि",
+        "entity": "{{dose}} का टीकाकरण स्थान"
+      },
+      "current": "वर्तमान लेनदेन",
+      "missing": "दर्ज टीकाकरण तिथि की पुष्टि करें ",
+      "dose": [
+        "पहली खुराक",
+        "दूसरी खुराक"
+      ]
+    }
+  },
+  "open_vial": "खुली वायल",
+  "close_vial": "बंद वायल"
+}

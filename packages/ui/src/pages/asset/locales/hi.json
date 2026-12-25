@@ -1,0 +1,55 @@
+{
+  "asset_temperature": "परिसंपत्ति तापमान",
+  "asset_temperature_list": "परिसंपत्ति तापमान सूची",
+  "columns": {
+    "asset_name": "परिसंपत्ति का नाम",
+    "asset_type": "परिसंपत्ति प्रकार",
+    "show_logger_temperature": "लॉगर तापमान दिखाएँ",
+    "manufacture": "निर्माता",
+    "relation": "संबंध",
+    "working_status": "कार्य स्थिति",
+    "entity_tag": "संस्था टैग",
+    "temperature_filter": "तापमान फ़िल्टर",
+    "asset_model": "परिसंपत्ति मॉडल",
+    "temperature": "तापमान",
+    "view_temperature": "तापमान देखें",
+    "device_status": "उपकरण की स्थिति",
+    "online": "ऑनलाइन",
+    "offline": "ऑफ़लाइन",
+    "connected": "कनेक्टेड",
+    "disconnected": "डिस्कनेक्टेड"
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "वैक्सीन रेफ़्रिजरेटर",
+    "cold_room": "कोल्ड रूम",
+    "freezer": "फ़्रीज़र"
+  },
+  "relationship": {
+    "with_relation": "संबंध सहित",
+    "without_relation": "संबंध रहित"
+  },
+  "temperature_logger": {
+    "normal": "सामान्य",
+    "above_maximum": "अधिकतम से अधिक",
+    "below_minimum": "न्यूनतम से कम"
+  },
+  "asset_temperature_detail": "परिसंपत्ति तापमान विवरण",
+  "detail": {
+    "asset_type": "परिसंपत्ति प्रकार",
+    "production_year": "उत्पादन वर्ष",
+    "maintainer": "रखरखावकर्ता",
+    "asset_status": "परिसंपत्ति स्थिति",
+    "temperature_threshold": "तापमान सीमा",
+    "asset_temperature": "परिसंपत्ति तापमान",
+    "change_status": "स्थिति बदलें",
+    "asset_logger_name": "परिसंपत्ति/लॉगर का नाम",
+    "asset_logger_relation": "परिसंपत्ति और लॉगर का संबंध",
+    "sensor": "सेंसर",
+    "logger": "लॉगर",
+    "from_date": "तिथि से",
+    "to_date": "तिथि तक",
+    "date": "तिथि",
+    "status": "स्थिति",
+    "cold_chain_equipment_status": "कोल्ड चेन उपकरण की स्थिति"
+  }
+}

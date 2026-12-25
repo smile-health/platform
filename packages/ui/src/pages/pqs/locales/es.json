@@ -1,0 +1,90 @@
+{
+  "title": {
+    "pqs": "Configuración de códigos PQS de la OMS",
+    "list": "Código PQS de la OMS",
+    "add": "Agregar código PQS",
+    "detail": "Detalle del código PQS",
+    "edit": "Editar código PQS"
+  },
+  "detail": {
+    "title": "Detalle del código PQS",
+    "section": {
+      "detail": {
+        "header": "Detalles",
+        "warning": "No se permiten cambios. Este código PQS ya está vinculado a un modelo de equipo.",
+        "label": {
+          "pqs_code": "Código PQS",
+          "pqs_type": "Tipo de PQS",
+          "cceigat_desc": "Descripción CCEIGAT",
+          "last_updated_at": "Última actualización",
+          "last_updated_by": "Última actualización por"
+        }
+      },
+      "capacity": {
+        "header": "Capacidad por umbral de temperatura",
+        "label": {
+          "net_capacity": "Capacidad neta {{ temperature }}"
+        },
+        "column": {
+          "category": "Categoría",
+          "net_capacity": "Capacidad neta",
+          "litre": "{{ value }} litros"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "search": "Buscar"
+      },
+      "placeholder": {
+        "search": "Buscar código PQS"
+      }
+    },
+    "column": {
+      "pqs_code": "Código PQS",
+      "net_capacity": {
+        "label": "Capacidad neta {{ temperature }}"
+      },
+      "last_updated_at": "Última actualización",
+      "action": "Acción"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "Eliminar código PQS",
+      "confirmation": "¿Desea eliminar este código PQS?"
+    }
+  },
+  "form": {
+    "pqs_code": {
+      "label": "Código PQS",
+      "placeholder": "Ingrese código PQS",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    },
+    "pqs_type": {
+      "label": "Tipo de PQS",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    },
+    "cceigat_desc": {
+      "label": "Descripción CCEIGAT",
+      "placeholder": "Escriba para buscar",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    },
+    "capacity": {
+      "label": "Capacidad neta {{ temperature }}",
+      "placeholder": "Ej.: 3,14",
+      "validation": {
+        "at_least_one_capacity_required": "Complete al menos una capacidad"
+      }
+    }
+  }
+}

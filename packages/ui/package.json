@@ -24,6 +24,8 @@
     "#pages/locales/ja/*": "./src/pages/*/locales/ja.json",
     "#pages/locales/fr/*": "./src/pages/*/locales/fr.json",
     "#pages/locales/sw/*": "./src/pages/*/locales/sw.json",
+    "#pages/locales/es/*": "./src/pages/*/locales/es.json",
+    "#pages/locales/hi/*": "./src/pages/*/locales/hi.json",
     "#services/*": "./src/services/*.ts",
     "#shared/*": "./src/shared/*.ts",
     "#store/*": "./src/store/*.ts",

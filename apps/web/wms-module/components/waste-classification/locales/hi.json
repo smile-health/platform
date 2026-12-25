@@ -1,0 +1,17 @@
+{
+  "list": {
+    "list": "अपशिष्ट वर्गीकरण की जानकारी",
+    "column": {
+      "waste_type": "अपशिष्ट प्रकार",
+      "waste_type_description": "अपशिष्ट प्रकार का विवरण",
+      "waste_group": "अपशिष्ट समूह",
+      "waste_group_description": "अपशिष्ट समूह का विवरण",
+      "waste_characteristics": "अपशिष्ट विशेषताएँ",
+      "waste_characteristics_description": "अपशिष्ट विशेषताओं का विवरण"
+    },
+    "message": {
+      "no_characteristics": "कोई विशेषता परिभाषित नहीं है।",
+      "no_data": "कोई अपशिष्ट विनिर्देश उपलब्ध नहीं है।"
+    }
+  }
+}

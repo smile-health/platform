@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "हस्तांतरण रिपोर्ट (BAST)",
+    "filter": {
+      "handover_document": {
+        "search": {
+          "label": "खोजें",
+          "placeholder": "हस्तांतरण रिपोर्ट (BAST) खोजें"
+        }
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "no_handover_document": "हस्तांतरण रिपोर्ट (BAST) नंबर",
+      "entity_name": "संस्था का नाम",
+      "created_by": "बनाने वाला",
+      "handover_document": "हस्तांतरण रिपोर्ट (BAST)",
+      "description": "विवरण",
+      "status": "स्थिति",
+      "created_at": "सबमिट करने की तिथि",
+      "material_name": "सामग्री का नाम",
+      "qty": "मात्रा",
+      "material_id": "सामग्री ID",
+      "action": "कार्रवाई"
+    },
+    "action": {
+      "approve": "स्वीकृत करें",
+      "reject": "अस्वीकृत करें",
+      "description": "क्या आप यह हस्तांतरण रिपोर्ट {{bast}} स्वीकृत करना चाहते हैं?"
+    }
+  },
+  "title": {
+    "handover_document": "हस्तांतरण रिपोर्ट (BAST)",
+    "handover_document_list": "हस्तांतरण रिपोर्ट (BAST) सूची",
+    "handover_document_detail": "हस्तांतरण रिपोर्ट (BAST) विवरण",
+    "handover_document_approval": "हस्तांतरण रिपोर्ट (BAST) स्वीकृति"
+  },
+  "bast_status": {
+    "PENDING": "स्वीकृति लंबित",
+    "APPROVED": "स्वीकृत",
+    "REJECTED": "अस्वीकृत"
+  }
+}

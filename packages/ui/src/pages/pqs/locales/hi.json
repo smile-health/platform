@@ -1,0 +1,90 @@
+{
+  "title": {
+    "pqs": "WHO PQS कोड सेटिंग",
+    "list": "WHO PQS कोड",
+    "add": "PQS कोड जोड़ें",
+    "detail": "PQS कोड विवरण",
+    "edit": "PQS कोड संपादित करें"
+  },
+  "detail": {
+    "title": "PQS कोड विवरण",
+    "section": {
+      "detail": {
+        "header": "विवरण",
+        "warning": "बदलाव की अनुमति नहीं है। यह PQS कोड पहले से परिसंपत्ति मॉडल से जुड़ा है।",
+        "label": {
+          "pqs_code": "PQS कोड",
+          "pqs_type": "PQS प्रकार",
+          "cceigat_desc": "CCEIGAT विवरण",
+          "last_updated_at": "पिछले अपडेट का समय",
+          "last_updated_by": "पिछला अपडेट करने वाला"
+        }
+      },
+      "capacity": {
+        "header": "तापमान सीमा के अनुसार क्षमता",
+        "label": {
+          "net_capacity": "शुद्ध क्षमता {{ temperature }}"
+        },
+        "column": {
+          "category": "श्रेणी",
+          "net_capacity": "शुद्ध क्षमता",
+          "litre": "{{ value }} लीटर"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "search": "खोजें"
+      },
+      "placeholder": {
+        "search": "PQS कोड खोजें"
+      }
+    },
+    "column": {
+      "pqs_code": "PQS कोड",
+      "net_capacity": {
+        "label": "शुद्ध क्षमता {{ temperature }}"
+      },
+      "last_updated_at": "पिछले अपडेट का समय",
+      "action": "कार्रवाई"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "PQS कोड हटाएँ",
+      "confirmation": "क्या आप यह PQS कोड हटाना चाहते हैं?"
+    }
+  },
+  "form": {
+    "pqs_code": {
+      "label": "PQS कोड",
+      "placeholder": "PQS कोड टाइप करें",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    },
+    "pqs_type": {
+      "label": "PQS प्रकार",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    },
+    "cceigat_desc": {
+      "label": "CCEIGAT विवरण",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "आवश्यक"
+      }
+    },
+    "capacity": {
+      "label": "शुद्ध क्षमता {{ temperature }}",
+      "placeholder": "उदा: 3,14",
+      "validation": {
+        "at_least_one_capacity_required": "कम से कम एक क्षमता भरें।"
+      }
+    }
+  }
+}

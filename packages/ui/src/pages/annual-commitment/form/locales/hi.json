@@ -1,0 +1,75 @@
+{
+  "page": {
+    "title": {
+      "label": "वार्षिक प्रतिबद्धता",
+      "create": "वार्षिक प्रतिबद्धता जोड़ें",
+      "edit": "वार्षिक प्रतिबद्धता संपादित करें"
+    }
+  },
+  "section": {
+    "detail": {
+      "title": "वार्षिक प्रतिबद्धता विवरण"
+    },
+    "centralAllocation": {
+      "title": "केंद्रीय आवंटन"
+    },
+    "buffer": {
+      "title": "बफ़र"
+    }
+  },
+  "field": {
+    "contract_number": {
+      "label": "अनुबंध नंबर",
+      "placeholder": "अनुबंध नंबर चुनें"
+    },
+    "year": {
+      "label": "वर्ष",
+      "placeholder": "वर्ष चुनें"
+    },
+    "contract_start_date": {
+      "label": "अनुबंध प्रारंभ तिथि",
+      "placeholder": "तिथि चुनें"
+    },
+    "contract_end_date": {
+      "label": "अनुबंध समाप्ति तिथि",
+      "placeholder": "तिथि चुनें"
+    },
+    "supplier": {
+      "label": "सप्लायर",
+      "placeholder": "सप्लायर चुनें"
+    },
+    "description": {
+      "label": "विवरण",
+      "placeholder": "विवरण दर्ज करें"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "क्रमांक",
+      "materialName": "सामग्री का नाम",
+      "provinceReceiver": "प्राप्तकर्ता प्रांत",
+      "numberVial": "संख्या (वायल/इकाई)",
+      "numberDose": "संख्या (खुराक/इकाई)",
+      "action": "कार्रवाई"
+    },
+    "addMaterial": "सामग्री जोड़ें"
+  },
+  "button": {
+    "back": "वापस",
+    "save": "सहेजें",
+    "remove": "हटाएँ"
+  },
+  "validation": {
+    "provinces": "प्रांत समान नाम वाली किसी अन्य सामग्री के प्रांत जैसा नहीं हो सकता।",
+    "atLeastOneRequired": "कम से कम एक केंद्रीय आवंटन या बफ़र भरना आवश्यक है।"
+  },
+  "option": {
+    "create": "{{value}} बनाएँ"
+  },
+  "modal": {
+    "confirmNoMaterial": {
+      "title": "पुष्टि",
+      "description": "क्या आप सामग्री दर्ज किए बिना सहेजना चाहते हैं?"
+    }
+  }
+}

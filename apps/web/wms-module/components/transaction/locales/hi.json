@@ -1,0 +1,69 @@
+{
+  "list": {
+    "list": "लॉगबुक",
+    "logbook": "लॉगबुक",
+    "bags": "बैग",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "लेनदेन खोजें"
+      },
+      "date_range": {
+        "label": "तिथि सीमा",
+        "placeholder": "तिथि सीमा चुनें"
+      },
+      "healthcare_facility_name": {
+        "label": "स्वास्थ्य सुविधा का नाम",
+        "placeholder": "स्वास्थ्य सुविधा का नाम चुनें"
+      },
+      "waste_group": {
+        "label": "अपशिष्ट समूह",
+        "placeholder": "अपशिष्ट समूह चुनें"
+      },
+      "waste_type": {
+        "label": "अपशिष्ट प्रकार",
+        "placeholder": "अपशिष्ट प्रकार चुनें"
+      },
+      "waste_characteristic": {
+        "label": "अपशिष्ट विशेषता",
+        "placeholder": "अपशिष्ट विशेषता चुनें"
+      },
+      "waste_treatment": {
+        "label": "अपशिष्ट उपचार",
+        "placeholder": "अपशिष्ट उपचार चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "waste_group_code": "अपशिष्ट समूह कोड",
+      "waste_code": "अपशिष्ट कोड",
+      "waste_bag_code": "अपशिष्ट बैग कोड",
+      "waste_characteristic": "अपशिष्ट प्रकार / समूह / विशेषता",
+      "healthcare_facility": "स्वास्थ्य सुविधा",
+      "waste_in_date": "अपशिष्ट आने की तिथि",
+      "waste_source": "अपशिष्ट स्रोत",
+      "waste_in_weight": "आए अपशिष्ट का वज़न ({{ unit }})",
+      "storage_date_limit": "भंडारण की अंतिम तिथि",
+      "waste_out_date": "अपशिष्ट जाने की तिथि",
+      "waste_out_weight": "बाहर गए अपशिष्ट का वज़न ({{ unit }})",
+      "third_party": "गंतव्य पक्ष",
+      "manifest_number": "मैनिफ़ेस्ट नंबर",
+      "remaining_waste_at_collection_place": "अस्थायी भंडारण में शेष अपशिष्ट ({{ unit }})",
+      "action": "कार्रवाई"
+    },
+    "card": {
+      "total_kg": "कुल kg",
+      "total_waste_bag": "कुल अपशिष्ट बैग",
+      "total_waste_in": "कुल आया अपशिष्ट",
+      "total_waste_out": "कुल बाहर गया अपशिष्ट",
+      "remaining_waste_at_collection_place": "अस्थायी भंडारण में शेष अपशिष्ट"
+    }
+  },
+  "information": {
+    "title": "लॉगबुक",
+    "description": "लॉगबुक प्रत्येक स्वास्थ्य सुविधा में सिस्टम में होने वाली सभी गतिविधियों, लेनदेन और डेटा बदलावों को कालक्रम के अनुसार और रियल-टाइम में दर्ज करती है।",
+    "sub_description": "अपशिष्ट उत्पादक के रूप में काम करने वाले <bold>स्वास्थ्य मंत्रालय</bold> और <bold>स्थानीय स्वास्थ्य कार्यालय</bold> के उपयोगकर्ता केवल अपने या अपने द्वारा उत्पन्न लेनदेन का डेटा देख सकते हैं।"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "meta": "SMILE | Agregar inventario físico",
+  "title": "Agregar inventario físico",
+  "form": {
+    "detail": {
+      "title": "Detalle del inventario físico",
+      "label": {
+        "entity": "Entidad",
+        "periode": "Período"
+      },
+      "placeholder": {
+        "entity": "Seleccione entidad",
+        "periode": "Seleccione período"
+      },
+      "cold_storage": [
+        "Volumen total de existencias:",
+        "Capacidad neta del equipo:",
+        "Porcentaje utilizado:"
+      ],
+      "warning_changes": [
+        "¿Desea quitar este elemento?",
+        "Se perderá toda la información que ingresó en este insumo."
+      ]
+    },
+    "material": {
+      "title": "Plantilla de producto",
+      "table": {
+        "search": [
+          "Buscar plantilla de producto",
+          "Buscar insumo"
+        ],
+        "description": [
+          "Seleccione primero la entidad y el período de inventario físico.",
+          "Marque la casilla para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de transacciones a continuación."
+        ],
+        "column": {
+          "name": "Nombre del insumo",
+          "available_stock": "Existencias disponibles",
+          "last_update": "Última actualización del inventario físico: {{date}}",
+          "selection": "Selección",
+          "total_on_hand_stock": "Total de existencias actuales",
+          "remaining_stock": "Existencias restantes",
+          "mandatory": "Obligatorio"
+        }
+      },
+      "yes": "Sí",
+      "no": "No"
+    },
+    "trademark": {
+      "title": "Variante de producto",
+      "table": {
+        "search": "Buscar variante de producto",
+        "column": {
+          "name": "Nombre del insumo",
+          "so_info": "Datos del inventario",
+          "selection": "Selección",
+          "remaining_stock": "Existencias restantes"
+        }
+      }
+    },
+    "transaction": {
+      "title": "Tabla de inventario físico",
+      "action": {
+        "add_batch_quantity": "Cantidad por lote",
+        "update_batch_quantity": "Actualizar cantidad del lote",
+        "add_detail_quantity": "Detalle",
+        "update_detail_quantity": "Actualizar detalle"
+      },
+      "columns": {
+        "material_info": "Información del insumo",
+        "activity": "Actividad",
+        "expired_date": "Fecha de vencimiento",
+        "remaining_stock": "Existencias restantes en SMILE",
+        "stock_in_transit": "Existencias en tránsito",
+        "real_stock": "Existencias restantes reales",
+        "action": "Acción",
+        "batch": "Información del lote"
+      },
+      "description": {
+        "batch": {
+          "production_date": "Fecha de fabricación: {{value}}",
+          "manufacturer": "Fabricante: {{value}}",
+          "expired_date": "Fecha de vencimiento: {{value}}",
+          "code": "Número de lote: {{value}}"
+        },
+        "stock": {
+          "remaining_stock": "Existencias restantes en SMILE: {{value}}",
+          "real_stock": "Existencias restantes reales: {{value}}"
+        }
+      },
+      "placeholder": {
+        "add_material": "Agregar insumo",
+        "activity": "Seleccione actividad",
+        "batch": "Ingrese el número de lote",
+        "qty": "Ingrese cantidad"
+      },
+      "detail": {
+        "title": [
+          "Lote del insumo {{name}}",
+          "Detalle del insumo {{name}}"
+        ]
+      },
+      "validation": {
+        "qty_unit": "La cantidad debe ser múltiplo de {{amount}}",
+        "material": "No se seleccionaron insumos"
+      },
+      "drawer": {
+        "title": [
+          "Lista de lotes",
+          "Lista de detalles"
+        ],
+        "description": [
+          "Plantilla de producto",
+          "Variante de producto",
+          "Existencias disponibles"
+        ]
+      }
+    },
+    "new_batch": {
+      "title": [
+        "Agregar lote nuevo",
+        "Agregar detalle"
+      ],
+      "label": {
+        "activity": "Actividad",
+        "batch_code": "Número de lote",
+        "manufacturer": "Fabricante",
+        "production_date": "Fecha de fabricación",
+        "expired_date": "Fecha de vencimiento"
+      },
+      "placeholder": {
+        "activity": "Seleccione actividad",
+        "batch_code": "Ingrese el número de lote",
+        "manufacturer": "Seleccione fabricante"
+      },
+      "validation": {
+        "production_date": "La fecha de fabricación no puede ser posterior a hoy.",
+        "expired_date": "La fecha de vencimiento no puede ser anterior a hoy.",
+        "batch_code_alread_exist": "El número de lote ya existe.",
+        "activity_alread_exist": "No se puede agregar un lote nuevo con la misma actividad."
+      }
+    },
+    "reset": {
+      "description": "¿Desea eliminar todos los datos ingresados?"
+    },
+    "submit": {
+      "error": {
+        "no_material": "No hay artículos seleccionados."
+      },
+      "warning": {
+        "warning_item": "No hay artículos seleccionados. Verifique los insumos agregados y presione el botón Guardar del lote para guardar los cambios.",
+        "out_date": [
+          "¿Desea actualizar estos datos?",
+          "Ya se realizó el inventario físico de estos datos en este período."
+        ]
+      },
+      "success": {
+        "out_date": "Está realizando el inventario físico fuera de la fecha establecida por el Ministerio de Salud.",
+        "today": "Inventario físico guardado correctamente."
+      }
+    }
+  },
+  "modal_confirmation_stock": {
+    "desc_one": "Algunos artículos aún no se han completado",
+    "desc_two": "El sistema considerará que las existencias de estos artículos son 0. ¿Desea continuar?"
+  },
+  "cut_off_time": "Hora de corte de existencias"
+}

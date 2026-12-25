@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "निपटान निर्देश बनाएँ"
+  },
+  "section": {
+    "detail_form": {
+      "title": "निपटान विवरण"
+    },
+    "select_material": {
+      "title": "सामग्री",
+      "title_in_entity": "{{entity}} में सामग्री",
+      "instruction": "पहले निपटान विवरण पूरा करें।",
+      "description": "सामग्री चुनने के लिए चेकबॉक्स पर क्लिक करें। चुनी गई सामग्री नीचे निपटान तालिका में दिखाई देगी।"
+    },
+    "disposal_table": {
+      "title": "निपटान तालिका"
+    },
+    "batch_qty_drawer": {
+      "title": "बैच मात्रा"
+    },
+    "add_batch_qty": {
+      "title": "बैच मात्रा जोड़ें"
+    }
+  },
+  "table": {
+    "column": {
+      "activity": "गतिविधि",
+      "si_no": "क्रमांक",
+      "material_name": "सामग्री का नाम",
+      "material_info": "सामग्री जानकारी",
+      "stock_qty_on": "{{activity}} में स्टॉक",
+      "selection": "चयन",
+      "total_discard": "कुल डिस्कार्ड",
+      "quantity": "मात्रा",
+      "action": "कार्रवाई",
+      "batch_info": "बैच जानकारी",
+      "production_date": "उत्पादन तिथि",
+      "manufacturer": "निर्माता",
+      "expired_date": "एक्सपायरी तिथि",
+      "discard_from_internal": "आंतरिक डिस्कार्ड",
+      "disposal_instruction_qty_from_internal": "आंतरिक स्रोत से निपटान निर्देश मात्रा",
+      "discard_from_external": "बाहरी डिस्कार्ड",
+      "disposal_instruction_qty_from_external": "बाहरी स्रोत से निपटान निर्देश मात्रा"
+    }
+  },
+  "field": {
+    "discard_qty": {
+      "validation": {
+        "max_qty": "मात्रा अधिकतम वापसी से ज़्यादा नहीं हो सकती।"
+      }
+    },
+    "received_qty": {
+      "validation": {
+        "max_qty": "मात्रा अधिकतम वापसी से ज़्यादा नहीं हो सकती।"
+      }
+    },
+    "bast_no": {
+      "label": "हस्तांतरण रिपोर्ट नंबर",
+      "placeholder": "हस्तांतरण रिपोर्ट नंबर दर्ज करें"
+    },
+    "comment": {
+      "label": "टिप्पणी",
+      "placeholder": "कृपया टिप्पणी दर्ज करें..."
+    }
+  },
+  "form": {
+    "activity": {
+      "info": "केवल वे गतिविधियाँ दिखाई गई हैं जो इस संस्था में अभी सक्रिय हैं।"
+    },
+    "validation": {
+      "stock_at_least_one_qty": "कोई आइटम नहीं चुना गया है। कृपया जोड़ी गई सामग्री की समीक्षा करें और बदलाव सहेजने के लिए बैच पर सहेजें बटन दबाएँ।",
+      "qty_unit": "मात्रा {{amount}} के गुणज में होनी चाहिए।"
+    }
+  },
+  "button": {
+    "add_batch_quantity": "बैच मात्रा",
+    "add_quantity": "मात्रा",
+    "update_batch_quantity": "बैच मात्रा अपडेट करें",
+    "update_quantity": "मात्रा अपडेट करें",
+    "submit_confirmation": "सबमिट करें"
+  },
+  "api": {
+    "create_success": "निपटान निर्देश सफलतापूर्वक बनाया गया।"
+  }
+}

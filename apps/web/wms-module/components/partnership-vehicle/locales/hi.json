@@ -1,0 +1,56 @@
+{
+  "list": {
+    "list": "परिवहन वाहन",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "वाहन नंबर खोजें"
+      },
+      "healthcare_partner": {
+        "label": "स्वास्थ्य सुविधा साझेदार",
+        "placeholder": "स्वास्थ्य सुविधा साझेदार चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "vehicle_type ": "वाहन प्रकार",
+      "vehicle_number": "वाहन नंबर",
+      "capacity": "क्षमता (kg)",
+      "healthcare_consumer": "स्वास्थ्य सुविधा",
+      "action": "कार्रवाई"
+    },
+    "button": {
+      "add": "साझेदार वाहन जोड़ें"
+    }
+  },
+  "title": {
+    "partnership_vehicle": "परिवहन वाहन",
+    "list": "परिवहन वाहन सूची",
+    "create": "परिवहन वाहन बनाएँ",
+    "edit": "परिवहन वाहन संपादित करें"
+  },
+  "form": {
+    "healthcare_consumer": {
+      "label": "स्वास्थ्य सुविधा",
+      "placeholder": "स्वास्थ्य सुविधा चुनें"
+    },
+    "vehicle_number": {
+      "label": "वाहन नंबर",
+      "placeholder": "वाहन नंबर दर्ज करें",
+      "validation": {
+        "duplicate": "यह वाहन नंबर इस संस्था में पहले से मौजूद है।",
+        "invalid_format": "वाहन नंबर प्लेट का प्रारूप गलत है।"
+      }
+    },
+    "capacity": {
+      "label": "क्षमता (kg)",
+      "placeholder": "क्षमता (kg) दर्ज करें"
+    },
+    "vehicle_type": {
+      "label": "वाहन प्रकार",
+      "placeholder": "वाहन प्रकार दर्ज करें"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": {
+    "page": "स्टॉक बुक रिपोर्ट"
+  },
+  "action": {
+    "export": "एक्सपोर्ट",
+    "export_all": "सभी एक्सपोर्ट करें"
+  },
+  "form": {
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें",
+      "required": "गतिविधि आवश्यक है।"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें",
+      "required": "प्रांत आवश्यक है।"
+    },
+    "regency": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "health_facilities": {
+      "label": "स्वास्थ्य सुविधाएँ",
+      "placeholder": "स्वास्थ्य सुविधाएँ चुनें"
+    },
+    "period": {
+      "label": "अवधि",
+      "placeholder": "महीने और वर्ष की अवधि चुनें"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "meta": "SMILE | Total de descartes",
+  "title": "Total de descartes",
+  "filter": {
+    "label": {
+      "activity": "Actividad",
+      "material_type": "Tipo de insumo",
+      "material_hirearchy": "Plantilla de producto",
+      "expired_date": "Fecha de vencimiento",
+      "expired_from": "Vence desde",
+      "expired_to": "Vence hasta",
+      "entity": "Entidad",
+      "entity_tag": "Etiqueta de entidad",
+      "province": "Provincia",
+      "city": "Ciudad/distrito",
+      "primary_health_care": "Centro de salud (Puskesmas)",
+      "primary_vendor": "Proveedor principal"
+    },
+    "placeholder": {
+      "activity": "Buscar actividad",
+      "material_type": "Seleccione tipo de insumo",
+      "material": "Seleccione insumo",
+      "expired_date": "dd/mm/aaaa - dd/mm/aaaa",
+      "expired_from": "dd/mm/aaaa",
+      "expired_to": "dd/mm/aaaa",
+      "entity": "Buscar nombre de entidad",
+      "entity_tag": "Seleccione etiqueta de entidad",
+      "province": "Seleccione provincia",
+      "city": "Seleccione ciudad/distrito",
+      "primary_health_care": "Seleccione centro de salud",
+      "primary_vendor": "Seleccione proveedor principal",
+      "batch": "Seleccione lote"
+    },
+    "button": {
+      "close_all_filters": "Cerrar todos los filtros"
+    },
+    "value": {
+      "material_type": [
+        "Vacuna",
+        "Consumibles (BHP)"
+      ]
+    }
+  },
+  "table": {
+    "column": {
+      "si_no": "N.º",
+      "enitity_name": "Nombre de la entidad",
+      "stock_from_discard": "Descarte interno",
+      "stock_from_received": "Descarte externo",
+      "action": "Acción",
+      "updated_at": "Última actualización",
+      "activity_name": "Actividad",
+      "production_date": "Fecha de fabricación",
+      "expired_date": "Fecha de vencimiento",
+      "manufacture_name": "Nombre del fabricante"
+    },
+    "action": {
+      "detail": "Detalle",
+      "reason": "Ver motivo"
+    }
+  },
+  "modal": {
+    "batch_detail_title": "Ver detalle del lote",
+    "batch_disposal_history": "Historial de descartes",
+    "batch_total_shipment": "Total de envíos para destrucción",
+    "batch_total_self_disposal": "Total de destrucción propia"
+  },
+  "detail": {
+    "title": "Detalle del descarte",
+    "meta": "SMILE | Detalle del descarte",
+    "entity": {
+      "title": "Entidad",
+      "name": "Nombre de la entidad",
+      "address": "Dirección",
+      "updated_at": "Actualizado el"
+    },
+    "material": {
+      "title": "Insumo",
+      "active_ingredient": "Plantilla de producto",
+      "total_stock_disposal": "Total de descartes",
+      "stock_from_discard_transaction": "Descarte interno",
+      "stock_from_received_disposal": "Descarte externo",
+      "stock_from_discard": "Descarte interno",
+      "stock_from_received": "Descarte externo"
+    },
+    "trademark": {
+      "title": "Variante de producto",
+      "table": {
+        "column": {
+          "sl_no": "N.º",
+          "material": "Insumo",
+          "stock_from_discard": "Descarte interno",
+          "stock_from_received": "Descarte externo",
+          "updated_at": "Actualizado el",
+          "action": "Acción",
+          "batch_info": "Información del lote"
+        },
+        "action": {
+          "view_detail": "Ver detalle"
+        }
+      }
+    }
+  }
+}

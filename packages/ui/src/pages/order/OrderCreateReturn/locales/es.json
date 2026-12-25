@@ -1,0 +1,165 @@
+{
+  "title": {
+    "form": "Detalle del pedido",
+    "list": "Tabla de pedidos",
+    "material_in": "Insumos en",
+    "meta": "Formulario de pedido",
+    "create": "Crear devolución",
+    "new_return": "Devolución"
+  },
+  "form": {
+    "customer_id": {
+      "label": "Destinatario",
+      "placeholder": "Seleccione destinatario"
+    },
+    "activity_id": {
+      "label": "Seleccione actividad",
+      "placeholder": "Seleccione actividad",
+      "activity_entity_relation_info": "Solo se muestran las actividades que siguen activas en esta entidad"
+    },
+    "vendor_id": {
+      "label": "Proveedor",
+      "placeholder": "Seleccione proveedor"
+    },
+    "required_date": {
+      "label": "Fecha de devolución",
+      "placeholder": "Seleccione fecha"
+    },
+    "order_comment": {
+      "label": "Comentario",
+      "placeholder": "Ingrese un comentario"
+    },
+    "search": {
+      "placeholder": "Buscar insumo"
+    }
+  },
+  "material_table": {
+    "click_to_select": "Haga clic en la casilla para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de devolución de abajo",
+    "complete_detail_transaction": "Complete primero los detalles de la transacción"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "Actividad: {{activity}}",
+        "material_info": "Información del insumo",
+        "stock_info": {
+          "label": "Info. de existencias",
+          "stock_on_hand": "Existencias actuales: {{stock_on_hand}}",
+          "available_stock": "Existencias disponibles: {{available_stock}}",
+          "min": "mín.: {{value}}",
+          "max": "máx.: {{value}}"
+        },
+        "quantity": {
+          "label": "Cantidad",
+          "button": {
+            "batch": {
+              "qty": "Cantidad por lote",
+              "update": "Actualizar lote"
+            },
+            "non_batch": {
+              "qty": "Cantidad",
+              "update": "Actualizar cantidad"
+            }
+          },
+          "recommendation": "Recomendado {{value}}",
+          "input": "Ingrese la cantidad recomendada",
+          "error": {
+            "zero": "La cantidad debe ser mayor que 0",
+            "multiply": "La cantidad debe ser múltiplo de {{value}}",
+            "required": "La cantidad es obligatoria"
+          },
+          "detail": {
+            "batch_code": "Número de lote: {{ code }}",
+            "expired_date": "Fecha de vencimiento: {{ date }}",
+            "stock_from_activity": "Existencias de la actividad: {{ activity }}",
+            "qty": "Cant.: {{ value }}"
+          }
+        },
+        "add_material": "Agregar insumo",
+        "reason": {
+          "placeholder": "Seleccione motivo"
+        },
+        "other_reason": {
+          "placeholder": "Ingrese motivo"
+        },
+        "action": {
+          "label": "Acción",
+          "remove": "Quitar"
+        }
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "Nombre del insumo",
+        "available_stock": "Total de existencias disponibles",
+        "stock_on_activity": "Existencias en {{activity_name}}",
+        "selection": "Selección"
+      }
+    }
+  },
+  "button": {
+    "send": "Enviar",
+    "reset": "Restablecer"
+  },
+  "modal": {
+    "companion": {
+      "title": "¿Hacer el pedido sin insumos complementarios?",
+      "description": "Al hacer clic en Sí, usted reconoce que pide este insumo sin los siguientes insumos complementarios. ¿Desea continuar?",
+      "button": {
+        "order": "Sí, continuar con el pedido"
+      }
+    },
+    "reset": {
+      "title": "Confirmación",
+      "description": "¿Desea eliminar todos los datos ingresados?"
+    },
+    "save": {
+      "title": "Confirmación",
+      "description": "¿Desea guardar estos datos?"
+    }
+  },
+  "drawer": {
+    "header": "Lista de lotes",
+    "stock_on_hand": "Existencias actuales",
+    "available_stock": "Existencias disponibles",
+    "take_stock_from_other_activities": {
+      "label": "Tomar existencias de otras actividades:",
+      "placeholder": "Seleccione actividad"
+    },
+    "table": {
+      "valid_material": "Lote del insumo",
+      "expired_material": "Lote de insumo vencido",
+      "column": {
+        "batch_info": {
+          "label": "Información del lote",
+          "production_date": "Fecha de fabricación: {{date}}",
+          "manufacturer": "Fabricante: {{manufacturer}}",
+          "expired_date": "Fecha de vencimiento:"
+        },
+        "stock_info": {
+          "label": "Info. de existencias",
+          "stock_on_hand": "Existencias actuales: {{value}}",
+          "available_stock": "Existencias disponibles: {{value}}",
+          "allocated": "Asignado: {{value}}"
+        },
+        "activity": {
+          "label": "Actividad"
+        },
+        "quantity": {
+          "label": "Cantidad",
+          "placeholder": "Ingrese cantidad",
+          "validation": {
+            "max": "No se puede ingresar una cantidad mayor que las existencias disponibles",
+            "multiply": "La cantidad debe ser múltiplo de {{value}}"
+          }
+        },
+        "material_status": {
+          "label": "Estado del insumo",
+          "placeholder": "Seleccione estado"
+        }
+      },
+      "validation": "No hay ningún artículo seleccionado. Revise los insumos agregados y presione el botón Guardar del lote para guardar los cambios.",
+      "empty": "Esta lista está vacía. Tome existencias de otras actividades."
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "list": {
+    "list": "Gestión de equipos de fabricantes",
+    "tab": {
+      "list": "Lista de entidades",
+      "create": "Agregar entidad"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar modelo de equipo"
+      },
+      "asset_type": {
+        "label": "Tipo de equipo",
+        "placeholder": "Seleccione tipo de equipo"
+      },
+      "manufacture": {
+        "label": "Fabricante",
+        "placeholder": "Seleccione fabricante"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "asset_type": "Tipo de equipo",
+      "manufacture": "Fabricante",
+      "asset_model": "Modelo de equipo",
+      "description": "Descripción",
+      "updated_at": "Actualizado el",
+      "updated_by": "Actualizado por",
+      "action": "Acción"
+    },
+    "options": {
+      "tag": "Seleccione etiqueta",
+      "type": "Seleccione tipo"
+    },
+    "action": {
+      "activate": {
+        "title": "Activar"
+      },
+      "deactivate": {
+        "title": "Desactivar"
+      }
+    },
+    "button": {
+      "add": "Agregar equipo de fabricante"
+    }
+  },
+  "title": {
+    "manufacture": "Equipo de fabricante",
+    "list": "Lista de equipos de fabricantes",
+    "create": "Equipo de fabricante",
+    "edit": "Editar equipo de fabricante"
+  },
+  "detail": {
+    "title": "Detalle de la característica de residuo",
+    "waste_code": "Código de residuo",
+    "waste_characteristic": "Característica de residuo",
+    "waste_bag_color": "Color de la bolsa de residuos",
+    "use_cold_storage": "Usar almacenamiento en frío",
+    "cold_storage_max_processing": "Duración máx. del almacenamiento en frío",
+    "temporary_storage_min_processing": "Duración mín. del almacenamiento temporal",
+    "temporary_storage_max_processing": "Duración máx. del almacenamiento temporal",
+    "internal_treatment": "Tratamiento interno",
+    "third_party_treatment": "Tratamiento por terceros",
+    "vehicle_type": "Tipo de vehículo",
+    "storage_rule": "Regla de almacenamiento",
+    "created_at": "Creado el",
+    "created_by": "Creado por",
+    "updated_at": "Actualizado el",
+    "updated_by": "Actualizado por"
+  },
+  "action": {
+    "activate": {
+      "button": "Activar",
+      "confirmation": "¿Desea activar este producto?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "confirmation": "¿Desea desactivar este producto?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Plantilla de producto",
+    "trademark": "Variante de producto",
+    "non_hierarchy": "Sin jerarquía"
+  },
+  "form": {
+    "asset_type": {
+      "label": "Tipo de equipo",
+      "placeholder": "Seleccione tipo de equipo",
+      "validation": {
+        "required": "El tipo de equipo es obligatorio"
+      }
+    },
+    "manufacture": {
+      "label": "Nombre del fabricante",
+      "placeholder": "Seleccione nombre del fabricante",
+      "validation": {
+        "required": "El campo Fabricante es obligatorio."
+      },
+      "description": "Puede seleccionar un fabricante existente o crear uno nuevo. Primero escriba el nombre de la empresa. Si no se encuentra, aparecerá la opción Crear «nombre escrito»."
+    },
+    "model": {
+      "label": "Modelo",
+      "placeholder": "Ingrese modelo"
+    },
+    "description": {
+      "label": "Descripción",
+      "placeholder": "Ingrese descripción"
+    }
+  },
+  "scroll_list": {
+    "title": "Insumo",
+    "description": "Seleccione primero la entidad y el tipo de transacción.",
+    "column": {
+      "material_name": "Nombre del insumo",
+      "available_stock": "Existencias disponibles",
+      "current_stock": "Existencias actuales"
+    }
+  }
+}

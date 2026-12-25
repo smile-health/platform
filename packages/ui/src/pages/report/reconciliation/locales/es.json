@@ -1,0 +1,51 @@
+{
+  "title": {
+    "page": "Actividad de conciliación",
+    "tab": {
+      "all": "Todos",
+      "entity": "Por entidad"
+    },
+    "chart": "Informe de actividad de conciliación",
+    "yLabel": "Total de actividades",
+    "xLabel": "Mes"
+  },
+  "export": "Exportar",
+  "export_as": "Exportar como {{type}}",
+  "form": {
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "period": {
+      "label": "Período",
+      "placeholder": "Seleccione período de mes y año"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "created_data": {
+      "label": "Fecha de creación",
+      "placeholder": "Seleccione fecha de creación"
+    }
+  },
+  "columns": {
+    "entity": "Entidad",
+    "frequency": {
+      "total": "Frecuencia total",
+      "average": "Frecuencia promedio"
+    }
+  }
+}

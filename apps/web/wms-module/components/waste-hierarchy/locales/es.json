@@ -1,0 +1,129 @@
+{
+  "list": {
+    "list": "Jerarquía de residuos",
+    "tab": {
+      "waste_type": "Tipo de residuo",
+      "waste_group": "Grupo de residuo",
+      "waste_characteristic": "Característica de residuo"
+    },
+    "filter": {
+      "waste_type": {
+        "search": {
+          "label": "Buscar",
+          "placeholder": "Buscar tipo de residuo"
+        },
+        "waste_type": {
+          "label": "Tipo de residuo",
+          "placeholder": "Seleccione tipo de residuo"
+        }
+      },
+      "waste_group": {
+        "search": {
+          "label": "Buscar",
+          "placeholder": "Buscar grupo de residuo"
+        },
+        "waste_group": {
+          "label": "Grupo de residuo",
+          "placeholder": "Seleccione grupo de residuo"
+        }
+      },
+      "waste_characteristic": {
+        "search": {
+          "label": "Buscar",
+          "placeholder": "Buscar característica de residuo"
+        }
+      },
+      "is_active": {
+        "label": "Estado",
+        "placeholder": "Seleccione estado"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "waste_type": "Tipo de residuo",
+      "waste_group": "Grupo de residuo",
+      "waste_characteristic": "Característica de residuo",
+      "residue": "Remanente",
+      "description": "Descripción",
+      "status": "Estado",
+      "updated_at": "Actualizado el",
+      "updated_by": "Actualizado por",
+      "action": "Acción",
+      "is_active": {
+        "0": "Inactivo",
+        "1": "Activo"
+      }
+    },
+    "action": {
+      "activate": {
+        "title": "Activar"
+      },
+      "deactivate": {
+        "title": "Desactivar"
+      }
+    },
+    "button": {
+      "add_waste_type": "Agregar tipo de residuo",
+      "add_waste_group": "Agregar grupo de residuo",
+      "add_waste_characteristic": "Agregar característica de residuo"
+    }
+  },
+  "title": {
+    "waste_type": "Tipo de residuo",
+    "waste_group": "Grupo de residuo",
+    "waste_characteristic": "Característica de residuo",
+    "list_waste_type": "Lista de tipos de residuo",
+    "list_waste_group": "Lista de grupos de residuo",
+    "list_waste_characteristic": "Lista de características de residuo",
+    "create_waste_type": "Tipo de residuo",
+    "create_waste_group": "Grupo de residuo",
+    "create_waste_characteristic": "Característica de residuo",
+    "explain_waste_classification": "Explicación de la clasificación de residuos"
+  },
+  "action": {
+    "activate": {
+      "button": "Activar",
+      "confirmation": "¿Desea activar este producto?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "confirmation": "¿Desea desactivar este producto?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Plantilla de producto",
+    "trademark": "Variante de producto",
+    "non_hierarchy": "Sin jerarquía"
+  },
+  "form": {
+    "waste_group": {
+      "label": "Grupo de residuo",
+      "placeholder": "Ingrese grupo de residuo",
+      "placeholder_select": "Seleccione grupo de residuo"
+    },
+    "waste_type": {
+      "label": "Tipo de residuo",
+      "placeholder": "Ingrese tipo de residuo",
+      "placeholder_select": "Seleccione tipo de residuo"
+    },
+    "waste_characteristic": {
+      "label": "Característica de residuo",
+      "placeholder": "Ingrese característica de residuo"
+    },
+    "status": {
+      "label": "Estado",
+      "active": "Activo",
+      "non_active": "Inactivo"
+    },
+    "description": {
+      "label": "Descripción",
+      "placeholder": "Ingrese descripción"
+    }
+  },
+  "information": {
+    "title": "Jerarquía de residuos",
+    "description": "La jerarquía de residuos clasifica, registra, monitorea y gestiona los datos de residuos según su tipo, grupo y características."
+  }
+}

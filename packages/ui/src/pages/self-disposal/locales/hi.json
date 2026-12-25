@@ -1,0 +1,161 @@
+{
+  "title": "स्व-निपटान",
+  "create_title": "स्व-निपटान बनाएँ",
+  "tab": {
+    "list": "स्व-निपटान सूची",
+    "create": "नया बनाएँ"
+  },
+  "filter": {
+    "all_placeholder": "सभी",
+    "activity": "गतिविधि",
+    "material_type": "सामग्री प्रकार",
+    "material_hirearchy": "उत्पाद टेम्पलेट",
+    "transaction_type": "लेनदेन प्रकार",
+    "transaction_reason": "लेनदेन का कारण",
+    "created_from": "बनाने की तिथि से",
+    "created_to": "बनाने की तिथि तक",
+    "created_at": "बनाने का समय",
+    "entity_tag": "संस्था टैग",
+    "primary_vendor": "मुख्य आपूर्तिकर्ता",
+    "province": "प्रांत",
+    "city": "ज़िला/शहर",
+    "primary_health_care": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+    "flow": "निपटान विधि",
+    "search": "खोजें",
+    "reason": "कारण"
+  },
+  "placeholder": {
+    "activity": "गतिविधि खोजें",
+    "material_type": "सामग्री प्रकार खोजें",
+    "material": "सामग्री का नाम खोजें",
+    "entity": "संस्था का नाम खोजें",
+    "entity_tag": "संस्था टैग चुनें",
+    "province": "प्रांत चुनें",
+    "city": "ज़िला/शहर चुनें",
+    "primary_health_care": "सामुदायिक स्वास्थ्य केंद्र चुनें",
+    "primary_vendor": "मुख्य आपूर्तिकर्ता चुनें",
+    "reason": "कारण चुनें",
+    "flow": "निपटान विधि चुनें"
+  },
+  "table": {
+    "entity": "संस्था",
+    "activity": "गतिविधि",
+    "material_info": "सामग्री जानकारी",
+    "transaction_reason": "लेनदेन का कारण",
+    "opening_stock": "प्रारंभिक स्टॉक (खुराक/नग)",
+    "operation": "कार्रवाई",
+    "self_disposal_info": "स्व-निपटान जानकारी",
+    "disposal_number": "निपटान नंबर",
+    "quantity": "मात्रा (खुराक/नग)",
+    "self_disposal_qty": "स्व-निपटान मात्रा (खुराक/नग)",
+    "disposal_method": "निपटान विधि",
+    "closing_stock": "अंतिम स्टॉक (खुराक/नग)",
+    "created_at": "बनाने का समय",
+    "created_by": "बनाने वाला",
+    "device_type": "डिवाइस प्रकार",
+    "batch_of": "संबंधित बैच",
+    "detail_of": "संबंधित विवरण",
+    "take_activity_from": "इस गतिविधि से लिया गया",
+    "batch_id": "बैच ID",
+    "production_date": "उत्पादन तिथि (dd/mm/yyyy)",
+    "manufacturer": "निर्माता",
+    "expired_date": "एक्सपायरी तिथि (dd/mm/yyyy)",
+    "description": "नोट",
+    "disposal_report_number": "निपटान रिपोर्ट नंबर",
+    "comment": "टिप्पणी",
+    "see_batch": "बैच देखें",
+    "close": "बंद करें"
+  },
+  "material_type": {
+    "vaccine": "वैक्सीन",
+    "logistic_bhp": "उपभोज्य सामग्री (BHP)"
+  },
+  "order_status": {
+    "shipped": "भेजा गया",
+    "fulfilled": "पूर्ण",
+    "cancelled": "रद्द",
+    "not_yet_received": "अभी प्राप्त नहीं"
+  },
+  "to": "तक",
+  "from": "से",
+  "mobile_phone": "मोबाइल फ़ोन",
+  "web": "वेब",
+  "create": {
+    "disposal_detail": "निपटान विवरण",
+    "entity": {
+      "label": "संस्था",
+      "placeholder": "संस्था चुनें"
+    },
+    "activity": {
+      "label": "गतिविधि चुनें",
+      "placeholder": "गतिविधि चुनें",
+      "note": "केवल वे गतिविधियाँ दिखाई गई हैं जो इस संस्था में अभी सक्रिय हैं।"
+    },
+    "flow": {
+      "label": "निपटान विधि",
+      "placeholder": "निपटान विधि चुनें"
+    },
+    "title_material_select": "{{entity_name}} में सामग्री",
+    "caption_choose_material": "सामग्री चुनने के लिए तालिका के कॉलम पर क्लिक करें।",
+    "search_material": "सामग्री खोजें",
+    "material_table": {
+      "material_name": "सामग्री का नाम",
+      "stock_of_disposal": "{{value}} में स्टॉक"
+    },
+    "disposal_table": {
+      "material_info": "सामग्री जानकारी",
+      "title": "निपटान तालिका",
+      "activity": "गतिविधि",
+      "stock_of_disposal": "कुल डिस्कार्ड",
+      "quantity": "मात्रा",
+      "action": "कार्रवाई"
+    },
+    "disposal_batch_table": {
+      "title": "मात्रा",
+      "title_batch": "बैच मात्रा",
+      "batch_info": "बैच जानकारी",
+      "batch_id": "बैच ID",
+      "production_date": "उत्पादन तिथि",
+      "manufacturer": "निर्माता",
+      "expired_date": "एक्सपायरी तिथि",
+      "stock_from_discard": "आंतरिक डिस्कार्ड",
+      "qty_stock_from_discard": "आंतरिक स्रोत से स्व-निपटान मात्रा",
+      "quantity": "मात्रा",
+      "stock_from_received": "बाहरी डिस्कार्ड",
+      "qty_stock_from_received": "बाहरी स्रोत से स्व-निपटान मात्रा",
+      "take_from_another_activity": "अन्य गतिविधि से लें",
+      "enter_qty": "मात्रा दर्ज करें"
+    },
+    "validation": {
+      "material_items": "कोई आइटम नहीं चुना गया है। कृपया जोड़ी गई सामग्री की समीक्षा करें और बदलाव सहेजने के लिए बैच पर सहेजें बटन दबाएँ।",
+      "quantity_must_multiply": "मात्रा {{number}} के गुणज में होनी चाहिए।",
+      "required_materials": "अभी तक कोई सामग्री नहीं जोड़ी गई है।",
+      "max_qty": "मात्रा उपलब्ध स्टॉक से अधिक नहीं हो सकती।",
+      "min_qty": "मात्रा 0 से अधिक होनी चाहिए।"
+    },
+    "warning_changes": [
+      "क्या आप इसे हटाना चाहते हैं?",
+      "इस सामग्री में दर्ज की गई सारी जानकारी मिट जाएगी।"
+    ],
+    "comment": "टिप्पणी",
+    "placeholder_comment": "कृपया टिप्पणी दर्ज करें...",
+    "disposal_report_number": "निपटान रिपोर्ट नंबर",
+    "placeholder_disposal_report_number": "निपटान रिपोर्ट नंबर दर्ज करें",
+    "send": "भेजें",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "add": "जोड़ें",
+    "action": {
+      "add_batch_quantity": "बैच मात्रा",
+      "update_batch_quantity": "बैच मात्रा अपडेट करें",
+      "add_detail_quantity": "विवरण",
+      "update_detail_quantity": "विवरण अपडेट करें"
+    }
+  },
+  "reset": {
+    "description": "क्या आप भरा हुआ सारा डेटा हटाना चाहते हैं?"
+  },
+  "toast": {
+    "create_success": "स्व-निपटान सफलतापूर्वक बनाया गया।"
+  }
+}

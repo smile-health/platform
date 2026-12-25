@@ -1,0 +1,54 @@
+{
+  "title": "Panel de compromiso anual vs. ejecución",
+  "information": {
+    "title": "Compromiso anual vs. ejecución",
+    "description": "Compromiso y ejecución permite monitorear el cumplimiento cuantitativo de los compromisos de asignación y de reserva de insumos que el Ministerio de Salud establece para cada provincia durante el año fiscal."
+  },
+  "filter": {
+    "label": {
+      "year": "Año",
+      "material_type": "Tipo de insumo",
+      "material": "Insumo",
+      "contract_number": "Número de contrato"
+    },
+    "placeholder": {
+      "year": "Seleccione año",
+      "material_type": "Seleccione tipo de insumo",
+      "material": "Seleccione insumo",
+      "contract_number": "Seleccione número de contrato"
+    },
+    "default_value": {
+      "vaccine": "Vacuna"
+    }
+  },
+  "box_title": {
+    "total_annual_needs": "Total de necesidades anuales",
+    "total_annual_commitment": "Total del compromiso anual",
+    "annual_requirements_and_remaining_stock": "Necesidades anuales y existencias restantes",
+    "annual_commitment_vs_realization_national": "Compromiso anual vs. ejecución - Nivel nacional",
+    "realization_and_target": "Ejecución y meta",
+    "annual_commitment_vs_realization_province": "Compromiso anual vs. ejecución - Nivel provincial"
+  },
+  "box_description": {
+    "total_annual_needs": "Total de insumos necesarios según los datos de la planificación anual, teniendo en cuenta la población objetivo, las dosis por persona, la meta de cobertura y el índice de uso.",
+    "total_annual_commitment": "Compromiso total de todos los contratos con proveedores de insumos del año seleccionado. Es la suma de la asignación y la reserva especificadas en los contratos.",
+    "annual_requirements_and_remaining_stock": "Muestra el avance general del abastecimiento de insumos según las necesidades totales, las existencias actuales y el consumo.",
+    "annual_commitment_vs_realization_national": "Muestra el avance general de la ejecución de la adquisición de insumos, por asignación y reserva, según los valores de compromiso indicados en los contratos. Los valores de compromiso para la adquisición de insumos se basan en los contratos anuales aprobados y se muestran por asignación y reserva. El cumplimiento/ejecución es el valor de compromiso de los contratos que ya se ha entregado. El valor aún no entregado es la diferencia entre el valor de compromiso indicado en el contrato y el valor de compromiso ya ejecutado.",
+    "realization_and_target": "Muestra el avance general de la ejecución de la adquisición de insumos, por asignación ya entregada y reserva ya entregada. El compromiso aún no entregado corresponde a la asignación del contrato que todavía no se ha entregado.",
+    "annual_commitment_vs_realization_province": "Muestra el avance de la ejecución de la adquisición de insumos, por asignación y reserva, según los valores de compromiso indicados en los contratos de cada provincia."
+  },
+  "label": {
+    "last_updated": "Última actualización",
+    "regency_city": "Ciudad/distrito",
+    "stage": "Etapa"
+  },
+  "columns": {
+    "province": "Provincia",
+    "total_commitment": "Compromiso total",
+    "central_buffer_receipt": "Recepción de reserva central",
+    "allocation_shipped": "Asignación enviada",
+    "allocation_not_shipped_yet": "Asignación no enviada",
+    "total_needs": "Total de necesidades",
+    "no": "N.º"
+  }
+}

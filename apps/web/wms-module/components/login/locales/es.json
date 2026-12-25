@@ -1,0 +1,13 @@
+{
+  "policy": "Política de privacidad",
+  "password": "Contraseña",
+  "forgot": "¿Olvidó su contraseña?",
+  "login": "Iniciar sesión",
+  "help": "¿Necesita ayuda?",
+  "processing": "Procesando",
+  "about": "Acerca de",
+  "success_login": "Sesión iniciada correctamente. Redirigiendo a la página de inicio",
+  "invalid_login": "El nombre de usuario o la contraseña no son válidos.",
+  "success_logout": "Sesión cerrada correctamente. Gracias por su visita",
+  "success_back_to_smile": "Redirigiendo a la página de inicio de SMILE"
+}

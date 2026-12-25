@@ -1,0 +1,129 @@
+{
+  "list": {
+    "list": "अपशिष्ट पदानुक्रम",
+    "tab": {
+      "waste_type": "अपशिष्ट प्रकार",
+      "waste_group": "अपशिष्ट समूह",
+      "waste_characteristic": "अपशिष्ट विशेषता"
+    },
+    "filter": {
+      "waste_type": {
+        "search": {
+          "label": "खोजें",
+          "placeholder": "अपशिष्ट प्रकार खोजें"
+        },
+        "waste_type": {
+          "label": "अपशिष्ट प्रकार",
+          "placeholder": "अपशिष्ट प्रकार चुनें"
+        }
+      },
+      "waste_group": {
+        "search": {
+          "label": "खोजें",
+          "placeholder": "अपशिष्ट समूह खोजें"
+        },
+        "waste_group": {
+          "label": "अपशिष्ट समूह",
+          "placeholder": "अपशिष्ट समूह चुनें"
+        }
+      },
+      "waste_characteristic": {
+        "search": {
+          "label": "खोजें",
+          "placeholder": "अपशिष्ट विशेषता खोजें"
+        }
+      },
+      "is_active": {
+        "label": "स्थिति",
+        "placeholder": "स्थिति चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "waste_type": "अपशिष्ट प्रकार",
+      "waste_group": "अपशिष्ट समूह",
+      "waste_characteristic": "अपशिष्ट विशेषता",
+      "residue": "अवशेष",
+      "description": "विवरण",
+      "status": "स्थिति",
+      "updated_at": "अपडेट का समय",
+      "updated_by": "अपडेट करने वाला",
+      "action": "कार्रवाई",
+      "is_active": {
+        "0": "निष्क्रिय",
+        "1": "सक्रिय"
+      }
+    },
+    "action": {
+      "activate": {
+        "title": "सक्रिय करें"
+      },
+      "deactivate": {
+        "title": "निष्क्रिय करें"
+      }
+    },
+    "button": {
+      "add_waste_type": "अपशिष्ट प्रकार जोड़ें",
+      "add_waste_group": "अपशिष्ट समूह जोड़ें",
+      "add_waste_characteristic": "अपशिष्ट विशेषता जोड़ें"
+    }
+  },
+  "title": {
+    "waste_type": "अपशिष्ट प्रकार",
+    "waste_group": "अपशिष्ट समूह",
+    "waste_characteristic": "अपशिष्ट विशेषता",
+    "list_waste_type": "अपशिष्ट प्रकार सूची",
+    "list_waste_group": "अपशिष्ट समूह सूची",
+    "list_waste_characteristic": "अपशिष्ट विशेषता सूची",
+    "create_waste_type": "अपशिष्ट प्रकार",
+    "create_waste_group": "अपशिष्ट समूह",
+    "create_waste_characteristic": "अपशिष्ट विशेषता",
+    "explain_waste_classification": "अपशिष्ट वर्गीकरण की जानकारी"
+  },
+  "action": {
+    "activate": {
+      "button": "सक्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "button": "निष्क्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद निष्क्रिय करना चाहते हैं?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "उत्पाद टेम्पलेट",
+    "trademark": "उत्पाद वैरिएंट",
+    "non_hierarchy": "पदानुक्रम रहित"
+  },
+  "form": {
+    "waste_group": {
+      "label": "अपशिष्ट समूह",
+      "placeholder": "अपशिष्ट समूह दर्ज करें",
+      "placeholder_select": "अपशिष्ट समूह चुनें"
+    },
+    "waste_type": {
+      "label": "अपशिष्ट प्रकार",
+      "placeholder": "अपशिष्ट प्रकार दर्ज करें",
+      "placeholder_select": "अपशिष्ट प्रकार चुनें"
+    },
+    "waste_characteristic": {
+      "label": "अपशिष्ट विशेषता",
+      "placeholder": "अपशिष्ट विशेषता दर्ज करें"
+    },
+    "status": {
+      "label": "स्थिति",
+      "active": "सक्रिय",
+      "non_active": "निष्क्रिय"
+    },
+    "description": {
+      "label": "विवरण",
+      "placeholder": "विवरण दर्ज करें"
+    }
+  },
+  "information": {
+    "title": "अपशिष्ट पदानुक्रम",
+    "description": "अपशिष्ट पदानुक्रम प्रकार, समूह और विशेषता के आधार पर अपशिष्ट डेटा का वर्गीकरण, रिकॉर्ड, निगरानी और प्रबंधन करता है।"
+  }
+}

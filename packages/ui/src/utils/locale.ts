@@ -3,7 +3,7 @@
  * terjemahannya sudah lengkap (lihat docs/i18n/menambah-bahasa.md); tipe
  * `LanguageCode` membuat kamus yang belum diisi gagal di type-check.
  */
-export const LANGUAGE_CODES = ['id', 'en', 'ar', 'ru', 'zh', 'ja', 'fr', 'sw'] as const
+export const LANGUAGE_CODES = ['id', 'en', 'ar', 'ru', 'zh', 'ja', 'fr', 'sw', 'es', 'hi'] as const
 export type LanguageCode = (typeof LANGUAGE_CODES)[number]
 
 const baseLanguage = (language?: string | null) =>

@@ -1,0 +1,9 @@
+{
+  "title": "Descargar informe",
+  "last_updated": "Última actualización",
+  "download": "Descargar archivo",
+  "empty": {
+    "title": "Archivo no disponible",
+    "description": "No hay archivos disponibles para descargar en este momento. Si cree que se trata de un error, comuníquese con el administrador."
+  }
+}

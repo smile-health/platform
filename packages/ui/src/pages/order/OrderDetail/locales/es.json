@@ -1,0 +1,410 @@
+{
+  "title": {
+    "request": "Detalle del pedido",
+    "distribution": "Detalle de la distribución",
+    "return": "Detalle de la devolución",
+    "central_distribution": "Detalle de la distribución central",
+    "relocation": "Detalle del pedido de reubicación",
+    "allocate_request": "Asignar pedido",
+    "allocate_relocation": "Asignar reubicación",
+    "receive_order": "Recibir pedido",
+    "receive_distribution": "Recibir distribución",
+    "receive_return": "Recibir devolución",
+    "receive_central_distribution": "Recibir distribución central",
+    "receive_relocation": "Recibir reubicación"
+  },
+  "order_status": {
+    "title": "Estado del pedido"
+  },
+  "customer": {
+    "title": "Destinatario"
+  },
+  "vendor": {
+    "title": "Proveedor"
+  },
+  "details": {
+    "title": "Detalles"
+  },
+  "item": {
+    "title": "Artículo"
+  },
+  "comment": {
+    "title": "Comentario"
+  },
+  "history": {
+    "title": "Historial del pedido"
+  },
+  "modal": {
+    "hierarchy": {
+      "button": {
+        "show": "Mostrar cantidad por lote",
+        "hide": "Ocultar cantidad por lote"
+      }
+    },
+    "add_item": {
+      "title": "Agregar artículo",
+      "empty_data_title": "No hay datos disponibles",
+      "empty_data_desc": "Esta lista está vacía. Seleccione primero un insumo."
+    },
+    "edit_item": {
+      "title": "Editar artículo"
+    },
+    "cancel_order": {
+      "title": "Cancelar pedido"
+    },
+    "validate_order": {
+      "title": "Validar pedido"
+    },
+    "confirm_order": {
+      "title": "Confirmar pedido",
+      "trademark_popup": {
+        "title": "Variante de producto",
+        "button": {
+          "save": "Guardar"
+        }
+      },
+      "product_template": "Plantilla de producto"
+    },
+    "cancel_confirmation": {
+      "title": "Cancelar confirmación",
+      "description": "Continúe para cancelar la confirmación y devolver el pedido a pendiente.",
+      "submit_button": "Sí, cancelar la confirmación"
+    },
+    "allocate": {
+      "title_batch": "Agregar cantidad por lote",
+      "title_non_batch": "Agregar cantidad",
+      "add_stock_from_other_activity": "Tomar existencias de otras actividades"
+    },
+    "quantity_detail": {
+      "title": "Detalle de cantidad",
+      "title_hierarchy": "Detalle de cantidad de la variante de producto"
+    },
+    "ship_order": {
+      "title": "Enviar pedido"
+    },
+    "order_history_detail": {
+      "title": "Detalle del historial del pedido"
+    },
+    "input_qty": "Ingrese cantidad"
+  },
+  "drawer": {
+    "hierarchy": {
+      "allocate": {
+        "button": {
+          "add_trademark": "Variante de producto"
+        }
+      }
+    },
+    "validate_order": {
+      "title": "Validar pedido"
+    },
+    "confirm_order": {
+      "title": "Confirmar pedido"
+    },
+    "allocate": {
+      "title": "Asignar pedido"
+    },
+    "batch_list": {
+      "title": "Variante de producto"
+    }
+  },
+  "info": {
+    "receive": "Si la cantidad de artículos y el número de lote no coinciden, no haga clic en Recibir y repórtelo a la mesa de ayuda"
+  },
+  "data": {
+    "customer_name": "Nombre del destinatario",
+    "address": "Dirección",
+    "required_by_date": "Fecha requerida",
+    "vendor_name": "Nombre del proveedor",
+    "delivery_number": "Número de entrega (DO)",
+    "do_number": "Número de entrega (DO)",
+    "request_number": "Número de pedido",
+    "distribution_number": "Número de distribución",
+    "return_number": "Número de devolución",
+    "central_distribution_number": "Número de distribución central",
+    "relocation_number": "Número de pedido de reubicación",
+    "activity": "Actividad",
+    "stock_from_activity": "Existencias de la actividad",
+    "delivery_type": "Tipo de entrega",
+    "contract_number": "Número de contrato",
+    "created_by": "Creado por",
+    "created_at": "Creado el",
+    "release_date": "Fecha de emisión",
+    "actual_shipment_date": "Fecha real de envío",
+    "actual_receipt_date": "Fecha real de recepción",
+    "submit_comment": "Enviar comentario",
+    "status_at_posting": "Estado al publicar",
+    "batch_code": "Número de lote",
+    "expired_date": "Fecha de vencimiento",
+    "service_type": "Tipo de servicio",
+    "quantity": "Cantidad"
+  },
+  "button": {
+    "letter_report": "Carta de pedido",
+    "var_report": "Informe de recepción",
+    "batch_note": "Nota de asignación",
+    "sbbk": "Nota de entrega",
+    "confirmation_note": "Nota de confirmación",
+    "view_shipment_detail": "Ver detalle del envío",
+    "cancel_order": "Cancelar pedido",
+    "cancel_confirmation": "Cancelar confirmación",
+    "allocate": "Asignar",
+    "ship_order": "Enviar pedido",
+    "confirm_order": "Confirmar pedido",
+    "receive": "Enviar recepción",
+    "receive_order": "Recibir pedido",
+    "submit_comment": "Enviar comentario",
+    "submit_validation": "Enviar validación",
+    "submit_confirmation": "Enviar confirmación",
+    "submit_allocation": "Enviar asignación",
+    "quantity": "Cantidad",
+    "batch_quantity": "Cantidad por lote",
+    "update_quantity": "Actualizar cantidad",
+    "update_batch_quantity": "Actualizar cantidad del lote",
+    "validate": "Validar",
+    "copy_history": "Copiar historial",
+    "update_product_variant": "Actualizar variante de producto"
+  },
+  "table": {
+    "title": {
+      "item": "Artículos del pedido"
+    },
+    "column": {
+      "si_number": "N.º",
+      "material_name": "Insumo",
+      "product_variant": "Variante de producto",
+      "ordered": "Pedido",
+      "validated": "Validado",
+      "confirmed": "Confirmado",
+      "allocated": "Asignado",
+      "shipped": "Enviado",
+      "received": "Recibido",
+      "total_available_stock": "Total de existencias disponibles",
+      "available_stock": "Existencias disponibles",
+      "available_stock_at": "Existencias disponibles en {{ name }}",
+      "stock_on_hand": "Existencias actuales",
+      "allocation": "Asignación",
+      "batch_info": "Información del lote",
+      "batch_detail": "Detalle del lote",
+      "activity": "Actividad",
+      "quantity": "Cantidad",
+      "total_quantity": "Cantidad total",
+      "material_status": "Estado del insumo",
+      "reason": "Motivo",
+      "trademark_material": "Variante de producto"
+    },
+    "trademark": {
+      "batch": {
+        "production_date": "Fecha de fabricación: {{ date }}",
+        "expired_date": "Fecha de vencimiento: {{ date }}",
+        "manufacturer": "Fabricante: {{ name }}"
+      },
+      "column": {
+        "received_qty": {
+          "placeholder": "Ej.: 100",
+          "validation": {
+            "multiply": "La cantidad debe ser múltiplo de {{value}}"
+          }
+        },
+        "allocated_qty": {
+          "placeholder": "Ej.: 100",
+          "validation": {
+            "multiply": "La cantidad debe ser múltiplo de {{value}}",
+            "less_than": "La cantidad debe ser menor que {{value}}"
+          }
+        },
+        "batch_from": "Lote de",
+        "non_batch": "Sin lote de",
+        "material_active_substance": "Plantilla de producto",
+        "stock_on_hand_at": "Existencias actuales en {{ name }}",
+        "available_stock_at": "Existencias disponibles en {{ name }}",
+        "activity_name": "Actividad {{ activity_name }}",
+        "material_name": "Insumo {{ material_name }} "
+      },
+      "validation": {
+        "min_qty": "Debe completar al menos 1 cantidad",
+        "required": "La cantidad es obligatoria"
+      },
+      "button": {
+        "close": "Cerrar",
+        "save": "Guardar"
+      }
+    },
+    "view_product_variant": "Ver variante de producto",
+    "product_variant": "Variante de producto",
+    "enter_product_variant_qty": "Ingrese cant. de la variante de producto"
+  },
+  "form": {
+    "allocated_qty": {
+      "validation": {
+        "less_than": "La cantidad debe ser menor que {{value}}",
+        "multiply": "La cantidad debe ser múltiplo de {{value}}",
+        "total_must_same_as_confirmed_qty": "La cantidad total asignada debe ser igual a la cantidad confirmada ({{value}})"
+      }
+    },
+    "received_qty": {
+      "placeholder": "ej.: 100",
+      "validation": {
+        "multiply": "La cantidad debe ser múltiplo de {{value}}"
+      }
+    },
+    "material": {
+      "label": "Agregar insumo",
+      "placeholder": "Seleccione insumo",
+      "validation": {
+        "required": "El insumo es obligatorio"
+      }
+    },
+    "letter_number": {
+      "label": "Número de carta",
+      "placeholder": "Ingrese número de carta",
+      "validation": {
+        "required": "El número de carta no puede estar vacío"
+      }
+    },
+    "comment": {
+      "label": "Comentario",
+      "placeholder": "Ingrese un comentario",
+      "validation": {
+        "required": "El comentario no puede estar vacío"
+      }
+    },
+    "ordered_qty": {
+      "label": "Cantidad del pedido",
+      "placeholder": "Ingrese la cantidad del pedido",
+      "helper": "Cantidad recomendada",
+      "validation": {
+        "zero": "La cantidad debe ser mayor que 0",
+        "required": "La cantidad es obligatoria",
+        "multiply": "La cantidad debe ser múltiplo de {{value}}",
+        "must_lesser_than_vendor_stock": "La cantidad no puede superar las existencias del proveedor ({{value}})"
+      },
+      "button": {
+        "update_trademark_material": "Actualizar variante de producto",
+        "add_trademark_material": "Variante de producto"
+      }
+    },
+    "reason": {
+      "label": "Motivo",
+      "placeholder": "Seleccione motivo",
+      "validation": {
+        "required": "El motivo es obligatorio"
+      }
+    },
+    "other_reason": {
+      "label": "Otro motivo",
+      "placeholder": "Ingrese otro motivo",
+      "validation": {
+        "required": "El campo «Otro motivo» es obligatorio"
+      }
+    },
+    "validated_qty": {
+      "placeholder": "Ingrese cantidad",
+      "validation": {
+        "required": "La cantidad es obligatoria",
+        "multiply": "La cantidad debe ser múltiplo de {{value}}",
+        "max": "No se puede ingresar una cantidad mayor que las existencias disponibles"
+      }
+    },
+    "confirmed_qty": {
+      "placeholder": "Ingrese cantidad",
+      "validation": {
+        "required": "La cantidad es obligatoria",
+        "multiply": "La cantidad debe ser múltiplo de {{value}}",
+        "max": "No se puede ingresar una cantidad mayor que las existencias disponibles"
+      }
+    },
+    "receive_qty": {
+      "placeholder": "Ingrese cantidad",
+      "validation": {
+        "required": "La cantidad es obligatoria",
+        "equal": "La cantidad debe ser igual a la cantidad enviada ({{ value }})"
+      }
+    },
+    "material_status": {
+      "label": "Estado del insumo",
+      "placeholder": "Seleccione estado"
+    },
+    "allocations": {
+      "validation": {
+        "at_least_one": "Se requiere al menos una asignación",
+        "is_match_with_confirmed_qty": "Las asignaciones no coinciden"
+      }
+    },
+    "sales_ref": {
+      "label": "Número de referencia",
+      "placeholder": "Número de referencia",
+      "validation": {
+        "required": "El número de referencia es obligatorio"
+      }
+    },
+    "estimated_date": {
+      "label": "Fecha estimada de llegada",
+      "placeholder": "Fecha estimada de llegada",
+      "validation": {
+        "required": "La fecha estimada de llegada es obligatoria"
+      }
+    },
+    "taken_by_customer": {
+      "label": "¿Recogido por el destinatario?",
+      "validation": {
+        "required": "El campo «Recogido por el destinatario» es obligatorio"
+      }
+    },
+    "actual_shipment_date": {
+      "label": "Fecha real de envío",
+      "placeholder": "Fecha real de envío",
+      "validation": {
+        "required": "La fecha real de envío es obligatoria",
+        "max": "La fecha real de envío no puede ser posterior a hoy"
+      }
+    },
+    "received_date": {
+      "label": "Fecha de recepción",
+      "placeholder": "Fecha de recepción",
+      "validation": {
+        "required": "La fecha de recepción es obligatoria",
+        "format": "El formato de la fecha de recepción no es válido.",
+        "future_date": "La fecha de recepción no puede ser posterior a hoy",
+        "past_date": "La fecha seleccionada está demasiado lejos de la fecha real de envío."
+      }
+    }
+  },
+  "text": {
+    "zero_stock": "Sin existencias"
+  },
+  "message": {
+    "add_item_success": "Artículo agregado correctamente",
+    "add_item_failed": "No se pudo agregar el artículo",
+    "edit_item_success": "Pedido editado correctamente",
+    "edit_item_failed": "No se pudo editar el pedido",
+    "comment_success": "Comentario enviado correctamente",
+    "comment_failed": "No se pudo enviar el comentario",
+    "cancel_order_success": "Pedido cancelado correctamente",
+    "cancel_order_failed": "No se pudo cancelar el pedido",
+    "validate_order_success": "Pedido validado correctamente",
+    "validate_order_failed": "No se pudo validar el pedido",
+    "confirm_order_success": "Pedido confirmado correctamente",
+    "confirm_order_failed": "No se pudo confirmar el pedido",
+    "cancel_confirmation_success": "Confirmación cancelada correctamente",
+    "cancel_confirmation_failed": "No se pudo cancelar la confirmación",
+    "allocate_order_success": "Pedido asignado correctamente",
+    "allocate_order_failed": "No se pudo asignar el pedido",
+    "ship_order_success": "Pedido enviado correctamente",
+    "ship_order_failed": "No se pudo enviar el pedido",
+    "receive_order_success": "Pedido recibido correctamente",
+    "receive_order_failed": "No se pudo recibir el pedido",
+    "status_not_eligible": "Complete el estado anterior antes de confirmar este estado",
+    "status_already_fulfilled": "El pedido ya está completado",
+    "status_already_allocated": "El pedido ya está asignado"
+  },
+  "capacity_projection": {
+    "title": "Proyección de la capacidad de almacenamiento en frío",
+    "projection_of_total_stock_volume": "Proyección del volumen total del pedido (litros)",
+    "storage_net_capacity": "Capacidad neta de almacenamiento en frío (litros)",
+    "projection_of_percentage_used": "Proyección del uso de la capacidad (%)",
+    "based_on_ordered_qty": "Según la cant. pedida",
+    "based_on_confirmed_qty": "Según la cant. confirmada",
+    "based_on_allocated_qty": "Según la cant. asignada"
+  }
+}

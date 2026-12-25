@@ -1,0 +1,156 @@
+{
+  "page": {
+    "title": "Detalle de temperatura del CCE",
+    "title_warehouse": "Detalle de temperatura del almacén"
+  },
+  "section": {
+    "device_info": {
+      "title": "Información del dispositivo"
+    },
+    "operational_details": {
+      "title": "Detalles operativos"
+    },
+    "entity": {
+      "title": "Entidad"
+    },
+    "budget": {
+      "title": "Presupuesto"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "Vínculo entre equipo operativo y dispositivo de monitoreo"
+    }
+  },
+  "button": {
+    "more_details": "Más detalles",
+    "change_status": "Cambiar estado operativo"
+  },
+  "modal": {
+    "change_status": {
+      "title": "Cambiar estado operativo",
+      "fields": {
+        "operational_status": {
+          "label": "Estado operativo",
+          "placeholder": "Seleccione estado operativo"
+        }
+      },
+      "button": {
+        "cancel": "Cancelar",
+        "save": "Cambiar"
+      }
+    },
+    "change_threshold": {
+      "title": "Confirmación de advertencia",
+      "description": "¿Desea cambiar este umbral de temperatura?",
+      "warning": "Si cambia el umbral de temperatura, se verán afectados los cálculos del panel de proyección de capacidad",
+      "button": {
+        "cancel": "Cancelar",
+        "yes": "Sí, confirmar"
+      }
+    }
+  },
+  "message": {
+    "storage_temperature_monitoring": "monitoreo de temperatura de almacenamiento",
+    "temperature_threshold": "umbral de temperatura"
+  },
+  "data": {
+    "asset_type": "Tipo de equipo",
+    "budget_source": "Fuente de financiamiento",
+    "budget_year": "Año presupuestario",
+    "temperature_threshold": {
+      "label": "Umbral de temperatura",
+      "minimum": "Mín.",
+      "maximum": "Máx.",
+      "button": {
+        "change_threshold": "Cambiar umbral de temperatura",
+        "cancel": "Cancelar",
+        "save": "Guardar cambios"
+      }
+    },
+    "humidity_threshold": {
+      "label": "Umbral de humedad",
+      "minimum": "Mín.",
+      "maximum": "Máx."
+    },
+    "operational_status": "Estado operativo",
+    "contact_person": "Responsable {{ number }}",
+    "production_year": "Año de fabricación"
+  },
+  "relation_table": {
+    "title_cce": "Temperatura del equipo",
+    "title_warehouse": "Temperatura y humedad del equipo",
+    "columns": {
+      "description": {
+        "label": "Descripción"
+      },
+      "sensor": {
+        "label": "Sensor"
+      },
+      "asset_temperature": {
+        "label": "Temperatura",
+        "label_warehouse": "Temperatura y humedad",
+        "temperature": "Temperatura",
+        "humidity": "Humedad",
+        "description": "Descripción"
+      },
+      "connection_and_power": {
+        "label": "Estado del dispositivo",
+        "connection_status": {
+          "online": "En línea",
+          "offline": "Sin conexión"
+        },
+        "power_status": {
+          "connected": "Conectado",
+          "disconnected": "Desconectado",
+          "on": "Con alimentación",
+          "off": "Sin alimentación"
+        }
+      }
+    }
+  },
+  "logger_activity": {
+    "title": "Actividad del registrador de temperatura",
+    "tabs": {
+      "temperature": "Monitoreo de temperatura",
+      "humidity": "Monitoreo de humedad"
+    },
+    "export": {
+      "title": "Actividad del registrador de {{ type }} - {{ device_information }}",
+      "type": {
+        "temperature": "Temperatura",
+        "humidity": "Humedad"
+      }
+    },
+    "chart": {
+      "temperature": "Temperatura",
+      "humidity": "Humedad",
+      "threshold": "Umbral de {{ type }} ({{ metric }})",
+      "lower_threshold": "Umbral inferior ({{ metric }})",
+      "upper_threshold": "Umbral superior ({{ metric }})"
+    },
+    "filters": {
+      "logger": {
+        "label": "Registrador",
+        "placeholder": "Seleccione registrador"
+      },
+      "date_range": {
+        "label": "Período de fechas",
+        "placeholder": "Seleccione rango de fechas"
+      }
+    },
+    "button": {
+      "search": "Buscar",
+      "export": "Exportar"
+    },
+    "activity_table": {
+      "columns": {
+        "date": "Fecha",
+        "temperature": "Temperatura (°C)",
+        "humidity": "Humedad (%)",
+        "cold_chain_status": "Estado del equipo de cadena de frío",
+        "room_status": "Estado de la sala",
+        "temperature_threshold": "Umbral de temperatura",
+        "humidity_threshold": "Umbral de humedad"
+      }
+    }
+  }
+}

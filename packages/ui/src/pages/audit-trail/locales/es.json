@@ -1,0 +1,132 @@
+{
+  "title": {
+    "index": "Registro de auditoría"
+  },
+  "tab": {
+    "smile": "SMILE",
+    "wms": "WMS"
+  },
+  "column": {
+    "created_at": "Fecha y hora",
+    "actor": "Autor",
+    "module": "Módulo",
+    "action": "Acción",
+    "description": "Descripción",
+    "wms_waste_bag": "ID de bolsa de residuos",
+    "wms_status": "Estado",
+    "wms_source": "Origen",
+    "service": "Servicio",
+    "detail": "Detalle"
+  },
+  "form": {
+    "module": {
+      "label": "Módulo",
+      "placeholder": "Seleccione módulo"
+    },
+    "actor": {
+      "label": "Autor",
+      "placeholder": "Buscar autor"
+    },
+    "program": {
+      "label": "Programa",
+      "placeholder": "Seleccione programa"
+    },
+    "date_range": {
+      "label": "Fecha"
+    },
+    "wms_search": {
+      "placeholder": "Buscar ID de bolsa de residuos"
+    },
+    "service": {
+      "label": "Servicio",
+      "placeholder": "Seleccione servicio"
+    },
+    "action": {
+      "label": "Acción",
+      "placeholder": "Seleccione acción"
+    }
+  },
+  "empty_state": {
+    "title": "No hay registros de auditoría"
+  },
+  "action": {
+    "view_detail": "Ver detalle"
+  },
+  "detail": {
+    "title": "Detalle del registro de auditoría",
+    "metadata": "Metadatos",
+    "no_metadata": "Sin metadatos registrados",
+    "ip": "Dirección IP",
+    "role": "Rol",
+    "changes": "Resumen de cambios",
+    "entity_id": "ID del registro"
+  },
+  "retention": {
+    "title": "Retención de registros",
+    "description": "Los registros de auditoría con más días de antigüedad que este número se eliminan automáticamente.",
+    "label": "Retención (días)",
+    "hint": "Entre 1 y 90 días",
+    "save": "Guardar",
+    "success": "La configuración de retención se guardó correctamente.",
+    "error": "No se pudo guardar la configuración de retención.",
+    "invalid": "Ingrese un número entero entre 1 y 90"
+  },
+  "description": {
+    "create": "Creación de {{module}}",
+    "create_labeled": "Creación de {{module}} «{{label}}»",
+    "update": "Actualización de {{module}}",
+    "update_labeled": "Actualización de {{module}} «{{label}}»",
+    "delete": "Eliminación de {{module}}",
+    "delete_labeled": "Eliminación de {{module}} «{{label}}»",
+    "update_status": "Cambio de estado de {{module}}",
+    "update_status_labeled": "Cambio de estado de {{module}} «{{label}}»",
+    "activate": "Cambio del estado activo/inactivo de {{module}}",
+    "activate_labeled": "Cambio del estado activo/inactivo de {{module}} «{{label}}»",
+    "login": "Inicio de sesión",
+    "login_labeled": "Inicio de sesión",
+    "logout": "Cierre de sesión",
+    "logout_labeled": "Cierre de sesión",
+    "export": "Exportación de datos de {{module}}",
+    "export_labeled": "Exportación de datos de {{module}}",
+    "refresh": "Recarga de {{module}}",
+    "refresh_labeled": "Recarga de {{module}} «{{label}}»",
+    "more": "+{{count}} más",
+    "items": "({{count}} elementos)",
+    "no_changes": "Sin detalles de cambios"
+  },
+  "info": {
+    "title": "Acerca de los datos del registro de auditoría",
+    "source_title": "Fuente de datos",
+    "source": [
+      "Todas las solicitudes correctas de creación, actualización y eliminación en los módulos indicados de los servicios de SMILE (core, main, auth, interop, WMS), además de los inicios y cierres de sesión y las exportaciones de datos.",
+      "El valor «después» son los datos que envió el usuario.",
+      "El valor «antes» se lee de la base de datos justo antes del cambio, solo para los datos maestros de core (usuarios, cuentas ejecutivas, programas, insumos, entidades, fabricantes, fuentes de financiamiento, tipos/modelos/proveedores de equipo), las eliminaciones de insumos de entidades y los cambios de estado de pedidos (asignar, cancelar, confirmar, enviar, completar, dejar pendiente, validar).",
+      "Las contraseñas y los tokens se ocultan; los datos personales, como teléfono, correo electrónico, dirección y números de identificación, se enmascaran parcialmente.",
+      "Los registros se conservan según la configuración de retención de abajo y luego se eliminan automáticamente."
+    ],
+    "excluded_title": "No incluido",
+    "excluded": [
+      "Consulta de datos (excepto exportaciones), solicitudes fallidas e inicios de sesión fallidos.",
+      "Módulos que no figuran en las opciones del filtro Módulo.",
+      "El valor «antes» de los registros nuevos, de auth, interop y WMS, y de los cambios cuyo ID se envía en el cuerpo de la solicitud (p. ej., relaciones destinatario/proveedor).",
+      "Otras tablas modificadas por la misma solicitud (p. ej., historiales, relaciones de espacios de trabajo, insumos derivados) y los datos de usuario en Keycloak.",
+      "Cambios realizados directamente en la base de datos, por procesos en segundo plano o por tareas programadas (cron)."
+    ],
+    "wms": "Esta pestaña proviene del historial de bolsas de residuos propio de WMS, no del registro de auditoría de SMILE. Los cambios en la configuración y los datos maestros de WMS se registran en la pestaña SMILE, en el servicio WMS."
+  },
+  "field": {
+    "order_status_id": "Estado del pedido"
+  },
+  "value": {
+    "order_status_id": {
+      "1": "Pendiente",
+      "2": "Confirmado",
+      "3": "Asignado",
+      "4": "Enviado",
+      "5": "Completado",
+      "6": "Cancelado",
+      "7": "Destrucción propia",
+      "8": "Borrador"
+    }
+  }
+}

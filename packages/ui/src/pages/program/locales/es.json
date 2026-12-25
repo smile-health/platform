@@ -1,0 +1,13 @@
+{
+  "no_data": {
+    "title": "No hay programas disponibles",
+    "description": [
+      "Aún no hay programas instalados. Agregue uno para comenzar.",
+      "¿Necesita ayuda? Contacte a nuestro equipo de desarrollo"
+    ]
+  },
+  "column": {
+    "name": "Nombre del programa"
+  },
+  "search": "Buscar programa"
+}

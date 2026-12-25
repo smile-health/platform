@@ -1,0 +1,130 @@
+{
+  "list": {
+    "list": "तृतीय पक्ष साझेदार",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "अनुबंध नंबर खोजें"
+      },
+      "healthcare_partner": {
+        "label": "स्वास्थ्य सुविधा साझेदार",
+        "placeholder": "स्वास्थ्य सुविधा साझेदार चुनें"
+      },
+      "third_party_patner": {
+        "label": "तृतीय पक्ष साझेदार",
+        "placeholder": "तृतीय पक्ष साझेदार चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "partnership_type": "साझेदारी प्रकार",
+      "third_party_name": "तृतीय पक्ष साझेदार",
+      "healthcare_partner": "स्वास्थ्य सुविधा साझेदार",
+      "company_name": "कंपनी का नाम",
+      "healthcare_facility": "स्वास्थ्य सुविधा का नाम",
+      "entity_name": "संस्था का नाम",
+      "contract_date": "अनुबंध तिथि",
+      "contract_start_date": "अनुबंध प्रारंभ तिथि",
+      "contract_end_date": "अनुबंध समाप्ति तिथि",
+      "contract_id": "अनुबंध नंबर",
+      "partnership_status": "साझेदारी स्थिति",
+      "pic_name": "प्रभारी का नाम",
+      "phone_number": "फ़ोन नंबर",
+      "position": "पद",
+      "price_kg": "मूल्य/kg",
+      "province": "प्रांत",
+      "city": "ज़िला/शहर",
+      "address": "पता",
+      "latitude": "अक्षांश",
+      "longitude": "देशांतर",
+      "last_updated": "पिछला अपडेट",
+      "waste_characteristic": "अपशिष्ट विशेषता",
+      "nib": "NIB",
+      "action": "कार्रवाई"
+    },
+    "column_operator": {
+      "username ": "उपयोगकर्ता नाम",
+      "name": "नाम",
+      "role": "भूमिका",
+      "company_name": "कंपनी का नाम",
+      "email": "ईमेल",
+      "phone": "फ़ोन"
+    },
+    "button": {
+      "add": "साझेदारी जोड़ें",
+      "add_characteristic": "अपशिष्ट विशेषता जोड़ें",
+      "edit_characteristic": "अपशिष्ट विशेषता संपादित करें"
+    }
+  },
+  "title": {
+    "partnership": "तृतीय पक्ष साझेदार",
+    "list": "तृतीय पक्ष साझेदार सूची",
+    "create": "तृतीय पक्ष साझेदार बनाएँ",
+    "edit": "तृतीय पक्ष साझेदार संपादित करें"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "क्या यह वही कंपनी है?"
+    },
+    "partnership_type": {
+      "label": "साझेदारी प्रकार",
+      "placeholder": "साझेदारी प्रकार चुनें"
+    },
+    "company_name": {
+      "label": "कंपनी का नाम",
+      "placeholder": "कंपनी का नाम चुनें"
+    },
+    "healthcare_partner": {
+      "label": "स्वास्थ्य सुविधा",
+      "placeholder": "स्वास्थ्य सुविधा चुनें"
+    },
+    "pic_name": {
+      "label": "प्रभारी का नाम",
+      "placeholder": "प्रभारी का नाम दर्ज करें"
+    },
+    "phone_number": {
+      "label": "फ़ोन नंबर",
+      "placeholder": "फ़ोन नंबर दर्ज करें"
+    },
+    "position": {
+      "label": "पद",
+      "placeholder": "पद दर्ज करें"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "price_kg": {
+      "label": "मूल्य/kg",
+      "placeholder": "मूल्य/kg दर्ज करें"
+    },
+    "contract_date": {
+      "label": "अनुबंध तिथि",
+      "placeholder": "अनुबंध तिथि दर्ज करें"
+    },
+    "contract_id": {
+      "label": "अनुबंध नंबर",
+      "placeholder": "अनुबंध नंबर दर्ज करें"
+    },
+    "partnership_status": {
+      "label": "साझेदारी स्थिति",
+      "placeholder": "साझेदारी स्थिति चुनें"
+    },
+    "waste_characteristic": {
+      "label": "अपशिष्ट विशेषता",
+      "placeholder": "अपशिष्ट विशेषता चुनें"
+    }
+  },
+  "detail": {
+    "third_party_info": "तृतीय पक्ष साझेदारी जानकारी",
+    "operator_info": "साझेदार ऑपरेटर जानकारी"
+  },
+  "classification_info": "साझेदारी प्रकार “परिवहन - उपचार”, “परिवहन - लैंडफ़िल” या “परिवहन - पुनर्चक्रण” होने पर अपशिष्ट विशेषताएँ नहीं दिखतीं।",
+  "provider_type": {
+    "LANDFILLER": "लैंडफ़िल",
+    "TREATMENT": "उपचार",
+    "RECYCLER": "पुनर्चक्रणकर्ता"
+  }
+}

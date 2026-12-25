@@ -13,6 +13,8 @@ const STATUS_TERMS: Record<string, typeof EN_TERMS> = {
   ja: { residue: '残渣', landfilled: '埋立済み', recycled: 'リサイクル済み' },
   fr: { residue: 'Résidus', landfilled: 'Enfoui', recycled: 'Recyclé' },
   sw: { residue: 'Mabaki', landfilled: 'Imefukiwa', recycled: 'Imerejelezwa' },
+  es: { residue: 'Remanente', landfilled: 'En relleno sanitario', recycled: 'Reciclada' },
+  hi: { residue: 'अवशेष', landfilled: 'लैंडफ़िल किया गया', recycled: 'पुनर्चक्रित' },
 };
 
 export const mapWasteStatus = (

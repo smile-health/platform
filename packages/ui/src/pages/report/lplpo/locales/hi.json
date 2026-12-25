@@ -1,0 +1,46 @@
+{
+  "title": "दवा उपयोग रिपोर्ट और माँग पत्र (LPLPO)",
+  "form": {
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "regency": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "subdistrict": {
+      "label": "उप-ज़िला",
+      "placeholder": "उप-ज़िला चुनें"
+    },
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "entity": {
+      "label": "संस्था",
+      "placeholder": "संस्था चुनें"
+    },
+    "month-year": {
+      "label": "अवधि",
+      "placeholder": "अवधि चुनें"
+    },
+    "year": {
+      "label": "वर्ष",
+      "placeholder": "वर्ष चुनें"
+    }
+  },
+  "export_all_entities": "सभी संस्थाएँ एक्सपोर्ट करें",
+  "export_with_filter": "फ़िल्टर के साथ एक्सपोर्ट करें",
+  "column": {
+    "material": "सामग्री जानकारी",
+    "unit": "इकाई",
+    "opening_stock": "प्रारंभिक स्टॉक",
+    "closing_stock": "अंतिम स्टॉक",
+    "receive": "प्राप्ति",
+    "usage": "उपयोग",
+    "budget_source": "बजट स्रोत",
+    "description": "विवरण"
+  },
+  "yes": "हाँ"
+}

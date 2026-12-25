@@ -1,6 +1,6 @@
 # Menambah bahasa
 
-Contoh yang ditiru: Rusia (`ru`, PR #103 sampai #106), Cina (`zh`), Jepang (`ja`), Prancis (`fr`), dan Swahili (`sw`). Ganti `<x>` dengan kode bahasa dua huruf.
+Contoh yang ditiru: Rusia (`ru`, PR #103 sampai #106), Cina (`zh`), Jepang (`ja`), Prancis (`fr`), Swahili (`sw`), Spanyol (`es`), dan Hindi (`hi`). Ganti `<x>` dengan kode bahasa dua huruf.
 Bahasa baru muncul di pemilih bahasa begitu kodenya ada di `LANGUAGE_CODES`, jadi tambahkan itu bersamaan dengan
 kamus yang sudah lengkap, bukan sebelumnya.
 
@@ -21,4 +21,4 @@ kamus yang sudah lengkap, bukan sebelumnya.
 6. Cek: `pnpm i18n:check`, `pnpm test:i18n`, type-check, dan test `packages/ui`.
 7. Tolgee: tambahkan bahasa di project 39 dan 40, lalu `scripts/i18n-push.mjs --target web|backend --lang <x>`
    (teks backend dari `scripts/i18n-import/backend-<x>.json`).
-8. Deploy: kode bahasa ditambahkan ke regex locale WMS di VirtualService (`^/wms/(ar|en|fr|id|ja|ru|sw|zh)(/.*)?$`).
+8. Deploy: kode bahasa ditambahkan ke regex locale WMS di VirtualService (`^/wms/(ar|en|es|fr|hi|id|ja|ru|sw|zh)(/.*)?$`).

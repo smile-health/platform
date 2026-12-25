@@ -1,0 +1,76 @@
+{
+  "title": "ऑर्डर सूची",
+  "tab": {
+    "all": "सभी",
+    "vendor": "आपूर्तिकर्ता",
+    "customer": "प्राप्तकर्ता"
+  },
+  "create": {
+    "title": "नया बनाएँ",
+    "order": "ऑर्डर",
+    "distribution": "वितरण",
+    "return": "वापसी",
+    "central": "केंद्रीय वितरण",
+    "relocation": "स्थानांतरण"
+  },
+  "form": {
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "date_range": {
+      "label": "तिथि सीमा"
+    },
+    "order_number": {
+      "label": "ऑर्डर नंबर",
+      "placeholder": "ऑर्डर नंबर टाइप करें"
+    },
+    "status": {
+      "label": "स्थिति",
+      "placeholder": "स्थिति चुनें"
+    },
+    "delivery": {
+      "label": "डिलीवरी प्रकार",
+      "placeholder": "डिलीवरी प्रकार चुनें"
+    },
+    "type": {
+      "label": "ऑर्डर प्रकार",
+      "placeholder": "ऑर्डर प्रकार चुनें"
+    },
+    "integration_type": {
+      "label": "एकीकरण प्रकार",
+      "placeholder": "एकीकरण प्रकार चुनें"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "district": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "primary": {
+      "vendor": {
+        "label": "मुख्य आपूर्तिकर्ता",
+        "placeholder": "मुख्य आपूर्तिकर्ता चुनें"
+      },
+      "health_care": {
+        "label": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+        "placeholder": "सामुदायिक स्वास्थ्य केंद्र चुनें"
+      }
+    }
+  },
+  "column": {
+    "order_number": "ऑर्डर नंबर",
+    "activity": "गतिविधि",
+    "vendor": "आपूर्तिकर्ता",
+    "created": "बनाने वाला",
+    "customer": "प्राप्तकर्ता",
+    "device": "डिवाइस प्रकार",
+    "action": "कार्रवाई"
+  }
+}

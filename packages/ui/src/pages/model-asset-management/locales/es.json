@@ -1,0 +1,130 @@
+{
+  "list": {
+    "title": "Configuración de modelos de equipo",
+    "list": "Configuración de modelos de equipo",
+    "add": "Agregar modelo de equipo",
+    "status": "Estado del modelo de equipo",
+    "tab": {
+      "list": "Lista de modelos de equipo",
+      "create": "Agregar modelo de equipo"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar modelo de equipo"
+      },
+      "asset_type": {
+        "label": "Tipo de equipo",
+        "placeholder": "Seleccione tipo de equipo"
+      },
+      "manufacturer": {
+        "label": "Fabricante",
+        "placeholder": "Seleccione fabricante"
+      },
+      "program": {
+        "label": "Programa",
+        "placeholder": "Seleccione programa"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "name": "Nombre del modelo de equipo",
+      "type": "Tipo: {{ type }}",
+      "manufacturer": "Fabricante: {{ manufacturer }}",
+      "workspace": "Programa",
+      "update_at": "Actualizado el",
+      "update_by": "Actualizado por",
+      "action": "Acción",
+      "asset_gross_capacity": "Capacidad bruta del equipo (litros)",
+      "asset_netto_capacity": "Capacidad neta del equipo (litros)",
+      "capacity": "{{ 1st_value }} Capacidad {{ 2nd_value }} "
+    },
+    "import": {
+      "model_asset_cce_with_pqs": "Modelo de equipo con PQS",
+      "model_asset_cce_without_pqs": "Modelo de equipo sin PQS",
+      "model_asset_non_cce": "Modelo de equipo no CCE",
+      "model_asset_warehouse": "Modelo de equipo de almacén"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Agregar modelo de equipo",
+      "detail": "Detalle del modelo de equipo",
+      "edit": "Editar modelo de equipo",
+      "capacity": "Capacidad del modelo de equipo"
+    },
+    "detail": {
+      "capacity": {
+        "header": "Capacidad",
+        "warning": "No se permiten cambios. Este modelo de equipo ya está vinculado a un equipo.",
+        "header_pqs": "Capacidad PQS de la OMS",
+        "column": {
+          "gross_capacity": "Capacidad bruta",
+          "net_capacity": "Capacidad neta",
+          "category": "Categoría"
+        }
+      },
+      "label": {
+        "name": "Nombre del modelo de equipo",
+        "type": "Tipo de equipo",
+        "manufacturer": "Fabricante",
+        "gross_capacity": "Capacidad bruta (litros)",
+        "netto_capacity": "Capacidad neta (litros)",
+        "last_updated_at": "Última actualización",
+        "last_updated_by": "Última actualización por",
+        "pqs_code": "Código PQS",
+        "is_capacity_required": "¿Se requieren datos de capacidad?",
+        "add_more": "Agregar otra capacidad",
+        "asset_utilization": {
+          "label": "Uso del equipo",
+          "is_warehouse": "Almacén",
+          "is_cce": "Equipo de cadena de frío",
+          "other": "Equipo general"
+        }
+      },
+      "placeholder": {
+        "name": "ej.: máquina de prueba",
+        "type": "Seleccione tipo",
+        "manufacturer": "Seleccione fabricante",
+        "gross_capacity": "Ej.: 3,14",
+        "netto_capacity": "Ej.: 3,14",
+        "pqs_code": "Seleccione código PQS"
+      },
+      "validation": {
+        "gross_capacity": {
+          "greater_than": "La capacidad bruta debe ser mayor que la capacidad neta",
+          "min": "La capacidad bruta debe ser mayor que {{ min }}"
+        },
+        "net_capacity": {
+          "less_than": "La capacidad neta debe ser menor que la capacidad bruta",
+          "min": "La capacidad neta debe ser mayor que {{ min }}"
+        },
+        "name": {
+          "duplicate": "El nombre del modelo de equipo ya existe. Para guardar, seleccione otro tipo de equipo y otro fabricante."
+        }
+      }
+    },
+    "program": {
+      "title": "Programas",
+      "without_program": "Ningún programa asignado"
+    }
+  },
+  "detail": {
+    "title": "Detalle del modelo de equipo"
+  },
+  "action": {
+    "delete": {
+      "button": "Eliminar",
+      "confirmation": "¿Desea eliminar este modelo de equipo?",
+      "description": "El elemento eliminado no se puede recuperar"
+    },
+    "activate": {
+      "confirmation": "¿Desea activar este modelo de equipo?"
+    },
+    "deactivate": {
+      "confirmation": "¿Desea desactivar este modelo de equipo?"
+    }
+  }
+}

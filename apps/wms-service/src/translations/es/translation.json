@@ -1,0 +1,429 @@
+{
+  "common": {
+    "user-info-not-found": "Falta la información del usuario",
+    "missing-token": "Se requiere el token de autorización",
+    "entity-invalid": "La entidad no es válida",
+    "server-error": "Error interno del servidor",
+    "limit": "Se superó el límite de solicitudes",
+    "validate-token": "Error al validar el token",
+    "not-found": "Datos no encontrados",
+    "invalid-boolean-param": "El campo {{params}} debe ser true o false"
+  },
+  "region": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthfacility": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste": {
+    "error": {
+      "QR_CODE_CANCELLED": "Este código QR fue cancelado. Use un código QR nuevo.",
+      "QR_CODE_NOT_FOUND": "No se encontró el código QR de la bolsa de residuos",
+      "ALREADY_REGISTERED": "El código QR ya está registrado en una bolsa de residuos",
+      "WASTE_WEIGHT_UNCHANGED": "El peso de los residuos no cambió. Verifique el nuevo peso.",
+      "WASTE_CHARACTERISTIC_UNCHANGED": "La característica de residuo no cambió. Verifique la nueva característica.",
+      "WASTE_TRANSPORTATION_GROUP_NOT_FOUND": "Los ID de grupo externo de transporte de residuos y los ID de código QR no pueden estar vacíos",
+      "TRANSPORTATION_GROUP_NOT_FOUND": "No se encontró el grupo externo de transporte de residuos",
+      "GROUP_ID_NOT_FOUND": "No se encontró el ID del grupo",
+      "VEHICLE_NOT_FOUND": "No se encontró la matrícula del vehículo",
+      "UNSUCCESS_HANDOVER_TREATMENT_WG": "No se pudo crear el grupo de tratamiento de bolsas de residuos para la entrega",
+      "INVALID_ARRAY_WBQC": "El ID del código QR de la bolsa de residuos es obligatorio y debe ser un arreglo",
+      "DUPLICATE_WASTE_BAG_QR_CODE": "No se pudo enviar. Se detectó un código QR de bolsa de residuos duplicado.",
+      "WG_TRANSPORTATION_EXTERNAL_NOT_FOUND": "No se encontró el ID del grupo externo de transporte de residuos",
+      "MISSING_FIELD": "Faltan campos obligatorios para crear la bolsa de residuos",
+      "MANUAL_REQUEST_REJECT": "La solicitud manual no se presentó o fue rechazada",
+      "INVALID_BIN": "Número de contenedor no válido",
+      "INVALID_ACTION_TYPE": "El tipo de acción indicado no es válido",
+      "UNCOMPLETED_ACTION_TYPE": "Acción de seguimiento sin completar",
+      "WASTE_CLASSIFICATION_NOT_FOUND": "No se encontró la clasificación de residuos.",
+      "MIXED_CLASSIFICATION_NOT_ALLOWED": "Todas las bolsas de residuos de un lote deben tener la misma clasificación de residuos",
+      "MAX_STORAGE_TIME_NOT_FOUND": "No se definió el máximo de horas de almacenamiento temporal",
+      "MAX_COLD_STORAGE_TIME_NOT_FOUND": "No se definió el máximo de horas de almacenamiento en frío",
+      "NOT_USE_COLD_STORAGE": "La clasificación de residuos no usa almacenamiento en frío",
+      "FACILITY_COLD_STORAGE_NOT_FOUND": "El establecimiento de salud no dispone de almacenamiento en frío",
+      "UNSUCCESS_CREATE_COLD_STORAGE_WG": "No se pudo crear el grupo de tratamiento de bolsas de residuos para almacenamiento en frío",
+      "UNSUCCESS_CREATE_STERILISE_WG": "No se pudo crear el grupo de tratamiento de bolsas de residuos para esterilización",
+      "UNSUCCESS_CREATE_INCINERATION_WG": "No se pudo crear el grupo de tratamiento de bolsas de residuos para incineración",
+      "UNSUCCESS_CREATE_INTERNAL_LANDFILL_WG": "No se pudo crear el grupo de tratamiento de bolsas de residuos para relleno sanitario interno",
+      "UNSUCCESS_CREATE_TP1_WG": "No se pudo crear el grupo de tratamiento de bolsas de residuos para el grupo de transporte 1",
+      "UNSUCCESS_CREATE_TP2_WG": "No se pudo crear el grupo de tratamiento de bolsas de residuos para el grupo de transporte 2",
+      "PARTNERSHIP_TRANSPORTER_NOT_FOUND": "No se encontró un convenio con transportista para las características de residuo: {{waste_characteristic_en}}",
+      "PARTNERSHIP_THIRD_PARTY_NOT_FOUND": "No se encontró un convenio con terceros para las características de residuo: {{waste_characteristic_en}}",
+      "NOT_FOUND_WG": "No se encontró el grupo de residuos",
+      "MUST_BE_NUMBER": "El campo {{data}} debe ser un número",
+      "ALREADY_REQUESTED": "La bolsa de residuos {{waste_bag_qr_code_id}} ya está incluida en el grupo de residuos con código {{group_id}} y no se puede volver a agrupar.",
+      "NOT_FOUND": "No se encontró la bolsa de residuos"
+    },
+    "success": {
+      "DETAIL": "El detalle de la bolsa de residuos se obtuvo correctamente",
+      "RETRIEVED": "Las bolsas de residuos se obtuvieron correctamente",
+      "FOLLOW_UP_COMPLETED": "La acción de seguimiento se completó correctamente",
+      "NOT_FOUND": "No se encontró la bolsa de residuos"
+    }
+  },
+  "asset": {
+    "error": {
+      "NOT_FOUND_MANUFACTURER": "No se encontró el fabricante del equipo",
+      "NOT_FOUND": "No se encontró el equipo"
+    },
+    "success": ""
+  },
+  "asset-model": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "asset-dongle": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_ASSET_ID": "El ID del equipo ya existe."
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-asset": {
+    "error": {
+      "NOT_FOUND": "",
+      "ERROR_DONGLE_ID": "El ID de IoT no está autenticado. Solicite la aprobación del Ministerio de Salud.",
+      "ALREADY_EXIST_IN_ASSET_ID": "Otro equipo ya usa este ID de equipo."
+    },
+    "success": ""
+  },
+  "healthcare-facility-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_WASTE_BAG": "No se pueden eliminar los datos del convenio porque tiene transacciones relacionadas."
+    },
+    "success": "",
+    "partnership_created": "Nuevo convenio creado",
+    "partnership_expired": "Recordatorio de vencimiento del convenio",
+    "partnership_expired_exceed": "Convenio vencido",
+    "partnership_updated": "Convenio actualizado"
+  },
+  "partnership-operator-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership-vehicle-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-hierarchy": {
+    "error": {
+      "ALREADY_EXIST_IN_HIERARCHY": "No puede eliminar un tipo de residuo que aún tiene grupos de residuos asociados. Comuníquese con el servicio de asistencia.",
+      "ALREADY_EXIST_IN_CLASSIFICATION": "No puede eliminar un tipo de residuo que aún tiene clasificaciones de residuos asociadas. Comuníquese con el servicio de asistencia.",
+      "NOT_VALID": "Solicitud no válida.",
+      "NOT_FOUND": "No se encontró la jerarquía de residuos."
+    },
+    "success": "La jerarquía de residuos se procesó correctamente."
+  },
+  "waste-classification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "qr-code-config": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "scale-data": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "transporter-operator-coordinates": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partner-vehicle": {
+    "error": {
+      "NOT_FOUND": "",
+      "DUPLICATE_VEHICLE_NUMBER": "La matrícula {{vehicle_number}} ya está registrada para los siguientes establecimientos de salud: {{entity_names}}"
+    },
+    "success": ""
+  },
+  "waste-bag-qrcode": {
+    "error": {
+      "CANCELLED": "Este código QR fue cancelado. Use un código QR nuevo.",
+      "NOT_IN_REWEIGH_LIST": "Este código QR no está en la lista de bolsas por volver a pesar.",
+      "CANCELLED_WRONG_CHARACTERISTIC": "Esta bolsa se canceló por una característica incorrecta. Vuelva a pesarla escaneando una etiqueta nueva.",
+      "CANCELLED_REPLACED": "Este código QR fue cancelado.",
+      "RADIOACTIVE_STILL_IN_STORAGE": "Los residuos radiactivos aún están en período de almacenamiento y todavía no se pueden procesar",
+      "ALREADY_REGISTERED": "El código QR ya está registrado en una bolsa de residuos",
+      "NOT_FOUND_WS": "No se encontró el origen de residuos",
+      "NOT_FOUND_CLASSIFICATION": "No se encontró la clasificación de residuos",
+      "NOT_FOUND": "No se encontró el código QR de la bolsa de residuos"
+    },
+    "success": ""
+  },
+  "waste-transportation-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transportation-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset-activity": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-location": {
+    "error": {
+      "ENTITY_TAG_MISSING": "Falta la etiqueta de entidad",
+      "ALREADY_EXIST": "Los datos ya existen",
+      "NOT_FOUND": "No se encontró la ubicación de la entidad"
+    },
+    "success": ""
+  },
+  "global-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "roles": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "audit-trail": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "manual-scale": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-treatment-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transport-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dashboard": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "notification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": "",
+    "inactive_entity": {
+      "title": "Entidad inactiva",
+      "message": "La entidad {{entity_name}} {{regency_name}} lleva {{age_days}} días inactiva. Realice el pesaje de residuos de inmediato."
+    },
+    "maximum_temporary_storage": {
+      "title": "Residuos almacenados > duración máxima de almacenamiento temporal (2 días)",
+      "message": "La bolsa de residuos {{waste_bag_qr_code_id}} de la entidad {{healthcare_facility_name}} superó la duración máxima de almacenamiento temporal (2 días). Actúe de inmediato."
+    },
+    "waste_generartion_below_monthly_projection": {
+      "title": "Generación de residuos por debajo de la proyección mensual",
+      "message": "La generación de residuos {{waste_characteristic}} en la entidad {{entity_name}} hasta el día 15 de este mes es de {{total_weight}} kg, por debajo de los {{projection_weight}} kg proyectados (promedio de los últimos 3 meses: {{avg_weight}} kg/mes)."
+    },
+    "waste_bag_cancelled": {
+      "title": "Bolsa de residuos cancelada",
+      "message": "{{cancelled_by_name}} presentó la cancelación de la bolsa de residuos {{waste_bag_id}}"
+    },
+    "waste_bag_cancellation_acknowledged": {
+      "title": "Cancelación de bolsa de residuos confirmada",
+      "message": "{{acknowledged_by_name}} confirmó haber visto la cancelación de la bolsa de residuos {{waste_bag_id}}."
+    },
+    "update_status_manual_weighing_approval": {
+      "title": "Solicitud de pesaje manual vencida",
+      "message": "La solicitud de pesaje manual venció por no recibir aprobación en 24 horas."
+    }
+  },
+  "bast": {
+    "create_request": "Número de acta (BAST) solicitado"
+  },
+  "manual_request": {
+    "manual_request_approved": "Solicitud de pesaje manual aprobada",
+    "manual_request_created": "Solicitud de pesaje manual enviada",
+    "manual_request_rejected": "Solicitud de pesaje manual rechazada"
+  },
+  "waste_bag": {
+    "waste_bag_in_external_temporary_storage": "Residuos trasladados a almacenamiento temporal externo",
+    "waste_bag_cancelled": "Bolsa de residuos cancelada"
+  },
+  "waste_bag_group": {
+    "waste_bag_group_in_cold_storage": "Grupo de residuos en almacenamiento en frío"
+  },
+  "waste_bag_group_transport": {
+    "waste_bag_group_handover_to_treatment": "Entrega de residuos a tratamiento externo",
+    "waste_bag_group_transport_follow_up": "Se requiere seguimiento del transporte",
+    "waste_bag_group_transport_handover": "Entrega de residuos completada",
+    "waste_bag_group_transport_pickup": "Recogida de residuos programada"
+  },
+  "waste_bag_group_treatment": {
+    "waste_bag_group_treatment_receivment": "Residuos recibidos por la planta de tratamiento"
+  },
+  "waste_bag_treatment_group": {
+    "waste_bag_treatment_group_end_status": "Tratamiento de residuos finalizado",
+    "waste_bag_treatment_group_incinerated": "Incineración completada",
+    "waste_bag_treatment_group_incinerate_in_process": "Incineración en proceso",
+    "waste_bag_treatment_group_sterilised": "Esterilización completada",
+    "waste_bag_treatment_group_sterilise_in_process": "Esterilización en proceso"
+  },
+  "fcm-token": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dispose": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-status": {
+    "INTERNAL_LANDFILL_IN_PROCESS": "Disposición en relleno sanitario interno en proceso",
+    "INTERNAL_LANDFILLED": "En relleno sanitario interno",
+    "IN_TEMPORARY_STORAGE": "En almacenamiento temporal",
+    "IN_COLD_STORAGE": "En almacenamiento en frío",
+    "INCINERATION_IN_PROCESS": "Incineración en proceso",
+    "STERILIZATION_IN_PROCESS": "Esterilización en proceso",
+    "INCINERATED": "Incinerada",
+    "STERILISED": "Esterilizada",
+    "READY_FOR_TRANSPORT": "Lista para transporte",
+    "TRANSPORTATION_REQUEST_CREATED": "Solicitud de transporte creada",
+    "IN_TRANSIT": "En tránsito",
+    "HANDOVER_TO_TREATMENT": "Entregada para tratamiento",
+    "STORED_FOR_TREATMENT": "Almacenada para tratamiento",
+    "READY_FOR_TREATMENT": "Lista para tratamiento",
+    "IN_THIRD_PARTY_STORAGE": "En almacenamiento de terceros",
+    "RECYCLED": "Reciclada",
+    "LANDFILLED": "En relleno sanitario",
+    "COLLECTED": "Recolectada",
+    "DISPOSED": "Tratada en banco de residuos"
+  },
+  "waste-bag-cancellation": {
+    "error": {
+      "WASTE_BAG_NOT_FOUND": "No se encontró la bolsa de residuos",
+      "FORBIDDEN_ENTITY_MISMATCH": "La bolsa de residuos no pertenece a su establecimiento de salud",
+      "FORBIDDEN_ROLE": "Su rol no tiene permiso para realizar esta acción",
+      "INVALID_WASTE_BAG_STATUS": "Solo se pueden cancelar bolsas de residuos almacenadas",
+      "WASTE_BAG_ALREADY_GROUPED": "La bolsa de residuos ya está agrupada y no se puede cancelar",
+      "CANCELLATION_NOT_FOUND": "No se encontró la cancelación de la bolsa de residuos",
+      "ACKNOWLEDGE_EXPIRED": "El plazo de confirmación venció; el sistema confirmó la cancelación",
+      "PREVIOUS_WASTE_BAG_NOT_CANCELLED": "La bolsa de residuos anterior no se canceló por característica incorrecta",
+      "PREVIOUS_WASTE_BAG_ALREADY_CORRECTED": "La bolsa de residuos anterior ya se volvió a registrar",
+      "PREVIOUS_WASTE_BAG_REPLACED": "Este código QR fue cancelado."
+    }
+  },
+  "entity_tag": {
+    "label": {
+      "central_health_crisis_center": "Central - Centro de Crisis Sanitarias",
+      "central_pharmacy_installation": "Central - Almacén de farmacia",
+      "central_vaccine_warehouse": "Central - Almacén de vacunas",
+      "city_district_health_office": "Dirección de Salud de ciudad/distrito",
+      "clinic": "Clínica",
+      "clinic_hiv": "Clínica de VIH",
+      "community_health_center": "Centro de salud (Puskesmas)",
+      "community_health_post": "Puesto comunitario de salud (Posyandu)",
+      "emergency_department": "Servicio de urgencias",
+      "government_waste_transporter": "Transportista público de residuos",
+      "hospital": "Hospital",
+      "in_building": "Dentro del establecimiento",
+      "independent_midwife": "Partera independiente",
+      "intelligence_agency": "Agencia de inteligencia (BIN)",
+      "laboratory": "Laboratorio",
+      "landfill": "Relleno sanitario",
+      "main_supplier": "Proveedor principal",
+      "mass_vaccination": "Vacunación masiva",
+      "military": "Ejército (TNI)",
+      "ministry_of_health": "Ministerio de Salud",
+      "pharmacy_room": "Farmacia",
+      "police": "Policía",
+      "port_health_services": "Servicios de sanidad portuaria",
+      "producer": "Productor",
+      "provincial_health_office": "Dirección Provincial de Salud",
+      "recycle": "Reciclaje",
+      "school": "Escuela",
+      "specialized_transporter": "Transportista especializado",
+      "sub_community_health_center": "Puesto de salud auxiliar (Pustu)",
+      "transporter": "Transportista",
+      "treatment": "Tratamiento",
+      "village_community_health_center": "Centro de salud de aldea"
+    }
+  }
+}

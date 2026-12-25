@@ -1,0 +1,69 @@
+{
+  "list": {
+    "list": "Libro de registro",
+    "logbook": "Libro de registro",
+    "bags": "Bolsas",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar transacción"
+      },
+      "date_range": {
+        "label": "Rango de fechas",
+        "placeholder": "Seleccione rango de fechas"
+      },
+      "healthcare_facility_name": {
+        "label": "Nombre del establecimiento de salud",
+        "placeholder": "Seleccione nombre del establecimiento de salud"
+      },
+      "waste_group": {
+        "label": "Grupo de residuo",
+        "placeholder": "Seleccione grupo de residuo"
+      },
+      "waste_type": {
+        "label": "Tipo de residuo",
+        "placeholder": "Seleccione tipo de residuo"
+      },
+      "waste_characteristic": {
+        "label": "Característica de residuo",
+        "placeholder": "Seleccione característica de residuo"
+      },
+      "waste_treatment": {
+        "label": "Tratamiento de residuos",
+        "placeholder": "Seleccione tratamiento de residuos"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "waste_group_code": "Código de grupo de residuos",
+      "waste_code": "Código de residuo",
+      "waste_bag_code": "Código de bolsa",
+      "waste_characteristic": "Tipo / grupo / características de residuo",
+      "healthcare_facility": "Establecimiento de salud",
+      "waste_in_date": "Fecha de ingreso",
+      "waste_source": "Origen de residuos",
+      "waste_in_weight": "Peso de residuos ingresados ({{ unit }})",
+      "storage_date_limit": "Almacenamiento máximo hasta",
+      "waste_out_date": "Fecha de salida",
+      "waste_out_weight": "Peso de residuos retirados ({{ unit }})",
+      "third_party": "Destino de la entrega",
+      "manifest_number": "Número de manifiesto",
+      "remaining_waste_at_collection_place": "Residuos restantes en el almacenamiento temporal ({{ unit }})",
+      "action": "Acción"
+    },
+    "card": {
+      "total_kg": "Total kg",
+      "total_waste_bag": "Total de bolsas de residuos",
+      "total_waste_in": "Total ingresado",
+      "total_waste_out": "Total retirado",
+      "remaining_waste_at_collection_place": "Residuos restantes en el almacenamiento temporal"
+    }
+  },
+  "information": {
+    "title": "Libro de registro",
+    "description": "El libro de registro recoge todas las actividades, transacciones y cambios de datos que ocurren en el sistema, en orden cronológico y en tiempo real, en cada establecimiento de salud.",
+    "sub_description": "Los usuarios del <bold>Ministerio de Salud</bold> y de las <bold>Direcciones de Salud</bold> que actúan como generadores de residuos solo pueden ver los datos de las transacciones propias o generadas por cada usuario."
+  }
+}

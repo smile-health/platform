@@ -1,0 +1,150 @@
+{
+  "title": "Crear distribución",
+  "section": {
+    "detail": "Detalle del pedido",
+    "material": "Insumos en {{form}}",
+    "distribution_table": "Tabla de distribución",
+    "batch": "Lista de lotes"
+  },
+  "info": {
+    "confirmation": {
+      "reset": "¿Desea eliminar los datos ingresados?",
+      "submit": "¿Desea guardar estos datos?"
+    },
+    "material": {
+      "empty": "Complete primero el detalle del pedido",
+      "available": "Haga clic en la casilla para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de distribución de abajo"
+    },
+    "empty": {
+      "title": "No hay datos disponibles",
+      "description": {
+        "material": "Esta lista está vacía. Seleccione los insumos.",
+        "stock": "Esta lista está vacía. Tome existencias de otras actividades"
+      }
+    },
+    "message": {
+      "new_distribution": "nueva distribución"
+    }
+  },
+  "action": {
+    "save": "Guardar",
+    "remove": "Quitar",
+    "quantity": {
+      "batch": {
+        "add": "Cantidad por lote",
+        "update": "Actualizar cantidad del lote"
+      },
+      "non_batch": {
+        "add": "Cantidad",
+        "update": "Actualizar cantidad"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "Proveedor",
+      "placeholder": "Seleccione proveedor",
+      "validation": {
+        "required": "El proveedor es obligatorio"
+      }
+    },
+    "customer": {
+      "label": "Destinatario",
+      "placeholder": "Seleccione destinatario",
+      "validation": {
+        "required": "El destinatario es obligatorio"
+      }
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad",
+      "info": "Solo se muestran las actividades que siguen activas en esta entidad",
+      "other": "Tomar existencias de otras actividades",
+      "validation": {
+        "required": "La actividad es obligatoria"
+      }
+    },
+    "date": {
+      "label": "Fecha requerida",
+      "validation": {
+        "invalid": "La fecha debe ser hoy o posterior"
+      }
+    },
+    "comment": {
+      "label": "Comentario",
+      "placeholder": "Ingrese un comentario"
+    },
+    "material": {
+      "search": {
+        "placeholder": "Buscar insumo"
+      },
+      "add": {
+        "placeholder": "Agregar insumo"
+      }
+    },
+    "status": {
+      "placeholder": "Seleccione estado"
+    },
+    "order_items": {
+      "validation": {
+        "required": "No ha seleccionado ningún insumo"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "Los datos del lote no pueden estar vacíos",
+        "empty": "La cantidad no puede estar vacía"
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "Ingrese cantidad",
+      "validation": {
+        "required": "La cantidad es obligatoria",
+        "min": "La cantidad mínima debe ser al menos 0",
+        "multiple": "La cantidad debe ser múltiplo de {{value}}",
+        "max": "No se puede ingresar una cantidad mayor que las existencias disponibles"
+      }
+    },
+    "order_stock_status": {
+      "validation": {
+        "required": "El estado del insumo es obligatorio"
+      }
+    }
+  },
+  "column": {
+    "material": {
+      "name": "Nombre del insumo",
+      "info": "Información del insumo",
+      "status": "Estado del insumo"
+    },
+    "selection": "Selección",
+    "stock": {
+      "activity": "Existencias en {{activity}}",
+      "available": "Total de existencias disponibles",
+      "info": "Info. de existencias"
+    },
+    "batch_info": "Información del lote",
+    "activity": "Actividad",
+    "quantity": "Cantidad",
+    "action": "Acción"
+  },
+  "label": {
+    "activity": "Actividad",
+    "stock": {
+      "on_hand": "Existencias actuales",
+      "available": "Existencias disponibles",
+      "from_activity": "Existencias de la actividad"
+    },
+    "batch_code": "Número de lote",
+    "manufacturer": "Fabricante",
+    "allocated": "Asignado",
+    "date": {
+      "expired": "Fecha de vencimiento",
+      "production": "Fecha de fabricación"
+    },
+    "material_batch": {
+      "valid": "Lote del insumo",
+      "expired": "Lote de insumo vencido"
+    }
+  }
+}

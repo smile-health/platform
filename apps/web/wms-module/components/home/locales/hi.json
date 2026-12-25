@@ -1,0 +1,154 @@
+{
+  "title": "होमपेज",
+  "group": "समूह",
+  "home_superadmin": {
+    "filter": {
+      "date_range": {
+        "label": "तिथि सीमा"
+      },
+      "waste_type": {
+        "label": "अपशिष्ट प्रकार",
+        "placeholder": "अपशिष्ट प्रकार चुनें"
+      },
+      "date_type": {
+        "label": "तिथि का प्रकार",
+        "placeholder": "तिथि का प्रकार चुनें"
+      },
+      "healthcare_facility": {
+        "label": "स्वास्थ्य सुविधा का नाम",
+        "placeholder": "स्वास्थ्य सुविधा का नाम दर्ज करें"
+      }
+    },
+    "column": {
+      "province": "प्रांत",
+      "total_transaction": "कुल लेनदेन",
+      "city": "शहर",
+      "healthcare_facility": "स्वास्थ्य सुविधा का नाम",
+      "total_weight": "कुल वज़न ({{ unit }})",
+      "view_detail_transaction": "लेनदेन विवरण देखें",
+      "view_detail_district": "ज़िला/शहर विवरण देखें",
+      "view_detail_healthcare": "स्वास्थ्य सुविधा विवरण देखें",
+      "view_history": "इतिहास देखें",
+      "view_detail": "विवरण देखें",
+      "waste_type": "अपशिष्ट प्रकार",
+      "waste_weight": "अपशिष्ट का वज़न ({{ unit }})"
+    },
+    "column_transaction": {
+      "waste_group_number": "अपशिष्ट समूह नंबर",
+      "waste_transporter": "अपशिष्ट परिवहनकर्ता",
+      "waste_treatment_facilitator": "अपशिष्ट उपचारकर्ता",
+      "waste_characteristic": "अपशिष्ट प्रकार / समूह / विशेषता",
+      "waste_source": "अपशिष्ट स्रोत",
+      "waste_in_date": "अपशिष्ट आने की तिथि",
+      "storage_limit": "भंडारण सीमा",
+      "last_follow_up": "अंतिम अनुवर्ती कार्रवाई",
+      "waste_weight": "अपशिष्ट का वज़न ({{ unit }})",
+      "action": "कार्रवाई"
+    },
+    "modal": {
+      "waste_status": "अपशिष्ट स्थिति",
+      "updated_status": "स्थिति अपडेट की तिथि"
+    },
+    "modal_waste_characteristics_summary": {
+      "waste_characteristic": "अपशिष्ट विशेषताएँ",
+      "waste_weight": "अपशिष्ट का वज़न ({{ unit }})"
+    }
+  },
+  "home_hf": {
+    "title": "लेनदेन सारांश",
+    "modal": {
+      "title": "लेनदेन इतिहास",
+      "waste_status": "अपशिष्ट स्थिति",
+      "updated_status": "स्थिति अपडेट की तिथि"
+    },
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "लेनदेन खोजें"
+      },
+      "waste_group": {
+        "label": "अपशिष्ट समूह",
+        "placeholder": "अपशिष्ट समूह चुनें"
+      },
+      "waste_type": {
+        "label": "अपशिष्ट प्रकार",
+        "placeholder": "अपशिष्ट प्रकार चुनें"
+      },
+      "waste_characteristic": {
+        "label": "अपशिष्ट विशेषता",
+        "placeholder": "अपशिष्ट विशेषता चुनें"
+      },
+      "waste_status": {
+        "label": "अपशिष्ट स्थिति",
+        "placeholder": "अपशिष्ट स्थिति चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "waste_group_number": "अपशिष्ट समूह नंबर",
+      "waste_number": "अपशिष्ट समूह नंबर",
+      "waste_code": "अपशिष्ट बैग नंबर",
+      "waste_transporter": "अपशिष्ट परिवहनकर्ता",
+      "waste_treatment": "अपशिष्ट उपचार",
+      "waste_hierarchy": "अपशिष्ट प्रकार/समूह/विशेषता",
+      "waste_source": "अपशिष्ट स्रोत",
+      "waste_date": "अपशिष्ट आने की तिथि",
+      "storage_date_limit": "अधिकतम भंडारण (दिन)",
+      "last_follow_up": "अंतिम अनुवर्ती कार्रवाई",
+      "weight": "वज़न ({{ unit }})",
+      "action": "कार्रवाई"
+    }
+  },
+  "home_tp": {
+    "filter": {
+      "date_range": {
+        "label": "तिथि सीमा"
+      },
+      "search": {
+        "label": "खोजें",
+        "placeholder": "संस्था का नाम/अपशिष्ट समूह नंबर/परिवहन कर्मी/वाहन नंबर खोजें"
+      },
+      "healthcare_facility": {
+        "label": "स्वास्थ्य सुविधा का नाम",
+        "placeholder": "स्वास्थ्य सुविधा का नाम दर्ज करें"
+      }
+    },
+    "transport_tab": {
+      "column": {
+        "entity_name": "संस्था का नाम",
+        "waste_group_number": "अपशिष्ट समूह नंबर",
+        "waste_weight": "अपशिष्ट का वज़न ({{ unit }})",
+        "transport_officer": "परिवहन कर्मी",
+        "treatment_operator": "उपचार ऑपरेटर",
+        "vehicle_number": "वाहन नंबर",
+        "handover_time_to_transport": "{{ handover }} को हस्तांतरण का समय",
+        "action": "कार्रवाई"
+      }
+    },
+    "recyle_tab": {
+      "column": {
+        "entity_name": "संस्था का नाम",
+        "waste_group_number": "अपशिष्ट समूह नंबर",
+        "waste_weight": "अपशिष्ट का वज़न ({{ unit }})",
+        "transport_officer": "परिवहन कर्मी",
+        "vehicle_number": "वाहन नंबर",
+        "manifest_number": "मैनिफ़ेस्ट नंबर",
+        "handover_time_to_transport": "{{ handover }} को हस्तांतरण का समय",
+        "on_site_recyler": "ऑन-साइट पुनर्चक्रणकर्ता",
+        "handover_time_to_recyle": "पुनर्चक्रण के लिए हस्तांतरण का समय",
+        "action": "कार्रवाई"
+      }
+    },
+    "tab": {
+      "transport": "परिवहन",
+      "recycle": "पुनर्चक्रण",
+      "landfill": "लैंडफ़िल संचालक",
+      "treatment": "उपचारकर्ता",
+      "government": "सरकारी",
+      "waste_bank": "कचरा बैंक",
+      "specialized": "विशेष"
+    }
+  }
+}

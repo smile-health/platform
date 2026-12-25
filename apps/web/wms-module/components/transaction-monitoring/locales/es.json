@@ -1,0 +1,110 @@
+{
+  "title": {
+    "page": "Panel de monitoreo de generación de residuos",
+    "month": "Mes",
+    "province": "Provincia",
+    "regency": "Ciudad/distrito",
+    "total": "Generación total de residuos ({{informationType}})",
+    "waste_bag_group": "Generación por grupo de residuo ({{informationType}})",
+    "waste_bag_characteristic": "Generación por característica de residuo ({{informationType}})",
+    "trend_waste_bag_month": "Tendencia de generación de residuos por mes ({{informationType}})",
+    "characteristic": "Característica de residuo",
+    "by": "Generación de residuos por {{title}} ({{informationType}})",
+    "sort": {
+      "id": "Ordenar por ID de {{type}}",
+      "name": "Ordenar por nombre de {{type}}",
+      "title": "Ordenar por título de {{type}}"
+    },
+    "sort_province": "Ordenar por ID de provincia",
+    "entity": {
+      "main": "Entidad",
+      "group": "Grupo de residuo de la entidad",
+      "complete": "Lista completa de entidades"
+    }
+  },
+  "description": {
+    "information": "Los datos de generación de residuos se acumulan según {{title}}"
+  },
+  "data": {
+    "information_type": {
+      "bag": "Bolsa",
+      "weight": "Peso"
+    }
+  },
+  "column": {
+    "province": "Provincia",
+    "regency": "Ciudad/distrito",
+    "activity": "Actividad",
+    "material": "Nombre del insumo",
+    "manufacturer": "Nombre del fabricante",
+    "vendor": "Proveedor",
+    "customer": "Destinatario",
+    "created_at": "Creado el",
+    "transaction_type": "Tipo de transacción",
+    "unit": "Unidad",
+    "total": "Generación total",
+    "waste_group": "Grupo de residuo",
+    "waste_characteristic": "Tipo / grupo / característica de residuo",
+    "projection_waste_bag": "Generación proyectada (mes)",
+    "max_waste_bag": "Generación máx. (mes)",
+    "gap_waste_bag": "Brecha de generación",
+    "entity": {
+      "tag": "Etiqueta de entidad",
+      "id": "ID de entidad",
+      "name": "Nombre de la entidad"
+    },
+    "batch": {
+      "code": "Número de lote",
+      "expired": "Fecha de vencimiento del lote"
+    },
+    "no": "N.º"
+  },
+  "filter": {
+    "date_range": {
+      "label": "Rango de fechas"
+    },
+    "waste_type": {
+      "label": "Tipo de residuo",
+      "placeholder": "Seleccione tipo de residuo"
+    },
+    "waste_group": {
+      "label": "Grupo de residuo",
+      "placeholder": "Seleccione grupo de residuo"
+    },
+    "waste_characteristic": {
+      "label": "Característica de residuo",
+      "placeholder": "Seleccione característica de residuo"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "information_type": {
+      "label": "Tipo de información"
+    }
+  },
+  "all_regions": "Todas las regiones",
+  "empty": "Datos no encontrados",
+  "export_as": "Exportar como {{type}}",
+  "last_updated_at": "Última actualización",
+  "sort": {
+    "asc": "Ascendente",
+    "desc": "Descendente"
+  },
+  "information": {
+    "title": "Panel de monitoreo de generación de residuos",
+    "description": "El panel de monitoreo de generación de residuos muestra los datos de generación (cantidad y tipo de residuos generados) de forma visual, interactiva y en tiempo real según el período, la ubicación y la categoría de origen."
+  }
+}

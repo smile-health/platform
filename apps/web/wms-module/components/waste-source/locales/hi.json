@@ -1,0 +1,89 @@
+{
+  "list": {
+    "list": "अपशिष्ट स्रोत",
+    "filter": {
+      "waste_source": {
+        "search": {
+          "label": "खोजें",
+          "placeholder": "अपशिष्ट स्रोत खोजें"
+        },
+        "source_type": {
+          "label": "स्रोत प्रकार",
+          "placeholder": "स्रोत प्रकार चुनें"
+        }
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "source_type": "स्रोत प्रकार",
+      "waste_source": "अपशिष्ट स्रोत",
+      "updated_at": "अपडेट का समय",
+      "updated_by": "अपडेट किया गया",
+      "action": "कार्रवाई"
+    },
+    "action": {
+      "activate": {
+        "title": "सक्रिय करें"
+      },
+      "deactivate": {
+        "title": "निष्क्रिय करें"
+      }
+    },
+    "button": {
+      "add_waste_source": "अपशिष्ट स्रोत जोड़ें"
+    }
+  },
+  "title": {
+    "waste_source": "अपशिष्ट स्रोत",
+    "list_waste_source": "अपशिष्ट स्रोत सूची",
+    "create_waste_source": "अपशिष्ट स्रोत"
+  },
+  "action": {
+    "activate": {
+      "button": "सक्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "button": "निष्क्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद निष्क्रिय करना चाहते हैं?"
+    }
+  },
+  "button": {},
+  "form": {
+    "source_type": {
+      "label": "स्रोत प्रकार",
+      "placeholder": "स्रोत प्रकार चुनें"
+    },
+    "internal_waste_source": {
+      "label": "अपशिष्ट स्रोत",
+      "placeholder": "अपशिष्ट स्रोत दर्ज करें"
+    },
+    "external_waste_source": {
+      "label": "स्वास्थ्य सुविधा का नाम",
+      "placeholder": "स्वास्थ्य सुविधा चुनें",
+      "placeholder_input": "स्वास्थ्य सुविधा दर्ज करें"
+    },
+    "internal_treatment_waste_source": {
+      "label": "अपशिष्ट स्रोत",
+      "placeholder": "अपशिष्ट स्रोत चुनें"
+    },
+    "select_healthcare_facility": {
+      "label": "स्वास्थ्य सुविधा चुनें"
+    },
+    "input_healthcare_facility": {
+      "label": "स्वास्थ्य सुविधा दर्ज करें"
+    }
+  },
+  "scroll_list": {},
+  "source_type": {
+    "INTERNAL": "आंतरिक",
+    "EXTERNAL": "बाहरी",
+    "INTERNAL_TREATMENT": "आंतरिक उपचार"
+  },
+  "waste_source_treatment": {
+    "PYROLYSIS": "भस्मीकरण/पायरोलिसिस",
+    "DISINFECTION": "स्टरलाइज़ेशन/कीटाणुशोधन"
+  }
+}

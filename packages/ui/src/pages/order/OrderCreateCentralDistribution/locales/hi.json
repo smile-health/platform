@@ -1,0 +1,220 @@
+{
+  "title": "नया केंद्रीय वितरण बनाएँ",
+  "section": {
+    "detail": "ऑर्डर विवरण",
+    "material": "{{form}} में सामग्री",
+    "distribution_table": "केंद्रीय वितरण तालिका",
+    "batch": {
+      "list": "बैच सूची",
+      "add": "नया बैच जोड़ें",
+      "edit": "बैच संपादित करें"
+    }
+  },
+  "info": {
+    "confirmation": {
+      "reset": "क्या आप भरा हुआ डेटा हटाना चाहते हैं?",
+      "submit": "क्या आप यह डेटा सहेजना चाहते हैं?"
+    },
+    "material": {
+      "empty": "पहले ऑर्डर विवरण पूरा करें।",
+      "available": "सामग्री चुनने के लिए चेकबॉक्स पर क्लिक करें। चुनी गई सामग्री नीचे केंद्रीय वितरण तालिका में दिखाई देगी।"
+    },
+    "empty": {
+      "title": "कोई डेटा उपलब्ध नहीं",
+      "description": {
+        "material": "यह सूची अभी खाली है। कृपया सामग्री चुनें।",
+        "batch": "यह सूची अभी खाली है। कृपया नया बैच जोड़ें।"
+      }
+    },
+    "message": {
+      "new_distribution": "नया केंद्रीय वितरण"
+    }
+  },
+  "action": {
+    "save": "सहेजें",
+    "remove": "हटाएँ",
+    "cancel": "रद्द करें",
+    "edit": "संपादित करें",
+    "new_batch": "नया बैच",
+    "quantity": {
+      "batch": {
+        "add": "बैच",
+        "update": "बैच अपडेट करें"
+      },
+      "non_batch": {
+        "add": "मात्रा",
+        "update": "मात्रा अपडेट करें"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "आपूर्तिकर्ता",
+      "placeholder": "आपूर्तिकर्ता चुनें",
+      "validation": {
+        "required": "आपूर्तिकर्ता आवश्यक है।"
+      }
+    },
+    "customer": {
+      "label": "प्राप्तकर्ता",
+      "placeholder": "प्राप्तकर्ता चुनें",
+      "validation": {
+        "required": "प्राप्तकर्ता आवश्यक है।"
+      }
+    },
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें",
+      "info": "केवल वे गतिविधियाँ दिखाई गई हैं जो इस संस्था में अभी सक्रिय हैं।",
+      "validation": {
+        "required": "गतिविधि आवश्यक है।"
+      }
+    },
+    "delivery": {
+      "label": "डिलीवरी प्रकार",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "डिलीवरी प्रकार आवश्यक है।"
+      }
+    },
+    "date": {
+      "required": {
+        "label": "आवश्यकता तिथि",
+        "validation": {
+          "invalid": "तिथि आज या उसके बाद की होनी चाहिए।"
+        }
+      },
+      "expired": {
+        "label": "एक्सपायरी तिथि",
+        "validation": {
+          "required": "एक्सपायरी तिथि आवश्यक है।",
+          "expired_date_can_not_be_in_past": "एक्सपायरी तिथि आज से पहले की नहीं हो सकती।"
+        }
+      },
+      "production": {
+        "label": "उत्पादन तिथि",
+        "validation": {
+          "required": "उत्पादन तिथि आवश्यक है।"
+        }
+      }
+    },
+    "do": {
+      "label": "DO नंबर",
+      "placeholder": "DO नंबर दर्ज करें",
+      "validation": {
+        "required": "DO नंबर आवश्यक है।"
+      }
+    },
+    "po": {
+      "label": "अनुबंध नंबर",
+      "placeholder": "टाइप करें या सूची से चुनें",
+      "validation": {
+        "required": "अनुबंध नंबर आवश्यक है।"
+      }
+    },
+    "comment": {
+      "label": "टिप्पणी",
+      "placeholder": "कृपया टिप्पणी दर्ज करें"
+    },
+    "material": {
+      "search": {
+        "placeholder": "सामग्री खोजें"
+      },
+      "add": {
+        "placeholder": "सामग्री जोड़ें"
+      }
+    },
+    "order_items": {
+      "validation": {
+        "required": "आपने कोई सामग्री नहीं चुनी है।"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "बैच डेटा खाली नहीं हो सकता।"
+      },
+      "id": {
+        "label": "बैच ID",
+        "placeholder": "बैच ID दर्ज करें",
+        "validation": {
+          "required": "बैच ID आवश्यक है।"
+        }
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "कृपया मात्रा दर्ज करें",
+      "validation": {
+        "required": "मात्रा आवश्यक है।",
+        "min": "न्यूनतम मात्रा कम से कम 0 होनी चाहिए।",
+        "pieces": "मात्रा {{value}} के गुणज में होनी चाहिए।"
+      }
+    },
+    "price": {
+      "total": {
+        "placeholder": "कुल मूल्य दर्ज करें"
+      },
+      "unit": {
+        "placeholder": "मूल्य/{{unit}}"
+      }
+    },
+    "manufacturer": {
+      "label": "निर्माता",
+      "placeholder": "निर्माता चुनें",
+      "validation": {
+        "required": "निर्माता आवश्यक है।"
+      }
+    },
+    "plan": {
+      "year": {
+        "label": "बजट वर्ष",
+        "placeholder": "बजट वर्ष चुनें",
+        "validation": {
+          "required": "बजट वर्ष आवश्यक है।"
+        }
+      },
+      "source": {
+        "label": "बजट स्रोत",
+        "placeholder": "बजट स्रोत चुनें",
+        "validation": {
+          "required": "बजट स्रोत आवश्यक है।"
+        }
+      }
+    }
+  },
+  "column": {
+    "material_name": "सामग्री का नाम",
+    "selection": "चयन",
+    "batch_info": "बैच जानकारी",
+    "quantity": "मात्रा",
+    "quantity_unit": "मात्रा (इकाई: {{unit}})",
+    "plan": {
+      "year": "बजट वर्ष",
+      "source": "बजट स्रोत"
+    },
+    "price": {
+      "total": "कुल मूल्य",
+      "unit": "मूल्य/{{unit}}"
+    },
+    "action": "कार्रवाई"
+  },
+  "label": {
+    "batch_code": "बैच नंबर",
+    "manufacturer": "निर्माता",
+    "allocated": "आवंटित",
+    "plan": {
+      "year": "बजट वर्ष",
+      "source": "बजट स्रोत"
+    },
+    "date": {
+      "expired": "एक्सपायरी तिथि",
+      "production": "उत्पादन तिथि"
+    },
+    "option": {
+      "create": "{{ value }} बनाएँ"
+    }
+  },
+  "validation": {
+    "batch_code_alread_exist": "इसी निर्माता के साथ यह बैच ID पहले से मौजूद है।",
+    "manufacturer_alread_exist": "इसी निर्माता के साथ नया बैच नहीं जोड़ा जा सकता।"
+  }
+}

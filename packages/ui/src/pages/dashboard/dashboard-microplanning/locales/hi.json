@@ -1,0 +1,109 @@
+{
+  "title": {
+    "page": "माइक्रोप्लानिंग डैशबोर्ड",
+    "tabs": {
+      "province": "प्रांत",
+      "regency": "ज़िला/शहर",
+      "subdistrict": "उप-ज़िला",
+      "village": "गाँव"
+    },
+    "dashboard": {
+      "chart": {
+        "chart": "चार्ट",
+        "target": "लक्ष्य",
+        "consumption": "खपत"
+      },
+      "table": "तालिका",
+      "appearance": "प्रदर्शन शैली",
+      "target-consumption-age": "लक्ष्य बनाम खपत",
+      "target-consumption-vaccination": "लक्ष्य बनाम वास्तविक",
+      "distribution-coverage-achievement": "कवरेज उपलब्धि का वितरण",
+      "proportion-of-aefi": "AEFI का अनुपात",
+      "total-target": "कुल लक्ष्य"
+    }
+  },
+  "subtitle": {
+    "dashboard": {
+      "target-consumption-age": "दिखाई गई डेटा आवृत्ति आयु के आधार पर जोड़ी गई है।",
+      "target-consumption-vaccination": "दिखाई गई डेटा आवृत्ति टीकाकरण के आधार पर जोड़ी गई है।",
+      "distribution-coverage-achievement": "खपत को लक्ष्य से भाग देने पर प्राप्त प्रतिशत",
+      "proportion-of-aefi": "दिखाई गई डेटा आवृत्ति लिंग के आधार पर जोड़ी गई है।",
+      "total-target": "दिखाया गया डेटा लक्षित समूह और वैक्सीन सामग्री के आधार पर जोड़ा गया है।"
+    }
+  },
+  "data": {
+    "region": "क्षेत्र",
+    "receipts": "प्राप्ति",
+    "target": "लक्ष्य",
+    "consumption": "खपत"
+  },
+  "column": {
+    "age": "आयु",
+    "vaccine": "वैक्सीन",
+    "region": "क्षेत्र",
+    "Bayi Baru Lahir": "नवजात शिशु",
+    "Bayi Baru Lahir/Surviving Infant": "नवजात शिशु/जीवित शिशु",
+    "Surviving Infant": "जीवित शिशु",
+    "Baduta": "2 वर्ष से कम आयु के बच्चे",
+    "BIAS": "BIAS",
+    "group": {
+      "< 24 hours": "< 24 घंटे",
+      "1 month old": "1 माह की आयु",
+      "0-1 month old": "0-1 माह की आयु",
+      "2 months old": "2 माह की आयु",
+      "3 months old": "3 माह की आयु",
+      "4 months old": "4 माह की आयु",
+      "9 months old": "9 माह की आयु",
+      "10 months old": "10 माह की आयु",
+      "12 months old": "12 माह की आयु",
+      "18 months old": "18 माह की आयु",
+      "Usia 7 tahun (Kelas 1)": "आयु 7 वर्ष (कक्षा 1)",
+      "Usia 8 tahun (Kelas 2)": "आयु 8 वर्ष (कक्षा 2)",
+      "Usia 11 tahun (Kelas 5)": "आयु 11 वर्ष (कक्षा 5)"
+    }
+  },
+  "form": {
+    "period": {
+      "label": "अवधि"
+    },
+    "target": {
+      "group": {
+        "label": "लक्षित समूह",
+        "placeholder": "लक्षित समूह चुनें"
+      }
+    },
+    "gender": {
+      "label": "लिंग",
+      "placeholder": "लिंग चुनें",
+      "options": {
+        "male": "पुरुष",
+        "female": "महिला"
+      }
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "city": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "sub-district": {
+      "label": "उप-ज़िला",
+      "placeholder": "उप-ज़िला चुनें"
+    },
+    "village": {
+      "label": "गाँव",
+      "placeholder": "गाँव चुनें"
+    },
+    "material": {
+      "label": "सामग्री",
+      "placeholder": "सामग्री चुनें"
+    },
+    "batch": {
+      "label": "समूह",
+      "placeholder": "समूह चुनें"
+    }
+  },
+  "close": "बंद करें"
+}

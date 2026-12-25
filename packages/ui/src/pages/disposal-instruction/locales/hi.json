@@ -1,0 +1,31 @@
+{
+  "data": {
+    "bast_no": "निपटान रिपोर्ट नंबर",
+    "item": "आइटम",
+    "activity": "गतिविधि",
+    "type": "प्रकार",
+    "created_by": "बनाने वाला",
+    "device_type": "डिवाइस प्रकार"
+  },
+  "field": {
+    "disposal_report_number": {
+      "label": "निपटान रिपोर्ट नंबर",
+      "placeholder": "हस्तांतरण रिपोर्ट नंबर से खोजें"
+    },
+    "disposal_instruction_type": {
+      "label": "निपटान निर्देश प्रकार",
+      "placeholder": "निर्देश प्रकार चुनें"
+    },
+    "created_date": {
+      "label": "बनाने की तिथि"
+    },
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि खोजें"
+    },
+    "search_material": {
+      "label": "सामग्री खोजें",
+      "placeholder": "सामग्री खोजें"
+    }
+  }
+}

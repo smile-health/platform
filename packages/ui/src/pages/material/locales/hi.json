@@ -1,0 +1,349 @@
+{
+  "list": {
+    "title": "सामग्री सेटिंग्स",
+    "tab": {
+      "list": "संस्था सूची",
+      "create": "संस्था जोड़ें"
+    },
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "सामग्री खोजें"
+      },
+      "activity": {
+        "label": "गतिविधि",
+        "placeholder": "गतिविधि चुनें"
+      },
+      "hierarchical": {
+        "label": "पदानुक्रम"
+      },
+      "material_type": {
+        "label": "सामग्री प्रकार",
+        "placeholder": "सामग्री प्रकार चुनें"
+      },
+      "material_level": {
+        "label": "सामग्री स्तर",
+        "placeholder": "सामग्री स्तर चुनें",
+        "radio": {
+          "all": "सभी",
+          "active_substance": "उत्पाद टेम्पलेट",
+          "trademark": "उत्पाद वैरिएंट",
+          "non_hierarchy": "पदानुक्रम रहित"
+        }
+      },
+      "program": {
+        "label": "कार्यक्रम",
+        "placeholder": "कार्यक्रम चुनें"
+      },
+      "without_program": "कोई कार्यक्रम लागू नहीं",
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "material_name": "सामग्री का नाम",
+      "material_type": "सामग्री प्रकार",
+      "material_subtype": "सामग्री उप-प्रकार",
+      "updated_by": "अपडेट करने वाला",
+      "managed_by_batch": "बैच के अनुसार प्रबंधित?",
+      "activity_name": "गतिविधि का नाम",
+      "min_temperature": "न्यूनतम तापमान",
+      "max_temperature": "अधिकतम तापमान",
+      "action": "कार्रवाई",
+      "material_level": {
+        "label": "सामग्री स्तर",
+        "kfa_93": "उत्पाद वैरिएंट",
+        "kfa_92": "उत्पाद टेम्पलेट",
+        "non_hierarchy": "पदानुक्रम रहित"
+      }
+    },
+    "options": {
+      "tag": "टैग चुनें",
+      "type": "प्रकार चुनें"
+    },
+    "action": {
+      "activate": {
+        "title": "सक्रिय करें"
+      },
+      "deactivate": {
+        "title": "निष्क्रिय करें"
+      }
+    },
+    "button": {
+      "add": "सामग्री जोड़ें"
+    }
+  },
+  "title": {
+    "material": "सामग्री",
+    "list": "सामग्री सूची",
+    "create": "सामग्री जोड़ें",
+    "edit": "सामग्री संपादित करें"
+  },
+  "detail": {
+    "title": "सामग्री विवरण",
+    "active_substance": "उत्पाद टेम्पलेट",
+    "active_substance_and_strength": "उत्पाद टेम्पलेट",
+    "trademark": "उत्पाद वैरिएंट",
+    "packaging": "पैकेजिंग",
+    "name": "सामग्री का नाम",
+    "level": "सामग्री स्तर",
+    "description": "विवरण",
+    "code": "सामग्री कोड",
+    "kfa_92_code": " उत्पाद टेम्पलेट कोड",
+    "kfa_93_code": " उत्पाद वैरिएंट कोड",
+    "unit": {
+      "consumption": "खपत इकाई",
+      "distribution": "वितरण इकाई",
+      "distribution_pieces": "प्रति वितरण इकाई खपत इकाइयों की संख्या"
+    },
+    "retail": {
+      "price_min": "न्यूनतम खुदरा मूल्य",
+      "price_max": "अधिकतम खुदरा मूल्य",
+      "validation": {
+        "max_greater_min": "अधिकतम खुदरा मूल्य न्यूनतम खुदरा मूल्य से कम नहीं हो सकता।",
+        "min_greater_max": "न्यूनतम खुदरा मूल्य अधिकतम खुदरा मूल्य से अधिक नहीं हो सकता।"
+      }
+    },
+    "temperature": {
+      "sensitive": "तापमान संवेदनशील",
+      "min": "न्यूनतम तापमान",
+      "max": "अधिकतम तापमान",
+      "validation": {
+        "max_greater_min": "अधिकतम तापमान न्यूनतम तापमान से कम नहीं हो सकता।",
+        "min_greater_max": "न्यूनतम तापमान अधिकतम तापमान से अधिक नहीं हो सकता।"
+      }
+    },
+    "batch": "बैच के अनुसार प्रबंधित",
+    "manufacture": "निर्माता",
+    "manufactured": "निर्माता",
+    "activity": "गतिविधि",
+    "material": {
+      "type": "सामग्री प्रकार",
+      "subtype": "सामग्री उप-प्रकार",
+      "companion": "सहायक सामग्री",
+      "vaccine": "वैक्सीन सामग्री",
+      "sequence": "खुराक क्रम आवश्यक"
+    },
+    "patient": "रोगी",
+    "stock": {
+      "adjust": "स्टॉक जोड़ना/घटाना संभव",
+      "entity": "स्टॉक जोड़ने/घटाने वाली संस्थाएँ",
+      "role": "स्टॉक जोड़ने/घटाने वाली भूमिकाएँ"
+    },
+    "so_required": "स्टॉक गणना के लिए अनिवार्य"
+  },
+  "action": {
+    "activate": {
+      "button": "सक्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "button": "निष्क्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद निष्क्रिय करना चाहते हैं?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "उत्पाद टेम्पलेट",
+    "trademark": "उत्पाद वैरिएंट",
+    "non_hierarchy": "पदानुक्रम रहित"
+  },
+  "form": {
+    "title": "सामग्री जानकारी",
+    "global_info": "वैश्विक जानकारी",
+    "material_name": {
+      "label": "सामग्री का नाम",
+      "placeholder": "सामग्री का नाम",
+      "validation": {
+        "required": "सामग्री का नाम आवश्यक है।"
+      }
+    },
+    "hierarchical": {
+      "label": "वर्गीकरण विधि",
+      "placeholder": "वर्गीकरण विधि",
+      "option": {
+        "yes": "KFA",
+        "no": "वर्गीकरण रहित"
+      },
+      "validation": {
+        "required": "वर्गीकरण विधि आवश्यक है।"
+      }
+    },
+    "material_level": {
+      "label": "सामग्री स्तर",
+      "placeholder": "सामग्री स्तर",
+      "validation": {
+        "required": "सामग्री स्तर आवश्यक है।"
+      },
+      "radio": {
+        "active_substance": "उत्पाद टेम्पलेट",
+        "trademark": "उत्पाद वैरिएंट"
+      }
+    },
+    "material_active_substance": {
+      "label": "सामग्री उत्पाद टेम्पलेट",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "सामग्री उत्पाद टेम्पलेट आवश्यक है।"
+      }
+    },
+    "kfa_93_code": {
+      "label": "उत्पाद वैरिएंट KFA कोड",
+      "placeholder": "उदाहरण: 93766587",
+      "validation": {
+        "required": "उत्पाद वैरिएंट KFA कोड आवश्यक है।"
+      }
+    },
+    "kfa_92_code": {
+      "label": "उत्पाद टेम्पलेट KFA कोड",
+      "placeholder": "उदाहरण: 92766587",
+      "validation": {
+        "required": "उत्पाद टेम्पलेट KFA कोड आवश्यक है।"
+      }
+    },
+    "material_code": {
+      "label": "सामग्री कोड",
+      "placeholder": "उदाहरण: 123ABC",
+      "validation": {
+        "required": "सामग्री कोड आवश्यक है।"
+      }
+    },
+    "unit_of_consumption": {
+      "label": "खपत इकाई",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "खपत इकाई आवश्यक है।"
+      }
+    },
+    "unit_of_distribution": {
+      "label": "वितरण इकाई",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "वितरण इकाई आवश्यक है।"
+      }
+    },
+    "number_of_unit_consumption_per_unit_distribution": {
+      "label": "प्रति वितरण इकाई खपत इकाइयों की संख्या",
+      "placeholder": "उदाहरण: 1",
+      "validation": {
+        "required": "प्रति वितरण इकाई खपत इकाइयों की संख्या आवश्यक है।"
+      }
+    },
+    "minimum_retail_price": {
+      "label": "न्यूनतम खुदरा मूल्य",
+      "placeholder": "उदाहरण: 1000",
+      "validation": {
+        "required": "न्यूनतम खुदरा मूल्य आवश्यक है।"
+      }
+    },
+    "maximum_retail_price": {
+      "label": "अधिकतम खुदरा मूल्य",
+      "placeholder": "उदाहरण: 5000",
+      "validation": {
+        "required": "अधिकतम खुदरा मूल्य आवश्यक है।"
+      }
+    },
+    "temperature_sensitive": {
+      "label": "तापमान संवेदनशील",
+      "placeholder": "तापमान संवेदनशील",
+      "validation": {
+        "required": "तापमान संवेदनशीलता आवश्यक है।"
+      }
+    },
+    "minimum_temperature": {
+      "label": "न्यूनतम तापमान",
+      "placeholder": "उदाहरण: 5",
+      "validation": {
+        "numeric": "न्यूनतम तापमान में केवल संख्या दर्ज करें।"
+      }
+    },
+    "maximum_temperature": {
+      "label": "अधिकतम तापमान",
+      "placeholder": "उदाहरण: 15",
+      "validation": {
+        "numeric": "अधिकतम तापमान में केवल संख्या दर्ज करें।",
+        "diff": "अधिकतम तापमान न्यूनतम तापमान से अधिक होना चाहिए।"
+      }
+    },
+    "material_type": {
+      "label": "सामग्री प्रकार",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "सामग्री प्रकार आवश्यक है।"
+      }
+    },
+    "material_subtype": {
+      "label": "सामग्री उप-प्रकार",
+      "placeholder": "सामग्री उप-प्रकार चुनें"
+    },
+    "managed_by_batch": {
+      "label": "बैच के अनुसार प्रबंधित?",
+      "placeholder": "बैच के अनुसार प्रबंधित"
+    },
+    "description": {
+      "label": "विवरण",
+      "placeholder": "विवरण",
+      "validation": {
+        "required": "सामग्री विवरण आवश्यक है।"
+      }
+    },
+    "manufacture": {
+      "label": "निर्माता",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "निर्माता आवश्यक है।"
+      }
+    },
+    "activity": {
+      "label": "गतिविधि",
+      "description": "जिन गतिविधियों में रोगी का डेटा ज़रूरी है, उनमें “खुराक क्रम” का विकल्प दिखेगा।",
+      "placeholder": "गतिविधि खोजें",
+      "is_sequence": "क्रम",
+      "requires_patient_data": "रोगी डेटा आवश्यक",
+      "validation": {
+        "required": "गतिविधि आवश्यक है।"
+      },
+      "error": {
+        "not_found": "गतिविधि नहीं मिली।"
+      }
+    },
+    "companion_material": {
+      "label": "सहायक सामग्री",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "सहायक सामग्री आवश्यक है।"
+      }
+    },
+    "add_remove_stock": {
+      "label": "स्टॉक जोड़ें/घटाएँ",
+      "validation": {
+        "required": "स्टॉक जोड़ने/घटाने का विकल्प आवश्यक है।"
+      }
+    },
+    "entity_type": {
+      "label": "संस्था प्रकार",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "संस्था प्रकार आवश्यक है।"
+      }
+    },
+    "role": {
+      "label": "भूमिका चुनें",
+      "placeholder": "खोजने के लिए टाइप करें",
+      "validation": {
+        "required": "भूमिका आवश्यक है।"
+      }
+    },
+    "so_required": {
+      "label": "स्टॉक गणना के लिए अनिवार्य"
+    }
+  },
+  "scroll_list": {
+    "title": "सामग्री",
+    "description": "कृपया पहले संस्था और लेनदेन प्रकार चुनें।",
+    "column": {
+      "material_name": "सामग्री का नाम",
+      "available_stock": "उपलब्ध स्टॉक",
+      "current_stock": "वर्तमान स्टॉक"
+    }
+  }
+}

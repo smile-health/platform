@@ -9,6 +9,8 @@ import zh from './zh'
 import ja from './ja'
 import fr from './fr'
 import sw from './sw'
+import es from './es'
+import hi from './hi'
 import type { LanguageCode } from '@repo/ui/utils/locale'
 
 const resources = {
@@ -20,6 +22,8 @@ const resources = {
   ja,
   fr,
   sw,
+  es,
+  hi,
 } as const satisfies Record<LanguageCode, unknown>
 
 // apps/web (packages/ui) already calls i18next's default singleton .init() for its own

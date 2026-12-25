@@ -1,0 +1,187 @@
+{
+  "list": {
+    "list": "Convenio",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar número de contrato"
+      },
+      "company_name": {
+        "label": "Nombre de la empresa",
+        "placeholder": "Seleccione nombre de la empresa"
+      },
+      "waste_characteristic": {
+        "label": "Característica",
+        "placeholder": "Seleccione característica"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "partnership_type": "Tipo de convenio",
+      "company_name": "Nombre de la empresa",
+      "entitas_name": "Nombre de la entidad",
+      "entity_name": "Nombre de la entidad",
+      "contract_date": "Fecha del contrato",
+      "contract_start_date": "Fecha de inicio del contrato",
+      "contract_end_date": "Fecha de fin del contrato",
+      "contract_id": "Número de contrato",
+      "partnership_status": "Estado del convenio",
+      "pic_name": "Nombre del responsable",
+      "phone_number": "Teléfono",
+      "position": "Cargo",
+      "price_kg": "Precio/kg",
+      "province": "Provincia",
+      "city": "Ciudad/distrito",
+      "address": "Dirección",
+      "latitude": "Latitud",
+      "longitude": "Longitud",
+      "waste_type": "Tipo de residuo",
+      "waste_group": "Grupo de residuo",
+      "waste_characteristic": "Característica de residuo",
+      "last_updated": "Última actualización",
+      "waste_code": "Código KLHK",
+      "nib": "NIB",
+      "action": "Acción"
+    },
+    "column_third_party": {
+      "treatment_company ": "Empresa de tratamiento",
+      "landfill_company": "Empresa de relleno sanitario",
+      "recycle_company": "Empresa de reciclaje"
+    },
+    "column_vehicle": {
+      "vehicle_type ": "Tipo de vehículo",
+      "vehicle_number": "Matrícula",
+      "capacity": "Capacidad (kg)"
+    },
+    "column_operator": {
+      "username ": "Nombre de usuario",
+      "name": "Nombre",
+      "role": "Rol",
+      "company_name": "Nombre de la empresa",
+      "company_type": "Tipo de empresa",
+      "email": "Correo electrónico",
+      "phone": "Teléfono"
+    },
+    "column_classification_partnership": {
+      "waste_characteristics": "Característica de residuo",
+      "waste_code": "Código KLHK",
+      "price": "Precio/kg",
+      "partnership_type": "Tipo de convenio",
+      "contract_date": "Fecha del contrato",
+      "contract_start_date": "Fecha de inicio del contrato",
+      "contract_end_date": "Fecha de fin del contrato",
+      "contract_id": "Número de contrato",
+      "partnership_status": "Estado del convenio"
+    },
+    "button": {
+      "add": "Agregar convenio",
+      "add_specification": "Agregar especificación de residuos",
+      "edit_specification": "Editar especificación de residuos"
+    }
+  },
+  "title": {
+    "partnership": "Convenio",
+    "list": "Lista de convenios",
+    "create": "Crear convenio",
+    "edit": "Editar convenio"
+  },
+  "form": {
+    "waste_specification": {
+      "label": "Especificación de residuos",
+      "placeholder": "Seleccione especificación de residuos"
+    },
+    "waste_type": {
+      "label": "Tipo de residuo",
+      "placeholder": "Seleccione tipo de residuo"
+    },
+    "waste_group": {
+      "label": "Grupo de residuo",
+      "placeholder": "Seleccione grupo de residuo"
+    },
+    "waste_characteristic": {
+      "label": "Característica de residuo",
+      "placeholder": "Seleccione característica"
+    },
+    "partnership_type": {
+      "label": "Tipo de convenio",
+      "placeholder": "Seleccione tipo de convenio"
+    },
+    "waste_category": {
+      "label": "Categoría de residuo",
+      "placeholder": "Seleccione categoría de residuo"
+    },
+    "company_name": {
+      "label": "Nombre de la empresa",
+      "placeholder": "Seleccione nombre de la empresa"
+    },
+    "pic_name": {
+      "label": "Nombre del responsable",
+      "placeholder": "Ingrese nombre del responsable"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "phone_number": {
+      "label": "Teléfono",
+      "placeholder": "Ingrese teléfono"
+    },
+    "position": {
+      "label": "Cargo",
+      "placeholder": "Ingrese cargo"
+    },
+    "price_kg": {
+      "label": "Precio/kg",
+      "placeholder": "Ingrese precio/kg"
+    },
+    "contract_date": {
+      "label": "Fecha del contrato",
+      "placeholder": "Ingrese fecha del contrato"
+    },
+    "contract_id": {
+      "label": "Número de contrato",
+      "placeholder": "Ingrese número de contrato"
+    },
+    "partnership_status": {
+      "label": "Estado del convenio",
+      "placeholder": "Seleccione estado del convenio"
+    },
+    "help_text_characteristic": "Deje en blanco para seleccionar todas las características de este grupo"
+  },
+  "detail": {
+    "healthcare_info": "Información del convenio con el establecimiento de salud",
+    "operator_info": "Información del operador socio",
+    "vehicle_info": "Información del vehículo del socio",
+    "third_party_info": "Información del convenio con terceros",
+    "classification_partnership_info": "Información de características"
+  },
+  "status_partnership": {
+    "ACTIVE": "Activo",
+    "SUSPENDED": "Suspendido",
+    "PENDING": "Pendiente",
+    "TERMINATED": "Rescindido",
+    "EXPIRED": "Vencido"
+  },
+  "status_partnership_info": {
+    "ACTIVE": "El contrato está vigente",
+    "SUSPENDED": "El contrato está suspendido temporalmente",
+    "PENDING": "El contrato está pendiente de aprobación",
+    "TERMINATED": "El contrato se rescindió o no se renovó",
+    "EXPIRED": "El contrato superó su período de vigencia"
+  },
+  "provider_type": {
+    "TRANSPORTER": "Solo transporte",
+    "TRANSPORTER_TREATMENT": "Transporte - Tratamiento",
+    "TRANSPORTER_LANDFILL": "Transporte - Relleno sanitario",
+    "TRANSPORTER_RECYCLER": "Transporte - Reciclaje",
+    "SPECIALIZED_TREATMENT_PROVIDER": "Transporte - Tratamiento especializado",
+    "TRANSPORTER_GOVERNMENT": "Transportista público - Relleno sanitario",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Transportista público - Banco de residuos"
+  },
+  "information": {
+    "title": "Convenio",
+    "description": "Los convenios permiten monitorear y gestionar los datos de los terceros que participan en la gestión de residuos"
+  }
+}

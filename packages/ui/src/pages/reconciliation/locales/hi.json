@@ -1,0 +1,136 @@
+{
+  "title": {
+    "reconciliation": "मिलान",
+    "tab": {
+      "list": "सूची",
+      "report": "रिपोर्ट"
+    },
+    "list": "मिलान सूची",
+    "report": {
+      "reconciliation_activity": "मिलान रिपोर्ट"
+    },
+    "create": {
+      "reconciliation": "मिलान जोड़ें"
+    },
+    "history": {
+      "reconciliation": "इतिहास देखें"
+    }
+  },
+  "filter": {
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "material": {
+      "label": "सामग्री",
+      "placeholder": "सामग्री चुनें"
+    },
+    "material_type": {
+      "label": "सामग्री प्रकार",
+      "placeholder": "सामग्री प्रकार चुनें"
+    },
+    "period": {
+      "label": "अवधि"
+    },
+    "created_date": {
+      "label": "बनाने की तिथि"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "city": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "primary_health_care": {
+      "label": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+      "placeholder": "सामुदायिक स्वास्थ्य केंद्र चुनें"
+    },
+    "material_kfa_level": {
+      "label": "सामग्री KFA स्तर",
+      "placeholder": "सामग्री का KFA स्तर चुनें"
+    },
+    "search": "खोजें",
+    "export": "एक्सपोर्ट"
+  },
+  "list": {
+    "table": {
+      "column": {
+        "no": "क्रमांक",
+        "entity": "संस्था",
+        "entity_name": "संस्था का नाम",
+        "material_info": "सामग्री जानकारी",
+        "activity": "गतिविधि",
+        "period": "अवधि",
+        "remaining_stock": "शेष स्टॉक",
+        "created_by": "बनाने वाला",
+        "action": "कार्रवाई"
+      },
+      "view_history": "इतिहास देखें",
+      "from": "से",
+      "to": "तक",
+      "real": "वास्तविक",
+      "at": "समय:",
+      "close": "बंद करें",
+      "description": "विवरण",
+      "reason_action": "कारण और कार्रवाई",
+      "reason": "कारण",
+      "action": "कार्रवाई",
+      "add_reconciliation": "मिलान जोड़ें"
+    }
+  },
+  "create": {
+    "title_material_select": "{{entity_name}} में सामग्री",
+    "caption_choose_material": "सामग्री चुनने के लिए रेडियो बटन पर क्लिक करें। चुनी गई सामग्री नीचे मिलान तालिका में दिखाई देगी।",
+    "search_material": "सामग्री खोजें",
+    "material_name": "सामग्री का नाम",
+    "selection": "चयन",
+    "reconciliation_detail": "मिलान विवरण",
+    "entity": {
+      "label": "संस्था",
+      "placeholder": "संस्था चुनें"
+    },
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "table": {
+      "title": "मिलान तालिका",
+      "material_selected": "चुनी गई सामग्री"
+    },
+    "reset": "रीसेट करें",
+    "send": "भेजें",
+    "real_placeholder": "कृपया मात्रा दर्ज करें",
+    "add": "जोड़ें",
+    "reason": {
+      "label": "कारण",
+      "placeholder": "कारण चुनें"
+    },
+    "action": {
+      "label": "कार्रवाई",
+      "placeholder": "कार्रवाई चुनें"
+    },
+    "add_new_reason": "नया कारण जोड़ें",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "validation": {
+      "required": "आवश्यक",
+      "error_combination": "कारण और कार्रवाई दोहराई नहीं जानी चाहिए।",
+      "numeric_only": "केवल संख्या"
+    },
+    "reset_dialog": {
+      "title": "पुष्टि",
+      "description": "क्या आप भरा हुआ सारा डेटा हटाना चाहते हैं?"
+    },
+    "change_dialog": {
+      "question_material": "क्या आप वाकई सामग्री बदलना चाहते हैं?",
+      "question_detail": "क्या आप वाकई इसे बदलना चाहते हैं?",
+      "description": "इस सामग्री में दर्ज की गई सारी जानकारी मिट जाएगी।"
+    }
+  }
+}

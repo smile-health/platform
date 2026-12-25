@@ -1,0 +1,57 @@
+{
+  "title": "लक्षित समूह",
+  "add": "लक्षित समूह जोड़ें",
+  "edit": "लक्षित समूह संपादित करें",
+  "target_group": "लक्षित समूह",
+  "search_by_keyword": "कीवर्ड से खोजें",
+  "message": {
+    "import_success": "लक्षित समूह डेटा सफलतापूर्वक इंपोर्ट किया गया।"
+  },
+  "toast": {
+    "create_and_activate_success": "लक्षित समूह सफलतापूर्वक बनाया और सक्रिय किया गया।",
+    "create_success": "लक्षित समूह सफलतापूर्वक बनाया गया।",
+    "update_and_activate_success": "लक्षित समूह सफलतापूर्वक अपडेट और सक्रिय किया गया।",
+    "update_success": "लक्षित समूह सफलतापूर्वक अपडेट किया गया।",
+    "activate_success": "लक्षित समूह सफलतापूर्वक सक्रिय किया गया।",
+    "deactivate_success": "लक्षित समूह सफलतापूर्वक निष्क्रिय किया गया।",
+    "change_status_failed": "लक्षित समूह की स्थिति नहीं बदली जा सकी।",
+    "delete_success": "लक्षित समूह सफलतापूर्वक हटाया गया।"
+  },
+  "table": {
+    "target_group_name": "लक्षित समूह का नाम",
+    "group_name": "समूह का नाम",
+    "year": "वर्ष",
+    "type": "प्रकार",
+    "age": "आयु",
+    "status": "डेटा स्थिति",
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय",
+    "activate": "सक्रिय करें",
+    "deactivate": "निष्क्रिय करें"
+  },
+  "add_target_group": "लक्षित समूह जोड़ें",
+  "select_target_group": "लक्षित समूह चुनें",
+  "age": "आयु",
+  "years": "वर्ष",
+  "months": "माह",
+  "days": "दिन",
+  "from": "से",
+  "to": "से",
+  "from_to_age": "{{fromYear}} वर्ष {{fromMonth}} माह {{fromDay}} दिन - {{toYear}} वर्ष {{toMonth}} माह {{toDay}} दिन",
+  "from_to_forever_age": "{{fromYear}} वर्ष {{fromMonth}} माह {{fromDay}} दिन - आजीवन",
+  "validation": {
+    "month_max": "माह 11 से अधिक नहीं हो सकता। 12 दर्ज करना हो तो 1 वर्ष दर्ज करें।",
+    "day_max": "दिन 29 से अधिक नहीं हो सकता। 30 या 31 दर्ज करना हो तो 1 माह दर्ज करें।",
+    "cannot_greater_than_to": "प्रारंभिक आयु अंतिम आयु से अधिक नहीं हो सकती।"
+  },
+  "confirmation_activation": {
+    "description": "क्या आप वाकई यह कार्रवाई करना चाहते हैं: {{status}}?",
+    "subdescription_activate": "यह लक्षित समूह दिखाई देगा और इसका उपयोग किया जा सकेगा।",
+    "description_deactivate": "यह लक्षित समूह दिखाई नहीं देगा और इसका उपयोग नहीं किया जा सकेगा।"
+  },
+  "confirmation_deletion": {
+    "description": "क्या आप वाकई यह लक्षित समूह हटाना चाहते हैं?",
+    "subdescription": "यह कार्रवाई वापस नहीं ली जा सकती।"
+  },
+  "programs": "कार्यक्रम"
+}

@@ -1,0 +1,100 @@
+{
+  "title": {
+    "page": "Panel de inventario físico"
+  },
+  "tab": {
+    "entity": "Cumplimiento de las entidades",
+    "result": "Resultado del inventario físico",
+    "material": "Inventario físico por plantilla de producto"
+  },
+  "information": {
+    "title": "Panel de inventario físico",
+    "description": "El informe del panel de inventario físico presenta el cumplimiento de las entidades y los resultados de existencias del inventario físico durante un período determinado.",
+    "item": {
+      "title": "Tabla",
+      "description": [
+        "<bold>Existencias en SMILE ya inventariadas:</bold> total de existencias registradas en el sistema SMILE.",
+        "<bold>Existencias vencidas en SMILE:</bold> total de existencias ya vencidas al momento del inventario físico.",
+        "<bold>Existencias en tránsito:</bold> total de existencias de distribución aún no recibidas durante el inventario físico + total de existencias de devolución aún no recibidas durante el inventario físico.",
+        "<bold>Existencias reales del inventario físico:</bold> total de existencias reales de insumos disponibles durante el inventario físico.",
+        "<bold>Diferencia:</bold> diferencia de cantidad entre las existencias en SMILE y las existencias reales durante el inventario físico."
+      ]
+    }
+  },
+  "form": {
+    "period": {
+      "label": "Período de inventario físico",
+      "placeholder": "Seleccione período de inventario físico"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "name": {
+        "label": "Nombre del insumo",
+        "placeholder": "Seleccione nombre de insumo"
+      },
+      "level": {
+        "label": "Nivel KFA de insumo",
+        "placeholder": "Seleccione nivel KFA de insumo"
+      }
+    },
+    "expired": {
+      "label": "Fecha de vencimiento"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "information_type": {
+      "label": "Tipo de información"
+    },
+    "batch": {
+      "label": "Lote",
+      "placeholder": "Lote"
+    }
+  },
+  "column": {
+    "entity": {
+      "main": "Entidad",
+      "condition": "Condición de la entidad",
+      "have_transaction": "Con transacciones",
+      "not_yet": "Sin inventario físico realizado",
+      "done": "Con inventario físico realizado",
+      "total": "Total de entidades"
+    },
+    "result": {
+      "difference": "Diferencia",
+      "stock": {
+        "taking": "Existencias en SMILE ya inventariadas",
+        "expired": "Existencias vencidas en SMILE",
+        "in_transit": "Existencias en tránsito",
+        "real": "Existencias reales del inventario físico"
+      }
+    },
+    "material": {
+      "real": "Real"
+    },
+    "opname_recap": "Avance de insumos obligatorios",
+    "display_in_dashboard": "Mostrar en el panel",
+    "no": "N.º"
+  },
+  "last_updated_at": "Última actualización"
+}

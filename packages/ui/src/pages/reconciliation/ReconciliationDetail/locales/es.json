@@ -1,0 +1,17 @@
+{
+  "reconciliation_period": {
+    "title": "Período de conciliación",
+    "from": "Desde",
+    "to": "Hasta"
+  },
+  "list": {
+    "title": "Detalle de la conciliación",
+    "column": {
+      "description": "Descripción",
+      "smile_qty": "SMILE",
+      "real_qty": "Real",
+      "reason": "Motivo",
+      "action": "Acción"
+    }
+  }
+}

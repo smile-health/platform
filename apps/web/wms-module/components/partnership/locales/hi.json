@@ -1,0 +1,187 @@
+{
+  "list": {
+    "list": "साझेदारी",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "अनुबंध नंबर खोजें"
+      },
+      "company_name": {
+        "label": "कंपनी का नाम",
+        "placeholder": "कंपनी का नाम चुनें"
+      },
+      "waste_characteristic": {
+        "label": "अपशिष्ट विशेषता",
+        "placeholder": "अपशिष्ट विशेषता चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "partnership_type": "साझेदारी प्रकार",
+      "company_name": "कंपनी का नाम",
+      "entitas_name": "संस्था का नाम",
+      "entity_name": "संस्था का नाम",
+      "contract_date": "अनुबंध तिथि",
+      "contract_start_date": "अनुबंध प्रारंभ तिथि",
+      "contract_end_date": "अनुबंध समाप्ति तिथि",
+      "contract_id": "अनुबंध नंबर",
+      "partnership_status": "साझेदारी स्थिति",
+      "pic_name": "प्रभारी का नाम",
+      "phone_number": "फ़ोन नंबर",
+      "position": "पद",
+      "price_kg": "मूल्य/kg",
+      "province": "प्रांत",
+      "city": "ज़िला/शहर",
+      "address": "पता",
+      "latitude": "अक्षांश",
+      "longitude": "देशांतर",
+      "waste_type": "अपशिष्ट प्रकार",
+      "waste_group": "अपशिष्ट समूह",
+      "waste_characteristic": "अपशिष्ट विशेषता",
+      "last_updated": "पिछला अपडेट",
+      "waste_code": "KLHK कोड",
+      "nib": "NIB",
+      "action": "कार्रवाई"
+    },
+    "column_third_party": {
+      "treatment_company ": "उपचार कंपनी",
+      "landfill_company": "लैंडफ़िल कंपनी",
+      "recycle_company": "पुनर्चक्रण कंपनी"
+    },
+    "column_vehicle": {
+      "vehicle_type ": "वाहन प्रकार",
+      "vehicle_number": "वाहन नंबर",
+      "capacity": "क्षमता (kg)"
+    },
+    "column_operator": {
+      "username ": "उपयोगकर्ता नाम",
+      "name": "नाम",
+      "role": "भूमिका",
+      "company_name": "कंपनी का नाम",
+      "company_type": "कंपनी प्रकार",
+      "email": "ईमेल",
+      "phone": "फ़ोन"
+    },
+    "column_classification_partnership": {
+      "waste_characteristics": "अपशिष्ट विशेषता",
+      "waste_code": "KLHK कोड",
+      "price": "मूल्य/kg",
+      "partnership_type": "साझेदारी प्रकार",
+      "contract_date": "अनुबंध तिथि",
+      "contract_start_date": "अनुबंध प्रारंभ तिथि",
+      "contract_end_date": "अनुबंध समाप्ति तिथि",
+      "contract_id": "अनुबंध नंबर",
+      "partnership_status": "साझेदारी स्थिति"
+    },
+    "button": {
+      "add": "साझेदारी जोड़ें",
+      "add_specification": "अपशिष्ट विनिर्देश जोड़ें",
+      "edit_specification": "अपशिष्ट विनिर्देश संपादित करें"
+    }
+  },
+  "title": {
+    "partnership": "साझेदारी",
+    "list": "साझेदारी सूची",
+    "create": "साझेदारी बनाएँ",
+    "edit": "साझेदारी संपादित करें"
+  },
+  "form": {
+    "waste_specification": {
+      "label": "अपशिष्ट विनिर्देश",
+      "placeholder": "अपशिष्ट विनिर्देश चुनें"
+    },
+    "waste_type": {
+      "label": "अपशिष्ट प्रकार",
+      "placeholder": "अपशिष्ट प्रकार चुनें"
+    },
+    "waste_group": {
+      "label": "अपशिष्ट समूह",
+      "placeholder": "अपशिष्ट समूह चुनें"
+    },
+    "waste_characteristic": {
+      "label": "अपशिष्ट विशेषता",
+      "placeholder": "विशेषता चुनें"
+    },
+    "partnership_type": {
+      "label": "साझेदारी प्रकार",
+      "placeholder": "साझेदारी प्रकार चुनें"
+    },
+    "waste_category": {
+      "label": "अपशिष्ट श्रेणी",
+      "placeholder": "अपशिष्ट श्रेणी चुनें"
+    },
+    "company_name": {
+      "label": "कंपनी का नाम",
+      "placeholder": "कंपनी का नाम चुनें"
+    },
+    "pic_name": {
+      "label": "प्रभारी का नाम",
+      "placeholder": "प्रभारी का नाम दर्ज करें"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "phone_number": {
+      "label": "फ़ोन नंबर",
+      "placeholder": "फ़ोन नंबर दर्ज करें"
+    },
+    "position": {
+      "label": "पद",
+      "placeholder": "पद दर्ज करें"
+    },
+    "price_kg": {
+      "label": "मूल्य/kg",
+      "placeholder": "मूल्य/kg दर्ज करें"
+    },
+    "contract_date": {
+      "label": "अनुबंध तिथि",
+      "placeholder": "अनुबंध तिथि दर्ज करें"
+    },
+    "contract_id": {
+      "label": "अनुबंध नंबर",
+      "placeholder": "अनुबंध नंबर दर्ज करें"
+    },
+    "partnership_status": {
+      "label": "साझेदारी स्थिति",
+      "placeholder": "साझेदारी स्थिति चुनें"
+    },
+    "help_text_characteristic": "इस समूह की सभी विशेषताएँ चुनने के लिए खाली छोड़ें"
+  },
+  "detail": {
+    "healthcare_info": "स्वास्थ्य सुविधा साझेदारी जानकारी",
+    "operator_info": "साझेदार ऑपरेटर जानकारी",
+    "vehicle_info": "साझेदार वाहन जानकारी",
+    "third_party_info": "तृतीय पक्ष साझेदारी जानकारी",
+    "classification_partnership_info": "विशेषता जानकारी"
+  },
+  "status_partnership": {
+    "ACTIVE": "सक्रिय",
+    "SUSPENDED": "निलंबित",
+    "PENDING": "लंबित",
+    "TERMINATED": "समाप्त किया गया",
+    "EXPIRED": "एक्सपायर्ड"
+  },
+  "status_partnership_info": {
+    "ACTIVE": "अनुबंध अभी सक्रिय है",
+    "SUSPENDED": "अनुबंध अस्थायी रूप से निलंबित है",
+    "PENDING": "अनुबंध स्वीकृति की प्रतीक्षा में है",
+    "TERMINATED": "अनुबंध समाप्त कर दिया गया है या उसका नवीनीकरण नहीं हुआ है",
+    "EXPIRED": "अनुबंध की वैधता अवधि बीत चुकी है"
+  },
+  "provider_type": {
+    "TRANSPORTER": "केवल परिवहन",
+    "TRANSPORTER_TREATMENT": "परिवहन - उपचार",
+    "TRANSPORTER_LANDFILL": "परिवहन - लैंडफ़िल",
+    "TRANSPORTER_RECYCLER": "परिवहन - पुनर्चक्रण",
+    "SPECIALIZED_TREATMENT_PROVIDER": "परिवहन - विशेष उपचार",
+    "TRANSPORTER_GOVERNMENT": "सरकारी परिवहन - लैंडफ़िल",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "सरकारी परिवहन - कचरा बैंक"
+  },
+  "information": {
+    "title": "साझेदारी",
+    "description": "साझेदारी में अपशिष्ट प्रबंधन में भूमिका निभाने वाले तृतीय पक्षों के डेटा की निगरानी और प्रबंधन होता है।"
+  }
+}

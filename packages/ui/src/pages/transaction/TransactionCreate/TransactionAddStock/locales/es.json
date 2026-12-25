@@ -1,0 +1,78 @@
+{
+  "title": "Transacción",
+  "transaction_form": "Formulario de transacción",
+  "transaction_detail": "Detalle de la transacción",
+  "select_activity": "Seleccione actividad",
+  "placeholder_select_activity": "Seleccione actividad",
+  "caption_activity": "Solo se muestran las actividades que siguen activas en esta entidad",
+  "entity_name": "Nombre de la entidad",
+  "select_entity": "Seleccione el nombre de la entidad",
+  "transaction_type": "Tipo de transacción",
+  "select_transaction_type": "Seleccione tipo de transacción",
+  "transaction_table": "Tabla de transacciones",
+  "send": "Enviar",
+  "reset": "Restablecer",
+  "select_reason": "Seleccione motivo",
+  "enter_reason": "Ingrese el motivo",
+  "batch": "Lote",
+  "detail": "Detalle",
+  "add_material": "Agregar insumo",
+  "cancel": "Cancelar",
+  "save": "Guardar",
+  "from": "Desde",
+  "select_status": "Seleccione estado",
+  "delete": "Quitar",
+  "max": "máx.",
+  "close": "Cerrar",
+  "enter_qty": "Ingrese cantidad",
+  "choose_manufacture": "Seleccione fabricante",
+  "enter_batch_code": "Ingrese el número de lote",
+  "choose_budget_source": "Seleccione fuente de financiamiento",
+  "choose_budget_year": "Seleccione año presupuestario",
+  "enter_total_price": "Ingrese el precio total",
+  "caption_detail_batch": "Lista de {{type}}",
+  "info_purchase_price": "Información: Ingrese la cantidad y el precio total para calcular el precio (precio total ÷ cantidad).",
+  "error_message_complete_data": "Complete todos los datos.",
+  "table": {
+    "column": {
+      "activity": "Actividad",
+      "stock_on_hand": "Existencias actuales",
+      "available_stock": "Existencias disponibles",
+      "quantity": "Cantidad",
+      "reason": "Motivo",
+      "action": "Acción",
+      "batch_code": "Número de lote",
+      "production_date": "Fecha de fabricación",
+      "manufacturer": "Fabricante",
+      "expired_date": "Fecha de vencimiento",
+      "allocated": "Asignado",
+      "material_status": "Estado del insumo",
+      "unit": "Unidad",
+      "budget_source": "Fuente de financiamiento",
+      "budget_year": "Año presupuestario",
+      "total_price": "Precio total",
+      "purchase_per_unit": "Precio",
+      "material_info": "Información del insumo",
+      "stock_info": "Info. de existencias",
+      "batch_info": "Información de {{type}}",
+      "budget_info": "Presupuesto",
+      "edit": "Editar"
+    }
+  },
+  "validation": {
+    "quantity_must_multiply": "La cantidad debe ser múltiplo de {{number}}",
+    "required_materials": "Aún no se han agregado insumos"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "add_new_batch": "Agregar lote nuevo",
+  "error_production_date": "La fecha de fabricación no puede ser posterior a hoy.",
+  "error_expired_date": "La fecha de vencimiento no puede ser anterior a hoy.",
+  "toast": {
+    "success": {
+      "create": "Transacción de aumento de existencias guardada correctamente."
+    }
+  },
+  "restricted": "Restringido"
+}

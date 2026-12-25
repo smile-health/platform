@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "अपशिष्ट तौल मशीन सेटिंग",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "संस्था का नाम खोजें"
+      },
+      "type": {
+        "label": "प्रकार",
+        "placeholder": "प्रकार चुनें"
+      }
+    },
+    "button": {
+      "search": "खोजें",
+      "add_asset_dongle": "IoT डोंगल ID जोड़ें"
+    },
+    "column": {
+      "entity_name": "संस्था का नाम",
+      "location": "स्थान",
+      "province": "प्रांत",
+      "regency": "ज़िला/शहर",
+      "amount_of_dongle": "IoT डोंगल की संख्या",
+      "dongle_id": "IoT डोंगल ID",
+      "created_at": "बनाने का समय",
+      "action": "कार्रवाई"
+    }
+  },
+  "title": {
+    "list": "IoT डोंगल ID सेटिंग",
+    "create": "IoT डोंगल ID सेटिंग बनाएँ",
+    "dongle_id": "IoT डोंगल ID"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "IoT डोंगल ID",
+      "placeholder": "IoT डोंगल ID दर्ज करें"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "asset_temperature": "Temperatura del equipo",
+  "asset_temperature_list": "Lista de temperaturas de equipos",
+  "columns": {
+    "asset_name": "Nombre del equipo",
+    "asset_type": "Tipo de equipo",
+    "show_logger_temperature": "Mostrar temperatura del registrador",
+    "manufacture": "Fabricante",
+    "relation": "Vínculo",
+    "working_status": "Estado de funcionamiento",
+    "entity_tag": "Etiqueta de entidad",
+    "temperature_filter": "Filtro de temperatura",
+    "asset_model": "Modelo de equipo",
+    "temperature": "Temperatura",
+    "view_temperature": "Ver temperatura",
+    "device_status": "Estado del dispositivo",
+    "online": "En línea",
+    "offline": "Sin conexión",
+    "connected": "Conectado",
+    "disconnected": "Desconectado"
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "Refrigerador de vacunas",
+    "cold_room": "Cámara fría",
+    "freezer": "Congelador"
+  },
+  "relationship": {
+    "with_relation": "Con vínculo",
+    "without_relation": "Sin vínculo"
+  },
+  "temperature_logger": {
+    "normal": "Normal",
+    "above_maximum": "Por encima del máximo",
+    "below_minimum": "Por debajo del mínimo"
+  },
+  "asset_temperature_detail": "Detalle de temperatura del equipo",
+  "detail": {
+    "asset_type": "Tipo de equipo",
+    "production_year": "Año de fabricación",
+    "maintainer": "Resp. de mantenimiento",
+    "asset_status": "Estado del equipo",
+    "temperature_threshold": "Umbral de temperatura",
+    "asset_temperature": "Temperatura del equipo",
+    "change_status": "Cambiar estado",
+    "asset_logger_name": "Nombre del equipo/registrador",
+    "asset_logger_relation": "Vínculo entre equipo y registrador",
+    "sensor": "Sensor",
+    "logger": "Registrador",
+    "from_date": "Desde",
+    "to_date": "Hasta",
+    "date": "Fecha",
+    "status": "Estado",
+    "cold_chain_equipment_status": "Estado del equipo de cadena de frío"
+  }
+}

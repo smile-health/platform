@@ -1,0 +1,17 @@
+{
+  "reconciliation_period": {
+    "title": "मिलान अवधि",
+    "from": "से",
+    "to": "तक"
+  },
+  "list": {
+    "title": "मिलान विवरण",
+    "column": {
+      "description": "विवरण",
+      "smile_qty": "SMILE",
+      "real_qty": "वास्तविक",
+      "reason": "लेनदेन का कारण",
+      "action": "कार्रवाई"
+    }
+  }
+}

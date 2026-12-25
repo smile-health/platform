@@ -1,0 +1,168 @@
+{
+  "title": {
+    "page": "परिसंपत्ति स्वामित्व इन्वेंटरी डैशबोर्ड",
+    "sub_title": "संबंधित संस्था की परिसंपत्तियों की मात्रा, कार्यशीलता आदि की कुशल निगरानी।",
+    "expired_date": "एक्सपायरी तिथि",
+    "month": "महीना",
+    "province": "प्रांत",
+    "regency": "ज़िला/शहर",
+    "sort_by": "{{type}} ID के अनुसार क्रमबद्ध करें",
+    "total_asset": "कुल परिसंपत्तियाँ",
+    "asset_ownership_by_entity": {
+      "total": "{{type}} के अनुसार कुल परिसंपत्ति स्वामित्व",
+      "detail": "{{type}} के अनुसार परिसंपत्ति स्वामित्व विवरण"
+    },
+    "entity": {
+      "level": "संस्था स्तर",
+      "tag": "संस्था टैग"
+    },
+    "tabs": {
+      "all": "सभी",
+      "kemenkes": "स्वास्थ्य मंत्रालय",
+      "warehouse": "गोदाम",
+      "province": "प्रांत",
+      "regency": "ज़िला/शहर",
+      "entity": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+      "hospital": "अस्पताल/बंदरगाह स्वास्थ्य कार्यालय/सेना/पुलिस"
+    },
+    "summary": {
+      "vaccine_refrigerator": "कुल वैक्सीन रेफ़्रिजरेटर",
+      "freezer": "कुल फ़्रीज़र",
+      "cold_room": "कुल कोल्ड रूम",
+      "freezer_room": "कुल फ़्रीज़र रूम",
+      "ultra_low_temperature": "कुल अल्ट्रा-लो तापमान",
+      "total_asset": "कुल परिसंपत्तियाँ"
+    }
+  },
+  "description": {
+    "stock": {
+      "remaining": "दिखाया गया शेष स्टॉक डेटा {{title}} के आधार पर जोड़ा गया है।",
+      "in_transit": "दिखाया गया मार्ग में स्टॉक का डेटा {{title}} के आधार पर जोड़ा गया है।"
+    },
+    "information_month": "हर सामग्री बैच का अंतिम स्टॉक उस बैच के आखिरी लेनदेन के महीने के आधार पर दिखाता है। चार्ट का हर बिंदु चुनी गई अवधि में बैच के आखिरी लेनदेन वाले महीने का अंतिम स्टॉक दर्शाता है।"
+  },
+  "form": {
+    "status": {
+      "label": "पहले से हटाया गया?",
+      "yes": "हाँ",
+      "no": "नहीं"
+    },
+    "ownership_status": {
+      "label": "स्वामित्व स्थिति",
+      "placeholder": "स्वामित्व स्थिति चुनें",
+      "option": {
+        "owned": "स्वयं का",
+        "borrowed": "उधार लिया गया"
+      }
+    },
+    "power_availability": {
+      "label": "बिजली की उपलब्धता (प्रतिदिन)",
+      "placeholder": "बिजली की उपलब्धता चुनें (प्रतिदिन)"
+    },
+    "communication_provider": {
+      "label": "संचार सेवा प्रदाता",
+      "placeholder": "संचार सेवा प्रदाता चुनें"
+    },
+    "vendor": {
+      "label": "सप्लायर",
+      "placeholder": "सप्लायर चुनें"
+    },
+    "capacity_data": {
+      "label": "क्षमता डेटा",
+      "placeholder": "क्षमता डेटा चुनें",
+      "option": {
+        "exist": "मौजूद है",
+        "not_exist": "मौजूद नहीं",
+        "need_clarification": "स्पष्टीकरण आवश्यक"
+      }
+    },
+    "budget_year": {
+      "label": "बजट वर्ष",
+      "placeholder": "बजट वर्ष चुनें"
+    },
+    "asset_model": {
+      "label": "परिसंपत्ति मॉडल",
+      "placeholder": "परिसंपत्ति मॉडल चुनें"
+    },
+    "asset_type": {
+      "label": "परिसंपत्ति प्रकार",
+      "placeholder": "परिसंपत्ति प्रकार चुनें"
+    },
+    "working_status": {
+      "label": "परिचालन स्थिति",
+      "placeholder": "परिचालन स्थिति चुनें"
+    },
+    "manufacture": {
+      "label": "निर्माता",
+      "placeholder": "निर्माता चुनें"
+    },
+    "production_year": {
+      "label": "उत्पादन वर्ष",
+      "placeholder": "उत्पादन वर्ष चुनें"
+    },
+    "date": {
+      "periode": {
+        "start": {
+          "label": "दर्ज करने की प्रारंभ तिथि"
+        },
+        "end": {
+          "label": "दर्ज करने की समाप्ति तिथि"
+        }
+      },
+      "expired": {
+        "label": "एक्सपायरी तिथि"
+      }
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "regency": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "health_facilities": {
+      "label": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+      "placeholder": "सामुदायिक स्वास्थ्य केंद्र चुनें"
+    },
+    "information_type": {
+      "label": "जानकारी का प्रकार"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "उत्पाद वैरिएंट"
+    },
+    "information_type": {
+      "remaining_stock": "शेष स्टॉक",
+      "in_transit_stock": "मार्ग में स्टॉक"
+    }
+  },
+  "column": {
+    "province": "प्रांत",
+    "regency": "ज़िला/शहर",
+    "activity": "गतिविधि",
+    "material": "सामग्री का नाम",
+    "unit": "इकाई",
+    "entity": {
+      "name": "संस्था का नाम",
+      "tag": "संस्था टैग"
+    },
+    "batch": {
+      "code": "बैच नंबर",
+      "expired": "बैच एक्सपायरी तिथि"
+    },
+    "stock": {
+      "remaining": "कुल शेष स्टॉक",
+      "in_transit": "कुल मार्ग में स्टॉक",
+      "min": "न्यूनतम स्टॉक",
+      "max": "अधिकतम स्टॉक"
+    },
+    "no": "क्रमांक",
+    "total": "कुल"
+  }
+}

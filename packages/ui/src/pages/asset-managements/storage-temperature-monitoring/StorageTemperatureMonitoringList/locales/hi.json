@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "भंडारण तापमान निगरानी सूची"
+  },
+  "filter": {
+    "search": {
+      "label": "खोजें",
+      "placeholder": "सीरियल नंबर से खोजें"
+    },
+    "asset_type": {
+      "label": "परिसंपत्ति प्रकार",
+      "placeholder": "परिसंपत्ति प्रकार चुनें"
+    },
+    "manufacturer": {
+      "label": "निर्माता",
+      "placeholder": "निर्माता चुनें"
+    },
+    "asset_relation": {
+      "label": "संबंध",
+      "placeholder": "संबंध चुनें"
+    },
+    "operational_status": {
+      "label": "परिचालन स्थिति",
+      "placeholder": "परिचालन स्थिति चुनें"
+    },
+    "device_status": {
+      "label": "उपकरण की स्थिति",
+      "placeholder": "उपकरण की स्थिति चुनें"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "temperature_filter": {
+      "label": "तापमान फ़िल्टर",
+      "placeholder": "तापमान फ़िल्टर चुनें"
+    },
+    "asset_model": {
+      "label": "परिसंपत्ति मॉडल",
+      "placeholder": "परिसंपत्ति मॉडल चुनें"
+    }
+  },
+  "table": {
+    "title": "भंडारण तापमान निगरानी सूची",
+    "column": {
+      "no": "क्रमांक",
+      "asset_name": "परिसंपत्ति का नाम",
+      "asset_type": "परिसंपत्ति प्रकार",
+      "temperature_humidity": "तापमान और आर्द्रता",
+      "temperature": "तापमान",
+      "connection_power": "कनेक्शन और बिजली",
+      "operational_status": "परिचालन स्थिति",
+      "not_related": "अभी तक संबद्ध नहीं",
+      "not_detected": "पता नहीं चला",
+      "device_status": "उपकरण की स्थिति"
+    }
+  },
+  "temperature_status": {
+    "normal": "सामान्य",
+    "above_threshold": "सीमा से अधिक",
+    "below_threshold": "सीमा से कम"
+  }
+}

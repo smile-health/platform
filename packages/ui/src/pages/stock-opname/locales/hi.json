@@ -1,0 +1,80 @@
+{
+  "stock_opname": "स्टॉक गणना",
+  "stock_opname_list": "स्टॉक गणना सूची",
+  "stock_opname_create": "स्टॉक गणना बनाएँ",
+  "form": {
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "material_type": {
+      "label": "सामग्री प्रकार",
+      "placeholder": "सामग्री प्रकार चुनें"
+    },
+    "material": {
+      "label": "सामग्री",
+      "placeholder": "सामग्री चुनें"
+    },
+    "batch": {
+      "label": "बैच",
+      "placeholder": "बैच से खोजें"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "stock_taking_period": {
+      "label": "स्टॉक गणना अवधि",
+      "placeholder": "स्टॉक गणना अवधि चुनें",
+      "required": "स्टॉक गणना अवधि आवश्यक है।"
+    },
+    "expired_date": {
+      "label": "एक्सपायरी तिथि",
+      "start": "एक्सपायरी तिथि से",
+      "end": "एक्सपायरी तिथि तक"
+    },
+    "do_from": {
+      "label": "गणना तिथि से",
+      "start": "गणना तिथि से",
+      "end": "गणना तिथि तक"
+    },
+    "show_stock_zero": {
+      "label": "शून्य स्टॉक दिखाएँ"
+    },
+    "integrated_healthcare": {
+      "label": "सामुदायिक स्वास्थ्य केंद्र",
+      "placeholder": "सामुदायिक स्वास्थ्य केंद्र चुनें"
+    },
+    "material_kfa_level": {
+      "label": "सामग्री KFA स्तर",
+      "placeholder": "सामग्री का KFA स्तर चुनें",
+      "required": "सामग्री का KFA स्तर आवश्यक है।"
+    },
+    "created_at": {
+      "label": "बनाने की तिथि"
+    }
+  },
+  "columns": {
+    "entity_name": "संस्था का नाम",
+    "material_name": "सामग्री का नाम",
+    "material_info": "सामग्री जानकारी",
+    "activity": "गतिविधि",
+    "batch": "बैच",
+    "expired_date": "एक्सपायरी तिथि",
+    "remaining_stock_in_smile": "SMILE में शेष स्टॉक",
+    "stock_in_transit": "मार्ग में स्टॉक",
+    "remaining_stock_real": "वास्तविक शेष स्टॉक",
+    "stock_taking_period": "अवधि",
+    "compliance": "अनुपालन",
+    "stock_opname_new_has_opnamed": "गणना हो चुकी",
+    "stock_opname_new_has_not_opnamed": "गणना नहीं हुई",
+    "do_at": "गणना का समय",
+    "created_by": "बनाने वाला",
+    "last_stocktaken_by": "अंतिम स्टॉक गणना करने वाला"
+  },
+  "others": {
+    "active_substance_and_strength": "उत्पाद टेम्पलेट",
+    "trademark": "उत्पाद वैरिएंट"
+  },
+  "cut_off_time": "स्टॉक कट-ऑफ़ समय"
+}

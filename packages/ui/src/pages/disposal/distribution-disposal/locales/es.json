@@ -1,0 +1,213 @@
+{
+  "meta": "SMILE | Envío para destrucción",
+  "title": "Envío para destrucción",
+  "sectionTitle": "Lista de envíos para destrucción",
+  "create": "Crear",
+  "tab": {
+    "all": "Todos",
+    "vendor": "Proveedor",
+    "customer": "Destinatario"
+  },
+  "filter": {
+    "label": {
+      "activity": "Actividad",
+      "shipment_date": "Fecha de envío",
+      "primary_vendor": "Proveedor principal",
+      "primary_health_care": "Centro de salud (Puskesmas)",
+      "entity_tag": "Etiqueta de entidad",
+      "province": "Provincia",
+      "city": "Ciudad/distrito",
+      "search": "N.º de envío para destrucción"
+    },
+    "placeholder": {
+      "activity": "Seleccione actividad",
+      "shipment_date": "dd/mm/aaaa - dd/mm/aaaa",
+      "primary_vendor": "Seleccione proveedor principal",
+      "primary_health_care": "Seleccione centro de salud",
+      "entity_tag": "Seleccione etiqueta de entidad",
+      "province": "Seleccione provincia",
+      "city": "Seleccione ciudad/distrito",
+      "search": "Buscar n.º de envío para destrucción",
+      "status": "Todos"
+    },
+    "value": {
+      "status": [
+        "Enviado",
+        "Completado",
+        "Cancelado"
+      ]
+    },
+    "status": {
+      "shipped": "Enviado",
+      "fulfilled": "Completado",
+      "cancelled": "Cancelado"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "N.º de envío para destrucción",
+      "activity": "Actividad",
+      "total": "Artículo",
+      "sender": "Proveedor",
+      "created_by": "Creado por",
+      "receiver": "Destinatario",
+      "device_user": "Dispositivo del usuario",
+      "device_type": "Tipo de dispositivo",
+      "expired_date": "Fecha de vencimiento",
+      "production_date": "Fecha de fabricación",
+      "distribution_discard": "Envío desde descartes",
+      "distribution_received": "Envío desde recepciones",
+      "shipped": "Enviado",
+      "received": "Recibido",
+      "quantity": "Cantidad",
+      "material": "Nombre del insumo",
+      "stock_disposal": "Total de descartes",
+      "selection": "Selección",
+      "material_info": "Información del insumo",
+      "batch_info": "Información del lote",
+      "batch": {
+        "batch_code": "Número de lote: {{value}}",
+        "stock_from_activity": "Existencias de la actividad: {{value}}",
+        "production_date": "Fecha de fabricación: {{value}}",
+        "manufacturer": "Fabricante: {{value}}",
+        "expired_date": "Fecha de vencimiento: {{value}}",
+        "qty": "Cant.: {{value}}"
+      },
+      "stock_discard": "Descarte interno",
+      "stock_received": "Descarte externo",
+      "quantity_from_discard": "Descarte interno",
+      "quantity_from_received": "Descarte externo",
+      "total_discard": "Total de descartes"
+    }
+  },
+  "detail": {
+    "title": "Detalle del envío para destrucción",
+    "meta": "SMILE | Detalle del envío para destrucción",
+    "disposal_shipment_status": "Estado del envío para destrucción",
+    "action": {
+      "download_memorandum": "Descargar acta",
+      "received": "Aceptar",
+      "cancel": "Cancelar pedido",
+      "receive_shipment": "Recibir envío",
+      "cancel_shipment": "Cancelar envío",
+      "proceed_shipment": "Continuar envío",
+      "submit_comment": "Enviar comentario",
+      "back_to_detail": "Volver al detalle",
+      "batch_quantity": "Cantidad por lote",
+      "quantity": "Cantidad",
+      "update_batch_quantity": "Actualizar cantidad del lote",
+      "update_quantity": "Actualizar cantidad"
+    },
+    "info": {
+      "no": "Envío para destrucción n.º {{no}}",
+      "created": "Creado el {{date}} por {{name}}",
+      "created_at": "Creado el",
+      "no_memorandum": "Número de acta"
+    },
+    "status_confirmation": {
+      "title": "¿Desea cancelar el envío para destrucción?",
+      "subtitle": "¿Desea marcar este envío para destrucción como cancelado? El envío ya no podrá seguir procesándose.",
+      "submit": "Enviar",
+      "success_cancel": "Envío para destrucción cancelado correctamente."
+    },
+    "status_confirmation_receive": {
+      "title": "¿Desea recibir el envío para destrucción?",
+      "subtitle": "Al marcar este envío para destrucción como recibido, usted confirma que los artículos y el número de lote coinciden físicamente con los registros de la aplicación.",
+      "submit": "Enviar",
+      "success_receive": "Recepción del envío para destrucción completada correctamente."
+    },
+    "customer_vendor": {
+      "customer": {
+        "title": "Destinatario",
+        "name": "Nombre del destinatario"
+      },
+      "vendor": {
+        "title": "Proveedor",
+        "name": "Nombre del proveedor"
+      }
+    },
+    "material": {
+      "title_detail": "Detalle del insumo",
+      "view_detail": "Ver detalle"
+    },
+    "comment": {
+      "title": "Comentario",
+      "placeholder": "Ingrese un comentario…",
+      "success_submit": "Comentario enviado correctamente.",
+      "status_at_posting": "Estado al momento de publicar"
+    },
+    "receive_placeholder": "Ingrese la cantidad recibida",
+    "address": "Dirección",
+    "process_warning": "Si la cantidad de artículos y el número de lote no coinciden, no haga clic en Recibir envío y repórtelo al centro de ayuda.",
+    "proceed_shipment": "Continuar envío",
+    "cancel_shipment": "Cancelar envío",
+    "receive_shipment": "Recibir envío",
+    "back_to_detail": "Volver al detalle"
+  },
+  "receive": {
+    "title": "Confirmación de recepción",
+    "meta": "SMILE | Confirmación de recepción",
+    "description": "Si la cantidad de artículos y el número de lote no coinciden, no haga clic en Recibir y repórtelo a la mesa de ayuda",
+    "validation": {
+      "not_same": "La cantidad debe ser igual a la cantidad enviada."
+    },
+    "success": "Envío para destrucción recibido correctamente."
+  },
+  "form": {
+    "meta": "SMILE | Crear envío para destrucción",
+    "title": {
+      "detail": "Detalle del envío",
+      "create": "Crear envío para destrucción",
+      "batch_from": "Lote de {{activity}}",
+      "detail_from": "Detalle de {{activity}}"
+    },
+    "label": {
+      "entity_receiver": "Destinatario",
+      "entity_sender": "Proveedor",
+      "activity": "Seleccione actividad",
+      "no_document": "Número de acta de destrucción"
+    },
+    "placeholder": {
+      "entity_receiver": "Seleccione destinatario",
+      "entity_sender": "Seleccione proveedor",
+      "activity": "Seleccione actividad",
+      "no_document": "Ingrese el número de acta de destrucción"
+    },
+    "material": {
+      "title": "Insumos en {{sender}}",
+      "description": "Marque la casilla para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de envío a continuación.",
+      "table_title": "Tabla de envío",
+      "empty_detail": "Complete primero el detalle del envío.",
+      "search": "Buscar insumo"
+    },
+    "validation": {
+      "qty": {
+        "unit": "La cantidad debe ser múltiplo de {{amount}}",
+        "amount": "La cantidad debe ser mayor que 0.",
+        "max": "La cantidad no puede superar el máximo de devolución",
+        "cannot_more_than": "La cantidad no puede ser mayor que {{amount}}.",
+        "has_to_be_equal": "La cantidad debe ser igual a {{amount}}."
+      }
+    },
+    "add_other_activities": "Agregar de otra actividad:",
+    "modal": {
+      "warning_item": "No hay ningún artículo seleccionado. Revise los insumos agregados y presione el botón Guardar del lote para guardar los cambios."
+    },
+    "success": "Envío para destrucción creado correctamente.",
+    "table": {
+      "column": {
+        "stock_discard": "Descarte interno",
+        "quantity_from_discard": "Cant. de envío para destrucción de origen interno",
+        "stock_received": "Descarte externo",
+        "quantity_from_received": "Cant. de envío para destrucción de origen externo"
+      }
+    }
+  },
+  "table_material": {
+    "column": {
+      "material": "Nombre del insumo",
+      "stock_disposal": "Existencias en {{activity}}",
+      "selection": "Selección"
+    }
+  }
+}

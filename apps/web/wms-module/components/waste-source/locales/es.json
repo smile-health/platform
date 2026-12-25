@@ -1,0 +1,89 @@
+{
+  "list": {
+    "list": "Origen de residuos",
+    "filter": {
+      "waste_source": {
+        "search": {
+          "label": "Buscar",
+          "placeholder": "Buscar origen de residuos"
+        },
+        "source_type": {
+          "label": "Tipo de origen",
+          "placeholder": "Seleccione tipo de origen"
+        }
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "source_type": "Tipo de origen",
+      "waste_source": "Origen de residuos",
+      "updated_at": "Actualizado el",
+      "updated_by": "Actualizado",
+      "action": "Acción"
+    },
+    "action": {
+      "activate": {
+        "title": "Activar"
+      },
+      "deactivate": {
+        "title": "Desactivar"
+      }
+    },
+    "button": {
+      "add_waste_source": "Agregar origen de residuos"
+    }
+  },
+  "title": {
+    "waste_source": "Origen de residuos",
+    "list_waste_source": "Lista de orígenes de residuos",
+    "create_waste_source": "Origen de residuos"
+  },
+  "action": {
+    "activate": {
+      "button": "Activar",
+      "confirmation": "¿Desea activar este producto?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "confirmation": "¿Desea desactivar este producto?"
+    }
+  },
+  "button": {},
+  "form": {
+    "source_type": {
+      "label": "Tipo de origen",
+      "placeholder": "Seleccione tipo de origen"
+    },
+    "internal_waste_source": {
+      "label": "Origen de residuos",
+      "placeholder": "Ingrese origen de residuos"
+    },
+    "external_waste_source": {
+      "label": "Nombre del establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud",
+      "placeholder_input": "Ingrese establecimiento de salud"
+    },
+    "internal_treatment_waste_source": {
+      "label": "Origen de residuos",
+      "placeholder": "Seleccione origen de residuos"
+    },
+    "select_healthcare_facility": {
+      "label": "Seleccione establecimiento de salud"
+    },
+    "input_healthcare_facility": {
+      "label": "Ingrese establecimiento de salud"
+    }
+  },
+  "scroll_list": {},
+  "source_type": {
+    "INTERNAL": "Interno",
+    "EXTERNAL": "Externo",
+    "INTERNAL_TREATMENT": "Tratamiento interno"
+  },
+  "waste_source_treatment": {
+    "PYROLYSIS": "Incineración/pirólisis",
+    "DISINFECTION": "Esterilización/desinfección"
+  }
+}

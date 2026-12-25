@@ -1,0 +1,60 @@
+{
+  "index": {
+    "title": "अपशिष्ट भंडारण स्थान",
+    "edit": "अपशिष्ट भंडारण स्थान संपादित करें"
+  },
+  "filter": {
+    "search": {
+      "label": "खोजें",
+      "placeholder": "स्थान का नाम खोजें"
+    }
+  },
+  "form": {
+    "facility_name": {
+      "label": "स्वास्थ्य सुविधा का नाम",
+      "placeholder": "स्वास्थ्य सुविधा का नाम दर्ज करें"
+    },
+    "location_name": {
+      "label": "स्थान का नाम",
+      "placeholder": "स्थान का नाम दर्ज करें"
+    },
+    "latitude": {
+      "label": "अक्षांश",
+      "placeholder": "अक्षांश दर्ज करें"
+    },
+    "longitude": {
+      "label": "देशांतर",
+      "placeholder": "देशांतर दर्ज करें"
+    },
+    "address": {
+      "label": "पता",
+      "placeholder": "पता दर्ज करें"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "city": {
+      "label": "शहर",
+      "placeholder": "शहर चुनें"
+    },
+    "distance_limit": {
+      "label": "दूरी सीमा",
+      "placeholder": "दूरी सीमा दर्ज करें (मीटर में)"
+    }
+  },
+  "column": {
+    "facility_name": "स्वास्थ्य सुविधा का नाम",
+    "location_name": "स्थान का नाम",
+    "latitude": "अक्षांश",
+    "longitude": "देशांतर",
+    "address": "पता",
+    "province": "प्रांत",
+    "city": "शहर",
+    "action": "कार्रवाई"
+  },
+  "information": {
+    "title": "अपशिष्ट भंडारण स्थान",
+    "description": "अपशिष्ट भंडारण स्थान में स्वास्थ्य सुविधाओं के चिकित्सा अपशिष्ट के अस्थायी भंडारण स्थानों के डेटा की निगरानी और प्रबंधन होता है।"
+  }
+}

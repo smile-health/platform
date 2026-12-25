@@ -1,0 +1,368 @@
+{
+  "title": "{{type}} लेनदेन",
+  "transaction_form": "लेनदेन फ़ॉर्म",
+  "transaction_detail": "लेनदेन विवरण",
+  "select_activity": "गतिविधि चुनें",
+  "placeholder_select_activity": "गतिविधि चुनें",
+  "caption_activity": "केवल वे गतिविधियाँ दिखाई गई हैं जो इस संस्था में अभी सक्रिय हैं।",
+  "entity_name": "संस्था का नाम",
+  "select_entity": "संस्था का नाम चुनें",
+  "transaction_type": "लेनदेन प्रकार",
+  "select_transaction_type": "लेनदेन प्रकार चुनें",
+  "transaction_table": "लेनदेन तालिका",
+  "send": "भेजें",
+  "reset": "रीसेट करें",
+  "search_material": "सामग्री खोजें",
+  "caption_choose_material": "सामग्री चुनने के लिए चेकबॉक्स पर क्लिक करें। चुनी गई सामग्री नीचे लेनदेन तालिका में दिखाई देगी।",
+  "table": {
+    "column": {
+      "material_name": "सामग्री का नाम",
+      "activity": "गतिविधि",
+      "stock_on_hand": "मौजूदा स्टॉक",
+      "available_stock": "उपलब्ध स्टॉक",
+      "quantity": "मात्रा",
+      "action": "कार्रवाई",
+      "stock_on_acitvity": "{{activity_name}} में स्टॉक",
+      "total_available_stock": "कुल उपलब्ध स्टॉक",
+      "selection": "चयन"
+    },
+    "placeholder": {
+      "reason": "कारण चुनें",
+      "material_status": "सामग्री की स्थिति चुनें",
+      "add_material": "सामग्री जोड़ें"
+    }
+  },
+  "transaction_remove_stock": {
+    "title": "स्टॉक घटाने का लेनदेन",
+    "batch_list": "बैच सूची",
+    "material_detail": "सामग्री विवरण",
+    "input_table": {
+      "column": {
+        "activity": "गतिविधि",
+        "material": "सामग्री",
+        "material_info": "सामग्री जानकारी",
+        "stock_info": "स्टॉक जानकारी",
+        "stock_on_hand": "मौजूदा स्टॉक",
+        "available_stock": "उपलब्ध स्टॉक",
+        "quantity": "मात्रा",
+        "reason": "कारण",
+        "action": "कार्रवाई",
+        "batch": "बैच",
+        "other": "अन्य",
+        "placeholder": {
+          "reason": "कारण चुनें",
+          "other": "अन्य दर्ज करें"
+        },
+        "validation": {
+          "min_qty": "कम से कम 1 मात्रा भरना आवश्यक है।",
+          "max_input_qty": "उपलब्ध स्टॉक से अधिक मात्रा दर्ज नहीं की जा सकती।",
+          "quantity_must_multiply": "मात्रा {{number}} के गुणज में होनी चाहिए।"
+        },
+        "toast": {
+          "success": {
+            "create": "स्टॉक घटाने का लेनदेन सफलतापूर्वक सहेजा गया।"
+          }
+        },
+        "reset": "रीसेट करें",
+        "budget_source": "बजट स्रोत",
+        "restricted_budget_source": "प्रतिबंधित बजट स्रोत"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{source}} से {{batchOrDetail}}",
+        "batch_code": "बैच नंबर",
+        "batch_info": "बैच जानकारी",
+        "stock_info": "स्टॉक जानकारी",
+        "production_date": "उत्पादन तिथि",
+        "manufacturer": "निर्माता",
+        "expired_date": "एक्सपायरी तिथि",
+        "allocated": "आवंटित",
+        "material_status": "सामग्री की स्थिति",
+        "placeholder": {
+          "status": "स्थिति चुनें",
+          "qty": "कृपया मात्रा दर्ज करें"
+        }
+      }
+    }
+  },
+  "transaction_return_from_facility": {
+    "title_table": "अंतिम छोर से वापसी",
+    "batch_list": "बैच सूची",
+    "material_detail": "सामग्री विवरण",
+    "take_stock_from_ohter_activities": "अन्य गतिविधियों से स्टॉक लें",
+    "taken_from": "यहाँ से लिया गया",
+    "transaction_date": "लेनदेन तिथि",
+    "taken_from_activity": "इस गतिविधि से लिया गया",
+    "description_select_transaction": "जिन लेनदेन को आप वापस करना चाहते हैं, उन्हें दिखाने के लिए फ़िल्टर चुनें।",
+    "description_consumption_table": "जिन लेनदेन को आप वापस करना चाहते हैं, उन्हें चुनने के लिए तालिका की पंक्ति पर क्लिक करें।",
+    "patient_part": {
+      "patient_id": "रोगी ID",
+      "vaccination_sequence": "टीकाकरण क्रम",
+      "identity_type": "पहचान प्रकार",
+      "phone_number": "फ़ोन नंबर",
+      "nik": "NIK",
+      "passport": "पासपोर्ट",
+      "vaccination_info": "टीकाकरण जानकारी",
+      "type": "प्रकार",
+      "method": "विधि"
+    },
+    "input_table": {
+      "column": {
+        "activity": "गतिविधि",
+        "material": "सामग्री",
+        "material_info": "सामग्री जानकारी",
+        "stock_info": "स्टॉक जानकारी",
+        "stock_on_hand": "मौजूदा स्टॉक",
+        "available_stock": "उपलब्ध स्टॉक",
+        "quantity": "मात्रा",
+        "quantity_info": "मात्रा जानकारी",
+        "max_return_qty": "अधिकतम वापसी मात्रा",
+        "max_consumption_qty": "अधिकतम अंतिम छोर मात्रा",
+        "returned_amount": "वापस की गई मात्रा",
+        "discarded_amount": "डिस्कार्ड की गई मात्रा",
+        "discard_reason": "डिस्कार्ड का कारण",
+        "number_or_returns_in_stock": "स्टॉक में वापसी की संख्या",
+        "reason": "कारण",
+        "action": "कार्रवाई",
+        "batch": "बैच",
+        "patient_info": "रोगी जानकारी",
+        "stock_from_activity": "स्टॉक की स्रोत गतिविधि",
+        "other": "अन्य",
+        "open_vial": "खुली वायल",
+        "close_vial": "बंद वायल",
+        "placeholder": {
+          "reason": "डिस्कार्ड का कारण चुनें",
+          "other": "अन्य दर्ज करें"
+        },
+        "validation": {
+          "max_input_qty": "{{input}} का मान {{target}} से अधिक नहीं हो सकता।",
+          "quantity_must_multiply": "{{target}} का मान {{number}} का गुणज होना चाहिए।",
+          "error_actual_date": "वास्तविक तिथि आज से पहले की नहीं हो सकती।",
+          "minimum_1": "मात्रा 0 से अधिक होनी चाहिए।",
+          "cannot_more_than": "मात्रा {{max}} से अधिक नहीं हो सकती।",
+          "must_less_than": "मात्रा {{max}} से कम होनी चाहिए।",
+          "must_equal_open_vial": "डिस्कार्ड की गई खुली वायल की संख्या वापस की गई खुली वायल के बराबर होनी चाहिए।"
+        },
+        "toast": {
+          "success": {
+            "create": "वापसी सफलतापूर्वक सहेजी गई।"
+          }
+        },
+        "reset": "रीसेट करें"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{source}} से {{batchOrDetail}}",
+        "batch_code": "बैच नंबर",
+        "batch_info": "बैच जानकारी",
+        "max_return": "अधिकतम वापसी",
+        "return_amount": "वापसी मात्रा",
+        "close_vial": "बंद वायल",
+        "open_vial": "खुली वायल",
+        "is_anything_discarded": "क्या कुछ डिस्कार्ड किया गया?",
+        "qty_discarded": "डिस्कार्ड की गई मात्रा",
+        "close_vial_discarded": "डिस्कार्ड की गई बंद वायल",
+        "discard_reason": "डिस्कार्ड का कारण",
+        "number_of_returns_in_stock": "स्टॉक में वापसी की संख्या",
+        "production_date": "उत्पादन तिथि",
+        "manufacturer": "निर्माता",
+        "expired_date": "एक्सपायरी तिथि",
+        "allocated": "आवंटित",
+        "material_status": "सामग्री की स्थिति",
+        "placeholder": {
+          "status": "स्थिति चुनें",
+          "qty": "कृपया मात्रा दर्ज करें"
+        }
+      }
+    }
+  },
+  "transaction_discard": {
+    "detail": {
+      "title": "गतिविधि {{activity}} और {{material}} का बैच"
+    },
+    "form": {
+      "validation": {
+        "qty": {
+          "unit": "मात्रा {{amount}} के गुणज में होनी चाहिए।",
+          "amount": "मात्रा 0 से अधिक होनी चाहिए।",
+          "max": "मात्रा अधिकतम वापसी से ज़्यादा नहीं हो सकती।"
+        },
+        "open_vial": "खुली वायल की संख्या स्टॉक में मौजूद खुली वायल के बराबर होनी चाहिए।",
+        "close_vial": "बंद वायल की संख्या {{value}} का गुणज होनी चाहिए।",
+        "qty_cannot_more_than": "मात्रा {{value}} से अधिक नहीं हो सकती।",
+        "close_vial_cannot_more_than": "बंद वायल की संख्या {{value}} से अधिक नहीं हो सकती।"
+      },
+      "table": {
+        "title": {
+          "detail": "विवरण सूची",
+          "batch": "बैच सूची"
+        },
+        "column": {
+          "material": "सामग्री जानकारी",
+          "batch": "बैच जानकारी",
+          "stock": "स्टॉक जानकारी",
+          "activity": "गतिविधि",
+          "quantity": "मात्रा",
+          "material_status": "सामग्री की स्थिति",
+          "reason": "कारण",
+          "action": "कार्रवाई",
+          "open_vial": "खुली वायल",
+          "close_vial": "बंद वायल",
+          "open_close_vial": "{{open}} (खुली वायल) {{close}} (बंद वायल)"
+        },
+        "description": {
+          "stock": {
+            "on_hand": [
+              "मौजूदा स्टॉक: {{value}}",
+              "मौजूदा स्टॉक"
+            ],
+            "available": [
+              "उपलब्ध स्टॉक: {{value}}",
+              "उपलब्ध स्टॉक"
+            ],
+            "allocated": "आवंटित: {{value}}"
+          },
+          "batch": {
+            "production_date": "उत्पादन तिथि: {{value}}",
+            "manufacturer": "निर्माता: {{value}}",
+            "expired_date": "एक्सपायरी तिथि: {{value}}",
+            "code": "बैच नंबर: {{value}}",
+            "reason": "कारण: {{value}}"
+          }
+        },
+        "placeholder": {
+          "qty": "कृपया मात्रा दर्ज करें",
+          "status": "स्थिति चुनें",
+          "reason": "कारण चुनें"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "डिस्कार्ड लेनदेन सफलतापूर्वक सहेजा गया।"
+      }
+    }
+  },
+  "transaction_type_list": {
+    "stock_count": "स्टॉक गणना",
+    "last_mile": "अंतिम छोर वितरण",
+    "receive": "प्राप्ति",
+    "discard": "डिस्कार्ड",
+    "return_of_health_facilities": "अंतिम छोर से वापसी",
+    "open_vial_acceptance": "खुली वायल प्राप्ति",
+    "add_stock": "स्टॉक जोड़ें",
+    "remove_stock": "स्टॉक घटाएँ",
+    "cancellation_of_discard": "डिस्कार्ड रद्दीकरण",
+    "transfer_stock": "कार्यक्रमों के बीच स्थानांतरण"
+  },
+  "cancel_transaction_discard": {
+    "description": "जिन लेनदेन को आप रद्द करना चाहते हैं, उन्हें दिखाने के लिए फ़िल्टर चुनें।",
+    "table": {
+      "discard": {
+        "title": "डिस्कार्ड लेनदेन तालिका",
+        "description": "जिन लेनदेन को आप रद्द करना चाहते हैं, उन्हें चुनने के लिए तालिका की पंक्ति पर क्लिक करें।",
+        "column": {
+          "transaction_date": "लेनदेन तिथि",
+          "activity": "गतिविधि",
+          "reason": "कारण",
+          "quantity": "मात्रा",
+          "batch": "बैच जानकारी",
+          "selection": "चयन",
+          "taken": "यहाँ से लिया गया: {{value}}",
+          "taken_activity": "इस गतिविधि से लिया गया",
+          "manufacture": "निर्माता: {{value}}",
+          "expired_date": "एक्सपायरी तिथि: {{value}}",
+          "quantity_accumulation": "संचित मात्रा",
+          "action": "कार्रवाई",
+          "detail": "विवरण",
+          "remove": "हटाएँ"
+        }
+      },
+      "cancel": {
+        "title": "डिस्कार्ड रद्दीकरण लेनदेन तालिका"
+      },
+      "detail": {
+        "title": [
+          "बैच नंबर",
+          "निर्माता",
+          "एक्सपायरी तिथि",
+          "संचित मात्रा"
+        ]
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "डिस्कार्ड रद्दीकरण लेनदेन सफलतापूर्वक सहेजा गया।"
+      }
+    }
+  },
+  "label_back": "सूची पर वापस जाएँ",
+  "title_material_select": "{{entity_name}} में सामग्री",
+  "customer": "प्राप्तकर्ता",
+  "select_customer": "प्राप्तकर्ता चुनें",
+  "actual_last_mile_date": "अंतिम छोर वितरण की वास्तविक तिथि",
+  "actual_return_date": "वापसी की वास्तविक तिथि",
+  "remove_dialog": {
+    "question_one": "क्या आप इसे हटाना चाहते हैं?",
+    "question_two": "इस सामग्री में दर्ज की गई सारी जानकारी मिट जाएगी।"
+  },
+  "reset_dialog": {
+    "title": "पुष्टि",
+    "description": "क्या आप भरा हुआ सारा डेटा हटाना चाहते हैं?"
+  },
+  "alert_save_batch": "कोई आइटम नहीं चुना गया है। कृपया जोड़ी गई सामग्री की समीक्षा करें और बदलाव सहेजने के लिए बैच पर सहेजें बटन दबाएँ।",
+  "transaction_transfer_stock": {
+    "destination_program": {
+      "label": "गंतव्य कार्यक्रम",
+      "placeholder": "कार्यक्रम का नाम खोजें"
+    },
+    "table_material": {
+      "caption_table_material": "कृपया पहले संस्था और गंतव्य कार्यक्रम चुनें।",
+      "warning": "सूची में केवल वही सामग्री दिखाई देगी जो चुने गए दोनों कार्यक्रमों में उपलब्ध है।",
+      "material_name": "सामग्री का नाम",
+      "total_available_stock": "कुल उपलब्ध स्टॉक",
+      "selection": "चयन"
+    },
+    "validation": {
+      "quantity_must_multiply": "मात्रा {{number}} के गुणज में होनी चाहिए।",
+      "required_materials": "अभी तक कोई सामग्री नहीं जोड़ी गई है।",
+      "max_qty": "मात्रा उपलब्ध स्टॉक से अधिक नहीं हो सकती।",
+      "min_qty": "मात्रा 0 से अधिक होनी चाहिए।"
+    },
+    "table": {
+      "material_info": "सामग्री जानकारी",
+      "available_stock": "उपलब्ध स्टॉक",
+      "quantity": "मात्रा",
+      "destination_activity": "गंतव्य गतिविधि",
+      "action": "कार्रवाई"
+    },
+    "table_batch": {
+      "batch_info": "{{type}} जानकारी",
+      "activity": "गतिविधि",
+      "total_available_stock": "कुल उपलब्ध स्टॉक",
+      "budget_info": "बजट जानकारी",
+      "quantity": "मात्रा",
+      "production_date": "उत्पादन तिथि",
+      "manufacturer": "निर्माता",
+      "expired_date": "एक्सपायरी तिथि",
+      "budget_source": "बजट स्रोत",
+      "price": "मूल्य",
+      "total_price": "कुल मूल्य"
+    },
+    "caption_detail_batch": "{{type}} सूची",
+    "enter_qty": "कृपया मात्रा दर्ज करें",
+    "stock_from_activity": "स्टॉक की स्रोत गतिविधि",
+    "batch_code": "बैच नंबर",
+    "toast": {
+      "success": {
+        "create": "कार्यक्रमों के बीच स्थानांतरण लेनदेन सफलतापूर्वक सहेजा गया।"
+      }
+    },
+    "empty_material": "यह सूची अभी खाली है। कोई योग्य सामग्री नहीं है।",
+    "empty_program": "यह सूची अभी खाली है। कृपया संस्था चुनें।",
+    "empty_transaction_table": "यह सूची अभी खाली है। कृपया सामग्री चुनें।",
+    "empty_program_already_requested": "यह सूची अभी खाली है। नई प्रविष्टियों के अनुरोध के लिए कृपया हेल्पडेस्क से संपर्क करें।",
+    "no_data_found": "कोई डेटा नहीं मिला",
+    "desc_acknowledge_one": "कृपया सुनिश्चित करें कि गंतव्य कार्यक्रम को इस स्थानांतरण की जानकारी है।",
+    "desc_acknowledge_two": "सभी गंतव्य कार्यक्रमों को इस स्थानांतरण की जानकारी है।"
+  },
+  "save": "सहेजें"
+}

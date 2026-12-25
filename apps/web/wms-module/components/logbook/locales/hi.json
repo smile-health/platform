@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "अपशिष्ट निपटान लेनदेन",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "अपशिष्ट समूह नंबर खोजें"
+      },
+      "date_range": {
+        "label": "तिथि सीमा",
+        "placeholder": "तिथि सीमा चुनें"
+      },
+      "healthcare_facility_name": {
+        "label": "स्वास्थ्य सुविधा का नाम",
+        "placeholder": "स्वास्थ्य सुविधा का नाम चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "waste_group_number": "अपशिष्ट समूह नंबर",
+      "healthcare_facility": "स्वास्थ्य सुविधा",
+      "weight": "वज़न ({{ unit }})",
+      "third_party": "तृतीय पक्ष",
+      "transport_officer": "परिवहन कर्मी",
+      "vehicle_number": "वाहन नंबर",
+      "pickup_time": "पिकअप समय",
+      "drop_time": "निकासी समय",
+      "process_time": "उपचार समय",
+      "landfill_time": "लैंडफ़िल समय",
+      "recycle_time": "पुनर्चक्रण समय",
+      "action": "कार्रवाई"
+    },
+    "column_detail": {
+      "waste_bag": "अपशिष्ट बैग नंबर",
+      "waste_group": "अपशिष्ट समूह नंबर",
+      "waste_characteristic": "अपशिष्ट प्रकार / समूह / विशेषता",
+      "weight": "अपशिष्ट का वज़न ({{ unit }})"
+    }
+  },
+  "modal": {
+    "title": "अपशिष्ट समूह"
+  }
+}
