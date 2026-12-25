@@ -1,11 +1,11 @@
-import { UserIcon } from "@heroicons/react/24/solid";
-import { getFullName } from "#utils/strings";
-import { parseDateTime } from "#utils/date";
+import { UserIcon } from '@heroicons/react/24/solid'
+import { getFullName } from '#utils/strings'
+import { parseDateTime } from '#utils/date'
 
-import { useDisposalInstructionDetail } from "../../DisposalInstructionDetailContext";
+import { useDisposalInstructionDetail } from '../../DisposalInstructionDetailContext'
 
 export const CommentList = () => {
-  const disposalInstructionDetail = useDisposalInstructionDetail();
+  const disposalInstructionDetail = useDisposalInstructionDetail()
 
   return (
     <div className="ui:space-y-4">
@@ -21,10 +21,8 @@ export const CommentList = () => {
                 {getFullName(comment.user?.firstname, comment.user?.lastname)}
               </span>
               <span className="ui:text-gray-500">
-                {parseDateTime(
-                  comment.created_at,
-                  "DD MMM YYYY HH:mm",
-                ).toUpperCase()}{" "}
+                {parseDateTime(comment.created_at, 'DD MMM YYYY HH:mm')
+                  .toUpperCase()}{' '}
               </span>
             </div>
             <div className="ui:text-dark-blue ui:break-all">
@@ -34,5 +32,5 @@ export const CommentList = () => {
         </div>
       ))}
     </div>
-  );
-};
+  )
+}
