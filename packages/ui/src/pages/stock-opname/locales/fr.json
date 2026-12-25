@@ -1,0 +1,80 @@
+{
+  "stock_opname": "Inventaire physique",
+  "stock_opname_list": "Liste des inventaires physiques",
+  "stock_opname_create": "Créer un inventaire physique",
+  "form": {
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material_type": {
+      "label": "Type d’article",
+      "placeholder": "Sélectionner un type d’article"
+    },
+    "material": {
+      "label": "Article",
+      "placeholder": "Sélectionner un article"
+    },
+    "batch": {
+      "label": "Lot",
+      "placeholder": "Rechercher par lot"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "stock_taking_period": {
+      "label": "Période d’inventaire",
+      "placeholder": "Sélectionner la période d’inventaire",
+      "required": "La période d’inventaire est obligatoire"
+    },
+    "expired_date": {
+      "label": "Date de péremption",
+      "start": "Péremption du",
+      "end": "Péremption au"
+    },
+    "do_from": {
+      "label": "Effectué du",
+      "start": "Effectué du",
+      "end": "Effectué au"
+    },
+    "show_stock_zero": {
+      "label": "Afficher le stock nul"
+    },
+    "integrated_healthcare": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner un centre de santé"
+    },
+    "material_kfa_level": {
+      "label": "Niveau d’article KFA",
+      "placeholder": "Sélectionner le niveau d’article KFA",
+      "required": "Le niveau d’article KFA est obligatoire"
+    },
+    "created_at": {
+      "label": "Date de création"
+    }
+  },
+  "columns": {
+    "entity_name": "Nom de l’entité",
+    "material_name": "Nom de l’article",
+    "material_info": "Infos article",
+    "activity": "Activité",
+    "batch": "Lot",
+    "expired_date": "Date de péremption",
+    "remaining_stock_in_smile": "Stock restant dans SMILE",
+    "stock_in_transit": "Stock en transit",
+    "remaining_stock_real": "Stock restant réel",
+    "stock_taking_period": "Période",
+    "compliance": "Conformité",
+    "stock_opname_new_has_opnamed": "Inventaire effectué",
+    "stock_opname_new_has_not_opnamed": "Non effectué",
+    "do_at": "Effectué le",
+    "created_by": "Créé par",
+    "last_stocktaken_by": "Dernier inventaire effectué par"
+  },
+  "others": {
+    "active_substance_and_strength": "Modèle de produit",
+    "trademark": "Variante de produit"
+  },
+  "cut_off_time": "Heure d’arrêté du stock"
+}

@@ -1,0 +1,17 @@
+{
+  "list": {
+    "list": "Ufafanuzi wa uainishaji wa taka",
+    "column": {
+      "waste_type": "Aina ya taka",
+      "waste_type_description": "Ufafanuzi wa aina ya taka",
+      "waste_group": "Kundi la taka",
+      "waste_group_description": "Ufafanuzi wa kundi la taka",
+      "waste_characteristics": "Sifa za taka",
+      "waste_characteristics_description": "Ufafanuzi wa sifa za taka"
+    },
+    "message": {
+      "no_characteristics": "Hakuna sifa zilizobainishwa.",
+      "no_data": "Hakuna vipimo mahususi vya taka vinavyopatikana."
+    }
+  }
+}

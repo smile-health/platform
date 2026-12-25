@@ -1,0 +1,55 @@
+{
+  "title": {
+    "manufacturer": "Mipangilio ya watengenezaji",
+    "list": "Orodha ya watengenezaji",
+    "create": "Ongeza mtengenezaji",
+    "edit": "Hariri mtengenezaji",
+    "detail": "Maelezo ya mtengenezaji",
+    "status": "Hali ya mtengenezaji"
+  },
+  "column": {
+    "name": "Jina la mtengenezaji"
+  },
+  "action": {
+    "activate": {
+      "confirmation": "Ungependa kuwasha mtengenezaji huyu?"
+    },
+    "deactivate": {
+      "confirmation": "Ungependa kuzima mtengenezaji huyu?"
+    }
+  },
+  "form": {
+    "search": {
+      "placeholder": "Tafuta mtengenezaji"
+    },
+    "name": {
+      "label": "Jina la mtengenezaji",
+      "placeholder": "Jina la mtengenezaji",
+      "validation": {
+        "required": "Tafadhali weka jina la mtengenezaji"
+      }
+    },
+    "type": {
+      "validation": {
+        "required": "Tafadhali chagua aina"
+      }
+    },
+    "phone": {
+      "validation": {
+        "match": "Namba ya simu lazima iwe na tarakimu pekee",
+        "min": "Namba ya simu lazima iwe na angalau tarakimu 10",
+        "max": "Namba ya simu haipaswi kuzidi tarakimu 14"
+      }
+    },
+    "email": {
+      "validation": {
+        "invalid": "Muundo wa barua pepe si sahihi"
+      }
+    },
+    "reference_id": {
+      "validation": {
+        "required": "Tafadhali weka ID ya marejeleo"
+      }
+    }
+  }
+}

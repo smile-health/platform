@@ -1,0 +1,36 @@
+{
+  "list": {
+    "list": "Utilisateur opérateur",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un opérateur"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "username": "Nom d’utilisateur",
+      "healthcare_facility_consumer": "Établissement de santé",
+      "action": "Action"
+    },
+    "button": {
+      "add": "Ajouter un opérateur"
+    }
+  },
+  "title": {
+    "create": "Créer un utilisateur opérateur",
+    "edit": "Modifier l’utilisateur opérateur"
+  },
+  "form": {
+    "operator": {
+      "label": "Sélectionner le nom d’utilisateur de l’opérateur",
+      "placeholder": "Sélectionner un opérateur"
+    },
+    "healthcare_facility": {
+      "label": "Sélectionner un établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé"
+    }
+  }
+}

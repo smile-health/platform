@@ -1,0 +1,78 @@
+{
+  "title": "Muamala",
+  "transaction_form": "Fomu ya muamala",
+  "transaction_detail": "Maelezo ya muamala",
+  "select_activity": "Chagua shughuli",
+  "placeholder_select_activity": "Chagua shughuli",
+  "caption_activity": "Shughuli zinazoonyeshwa ni zile tu ambazo bado zinatumika katika taasisi hii",
+  "entity_name": "Jina la taasisi",
+  "select_entity": "Chagua jina la taasisi",
+  "transaction_type": "Aina ya muamala",
+  "select_transaction_type": "Chagua aina ya muamala",
+  "transaction_table": "Jedwali la miamala",
+  "send": "Tuma",
+  "reset": "Weka upya",
+  "select_reason": "Chagua sababu",
+  "enter_reason": "Tafadhali weka sababu",
+  "batch": "Bechi",
+  "detail": "Maelezo",
+  "add_material": "Ongeza bidhaa",
+  "cancel": "Ghairi",
+  "save": "Hifadhi",
+  "from": "Kuanzia",
+  "select_status": "Chagua hali",
+  "delete": "Ondoa",
+  "max": "kiwango cha juu",
+  "close": "Funga",
+  "enter_qty": "Weka idadi",
+  "choose_manufacture": "Chagua mtengenezaji",
+  "enter_batch_code": "Tafadhali weka msimbo wa bechi",
+  "choose_budget_source": "Chagua chanzo cha bajeti",
+  "choose_budget_year": "Chagua mwaka wa bajeti",
+  "enter_total_price": "Tafadhali weka bei ya jumla",
+  "caption_detail_batch": "Orodha ya {{type}}",
+  "info_purchase_price": "Taarifa: Weka idadi na bei ya jumla ili kukokotoa bei (bei ya jumla ÷ idadi).",
+  "error_message_complete_data": "Jaza data zote",
+  "table": {
+    "column": {
+      "activity": "Shughuli",
+      "stock_on_hand": "Akiba iliyopo",
+      "available_stock": "Akiba inayopatikana",
+      "quantity": "Idadi",
+      "reason": "Sababu",
+      "action": "Kitendo",
+      "batch_code": "Namba ya bechi",
+      "production_date": "Tarehe ya kutengenezwa",
+      "manufacturer": "Mtengenezaji",
+      "expired_date": "Mwisho wa matumizi",
+      "allocated": "Imetengwa",
+      "material_status": "Hali ya bidhaa",
+      "unit": "Kipimo",
+      "budget_source": "Chanzo cha bajeti",
+      "budget_year": "Mwaka wa bajeti",
+      "total_price": "Jumla ya bei",
+      "purchase_per_unit": "Bei",
+      "material_info": "Taarifa za bidhaa",
+      "stock_info": "Taarifa za akiba",
+      "batch_info": "Taarifa za {{type}}",
+      "budget_info": "Taarifa za bajeti",
+      "edit": "Hariri"
+    }
+  },
+  "validation": {
+    "quantity_must_multiply": "Idadi lazima iwe kigawe cha {{number}}",
+    "required_materials": "Bado hakuna bidhaa zilizoongezwa"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "add_new_batch": "Ongeza bechi mpya",
+  "error_production_date": "Tarehe ya kutengenezwa haiwezi kuwa baada ya leo",
+  "error_expired_date": "Tarehe ya mwisho wa matumizi haiwezi kuwa kabla ya leo",
+  "toast": {
+    "success": {
+      "create": "Muamala wa kuongeza akiba umehifadhiwa."
+    }
+  },
+  "restricted": "Imezuiliwa"
+}

@@ -1,0 +1,168 @@
+{
+  "title": {
+    "page": "Tableau de bord de l’inventaire des équipements détenus",
+    "sub_title": "Suivi efficace des équipements détenus par l’entité concernée : quantité, fonctionnement, etc.",
+    "expired_date": "Date de péremption",
+    "month": "Mois",
+    "province": "Province",
+    "regency": "District/Ville",
+    "sort_by": "Trier par ID ({{type}})",
+    "total_asset": "Total des équipements",
+    "asset_ownership_by_entity": {
+      "total": "Équipements détenus par {{type}} : total",
+      "detail": "Équipements détenus par {{type}} : détails"
+    },
+    "entity": {
+      "level": "Niveau de l’entité",
+      "tag": "Étiquette d’entité"
+    },
+    "tabs": {
+      "all": "Tous",
+      "kemenkes": "Ministère de la Santé",
+      "warehouse": "Entrepôt",
+      "province": "Province",
+      "regency": "District/Ville",
+      "entity": "Centre de santé (Puskesmas)",
+      "hospital": "Hôpitaux/Services de santé portuaires/Armée/Police"
+    },
+    "summary": {
+      "vaccine_refrigerator": "Total des réfrigérateurs à vaccins",
+      "freezer": "Total des congélateurs",
+      "cold_room": "Total des chambres froides",
+      "freezer_room": "Total des chambres de congélation",
+      "ultra_low_temperature": "Total des congélateurs à ultra-basse température",
+      "total_asset": "Total des équipements"
+    }
+  },
+  "description": {
+    "stock": {
+      "remaining": "Les données de stock restant affichées sont cumulées selon {{title}}",
+      "in_transit": "Les données de stock en transit affichées sont cumulées selon {{title}}"
+    },
+    "information_month": "Affiche la quantité de stock final de chaque lot d’articles selon le mois de la dernière transaction du lot. Chaque point du graphique représente le stock final du lot au cours du mois de sa dernière transaction dans la période sélectionnée."
+  },
+  "form": {
+    "status": {
+      "label": "Déjà supprimé ?",
+      "yes": "Oui",
+      "no": "Non"
+    },
+    "ownership_status": {
+      "label": "Statut de propriété",
+      "placeholder": "Sélectionner le statut de propriété",
+      "option": {
+        "owned": "En propriété",
+        "borrowed": "Emprunté"
+      }
+    },
+    "power_availability": {
+      "label": "Disponibilité de l’électricité (par jour)",
+      "placeholder": "Sélectionner la disponibilité de l’électricité (par jour)"
+    },
+    "communication_provider": {
+      "label": "Opérateur de télécommunications",
+      "placeholder": "Sélectionner l’opérateur de télécommunications"
+    },
+    "vendor": {
+      "label": "Fournisseur",
+      "placeholder": "Sélectionner le fournisseur"
+    },
+    "capacity_data": {
+      "label": "Données de capacité",
+      "placeholder": "Sélectionner les données de capacité",
+      "option": {
+        "exist": "Disponible",
+        "not_exist": "Non disponible",
+        "need_clarification": "À clarifier"
+      }
+    },
+    "budget_year": {
+      "label": "Exercice budgétaire",
+      "placeholder": "Sélectionner un exercice budgétaire"
+    },
+    "asset_model": {
+      "label": "Modèle d’équipement",
+      "placeholder": "Sélectionner le modèle d’équipement"
+    },
+    "asset_type": {
+      "label": "Type d’équipement",
+      "placeholder": "Sélectionner un type d’équipement"
+    },
+    "working_status": {
+      "label": "État opérationnel",
+      "placeholder": "Sélectionner l’état opérationnel"
+    },
+    "manufacture": {
+      "label": "Fabricant",
+      "placeholder": "Sélectionner le fabricant"
+    },
+    "production_year": {
+      "label": "Année de production",
+      "placeholder": "Sélectionner l’année de production"
+    },
+    "date": {
+      "periode": {
+        "start": {
+          "label": "Date de début de saisie"
+        },
+        "end": {
+          "label": "Date de fin de saisie"
+        }
+      },
+      "expired": {
+        "label": "Date de péremption"
+      }
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner un centre de santé (Puskesmas)"
+    },
+    "information_type": {
+      "label": "Type d’information"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "Variante de produit"
+    },
+    "information_type": {
+      "remaining_stock": "Stock restant",
+      "in_transit_stock": "Stock en transit"
+    }
+  },
+  "column": {
+    "province": "Province",
+    "regency": "District/Ville",
+    "activity": "Activité",
+    "material": "Nom de l’article",
+    "unit": "Unité",
+    "entity": {
+      "name": "Nom de l’entité",
+      "tag": "Étiquette d’entité"
+    },
+    "batch": {
+      "code": "N° de lot",
+      "expired": "Date de péremption du lot"
+    },
+    "stock": {
+      "remaining": "Total du stock restant",
+      "in_transit": "Total du stock en transit",
+      "min": "Stock min.",
+      "max": "Stock max."
+    },
+    "no": "N°",
+    "total": "Total"
+  }
+}

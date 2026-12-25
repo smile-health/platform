@@ -1,0 +1,56 @@
+{
+  "list": {
+    "list": "Gari la usafirishaji",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta namba ya gari"
+      },
+      "healthcare_partner": {
+        "label": "Mshirika wa kituo cha huduma za afya",
+        "placeholder": "Chagua mshirika wa kituo cha huduma za afya"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "vehicle_type ": "Aina ya gari",
+      "vehicle_number": "Namba ya gari",
+      "capacity": "Uwezo (Kg)",
+      "healthcare_consumer": "Kituo cha huduma za afya",
+      "action": "Kitendo"
+    },
+    "button": {
+      "add": "Ongeza gari la mshirika"
+    }
+  },
+  "title": {
+    "partnership_vehicle": "Gari la mshirika",
+    "list": "Orodha ya magari ya usafirishaji",
+    "create": "Unda gari la usafirishaji",
+    "edit": "Hariri gari la usafirishaji"
+  },
+  "form": {
+    "healthcare_consumer": {
+      "label": "Kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya"
+    },
+    "vehicle_number": {
+      "label": "Namba ya gari",
+      "placeholder": "Weka namba ya gari",
+      "validation": {
+        "duplicate": "Namba ya gari tayari imesajiliwa kwenye taasisi hii.",
+        "invalid_format": "Muundo wa namba ya gari si sahihi"
+      }
+    },
+    "capacity": {
+      "label": "Uwezo (Kg)",
+      "placeholder": "Weka uwezo (Kg)"
+    },
+    "vehicle_type": {
+      "label": "Aina ya gari",
+      "placeholder": "Weka aina ya gari"
+    }
+  }
+}

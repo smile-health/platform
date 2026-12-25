@@ -1,0 +1,70 @@
+{
+  "title": "Plan de programme",
+  "list_program_plan": "Liste des plans de programme",
+  "add_program_plan": "Ajouter un plan de programme",
+  "edit_program_plan": "Modifier le plan de programme",
+  "delete_program_plan": "Supprimer le plan de programme",
+  "program_plan_name": "Nom du plan de programme",
+  "confirm": "Confirmer",
+  "optional": "Facultatif",
+  "message": {
+    "import_success": "Les plans de programme ont été importés",
+    "successfully_created": "Le plan de programme a été créé"
+  },
+  "table": {
+    "year": "Année",
+    "year_plan": "Année du plan",
+    "previous_year": "Plan de programme",
+    "select_data_to_be_copied": "Sélectionner les données à copier",
+    "type": "Type",
+    "status": "Statut",
+    "approach": "Approche"
+  },
+  "placeholder": {
+    "select_year": "Sélectionner une année",
+    "select_year_plan": "Sélectionner l’année du plan",
+    "select_previous_year": "Sélectionner un plan de programme"
+  },
+  "tabs": {
+    "target_group": "Groupe cible",
+    "population": "Population",
+    "task": "Tâche",
+    "ratio": "Ratio",
+    "substitution": "Substitution",
+    "needs_calculation": "Tâche",
+    "material_ratio": "Ratio",
+    "material_substitution": "Substitution d’articles"
+  },
+  "status": {
+    "activate": "Activer",
+    "deactivate": "Désactiver",
+    "target_group": "Groupe cible",
+    "population": "Population",
+    "need_calculation": "Tâche",
+    "material_ratio": "Ratio",
+    "final": "Définitif",
+    "draft": "Brouillon",
+    "mark_as_final": {
+      "label": "Marquer comme définitif",
+      "confirmation": "Voulez-vous vraiment marquer ce plan comme définitif ?"
+    }
+  },
+  "mark_as_final": "Marquer comme définitif",
+  "deactivate": "Désactiver",
+  "activate": "Activer",
+  "detail_and_configure": "Détails et configuration",
+  "cannot_modify_final_plan": "Vous ne pouvez pas modifier un plan définitif.",
+  "confirmation_activation": {
+    "description": "Voulez-vous vraiment marquer ce plan comme définitif ?",
+    "subdescription_top": "Veuillez vérifier que toutes les données obligatoires ci-dessous sont renseignées avant de continuer.",
+    "subdescription_bottom": "Vous ne pouvez pas appuyer sur « Oui » tant que toutes les données obligatoires ne sont pas renseignées."
+  },
+  "use_data_from_prev_year": "Utiliser les données d’un autre plan de programme",
+  "required_when_using_data_from_prev_year": "Obligatoire si vous utilisez les données d’un autre plan de programme",
+  "toast": {
+    "activate_success": "Le plan de programme a été activé",
+    "deactivate_success": "Le plan de programme a été désactivé",
+    "create": "Le plan de programme a été créé",
+    "mark_as_final_success": "Le plan de programme a été marqué comme définitif"
+  }
+}

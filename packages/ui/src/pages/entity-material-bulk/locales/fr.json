@@ -1,0 +1,61 @@
+{
+  "title": "Paramètres d’importation des articles par entité",
+  "list": {
+    "column": {
+      "import": "Importé par",
+      "entities": "Entités",
+      "file": "Nom du fichier",
+      "date": "Date et heure",
+      "notes": "Remarques"
+    },
+    "filter": {
+      "label": {
+        "date": "Date d’importation"
+      }
+    }
+  },
+  "export": {
+    "title": "Télécharger le modèle de préparation à l’importation des articles par entité",
+    "description": "Le modèle filtrera les données selon vos sélections afin d’optimiser le téléchargement. Veuillez vérifier que vos filtres sont corrects.",
+    "form": {
+      "title": {
+        "entity": "Filtre des entités",
+        "material": "Filtre des articles"
+      },
+      "label": {
+        "entity": "Rechercher une entité",
+        "entity_type": "Type",
+        "entity_tag": "Étiquette",
+        "material": "Rechercher un article",
+        "material_type": "Type d’article",
+        "activity": "Activité",
+        "level_material": "Niveau d’article",
+        "option_level_material": [
+          "Modèle de produit",
+          "Variante de produit"
+        ],
+        "city": "District/Ville"
+      },
+      "placeholder": {
+        "entity": "Nom de l’entité",
+        "entity_type": "Tous les types",
+        "entity_tag": "Toutes les étiquettes",
+        "province": "Toutes les provinces",
+        "regency": "Tous les districts/villes",
+        "subdistrict": "Tous les sous-districts",
+        "village": "Tous les villages",
+        "material": "Nom de l’article",
+        "material_type": "Tous les types d’article",
+        "activity": "Toutes les activités"
+      },
+      "result": {
+        "entity": "Résultat des données d’entités :",
+        "material": "Résultat des données d’articles :"
+      }
+    },
+    "toast": {
+      "success": "Le modèle des articles par entité a été exporté",
+      "import": "Les articles par entité ont été importés"
+    }
+  }
+}

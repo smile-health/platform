@@ -1,0 +1,154 @@
+{
+  "title": "Ukurasa wa mwanzo",
+  "group": "Kundi",
+  "home_superadmin": {
+    "filter": {
+      "date_range": {
+        "label": "Kipindi cha tarehe"
+      },
+      "waste_type": {
+        "label": "Aina ya taka",
+        "placeholder": "Chagua aina ya taka"
+      },
+      "date_type": {
+        "label": "Aina ya tarehe",
+        "placeholder": "Chagua aina ya tarehe"
+      },
+      "healthcare_facility": {
+        "label": "Jina la kituo cha huduma za afya",
+        "placeholder": "Chagua kituo cha huduma za afya"
+      }
+    },
+    "column": {
+      "province": "Mkoa",
+      "total_transaction": "Jumla ya miamala",
+      "city": "Jiji",
+      "healthcare_facility": "Jina la kituo cha huduma za afya",
+      "total_weight": "Jumla ya uzito ({{ unit }})",
+      "view_detail_transaction": "Angalia maelezo ya muamala",
+      "view_detail_district": "Angalia maelezo ya Wilaya/Jiji",
+      "view_detail_healthcare": "Angalia maelezo ya kituo cha huduma za afya",
+      "view_history": "Angalia historia",
+      "view_detail": "Angalia maelezo",
+      "waste_type": "Aina ya taka",
+      "waste_weight": "Uzito wa taka ({{ unit }})"
+    },
+    "column_transaction": {
+      "waste_group_number": "Namba ya kundi la taka",
+      "waste_transporter": "Msafirishaji wa taka",
+      "waste_treatment_facilitator": "Mchakataji wa taka",
+      "waste_characteristic": "Aina / Kundi / Sifa ya taka",
+      "waste_source": "Chanzo cha taka",
+      "waste_in_date": "Tarehe ya kuingia kwa taka",
+      "storage_limit": "Kikomo cha uhifadhi",
+      "last_follow_up": "Ufuatiliaji wa mwisho",
+      "waste_weight": "Uzito wa taka ({{ unit }})",
+      "action": "Kitendo"
+    },
+    "modal": {
+      "waste_status": "Hali ya taka",
+      "updated_status": "Tarehe ya kusasishwa kwa hali"
+    },
+    "modal_waste_characteristics_summary": {
+      "waste_characteristic": "Sifa za taka",
+      "waste_weight": "Uzito wa taka ({{ unit }})"
+    }
+  },
+  "home_hf": {
+    "title": "Muhtasari wa miamala",
+    "modal": {
+      "title": "Historia ya miamala",
+      "waste_status": "Hali ya taka",
+      "updated_status": "Tarehe ya kusasishwa kwa hali"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta muamala"
+      },
+      "waste_group": {
+        "label": "Kundi la taka",
+        "placeholder": "Chagua kundi la taka"
+      },
+      "waste_type": {
+        "label": "Aina ya taka",
+        "placeholder": "Chagua aina ya taka"
+      },
+      "waste_characteristic": {
+        "label": "Sifa ya taka",
+        "placeholder": "Chagua sifa ya taka"
+      },
+      "waste_status": {
+        "label": "Hali ya taka",
+        "placeholder": "Chagua hali ya taka"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "waste_group_number": "Namba ya kundi la taka",
+      "waste_number": "Namba ya mfuko",
+      "waste_code": "Msimbo wa mfuko wa taka",
+      "waste_transporter": "Msafirishaji wa taka",
+      "waste_treatment": "Uchakataji wa taka",
+      "waste_hierarchy": "Aina/Kundi/Sifa ya taka",
+      "waste_source": "Chanzo cha taka",
+      "waste_date": "Tarehe ya kuingia",
+      "storage_date_limit": "Muda wa juu wa uhifadhi (siku)",
+      "last_follow_up": "Ufuatiliaji wa mwisho",
+      "weight": "Uzito ({{ unit }})",
+      "action": "Kitendo"
+    }
+  },
+  "home_tp": {
+    "filter": {
+      "date_range": {
+        "label": "Kipindi cha tarehe"
+      },
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta jina la taasisi/namba ya kundi la taka/afisa usafirishaji/namba ya gari"
+      },
+      "healthcare_facility": {
+        "label": "Jina la kituo cha huduma za afya",
+        "placeholder": "Chagua kituo cha huduma za afya"
+      }
+    },
+    "transport_tab": {
+      "column": {
+        "entity_name": "Jina la taasisi",
+        "waste_group_number": "Namba ya kundi la taka",
+        "waste_weight": "Uzito wa taka ({{ unit }})",
+        "transport_officer": "Afisa usafirishaji",
+        "treatment_operator": "Opereta wa uchakataji",
+        "vehicle_number": "Namba ya gari",
+        "handover_time_to_transport": "Muda wa makabidhiano kwa {{ handover }}",
+        "action": "Kitendo"
+      }
+    },
+    "recyle_tab": {
+      "column": {
+        "entity_name": "Jina la taasisi",
+        "waste_group_number": "Namba ya kundi la taka",
+        "waste_weight": "Uzito wa taka ({{ unit }})",
+        "transport_officer": "Afisa usafirishaji",
+        "vehicle_number": "Namba ya gari",
+        "manifest_number": "Namba ya manifesti",
+        "handover_time_to_transport": "Muda wa makabidhiano kwa {{ handover }}",
+        "on_site_recyler": "Mrejelezaji aliye kwenye eneo",
+        "handover_time_to_recyle": "Muda wa makabidhiano kwa mrejelezaji",
+        "action": "Kitendo"
+      }
+    },
+    "tab": {
+      "transport": "Usafirishaji",
+      "recycle": "Mrejelezaji",
+      "landfill": "Mfukiaji",
+      "treatment": "Mchakataji wa taka",
+      "government": "Serikali",
+      "waste_bank": "Benki ya taka",
+      "specialized": "Mchakataji maalumu"
+    }
+  }
+}

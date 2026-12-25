@@ -1,0 +1,123 @@
+{
+  "page": {
+    "title_create": "Créer un dispositif de surveillance",
+    "title_edit": "Modifier le dispositif de surveillance"
+  },
+  "section": {
+    "asset_specification": {
+      "title": "Spécifications de l’équipement"
+    },
+    "operational_status": {
+      "title": "État opérationnel"
+    },
+    "entity": {
+      "title": "Entité"
+    },
+    "budget": {
+      "title": "Budget"
+    }
+  },
+  "field": {
+    "asset_type": {
+      "label": "Type d’équipement",
+      "placeholder": "Surveillance à distance de la température",
+      "validation": {
+        "required": "Le type d’équipement est obligatoire"
+      }
+    },
+    "asset_model": {
+      "label": "Modèle d’équipement",
+      "placeholder": "Sélectionner le modèle d’équipement",
+      "validation": {
+        "required": "Le modèle d’équipement est obligatoire"
+      }
+    },
+    "manufacturer": {
+      "label": "Fabricant",
+      "placeholder": "Sélectionner un fabricant",
+      "validation": {
+        "required": "Le fabricant est obligatoire"
+      }
+    },
+    "vendor": {
+      "label": "Fournisseur",
+      "placeholder": "Sélectionner le fournisseur",
+      "validation": {
+        "required": "Le fournisseur est obligatoire"
+      }
+    },
+    "communication_provider": {
+      "label": "Opérateur de télécommunications",
+      "placeholder": "Sélectionner l’opérateur de télécommunications",
+      "validation": {
+        "required": "L’opérateur de télécommunications est obligatoire"
+      }
+    },
+    "serial_number": {
+      "label": "Numéro de série",
+      "placeholder": "Numéro de série",
+      "validation": {
+        "required": "Le numéro de série est obligatoire",
+        "max": "Le numéro de série ne peut pas dépasser 255 caractères"
+      }
+    },
+    "production_year": {
+      "label": "Année de production",
+      "placeholder": "Sélectionner l’année de production",
+      "validation": {
+        "required": "L’année de production est obligatoire",
+        "max": "L’année de production ne peut pas être dans le futur",
+        "production_year_must_be_less_than_budget_year": "L’année de production doit être antérieure à l’exercice budgétaire"
+      }
+    },
+    "operational_status": {
+      "label": "État opérationnel",
+      "placeholder": "Sélectionner l’état opérationnel",
+      "validation": {
+        "required": "L’état opérationnel est obligatoire"
+      }
+    },
+    "entity": {
+      "label": "Entité",
+      "placeholder": "Sélectionner une entité",
+      "validation": {
+        "required": "L’entité est obligatoire"
+      }
+    },
+    "contact_person": {
+      "label": "Responsable {{number}}",
+      "placeholder": "Sélectionner le responsable",
+      "validation": {
+        "required": "Le responsable est obligatoire"
+      }
+    },
+    "phone_number": {
+      "label": "Numéro de téléphone {{number}}",
+      "placeholder": "Saisir le numéro de téléphone",
+      "validation": {
+        "required": "Le numéro de téléphone est obligatoire"
+      }
+    },
+    "budget_year": {
+      "label": "Exercice budgétaire",
+      "placeholder": "Sélectionner un exercice budgétaire",
+      "validation": {
+        "required": "L’exercice budgétaire est obligatoire",
+        "budget_year_must_be_greater_than_production_year": "L’exercice budgétaire doit être postérieur à l’année de production"
+      }
+    },
+    "budget_source": {
+      "label": "Source de financement",
+      "placeholder": "Sélectionner une source de financement",
+      "validation": {
+        "required": "La source de financement est obligatoire"
+      }
+    }
+  },
+  "api": {
+    "create_success": "Le dispositif de surveillance a été créé",
+    "update_success": "Le dispositif de surveillance a été mis à jour",
+    "create_failed": "Impossible de créer le dispositif de surveillance",
+    "update_failed": "Impossible de mettre à jour le dispositif de surveillance"
+  }
+}

@@ -346,6 +346,44 @@ describe('Japanese names', () => {
   })
 })
 
+describe('French names', () => {
+  it('translates names from Indonesian or English labels', () => {
+    expect(
+      getLocalizedProgramName({ key: 'immunization', name: 'IMUNISASI' }, 'fr')
+    ).toBe('Vaccination')
+    expect(getLocalizedRoleName('Operator Pengangkut', 'fr')).toBe(
+      'Opérateur de transport'
+    )
+    expect(getLocalizedActivityName('Rutin', 'fr-FR')).toBe('Vaccination de routine')
+    expect(getLocalizedMasterName('Pembuangan', 'fr')).toBe('Mise au rebut')
+    expect(getLocalizedMasterName('Last Mile', 'fr')).toBe(
+      'Distribution du dernier kilomètre'
+    )
+    expect(getLocalizedStaticLabel('Select regency', 'fr')).toBe(
+      'Sélectionner un district/une ville'
+    )
+    expect(getLocalizedCompositeName('Domestic - Inorganic - Metal', 'fr')).toBe(
+      'Ménagers - Inorganiques - Métal'
+    )
+  })
+})
+
+describe('Swahili names', () => {
+  it('translates names from Indonesian or English labels', () => {
+    expect(
+      getLocalizedProgramName({ key: 'immunization', name: 'IMUNISASI' }, 'sw')
+    ).toBe('Chanjo')
+    expect(getLocalizedRoleName('Operator Pengangkut', 'sw')).toBe('Opereta wa usafirishaji')
+    expect(getLocalizedActivityName('Rutin', 'sw-KE')).toBe('Chanjo ya kawaida')
+    expect(getLocalizedMasterName('Pembuangan', 'sw')).toBe('Utupaji')
+    expect(getLocalizedMasterName('Last Mile', 'sw')).toBe('Usambazaji wa mwisho')
+    expect(getLocalizedStaticLabel('Select regency', 'sw')).toBe('Chagua wilaya/jiji')
+    expect(getLocalizedCompositeName('Domestic - Inorganic - Metal', 'sw')).toBe(
+      'Za kawaida - Zisizo za kikaboni - Metali'
+    )
+  })
+})
+
 describe('Spanish names', () => {
   it('translates names from Indonesian or English labels', () => {
     expect(

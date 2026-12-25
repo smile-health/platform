@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "Usimamizi wa vyanzo vya bajeti",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta chanzo cha bajeti"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "name": "Jina la chanzo cha bajeti",
+      "description": "Ufafanuzi",
+      "updated_at": "Imesasishwa tarehe",
+      "updated_by": "Imesasishwa na",
+      "action": "Kitendo"
+    },
+    "button": {
+      "add": "Ongeza chanzo cha bajeti"
+    }
+  },
+  "title": {
+    "budget_source": "Chanzo cha bajeti",
+    "list": "Orodha ya vyanzo vya bajeti",
+    "create": "Chanzo cha bajeti",
+    "edit": "Hariri chanzo cha bajeti"
+  },
+  "form": {
+    "budget_source": {
+      "label": "Chanzo cha bajeti",
+      "placeholder": "Weka chanzo cha bajeti"
+    },
+    "description": {
+      "label": "Ufafanuzi",
+      "placeholder": "Weka ufafanuzi"
+    }
+  }
+}

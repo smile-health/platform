@@ -1,0 +1,15 @@
+{
+  "page": {
+    "title": "Maelekezo ya uteketezaji"
+  },
+  "table": {
+    "title": "Maelekezo ya uteketezaji",
+    "column": {
+      "no": "Na.",
+      "action": "Kitendo"
+    }
+  },
+  "button": {
+    "create": "Unda mpya"
+  }
+}

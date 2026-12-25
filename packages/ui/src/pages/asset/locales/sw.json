@@ -1,0 +1,55 @@
+{
+  "asset_temperature": "Halijoto ya mali",
+  "asset_temperature_list": "Orodha ya halijoto ya mali",
+  "columns": {
+    "asset_name": "Jina la mali",
+    "asset_type": "Aina ya mali",
+    "show_logger_temperature": "Onyesha halijoto ya kirekodi",
+    "manufacture": "Mtengenezaji",
+    "relation": "Uhusiano",
+    "working_status": "Hali ya utendaji",
+    "entity_tag": "Lebo ya taasisi",
+    "temperature_filter": "Kichujio cha halijoto",
+    "asset_model": "Modeli ya mali",
+    "temperature": "Halijoto",
+    "view_temperature": "Angalia halijoto",
+    "device_status": "Hali ya kifaa",
+    "online": "Mtandaoni",
+    "offline": "Nje ya mtandao",
+    "connected": "Imeunganishwa",
+    "disconnected": "Imekatika"
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "Jokofu la chanjo",
+    "cold_room": "Chumba baridi",
+    "freezer": "Friza"
+  },
+  "relationship": {
+    "with_relation": "Yenye uhusiano",
+    "without_relation": "Bila uhusiano"
+  },
+  "temperature_logger": {
+    "normal": "Kawaida",
+    "above_maximum": "Juu ya kiwango cha juu",
+    "below_minimum": "Chini ya kiwango cha chini"
+  },
+  "asset_temperature_detail": "Maelezo ya halijoto ya mali",
+  "detail": {
+    "asset_type": "Aina ya mali",
+    "production_year": "Mwaka wa kutengenezwa",
+    "maintainer": "Mtunzaji",
+    "asset_status": "Hali ya mali",
+    "temperature_threshold": "Kikomo cha halijoto",
+    "asset_temperature": "Halijoto ya mali",
+    "change_status": "Badilisha hali",
+    "asset_logger_name": "Jina la mali/kirekodi",
+    "asset_logger_relation": "Uhusiano wa mali na kirekodi",
+    "sensor": "Kihisi",
+    "logger": "Kirekodi halijoto",
+    "from_date": "Kuanzia tarehe",
+    "to_date": "Hadi tarehe",
+    "date": "Tarehe",
+    "status": "Hali",
+    "cold_chain_equipment_status": "Hali ya vifaa vya mnyororo baridi"
+  }
+}

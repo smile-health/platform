@@ -1,0 +1,31 @@
+{
+  "data": {
+    "bast_no": "Na. ya ripoti ya uteketezaji",
+    "item": "Bidhaa",
+    "activity": "Shughuli",
+    "type": "Aina",
+    "created_by": "Imeundwa na",
+    "device_type": "Aina ya kifaa"
+  },
+  "field": {
+    "disposal_report_number": {
+      "label": "Na. ya ripoti ya uteketezaji",
+      "placeholder": "Tafuta kwa namba ya ripoti ya uteketezaji"
+    },
+    "disposal_instruction_type": {
+      "label": "Aina ya maelekezo ya uteketezaji",
+      "placeholder": "Chagua aina ya maelekezo"
+    },
+    "created_date": {
+      "label": "Tarehe ya kuundwa"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Tafuta shughuli"
+    },
+    "search_material": {
+      "label": "Tafuta bidhaa",
+      "placeholder": "Tafuta bidhaa"
+    }
+  }
+}

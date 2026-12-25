@@ -1,0 +1,30 @@
+{
+  "title": "Orodha ya bidhaa mbadala",
+  "material": "Bidhaa",
+  "select_material": "Chagua bidhaa",
+  "add_substitution": "Ongeza ubadilishaji wa bidhaa",
+  "edit_substitution": "Hariri ubadilishaji wa bidhaa",
+  "substitute_material": "Bidhaa mbadala",
+  "add_material": "Ongeza bidhaa",
+  "actual_distribution_material": "Bidhaa halisi ya usambazaji",
+  "select_actual_distribution_material": "Chagua bidhaa halisi ya usambazaji",
+  "select_planned_material": "Chagua bidhaa iliyopangwa",
+  "table": {
+    "planned_material": "Bidhaa iliyopangwa",
+    "substitute_material": "Bidhaa mbadala"
+  },
+  "deletion": {
+    "description": "Ungependa kufuta ubadilishaji huu wa bidhaa wa mipango ya mwaka?",
+    "subdescription": "Ubadilishaji wa bidhaa wa mipango ya mwaka uliofutwa hauwezi kurejeshwa."
+  },
+  "toast": {
+    "create_success": "Ubadilishaji wa bidhaa wa mipango ya mwaka umeundwa.",
+    "update_success": "Ubadilishaji wa bidhaa wa mipango ya mwaka umesasishwa.",
+    "delete_success": "Ubadilishaji wa bidhaa wa mipango ya mwaka umefutwa.",
+    "download_template_success": "Kiolezo cha ubadilishaji wa bidhaa wa mipango ya mwaka kimepakuliwa.",
+    "download_template_error": "Imeshindikana kupakua kiolezo cha ubadilishaji wa bidhaa wa mipango ya mwaka.",
+    "import_success": "Data ya ubadilishaji wa bidhaa wa mipango ya mwaka imeingizwa.",
+    "import_error": "Imeshindikana kuingiza data ya ubadilishaji wa bidhaa wa mipango ya mwaka.",
+    "validation_error": "Kuna hitilafu za uhakiki katika faili iliyoingizwa."
+  }
+}

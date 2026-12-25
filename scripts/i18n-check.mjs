@@ -19,7 +19,7 @@ import { flatten } from './i18n-pull.mjs'
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 // Bahasa terjemahan yang wajib setara dengan `en`. Bahasa baru cukup ditambah di sini.
-export const LANGS = ['ar', 'ru', 'zh', 'ja', 'es']
+export const LANGS = ['ar', 'ru', 'zh', 'ja', 'fr', 'sw', 'es']
 
 // Kamus wms-service belum pernah punya `ar`.
 export const LOCALE_ROOTS = [

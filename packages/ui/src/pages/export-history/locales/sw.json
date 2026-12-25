@@ -1,0 +1,24 @@
+{
+  "title": "Historia ya kuhamisha data",
+  "filter": {
+    "search": {
+      "label": "Tafuta",
+      "placeholder": "Tafuta jina la faili"
+    },
+    "request_date": {
+      "label": "Tarehe ya ombi"
+    },
+    "program": {
+      "label": "Programu",
+      "placeholder": "Chagua programu",
+      "without_program": "Bila programu"
+    },
+    "reset": "Weka upya"
+  },
+  "empty": {
+    "title": "Hakuna data",
+    "description": "Hakuna faili za data iliyohamishwa. Faili hizo huonekana hapa kwa siku 7. Ili kuziona, hamisha data kutoka kwenye kipengele husika."
+  },
+  "note": "Vipengee kwenye orodha hii vitafutwa kabisa baada ya siku 7",
+  "download": "Pakua"
+}

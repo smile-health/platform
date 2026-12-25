@@ -1,0 +1,129 @@
+{
+  "list": {
+    "list": "Hiérarchie des déchets",
+    "tab": {
+      "waste_type": "Type de déchets",
+      "waste_group": "Groupe de déchets",
+      "waste_characteristic": "Caractéristique de déchets"
+    },
+    "filter": {
+      "waste_type": {
+        "search": {
+          "label": "Rechercher",
+          "placeholder": "Rechercher un type de déchets"
+        },
+        "waste_type": {
+          "label": "Type de déchets",
+          "placeholder": "Sélectionner un type de déchets"
+        }
+      },
+      "waste_group": {
+        "search": {
+          "label": "Rechercher",
+          "placeholder": "Rechercher un groupe de déchets"
+        },
+        "waste_group": {
+          "label": "Groupe de déchets",
+          "placeholder": "Sélectionner un groupe de déchets"
+        }
+      },
+      "waste_characteristic": {
+        "search": {
+          "label": "Rechercher",
+          "placeholder": "Rechercher une caractéristique de déchets"
+        }
+      },
+      "is_active": {
+        "label": "Statut",
+        "placeholder": "Sélectionner un statut"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "waste_type": "Type de déchets",
+      "waste_group": "Groupe de déchets",
+      "waste_characteristic": "Caractéristique de déchets",
+      "residue": "Résidus",
+      "description": "Description",
+      "status": "Statut",
+      "updated_at": "Mis à jour le",
+      "updated_by": "Mis à jour par",
+      "action": "Action",
+      "is_active": {
+        "0": "Inactif",
+        "1": "Actif"
+      }
+    },
+    "action": {
+      "activate": {
+        "title": "Activer"
+      },
+      "deactivate": {
+        "title": "Désactiver"
+      }
+    },
+    "button": {
+      "add_waste_type": "Ajouter un type de déchets",
+      "add_waste_group": "Ajouter un groupe de déchets",
+      "add_waste_characteristic": "Ajouter une caractéristique de déchets"
+    }
+  },
+  "title": {
+    "waste_type": "Type de déchets",
+    "waste_group": "Groupe de déchets",
+    "waste_characteristic": "Caractéristique de déchets",
+    "list_waste_type": "Liste des types de déchets",
+    "list_waste_group": "Liste des groupes de déchets",
+    "list_waste_characteristic": "Liste des caractéristiques de déchets",
+    "create_waste_type": "Type de déchets",
+    "create_waste_group": "Groupe de déchets",
+    "create_waste_characteristic": "Caractéristique de déchets",
+    "explain_waste_classification": "Explication de la classification des déchets"
+  },
+  "action": {
+    "activate": {
+      "button": "Activer",
+      "confirmation": "Voulez-vous vraiment activer ce produit ?"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "confirmation": "Voulez-vous vraiment désactiver ce produit ?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Modèle de produit",
+    "trademark": "Variante de produit",
+    "non_hierarchy": "Non hiérarchique"
+  },
+  "form": {
+    "waste_group": {
+      "label": "Groupe de déchets",
+      "placeholder": "Saisir le groupe de déchets",
+      "placeholder_select": "Sélectionner un groupe de déchets"
+    },
+    "waste_type": {
+      "label": "Type de déchets",
+      "placeholder": "Saisir le type de déchets",
+      "placeholder_select": "Sélectionner un type de déchets"
+    },
+    "waste_characteristic": {
+      "label": "Caractéristique de déchets",
+      "placeholder": "Saisir la caractéristique de déchets"
+    },
+    "status": {
+      "label": "Statut",
+      "active": "Actif",
+      "non_active": "Inactif"
+    },
+    "description": {
+      "label": "Description",
+      "placeholder": "Saisir une description"
+    }
+  },
+  "information": {
+    "title": "Hiérarchie des déchets",
+    "description": "La hiérarchie des déchets permet de classer, d’enregistrer, de suivre et de gérer les données sur les déchets selon leur type, leur groupe et leurs caractéristiques."
+  }
+}

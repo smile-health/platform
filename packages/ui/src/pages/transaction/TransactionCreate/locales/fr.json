@@ -1,0 +1,368 @@
+{
+  "title": "Transaction : {{type}}",
+  "transaction_form": "Formulaire de transaction",
+  "transaction_detail": "Détails de la transaction",
+  "select_activity": "Sélectionner une activité",
+  "placeholder_select_activity": "Sélectionner une activité",
+  "caption_activity": "Seules les activités encore actives dans cette entité sont affichées",
+  "entity_name": "Nom de l’entité",
+  "select_entity": "Sélectionner une entité",
+  "transaction_type": "Type de transaction",
+  "select_transaction_type": "Sélectionner le type de transaction",
+  "transaction_table": "Tableau des transactions",
+  "send": "Envoyer",
+  "reset": "Réinitialiser",
+  "search_material": "Rechercher un article",
+  "caption_choose_material": "Cochez la case pour sélectionner l’article. Les articles sélectionnés apparaîtront dans le tableau des transactions ci-dessous",
+  "table": {
+    "column": {
+      "material_name": "Nom de l’article",
+      "activity": "Activité",
+      "stock_on_hand": "Stock physique",
+      "available_stock": "Stock disponible",
+      "quantity": "Quantité",
+      "action": "Action",
+      "stock_on_acitvity": "Stock de l’activité {{activity_name}}",
+      "total_available_stock": "Stock disponible total",
+      "selection": "Sélection"
+    },
+    "placeholder": {
+      "reason": "Sélectionner un motif",
+      "material_status": "Sélectionner le statut de l’article",
+      "add_material": "Ajouter un article"
+    }
+  },
+  "transaction_remove_stock": {
+    "title": "Transaction de retrait de stock",
+    "batch_list": "Liste des lots",
+    "material_detail": "Détails de l’article",
+    "input_table": {
+      "column": {
+        "activity": "Activité",
+        "material": "Article",
+        "material_info": "Infos article",
+        "stock_info": "Infos stock",
+        "stock_on_hand": "Stock physique",
+        "available_stock": "Stock disponible",
+        "quantity": "Quantité",
+        "reason": "Motif",
+        "action": "Action",
+        "batch": "Lot",
+        "other": "Autre",
+        "placeholder": {
+          "reason": "Sélectionner un motif",
+          "other": "Saisir un autre motif"
+        },
+        "validation": {
+          "min_qty": "Veuillez saisir au moins 1 quantité",
+          "max_input_qty": "La quantité saisie ne peut pas dépasser le stock disponible",
+          "quantity_must_multiply": "La quantité doit être un multiple de {{number}}"
+        },
+        "toast": {
+          "success": {
+            "create": "La transaction de retrait de stock a été enregistrée"
+          }
+        },
+        "reset": "Réinitialiser",
+        "budget_source": "Source de financement",
+        "restricted_budget_source": "Source de financement restreinte"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{batchOrDetail}} (source : {{source}})",
+        "batch_code": "N° de lot",
+        "batch_info": "Infos lot",
+        "stock_info": "Infos stock",
+        "production_date": "Date de production",
+        "manufacturer": "Fabricant",
+        "expired_date": "Date de péremption",
+        "allocated": "Alloué",
+        "material_status": "État de l’article",
+        "placeholder": {
+          "status": "Sélectionner un statut",
+          "qty": "Saisir la quantité"
+        }
+      }
+    }
+  },
+  "transaction_return_from_facility": {
+    "title_table": "Retour du dernier kilomètre",
+    "batch_list": "Liste des lots",
+    "material_detail": "Détails de l’article",
+    "take_stock_from_ohter_activities": "Prélever du stock sur d’autres activités",
+    "taken_from": "Prélevé sur",
+    "transaction_date": "Date de transaction",
+    "taken_from_activity": "Prélevé sur l’activité",
+    "description_select_transaction": "Choisissez un filtre pour afficher les transactions à retourner",
+    "description_consumption_table": "Cliquez sur une ligne du tableau pour sélectionner les transactions à retourner",
+    "patient_part": {
+      "patient_id": "ID du patient",
+      "vaccination_sequence": "Rang de vaccination",
+      "identity_type": "Type d’identité",
+      "phone_number": "Numéro de téléphone",
+      "nik": "NIK",
+      "passport": "Passeport",
+      "vaccination_info": "Infos vaccination",
+      "type": "Type",
+      "method": "Méthode"
+    },
+    "input_table": {
+      "column": {
+        "activity": "Activité",
+        "material": "Article",
+        "material_info": "Infos article",
+        "stock_info": "Infos stock",
+        "stock_on_hand": "Stock physique",
+        "available_stock": "Stock disponible",
+        "quantity": "Quantité",
+        "quantity_info": "Infos quantité",
+        "max_return_qty": "Qté max. de retour",
+        "max_consumption_qty": "Qté max. dernier kilomètre",
+        "returned_amount": "Quantité retournée",
+        "discarded_amount": "Quantité au rebut",
+        "discard_reason": "Motif de mise au rebut",
+        "number_or_returns_in_stock": "Quantité retournée en stock",
+        "reason": "Motif",
+        "action": "Action",
+        "batch": "Lot",
+        "patient_info": "Infos patient",
+        "stock_from_activity": "Stock de l’activité",
+        "other": "Autre",
+        "open_vial": "Flacon entamé",
+        "close_vial": "Flacon non entamé",
+        "placeholder": {
+          "reason": "Sélectionner le motif de mise au rebut",
+          "other": "Saisir un autre motif"
+        },
+        "validation": {
+          "max_input_qty": "{{input}} : la valeur ne peut pas dépasser {{target}}",
+          "quantity_must_multiply": "{{target}} : la valeur doit être un multiple de {{number}}",
+          "error_actual_date": "La date réelle ne peut pas être antérieure à aujourd’hui",
+          "minimum_1": "La quantité doit être supérieure à 0",
+          "cannot_more_than": "La quantité ne peut pas dépasser {{max}}",
+          "must_less_than": "La quantité doit être inférieure à {{max}}",
+          "must_equal_open_vial": "Le nombre de flacons entamés mis au rebut doit être égal au nombre de flacons entamés retournés"
+        },
+        "toast": {
+          "success": {
+            "create": "La transaction de retour a été enregistrée"
+          }
+        },
+        "reset": "Réinitialiser"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{batchOrDetail}} (source : {{source}})",
+        "batch_code": "N° de lot",
+        "batch_info": "Infos lot",
+        "max_return": "Retour max.",
+        "return_amount": "Quantité retournée",
+        "close_vial": "Flacon non entamé",
+        "open_vial": "Flacon entamé",
+        "is_anything_discarded": "Y a-t-il des articles à mettre au rebut ?",
+        "qty_discarded": "Qté mise au rebut",
+        "close_vial_discarded": "Flacons non entamés mis au rebut",
+        "discard_reason": "Motif de mise au rebut",
+        "number_of_returns_in_stock": "Quantité retournée en stock",
+        "production_date": "Date de production",
+        "manufacturer": "Fabricant",
+        "expired_date": "Date de péremption",
+        "allocated": "Alloué",
+        "material_status": "État de l’article",
+        "placeholder": {
+          "status": "Sélectionner un statut",
+          "qty": "Saisir la quantité"
+        }
+      }
+    }
+  },
+  "transaction_discard": {
+    "detail": {
+      "title": "Lots de l’activité {{activity}} et de l’article {{material}}"
+    },
+    "form": {
+      "validation": {
+        "qty": {
+          "unit": "La quantité doit être un multiple de {{amount}}",
+          "amount": "La quantité doit être supérieure à 0",
+          "max": "La quantité ne peut pas dépasser le retour maximal"
+        },
+        "open_vial": "Le nombre de flacons entamés doit être égal au nombre de flacons entamés en stock",
+        "close_vial": "Le nombre de flacons non entamés doit être un multiple de {{value}}",
+        "qty_cannot_more_than": "La quantité ne peut pas dépasser {{value}}",
+        "close_vial_cannot_more_than": "Le nombre de flacons non entamés ne peut pas dépasser {{value}}"
+      },
+      "table": {
+        "title": {
+          "detail": "Liste détaillée",
+          "batch": "Liste des lots"
+        },
+        "column": {
+          "material": "Infos article",
+          "batch": "Infos lot",
+          "stock": "Infos stock",
+          "activity": "Activité",
+          "quantity": "Quantité",
+          "material_status": "État de l’article",
+          "reason": "Motif",
+          "action": "Action",
+          "open_vial": "Flacon entamé",
+          "close_vial": "Flacon non entamé",
+          "open_close_vial": "{{open}} (flacons entamés) {{close}} (flacons non entamés)"
+        },
+        "description": {
+          "stock": {
+            "on_hand": [
+              "Stock physique : {{value}}",
+              "Stock physique"
+            ],
+            "available": [
+              "Stock disponible : {{value}}",
+              "Stock disponible"
+            ],
+            "allocated": "Alloué : {{value}}"
+          },
+          "batch": {
+            "production_date": "Date de production : {{value}}",
+            "manufacturer": "Fabricant : {{value}}",
+            "expired_date": "Date de péremption : {{value}}",
+            "code": "Numéro de lot : {{value}}",
+            "reason": "Motif : {{value}}"
+          }
+        },
+        "placeholder": {
+          "qty": "Saisir la quantité",
+          "status": "Sélectionner un statut",
+          "reason": "Sélectionner un motif"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "La transaction de mise au rebut a été enregistrée"
+      }
+    }
+  },
+  "transaction_type_list": {
+    "stock_count": "Inventaire physique",
+    "last_mile": "Distribution du dernier kilomètre",
+    "receive": "Réception",
+    "discard": "Mise au rebut",
+    "return_of_health_facilities": "Retour du dernier kilomètre",
+    "open_vial_acceptance": "Réception de flacons entamés",
+    "add_stock": "Ajout de stock",
+    "remove_stock": "Retrait de stock",
+    "cancellation_of_discard": "Annulation de mise au rebut",
+    "transfer_stock": "Redéploiement entre programmes"
+  },
+  "cancel_transaction_discard": {
+    "description": "Choisissez un filtre pour afficher les transactions à annuler",
+    "table": {
+      "discard": {
+        "title": "Tableau des transactions de mise au rebut",
+        "description": "Cliquez sur une ligne du tableau pour sélectionner les transactions à annuler",
+        "column": {
+          "transaction_date": "Date de transaction",
+          "activity": "Activité",
+          "reason": "Motif",
+          "quantity": "Quantité",
+          "batch": "Infos lot",
+          "selection": "Sélection",
+          "taken": "Prélevé sur : {{value}}",
+          "taken_activity": "Prélevé sur l’activité",
+          "manufacture": "Fabricant : {{value}}",
+          "expired_date": "Date de péremption : {{value}}",
+          "quantity_accumulation": "Cumul des quantités",
+          "action": "Action",
+          "detail": "Détails",
+          "remove": "Retirer"
+        }
+      },
+      "cancel": {
+        "title": "Tableau des annulations de mise au rebut"
+      },
+      "detail": {
+        "title": [
+          "N° de lot",
+          "Fabricant",
+          "Date de péremption",
+          "Cumul des quantités"
+        ]
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "La transaction d’annulation de mise au rebut a été enregistrée"
+      }
+    }
+  },
+  "label_back": "Retour à la liste",
+  "title_material_select": "Articles dans l’entité {{entity_name}}",
+  "customer": "Destinataire",
+  "select_customer": "Sélectionner un destinataire",
+  "actual_last_mile_date": "Date réelle de distribution du dernier kilomètre",
+  "actual_return_date": "Date réelle de retour",
+  "remove_dialog": {
+    "question_one": "Voulez-vous vraiment supprimer cet élément ?",
+    "question_two": "Toutes les informations saisies pour cet article seront perdues."
+  },
+  "reset_dialog": {
+    "title": "Confirmation",
+    "description": "Voulez-vous vraiment supprimer toutes les données saisies ?"
+  },
+  "alert_save_batch": "Aucun article n’est sélectionné. Veuillez vérifier les articles ajoutés et appuyer sur le bouton Enregistrer du lot pour enregistrer les modifications.",
+  "transaction_transfer_stock": {
+    "destination_program": {
+      "label": "Programme de destination",
+      "placeholder": "Rechercher un programme"
+    },
+    "table_material": {
+      "caption_table_material": "Veuillez d’abord sélectionner l’entité et le programme de destination",
+      "warning": "Seuls les articles disponibles dans les deux programmes sélectionnés apparaîtront dans la liste",
+      "material_name": "Nom de l’article",
+      "total_available_stock": "Stock disponible total",
+      "selection": "Sélection"
+    },
+    "validation": {
+      "quantity_must_multiply": "La quantité doit être un multiple de {{number}}",
+      "required_materials": "Aucun article n’a encore été ajouté",
+      "max_qty": "La quantité ne peut pas dépasser le stock disponible",
+      "min_qty": "La quantité doit être supérieure à 0"
+    },
+    "table": {
+      "material_info": "Infos article",
+      "available_stock": "Stock disponible",
+      "quantity": "Quantité",
+      "destination_activity": "Activité de destination",
+      "action": "Action"
+    },
+    "table_batch": {
+      "batch_info": "Infos : {{type}}",
+      "activity": "Activité",
+      "total_available_stock": "Stock disponible total",
+      "budget_info": "Infos financement",
+      "quantity": "Quantité",
+      "production_date": "Date de production",
+      "manufacturer": "Fabricant",
+      "expired_date": "Date de péremption",
+      "budget_source": "Source de financement",
+      "price": "Prix",
+      "total_price": "Prix total"
+    },
+    "caption_detail_batch": "Liste : {{type}}",
+    "enter_qty": "Saisir la quantité",
+    "stock_from_activity": "Stock de l’activité",
+    "batch_code": "N° de lot",
+    "toast": {
+      "success": {
+        "create": "La transaction de redéploiement entre programmes a été enregistrée"
+      }
+    },
+    "empty_material": "Cette liste est vide pour le moment. Aucun article ne remplit les conditions.",
+    "empty_program": "Cette liste est vide pour le moment. Veuillez sélectionner l’entité.",
+    "empty_transaction_table": "Cette liste est vide pour le moment. Veuillez sélectionner l’article.",
+    "empty_program_already_requested": "Cette liste est vide pour le moment. Veuillez contacter l’assistance pour demander l’ajout de nouvelles entrées.",
+    "no_data_found": "Aucune donnée trouvée",
+    "desc_acknowledge_one": "Veuillez vous assurer que le programme de destination a été informé de ce redéploiement",
+    "desc_acknowledge_two": "Tous les programmes de destination sont déjà informés de ce redéploiement"
+  },
+  "save": "Enregistrer"
+}

@@ -1,0 +1,104 @@
+{
+  "meta": "SMILE | Total des mises au rebut",
+  "title": "Total au rebut",
+  "filter": {
+    "label": {
+      "activity": "Activité",
+      "material_type": "Type d’article",
+      "material_hirearchy": "Modèle de produit",
+      "expired_date": "Date de péremption",
+      "expired_from": "Péremption du",
+      "expired_to": "Péremption au",
+      "entity": "Entité",
+      "entity_tag": "Étiquette d’entité",
+      "province": "Province",
+      "city": "District/Ville",
+      "primary_health_care": "Centre de santé (Puskesmas)",
+      "primary_vendor": "Fournisseur principal"
+    },
+    "placeholder": {
+      "activity": "Rechercher une activité",
+      "material_type": "Sélectionner un type d’article",
+      "material": "Sélectionner un article",
+      "expired_date": "jj/mm/aaaa - jj/mm/aaaa",
+      "expired_from": "jj/mm/aaaa",
+      "expired_to": "jj/mm/aaaa",
+      "entity": "Rechercher un nom d’entité",
+      "entity_tag": "Sélectionner une étiquette d’entité",
+      "province": "Sélectionner une province",
+      "city": "Sélectionner un district/une ville",
+      "primary_health_care": "Sélectionner un centre de santé (Puskesmas)",
+      "primary_vendor": "Sélectionner un fournisseur principal",
+      "batch": "Sélectionner un lot"
+    },
+    "button": {
+      "close_all_filters": "Masquer tous les filtres"
+    },
+    "value": {
+      "material_type": [
+        "Vaccin",
+        "Consommables (BHP)"
+      ]
+    }
+  },
+  "table": {
+    "column": {
+      "si_no": "N°",
+      "enitity_name": "Nom de l’entité",
+      "stock_from_discard": "Mise au rebut interne",
+      "stock_from_received": "Mise au rebut externe",
+      "action": "Action",
+      "updated_at": "Dernière mise à jour",
+      "activity_name": "Activité",
+      "production_date": "Date de production",
+      "expired_date": "Date de péremption",
+      "manufacture_name": "Nom du fabricant"
+    },
+    "action": {
+      "detail": "Détails",
+      "reason": "Voir le motif"
+    }
+  },
+  "modal": {
+    "batch_detail_title": "Voir les détails du lot",
+    "batch_disposal_history": "Historique des mises au rebut",
+    "batch_total_shipment": "Total des expéditions pour élimination",
+    "batch_total_self_disposal": "Total des auto-éliminations"
+  },
+  "detail": {
+    "title": "Détails de la mise au rebut",
+    "meta": "SMILE | Détails de la mise au rebut",
+    "entity": {
+      "title": "Entité",
+      "name": "Nom de l’entité",
+      "address": "Adresse",
+      "updated_at": "Mis à jour le"
+    },
+    "material": {
+      "title": "Article",
+      "active_ingredient": "Modèle de produit",
+      "total_stock_disposal": "Total au rebut",
+      "stock_from_discard_transaction": "Mise au rebut interne",
+      "stock_from_received_disposal": "Mise au rebut externe",
+      "stock_from_discard": "Mise au rebut interne",
+      "stock_from_received": "Mise au rebut externe"
+    },
+    "trademark": {
+      "title": "Variante de produit",
+      "table": {
+        "column": {
+          "sl_no": "N°",
+          "material": "Article",
+          "stock_from_discard": "Mise au rebut interne",
+          "stock_from_received": "Mise au rebut externe",
+          "updated_at": "Mis à jour le",
+          "action": "Action",
+          "batch_info": "Infos lot"
+        },
+        "action": {
+          "view_detail": "Voir les détails"
+        }
+      }
+    }
+  }
+}

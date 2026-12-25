@@ -1,0 +1,69 @@
+{
+  "list": {
+    "list": "Daftari la kumbukumbu",
+    "logbook": "Daftari la kumbukumbu",
+    "bags": "Mifuko",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta muamala"
+      },
+      "date_range": {
+        "label": "Kipindi cha tarehe",
+        "placeholder": "Chagua kipindi cha tarehe"
+      },
+      "healthcare_facility_name": {
+        "label": "Jina la kituo cha huduma za afya",
+        "placeholder": "Chagua jina la kituo cha huduma za afya"
+      },
+      "waste_group": {
+        "label": "Kundi la taka",
+        "placeholder": "Chagua kundi la taka"
+      },
+      "waste_type": {
+        "label": "Aina ya taka",
+        "placeholder": "Chagua aina ya taka"
+      },
+      "waste_characteristic": {
+        "label": "Sifa ya taka",
+        "placeholder": "Chagua sifa ya taka"
+      },
+      "waste_treatment": {
+        "label": "Uchakataji wa taka",
+        "placeholder": "Chagua uchakataji wa taka"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "waste_group_code": "Msimbo wa kundi la taka",
+      "waste_code": "Msimbo wa taka (PP 22/2021)",
+      "waste_bag_code": "Msimbo wa mfuko wa taka",
+      "waste_characteristic": "Aina / Kundi / Sifa za taka",
+      "healthcare_facility": "Kituo cha huduma za afya",
+      "waste_in_date": "Tarehe ya kuingia kwa taka",
+      "waste_source": "Chanzo cha taka",
+      "waste_in_weight": "Uzito wa taka zilizoingia ({{ unit }})",
+      "storage_date_limit": "Mwisho wa uhifadhi hadi tarehe",
+      "waste_out_date": "Tarehe ya kutoka kwa taka",
+      "waste_out_weight": "Uzito wa taka zilizotoka ({{ unit }})",
+      "third_party": "Mpokeaji wa makabidhiano",
+      "manifest_number": "Namba ya manifesti",
+      "remaining_waste_at_collection_place": "Taka zilizobaki kwenye hifadhi ya muda ({{ unit }})",
+      "action": "Kitendo"
+    },
+    "card": {
+      "total_kg": "Jumla ya Kg",
+      "total_waste_bag": "Jumla ya mifuko ya taka",
+      "total_waste_in": "Jumla ya taka zilizoingia",
+      "total_waste_out": "Jumla ya taka zilizotoka",
+      "remaining_waste_at_collection_place": "Taka zilizobaki kwenye hifadhi ya muda"
+    }
+  },
+  "information": {
+    "title": "Daftari la kumbukumbu",
+    "description": "Daftari la kumbukumbu hurekodi shughuli zote, miamala, na mabadiliko ya data yanayotokea kwenye mfumo kwa mfuatano wa wakati na papo hapo katika kila kituo cha huduma za afya.",
+    "sub_description": "Watumiaji wa <bold>Wizara ya Afya</bold> na <bold>Ofisi za Afya za maeneo</bold> ambao ni wazalishaji wa taka wanaweza kuona tu data ya miamala inayomilikiwa au iliyozalishwa na kila mtumiaji husika."
+  }
+}

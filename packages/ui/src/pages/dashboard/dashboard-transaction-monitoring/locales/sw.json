@@ -1,0 +1,163 @@
+{
+  "title": {
+    "page": "Dashibodi ya ufuatiliaji wa miamala",
+    "month": "Mwezi",
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "receipts_by": "Upokeaji kwa {{title}}",
+    "accept_return_by": "Upokeaji wa urejeshaji kwa {{title}}",
+    "issues_by": "Usambazaji kwa {{title}}",
+    "return_by": "Urejeshaji kwa {{title}}",
+    "consumption_by": "Matumizi kwa {{title}}",
+    "discards_by": "Utupaji kwa {{title}}",
+    "number": "Idadi ya {{type}}",
+    "by": "{{type}} kwa {{title}}",
+    "reason": "Sababu",
+    "transaction_reason": "Sababu ya muamala",
+    "transaction_by": "Miamala kwa {{section}}",
+    "transaction_by_type": "Miamala ya {{type}} kwa {{section}}",
+    "endpoint_transactions": "Miamala ya sehemu ya mwisho ya usambazaji",
+    "order_transactions": "Miamala inayohusiana na maagizo",
+    "total_transactions": "Jumla ya miamala ya {{type}}",
+    "sort": {
+      "id": "Panga kwa ID ya {{type}}",
+      "name": "Panga kwa jina la {{type}}",
+      "title": "Panga kwa kichwa cha {{type}}"
+    },
+    "entity": {
+      "main": "Taasisi",
+      "tag": "Lebo ya taasisi",
+      "complete": "Taasisi zilizokamilika"
+    },
+    "total": "Jumla",
+    "material": "Bidhaa"
+  },
+  "description": {
+    "page": [
+      {
+        "title": "Usambazaji",
+        "description": "Usafirishaji wa bidhaa kutoka taasisi za ngazi ya juu kwenda taasisi za ngazi ya chini kulingana na msimbo wa agizo."
+      },
+      {
+        "title": "Upokeaji wa usambazaji",
+        "description": "Uthibitisho wa bidhaa zilizopokelewa kutoka kwenye mchakato wa usambazaji kulingana na msimbo wa agizo."
+      },
+      {
+        "title": "Urejeshaji",
+        "description": "Usafirishaji wa kurejesha bidhaa kutoka taasisi za ngazi ya chini kwenda taasisi za ngazi ya juu kulingana na msimbo wa agizo."
+      },
+      {
+        "title": "Upokeaji wa urejeshaji",
+        "description": "Uthibitisho wa kupokelewa kwa bidhaa zilizorejeshwa kulingana na msimbo wa agizo."
+      },
+      {
+        "title": "Usambazaji wa mwisho",
+        "description": "Usambazaji halisi wa bidhaa kwa taasisi zinazopokea kwa ajili ya kutoa huduma (jumla ya usambazaji wa mwisho ukiondoa urejeshaji)."
+      },
+      {
+        "title": "Utupaji",
+        "description": "Utupaji ni muamala wa kutenganisha bidhaa zisizofaa kutumika, kama vile zilizoisha muda, zilizoharibika au zilizovunjika, ili ziondolewe kwenye akiba inayotumika."
+      },
+      {
+        "title": "Ongeza akiba",
+        "description": "Kuongeza akiba ni muamala wa kuongeza bidhaa kwenye akiba nje ya usambazaji kutoka ngazi ya taifa (APBN), ili akiba irekodiwe kulingana na hali halisi, kama vile bidhaa zinazotokana na APBD au ununuzi wa kujitegemea."
+      },
+      {
+        "title": "Punguza akiba",
+        "description": "Kupunguza akiba ni muamala wa kupunguza kiasi cha bidhaa kwenye akiba kutokana na marekebisho ya kumbukumbu. Muamala huu unaweza kufanyika tu kwa kuonyesha ushahidi halali."
+      }
+    ],
+    "information": "Data ya {{type}} inayoonyeshwa imejumlishwa kulingana na {{title}}"
+  },
+  "form": {
+    "period": {
+      "label": "Kipindi"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "level": {
+        "label": "Ngazi ya bidhaa ya KFA",
+        "placeholder": "Chagua ngazi ya bidhaa ya KFA"
+      },
+      "name": {
+        "label": "Jina la bidhaa",
+        "placeholder": "Chagua jina la bidhaa"
+      }
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "transaction_type": {
+      "label": "Aina ya muamala",
+      "placeholder": "Chagua aina ya muamala"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "information_type": {
+      "label": "Aina ya taarifa"
+    }
+  },
+  "data": {
+    "material_level": {
+      "active_subtance": "Kiolezo cha bidhaa"
+    },
+    "information_type": {
+      "frequency": "Marudio",
+      "quantity": "Idadi"
+    },
+    "transaction_type": {
+      "receipts": "Upokeaji",
+      "accept_return": "Upokeaji wa urejeshaji",
+      "issues": "Usambazaji",
+      "return": "Urejeshaji",
+      "consumption": "Usambazaji wa mwisho",
+      "discards": "Utupaji",
+      "stock": {
+        "add": "Ongeza akiba",
+        "reduce": "Punguza akiba"
+      }
+    }
+  },
+  "column": {
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "activity": "Shughuli",
+    "material": "Jina la bidhaa",
+    "manufacturer": "Jina la mtengenezaji",
+    "vendor": "Msambazaji",
+    "customer": "Mpokeaji",
+    "created_at": "Imeundwa tarehe",
+    "transaction_type": "Aina ya muamala",
+    "unit": "Kipimo",
+    "total": "Jumla ya {{type}}",
+    "entity": {
+      "tag": "Lebo ya taasisi",
+      "id": "ID ya taasisi",
+      "name": "Jina la taasisi"
+    },
+    "batch": {
+      "code": "Namba ya bechi",
+      "expired": "Mwisho wa matumizi wa bechi"
+    },
+    "no": "Na.",
+    "material_level": "Bidhaa {{level}}"
+  }
+}

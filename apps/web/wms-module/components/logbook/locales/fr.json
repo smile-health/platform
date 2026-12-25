@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "Suivi des déchets sortants",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un n° de groupe de déchets"
+      },
+      "date_range": {
+        "label": "Plage de dates",
+        "placeholder": "Sélectionner une période"
+      },
+      "healthcare_facility_name": {
+        "label": "Nom de l’établissement de santé",
+        "placeholder": "Sélectionner un établissement de santé"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "waste_group_number": "N° de groupe de déchets",
+      "healthcare_facility": "Établissement de santé",
+      "weight": "Poids ({{ unit }})",
+      "third_party": "Tiers",
+      "transport_officer": "Agent de transport",
+      "vehicle_number": "N° d’immatriculation",
+      "pickup_time": "Heure d’enlèvement",
+      "drop_time": "Heure de sortie",
+      "process_time": "Heure de traitement",
+      "landfill_time": "Heure d’enfouissement",
+      "recycle_time": "Heure de recyclage",
+      "action": "Action"
+    },
+    "column_detail": {
+      "waste_bag": "N° de sac de déchets",
+      "waste_group": "N° de groupe de déchets",
+      "waste_characteristic": "Type / Groupe / Caractéristique de déchets",
+      "weight": "Poids des déchets ({{ unit }})"
+    }
+  },
+  "modal": {
+    "title": "Groupe de déchets"
+  }
+}

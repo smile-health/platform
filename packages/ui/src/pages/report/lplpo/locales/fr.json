@@ -1,0 +1,46 @@
+{
+  "title": "Rapport de consommation et formulaire de demande de médicaments (LPLPO)",
+  "form": {
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "subdistrict": {
+      "label": "Sous-district",
+      "placeholder": "Sélectionner un sous-district"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "entity": {
+      "label": "Entité",
+      "placeholder": "Sélectionner une entité"
+    },
+    "month-year": {
+      "label": "Période",
+      "placeholder": "Sélectionner une période"
+    },
+    "year": {
+      "label": "Année",
+      "placeholder": "Sélectionner une année"
+    }
+  },
+  "export_all_entities": "Exporter toutes les entités",
+  "export_with_filter": "Exporter avec filtres",
+  "column": {
+    "material": "Infos article",
+    "unit": "Unité",
+    "opening_stock": "Stock initial",
+    "closing_stock": "Stock final",
+    "receive": "Réception",
+    "usage": "Consommation",
+    "budget_source": "Source de financement",
+    "description": "Description"
+  },
+  "yes": "Oui"
+}

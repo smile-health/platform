@@ -1,0 +1,75 @@
+{
+  "page": {
+    "title": {
+      "label": "Ahadi ya mwaka",
+      "create": "Ongeza ahadi ya mwaka",
+      "edit": "Hariri ahadi ya mwaka"
+    }
+  },
+  "section": {
+    "detail": {
+      "title": "Maelezo ya ahadi ya mwaka"
+    },
+    "centralAllocation": {
+      "title": "Mgao wa kitaifa"
+    },
+    "buffer": {
+      "title": "Akiba ya tahadhari"
+    }
+  },
+  "field": {
+    "contract_number": {
+      "label": "Namba ya mkataba",
+      "placeholder": "Chagua namba ya mkataba"
+    },
+    "year": {
+      "label": "Mwaka",
+      "placeholder": "Chagua mwaka"
+    },
+    "contract_start_date": {
+      "label": "Tarehe ya kuanza kwa mkataba",
+      "placeholder": "Chagua tarehe"
+    },
+    "contract_end_date": {
+      "label": "Tarehe ya mwisho wa mkataba",
+      "placeholder": "Chagua tarehe"
+    },
+    "supplier": {
+      "label": "Muuzaji",
+      "placeholder": "Chagua muuzaji"
+    },
+    "description": {
+      "label": "Ufafanuzi",
+      "placeholder": "Weka ufafanuzi"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "Na.",
+      "materialName": "Jina la bidhaa",
+      "provinceReceiver": "Mkoa unaopokea",
+      "numberVial": "Idadi (Kichupa/Kipimo)",
+      "numberDose": "Idadi (Dozi/Kipimo)",
+      "action": "Kitendo"
+    },
+    "addMaterial": "Ongeza bidhaa"
+  },
+  "button": {
+    "back": "Rudi",
+    "save": "Hifadhi",
+    "remove": "Ondoa"
+  },
+  "validation": {
+    "provinces": "Mkoa hauwezi kuwa sawa na wa bidhaa nyingine yenye jina hilohilo.",
+    "atLeastOneRequired": "Lazima ujaze angalau mgao mmoja wa kitaifa au akiba ya tahadhari."
+  },
+  "option": {
+    "create": "Ongeza {{value}}"
+  },
+  "modal": {
+    "confirmNoMaterial": {
+      "title": "Uthibitisho",
+      "description": "Ungependa kuhifadhi bila kuweka bidhaa?"
+    }
+  }
+}

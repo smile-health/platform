@@ -1,0 +1,51 @@
+{
+  "title": {
+    "page": "Activité de rapprochement",
+    "tab": {
+      "all": "Tout",
+      "entity": "Par entité"
+    },
+    "chart": "Rapport d’activité de rapprochement",
+    "yLabel": "Total des activités",
+    "xLabel": "Mois"
+  },
+  "export": "Exporter",
+  "export_as": "Exporter en {{type}}",
+  "form": {
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "period": {
+      "label": "Période",
+      "placeholder": "Sélectionner le mois et l’année"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "created_data": {
+      "label": "Date de création",
+      "placeholder": "Sélectionner une date de création"
+    }
+  },
+  "columns": {
+    "entity": "Entité",
+    "frequency": {
+      "total": "Fréquence totale",
+      "average": "Fréquence moyenne"
+    }
+  }
+}

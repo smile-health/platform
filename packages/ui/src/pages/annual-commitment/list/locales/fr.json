@@ -1,0 +1,43 @@
+{
+  "title": "Engagement annuel",
+  "table": {
+    "title": "Liste des engagements annuels",
+    "column": {
+      "no": "N°",
+      "contract_number": "Numéro de contrat",
+      "year": "Année",
+      "material": "Article",
+      "supplier": "Fournisseur",
+      "lastUpdatedAt": "Dernière mise à jour le",
+      "action": "Action"
+    }
+  },
+  "button": {
+    "create": "Ajouter un engagement annuel",
+    "import": "Importer",
+    "export": "Exporter",
+    "downloadTemplate": "Télécharger le modèle"
+  },
+  "field": {
+    "contract_number": {
+      "label": "Numéro de contrat",
+      "placeholder": "Sélectionner un numéro de contrat"
+    },
+    "year": {
+      "label": "Année",
+      "placeholder": "Saisir pour rechercher"
+    },
+    "materialName": {
+      "label": "Nom de l’article",
+      "placeholder": "Sélectionner un nom d’article"
+    },
+    "supplier": {
+      "label": "Fournisseur",
+      "placeholder": "Sélectionner un fournisseur"
+    },
+    "provinceReceiver": {
+      "label": "Province destinataire",
+      "placeholder": "Sélectionner une province destinataire"
+    }
+  }
+}

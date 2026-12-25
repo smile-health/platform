@@ -1,0 +1,165 @@
+{
+  "title": {
+    "form": "Détails de la commande",
+    "list": "Tableau des commandes",
+    "material_in": "Articles de l’entité",
+    "meta": "Formulaire de commande",
+    "create": "Créer un retour",
+    "new_return": "Retour"
+  },
+  "form": {
+    "customer_id": {
+      "label": "Destinataire",
+      "placeholder": "Sélectionner un destinataire"
+    },
+    "activity_id": {
+      "label": "Sélectionner une activité",
+      "placeholder": "Sélectionner une activité",
+      "activity_entity_relation_info": "Seules les activités encore actives dans cette entité sont affichées"
+    },
+    "vendor_id": {
+      "label": "Fournisseur",
+      "placeholder": "Sélectionner un fournisseur"
+    },
+    "required_date": {
+      "label": "Date de retour",
+      "placeholder": "Sélectionner une date"
+    },
+    "order_comment": {
+      "label": "Commentaire",
+      "placeholder": "Saisir un commentaire"
+    },
+    "search": {
+      "placeholder": "Rechercher un article"
+    }
+  },
+  "material_table": {
+    "click_to_select": "Cochez la case pour sélectionner l’article. L’article sélectionné apparaîtra dans le tableau des retours ci-dessous",
+    "complete_detail_transaction": "Veuillez d’abord compléter les détails de la transaction"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "Activité : {{activity}}",
+        "material_info": "Infos article",
+        "stock_info": {
+          "label": "Infos stock",
+          "stock_on_hand": "Stock physique : {{stock_on_hand}}",
+          "available_stock": "Stock disponible : {{available_stock}}",
+          "min": "min. : {{value}}",
+          "max": "max. : {{value}}"
+        },
+        "quantity": {
+          "label": "Quantité",
+          "button": {
+            "batch": {
+              "qty": "Quantité par lot",
+              "update": "Modifier le lot"
+            },
+            "non_batch": {
+              "qty": "Quantité",
+              "update": "Modifier la quantité"
+            }
+          },
+          "recommendation": "Recommandé : {{value}}",
+          "input": "Saisir la quantité recommandée",
+          "error": {
+            "zero": "La quantité doit être supérieure à 0",
+            "multiply": "La quantité doit être un multiple de {{value}}",
+            "required": "La quantité est obligatoire"
+          },
+          "detail": {
+            "batch_code": "N° de lot : {{ code }}",
+            "expired_date": "Date de péremption : {{ date }}",
+            "stock_from_activity": "Stock de l’activité : {{ activity }}",
+            "qty": "Qté : {{ value }}"
+          }
+        },
+        "add_material": "Ajouter un article",
+        "reason": {
+          "placeholder": "Sélectionner un motif"
+        },
+        "other_reason": {
+          "placeholder": "Saisir un motif"
+        },
+        "action": {
+          "label": "Action",
+          "remove": "Retirer"
+        }
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "Nom de l’article",
+        "available_stock": "Stock disponible total",
+        "stock_on_activity": "Stock pour {{activity_name}}",
+        "selection": "Sélection"
+      }
+    }
+  },
+  "button": {
+    "send": "Envoyer",
+    "reset": "Réinitialiser"
+  },
+  "modal": {
+    "companion": {
+      "title": "Commander sans article associé ?",
+      "description": "En cliquant sur Oui, vous confirmez commander cet article sans les articles associés suivants ?",
+      "button": {
+        "order": "Oui, continuer la commande"
+      }
+    },
+    "reset": {
+      "title": "Confirmation",
+      "description": "Voulez-vous vraiment supprimer toutes les données saisies ?"
+    },
+    "save": {
+      "title": "Confirmation",
+      "description": "Voulez-vous vraiment enregistrer ces données ?"
+    }
+  },
+  "drawer": {
+    "header": "Liste des lots",
+    "stock_on_hand": "Stock physique",
+    "available_stock": "Stock disponible",
+    "take_stock_from_other_activities": {
+      "label": "Prélever du stock sur d’autres activités :",
+      "placeholder": "Sélectionner une activité"
+    },
+    "table": {
+      "valid_material": "Lot de l’article",
+      "expired_material": "Lot d’article périmé",
+      "column": {
+        "batch_info": {
+          "label": "Infos lot",
+          "production_date": "Date de production : {{date}}",
+          "manufacturer": "Fabricant : {{manufacturer}}",
+          "expired_date": "Date de péremption :"
+        },
+        "stock_info": {
+          "label": "Infos stock",
+          "stock_on_hand": "Stock physique : {{value}}",
+          "available_stock": "Stock disponible : {{value}}",
+          "allocated": "Alloué : {{value}}"
+        },
+        "activity": {
+          "label": "Activité"
+        },
+        "quantity": {
+          "label": "Quantité",
+          "placeholder": "Saisir la quantité",
+          "validation": {
+            "max": "La quantité ne peut pas dépasser le stock disponible",
+            "multiply": "La quantité doit être un multiple de {{value}}"
+          }
+        },
+        "material_status": {
+          "label": "État de l’article",
+          "placeholder": "Sélectionner un statut"
+        }
+      },
+      "validation": "Aucun article n’est sélectionné. Veuillez vérifier les articles ajoutés et appuyer sur le bouton Enregistrer du lot pour enregistrer les modifications.",
+      "empty": "Cette liste est vide pour le moment. Veuillez prélever du stock sur d’autres activités."
+    }
+  }
+}

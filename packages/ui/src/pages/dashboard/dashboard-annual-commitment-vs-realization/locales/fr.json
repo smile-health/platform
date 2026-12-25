@@ -1,0 +1,54 @@
+{
+  "title": "Tableau de bord Engagement annuel et réalisation",
+  "information": {
+    "title": "Engagement annuel et réalisation",
+    "description": "Engagement et réalisation permet de suivre, en quantité, la réalisation des engagements d’allocation et de stock tampon d’articles fixés par le ministère de la Santé pour chaque province au cours de l’exercice budgétaire."
+  },
+  "filter": {
+    "label": {
+      "year": "Année",
+      "material_type": "Type d’article",
+      "material": "Article",
+      "contract_number": "Numéro de contrat"
+    },
+    "placeholder": {
+      "year": "Sélectionner l’année",
+      "material_type": "Sélectionner le type d’article",
+      "material": "Sélectionner l’article",
+      "contract_number": "Sélectionner le numéro de contrat"
+    },
+    "default_value": {
+      "vaccine": "Vaccin"
+    }
+  },
+  "box_title": {
+    "total_annual_needs": "Total des besoins annuels",
+    "total_annual_commitment": "Total de l’engagement annuel",
+    "annual_requirements_and_remaining_stock": "Besoins annuels et stock restant",
+    "annual_commitment_vs_realization_national": "Engagement annuel et réalisation - Niveau national",
+    "realization_and_target": "Réalisation et cible",
+    "annual_commitment_vs_realization_province": "Engagement annuel et réalisation - Niveau provincial"
+  },
+  "box_description": {
+    "total_annual_needs": "Total des besoins en articles issu de la planification annuelle, compte tenu de la population cible, du nombre de doses par cible, de la couverture cible et de l’indice d’utilisation.",
+    "total_annual_commitment": "Total des engagements de tous les contrats conclus avec les fournisseurs d’articles pour l’année sélectionnée. L’engagement est le cumul de l’allocation et du stock tampon prévus dans les contrats.",
+    "annual_requirements_and_remaining_stock": "Affiche l’avancement global de la satisfaction des besoins en articles, selon le total des besoins, le stock actuel et les sorties pour consommation.",
+    "annual_commitment_vs_realization_national": "Affiche l’avancement global de la réalisation des achats d’articles, pour l’allocation et le stock tampon, selon les engagements indiqués dans les contrats. Les engagements d’achat reposent sur les contrats annuels approuvés et sont présentés pour l’allocation et le stock tampon. La réalisation correspond à la part des engagements contractuels déjà expédiée. La valeur non encore expédiée est la différence entre l’engagement indiqué dans le contrat et l’engagement réalisé.",
+    "realization_and_target": "Affiche l’avancement global de la réalisation des achats d’articles, pour l’allocation et le stock tampon déjà expédiés. L’engagement non encore expédié correspond aux achats relevant de l’allocation contractuelle qui n’ont pas encore été expédiés.",
+    "annual_commitment_vs_realization_province": "Affiche l’avancement de la réalisation des achats d’articles, pour l’allocation et le stock tampon, selon les engagements indiqués dans les contrats de chaque province."
+  },
+  "label": {
+    "last_updated": "Dernière mise à jour",
+    "regency_city": "District/Ville",
+    "stage": "Étape"
+  },
+  "columns": {
+    "province": "Province",
+    "total_commitment": "Total de l’engagement",
+    "central_buffer_receipt": "Réception du stock tampon central",
+    "allocation_shipped": "Allocation expédiée",
+    "allocation_not_shipped_yet": "Allocation non expédiée",
+    "total_needs": "Total des besoins",
+    "no": "N°"
+  }
+}

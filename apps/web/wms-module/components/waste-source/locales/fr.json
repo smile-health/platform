@@ -1,0 +1,89 @@
+{
+  "list": {
+    "list": "Source de déchets",
+    "filter": {
+      "waste_source": {
+        "search": {
+          "label": "Rechercher",
+          "placeholder": "Rechercher une source de déchets"
+        },
+        "source_type": {
+          "label": "Type de source",
+          "placeholder": "Sélectionner un type de source"
+        }
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "source_type": "Type de source",
+      "waste_source": "Source de déchets",
+      "updated_at": "Mis à jour le",
+      "updated_by": "Mis à jour",
+      "action": "Action"
+    },
+    "action": {
+      "activate": {
+        "title": "Activer"
+      },
+      "deactivate": {
+        "title": "Désactiver"
+      }
+    },
+    "button": {
+      "add_waste_source": "Ajouter une source de déchets"
+    }
+  },
+  "title": {
+    "waste_source": "Source de déchets",
+    "list_waste_source": "Liste des sources de déchets",
+    "create_waste_source": "Source de déchets"
+  },
+  "action": {
+    "activate": {
+      "button": "Activer",
+      "confirmation": "Voulez-vous vraiment activer ce produit ?"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "confirmation": "Voulez-vous vraiment désactiver ce produit ?"
+    }
+  },
+  "button": {},
+  "form": {
+    "source_type": {
+      "label": "Type de source",
+      "placeholder": "Sélectionner un type de source"
+    },
+    "internal_waste_source": {
+      "label": "Source de déchets",
+      "placeholder": "Saisir la source de déchets"
+    },
+    "external_waste_source": {
+      "label": "Nom de l’établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé",
+      "placeholder_input": "Saisir l’établissement de santé"
+    },
+    "internal_treatment_waste_source": {
+      "label": "Source de déchets",
+      "placeholder": "Sélectionner une source de déchets"
+    },
+    "select_healthcare_facility": {
+      "label": "Sélectionner un établissement de santé"
+    },
+    "input_healthcare_facility": {
+      "label": "Saisir l’établissement de santé"
+    }
+  },
+  "scroll_list": {},
+  "source_type": {
+    "INTERNAL": "Interne",
+    "EXTERNAL": "Externe",
+    "INTERNAL_TREATMENT": "Traitement interne"
+  },
+  "waste_source_treatment": {
+    "PYROLYSIS": "Incinération/Pyrolyse",
+    "DISINFECTION": "Stérilisation/Désinfection"
+  }
+}

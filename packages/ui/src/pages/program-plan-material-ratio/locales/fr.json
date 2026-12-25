@@ -1,0 +1,32 @@
+{
+  "title": "Ratio",
+  "add": "Ajouter un ratio",
+  "add_material_ratio": "Ajouter un ratio d’articles",
+  "edit_material_ratio": "Modifier le ratio d’articles",
+  "material_a": "Article A",
+  "material_b": "Article B",
+  "source_material": "Article source",
+  "affected_material": "Article concerné",
+  "subtype": "Sous-type",
+  "select_subtype": "Sélectionner un sous-type",
+  "select_material": "Sélectionner l’article",
+  "material": "Article",
+  "ratio_number": "Valeur du ratio",
+  "example_1": "Exemple : 1",
+  "toast": {
+    "create_success": "Le ratio d’articles a été créé",
+    "update_success": "Le ratio d’articles a été mis à jour",
+    "delete_success": "Le ratio d’articles a été supprimé"
+  },
+  "material_ratio": "Ratio d’articles",
+  "import": {
+    "description": "Téléverser un fichier .xls ou .xlsx (max. 10 Mo)",
+    "success": "Les ratios d’articles ont été importés",
+    "error": "Impossible d’importer les ratios d’articles"
+  },
+  "delete": {
+    "description": "Voulez-vous vraiment supprimer ce ratio d’articles ?",
+    "success": "Le ratio d’articles a été supprimé",
+    "error": "Impossible de supprimer le ratio d’articles"
+  }
+}

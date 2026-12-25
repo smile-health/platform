@@ -1,0 +1,129 @@
+{
+  "title": {
+    "material_volume": "Paramètres du volume d’emballage des articles",
+    "list": "Liste des volumes d’emballage des articles",
+    "add": "Ajouter un volume d’emballage",
+    "detail": "Détails du volume d’emballage de l’article",
+    "edit": "Modifier le volume d’emballage"
+  },
+  "column": {
+    "material_name": "Nom de l’article",
+    "dimension": "Dimensions de la boîte (longueur x largeur x hauteur)",
+    "last_updated_at": "Dernière mise à jour le",
+    "action": "Action"
+  },
+  "detail": {
+    "title": "Détails du volume d’emballage de l’article",
+    "section": {
+      "detail": {
+        "header": "Détails",
+        "label": {
+          "material_name": "Nom de l’article",
+          "manufacturer": "Fabricant",
+          "dose_per_unit": "Doses par flacon/unité",
+          "unit_per_box": "Unités par boîte",
+          "last_updated_at": "Dernière mise à jour le",
+          "last_updated_by": "Dernière mise à jour par"
+        }
+      },
+      "box_dimension": {
+        "header": "Dimensions de la boîte secondaire",
+        "label": {
+          "length": "Longueur (cm)",
+          "width": "Largeur (cm)",
+          "height": "Hauteur (cm)"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "material": "Article",
+        "manufacturer": "Fabricant",
+        "material_type": "Type d’article"
+      },
+      "placeholder": {
+        "material": "Sélectionner un article",
+        "manufacturer": "Sélectionner un fabricant",
+        "material_type": "Sélectionner un type d’article"
+      }
+    },
+    "column": {
+      "material_name": "Nom de l’article",
+      "manufacturer_name": "Fabricant",
+      "material_type": "Type d’article",
+      "box_dimension": {
+        "label": "Dimensions de la boîte secondaire",
+        "length": "Longueur",
+        "width": "Largeur",
+        "height": "Hauteur",
+        "cm": " {{value}} cm",
+        "unit": " {{value}} unité(s)",
+        "doses": " {{value}} dose(s)"
+      },
+      "last_updated_at": "Dernière mise à jour le",
+      "action": "Action"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "Supprimer le volume d’emballage",
+      "confirmation": "Voulez-vous vraiment supprimer ce volume d’emballage ?"
+    }
+  },
+  "form": {
+    "material": {
+      "label": "Nom de l’article",
+      "placeholder": "Sélectionner un nom d’article",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    },
+    "unit_per_box": {
+      "label": "Unités par boîte",
+      "placeholder": "Exemple : 10",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    },
+    "pieces_per_unit": {
+      "label": "Doses par flacon/unité",
+      "placeholder": "Sélectionner l’article"
+    },
+    "dimension": {
+      "label": "Dimensions de la boîte (longueur x largeur x hauteur)"
+    },
+    "dose_per_vial_unit": {
+      "label": "Doses par flacon/unité"
+    },
+    "manufacturer": {
+      "label": "Fabricant",
+      "placeholder": "Sélectionner un fabricant",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    },
+    "box_length": {
+      "label": "Longueur (cm)",
+      "placeholder": "Exemple : 10.5 cm",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    },
+    "box_width": {
+      "label": "Largeur (cm)",
+      "placeholder": "Exemple : 10.5 cm",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    },
+    "box_height": {
+      "label": "Hauteur (cm)",
+      "placeholder": "Exemple : 10.5 cm",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    }
+  }
+}

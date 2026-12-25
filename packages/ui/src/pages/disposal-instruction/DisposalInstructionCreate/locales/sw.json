@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "Unda maelekezo ya uteketezaji"
+  },
+  "section": {
+    "detail_form": {
+      "title": "Maelezo ya uteketezaji"
+    },
+    "select_material": {
+      "title": "Bidhaa",
+      "title_in_entity": "Bidhaa za {{entity}}",
+      "instruction": "Jaza kwanza maelezo ya uteketezaji",
+      "description": "Bofya kisanduku cha kuteua ili kuchagua bidhaa. Bidhaa zilizochaguliwa zitaonekana kwenye jedwali la uteketezaji hapa chini."
+    },
+    "disposal_table": {
+      "title": "Jedwali la uteketezaji"
+    },
+    "batch_qty_drawer": {
+      "title": "Idadi ya bechi"
+    },
+    "add_batch_qty": {
+      "title": "Ongeza idadi ya bechi"
+    }
+  },
+  "table": {
+    "column": {
+      "activity": "Shughuli",
+      "si_no": "Na.",
+      "material_name": "Jina la bidhaa",
+      "material_info": "Taarifa za bidhaa",
+      "stock_qty_on": "Akiba katika {{activity}}",
+      "selection": "Uteuzi",
+      "total_discard": "Jumla ya utupaji",
+      "quantity": "Idadi",
+      "action": "Kitendo",
+      "batch_info": "Taarifa za bechi",
+      "production_date": "Tarehe ya kutengenezwa",
+      "manufacturer": "Mtengenezaji",
+      "expired_date": "Mwisho wa matumizi",
+      "discard_from_internal": "Utupaji kutoka ndani",
+      "disposal_instruction_qty_from_internal": "Idadi ya maelekezo ya uteketezaji kutoka ndani",
+      "discard_from_external": "Utupaji kutoka nje",
+      "disposal_instruction_qty_from_external": "Idadi ya maelekezo ya uteketezaji kutoka nje"
+    }
+  },
+  "field": {
+    "discard_qty": {
+      "validation": {
+        "max_qty": "Idadi haiwezi kuzidi kiwango cha juu cha urejeshaji."
+      }
+    },
+    "received_qty": {
+      "validation": {
+        "max_qty": "Idadi haiwezi kuzidi kiwango cha juu cha urejeshaji."
+      }
+    },
+    "bast_no": {
+      "label": "Namba ya hati ya makabidhiano",
+      "placeholder": "Weka namba ya hati ya makabidhiano"
+    },
+    "comment": {
+      "label": "Maoni",
+      "placeholder": "Tafadhali weka maoni..."
+    }
+  },
+  "form": {
+    "activity": {
+      "info": "Shughuli zinazoonyeshwa ni zile tu ambazo bado zinatumika katika taasisi hii"
+    },
+    "validation": {
+      "stock_at_least_one_qty": "Hakuna bidhaa iliyochaguliwa. Tafadhali kagua bidhaa zilizoongezwa na ubonyeze kitufe cha kuhifadhi kwenye bechi ili kuhifadhi mabadiliko.",
+      "qty_unit": "Idadi lazima iwe kigawe cha {{amount}}."
+    }
+  },
+  "button": {
+    "add_batch_quantity": "Idadi ya bechi",
+    "add_quantity": "Idadi",
+    "update_batch_quantity": "Sasisha idadi ya bechi",
+    "update_quantity": "Sasisha idadi",
+    "submit_confirmation": "Wasilisha"
+  },
+  "api": {
+    "create_success": "Maelekezo ya uteketezaji yameundwa."
+  }
+}

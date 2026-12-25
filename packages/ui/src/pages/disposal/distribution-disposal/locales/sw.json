@@ -1,0 +1,213 @@
+{
+  "meta": "SMILE | Usafirishaji wa uteketezaji",
+  "title": "Usafirishaji wa uteketezaji",
+  "sectionTitle": "Orodha ya usafirishaji wa uteketezaji",
+  "create": "Unda mpya",
+  "tab": {
+    "all": "Zote",
+    "vendor": "Msambazaji",
+    "customer": "Mpokeaji"
+  },
+  "filter": {
+    "label": {
+      "activity": "Shughuli",
+      "shipment_date": "Tarehe ya usafirishaji",
+      "primary_vendor": "Msambazaji mkuu",
+      "primary_health_care": "Kituo cha afya (Puskesmas)",
+      "entity_tag": "Lebo ya taasisi",
+      "province": "Mkoa",
+      "city": "Wilaya/Jiji",
+      "search": "Na. ya usafirishaji wa uteketezaji"
+    },
+    "placeholder": {
+      "activity": "Chagua shughuli",
+      "shipment_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "primary_vendor": "Chagua msambazaji mkuu",
+      "primary_health_care": "Chagua kituo cha afya (Puskesmas)",
+      "entity_tag": "Chagua lebo ya taasisi",
+      "province": "Chagua mkoa",
+      "city": "Chagua wilaya/jiji",
+      "search": "Tafuta na. ya usafirishaji wa uteketezaji",
+      "status": "Zote"
+    },
+    "value": {
+      "status": [
+        "Imetumwa",
+        "Imekamilika",
+        "Imeghairiwa"
+      ]
+    },
+    "status": {
+      "shipped": "Imetumwa",
+      "fulfilled": "Imekamilika",
+      "cancelled": "Imeghairiwa"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "Na. ya usafirishaji wa uteketezaji",
+      "activity": "Shughuli",
+      "total": "Bidhaa",
+      "sender": "Msambazaji",
+      "created_by": "Imeundwa na",
+      "receiver": "Mpokeaji",
+      "device_user": "Kifaa cha mtumiaji",
+      "device_type": "Aina ya kifaa",
+      "expired_date": "Mwisho wa matumizi",
+      "production_date": "Tarehe ya kutengenezwa",
+      "distribution_discard": "Usafirishaji kutoka akiba ya utupaji",
+      "distribution_received": "Usafirishaji kutoka akiba iliyopokelewa",
+      "shipped": "Imetumwa",
+      "received": "Imepokelewa",
+      "quantity": "Idadi",
+      "material": "Jina la bidhaa",
+      "stock_disposal": "Jumla ya utupaji",
+      "selection": "Uteuzi",
+      "material_info": "Taarifa za bidhaa",
+      "batch_info": "Taarifa za bechi",
+      "batch": {
+        "batch_code": "Msimbo wa bechi: {{value}}",
+        "stock_from_activity": "Akiba kutoka shughuli: {{value}}",
+        "production_date": "Tarehe ya kutengenezwa: {{value}}",
+        "manufacturer": "Mtengenezaji: {{value}}",
+        "expired_date": "Mwisho wa matumizi: {{value}}",
+        "qty": "Idadi: {{value}}"
+      },
+      "stock_discard": "Utupaji kutoka ndani",
+      "stock_received": "Utupaji kutoka nje",
+      "quantity_from_discard": "Utupaji kutoka ndani",
+      "quantity_from_received": "Utupaji kutoka nje",
+      "total_discard": "Jumla ya utupaji"
+    }
+  },
+  "detail": {
+    "title": "Maelezo ya usafirishaji wa uteketezaji",
+    "meta": "SMILE | Maelezo ya usafirishaji wa uteketezaji",
+    "disposal_shipment_status": "Hali ya usafirishaji wa uteketezaji",
+    "action": {
+      "download_memorandum": "Pakua hati rasmi",
+      "received": "Pokea",
+      "cancel": "Ghairi agizo",
+      "receive_shipment": "Pokea usafirishaji",
+      "cancel_shipment": "Ghairi usafirishaji",
+      "proceed_shipment": "Endelea na usafirishaji",
+      "submit_comment": "Wasilisha maoni",
+      "back_to_detail": "Rudi kwenye maelezo",
+      "batch_quantity": "Idadi ya bechi",
+      "quantity": "Idadi",
+      "update_batch_quantity": "Sasisha idadi ya bechi",
+      "update_quantity": "Sasisha idadi"
+    },
+    "info": {
+      "no": "Usafirishaji wa uteketezaji na. {{no}}",
+      "created": "Imeundwa tarehe {{date}} na {{name}}",
+      "created_at": "Imeundwa tarehe",
+      "no_memorandum": "Na. ya hati rasmi"
+    },
+    "status_confirmation": {
+      "title": "Ungependa kughairi usafirishaji wa uteketezaji?",
+      "subtitle": "Ungependa kuweka usafirishaji huu wa uteketezaji kuwa umeghairiwa? Usafirishaji huu hautaweza kuendelea kushughulikiwa.",
+      "submit": "Tuma",
+      "success_cancel": "Usafirishaji wa uteketezaji umeghairiwa."
+    },
+    "status_confirmation_receive": {
+      "title": "Ungependa kupokea usafirishaji wa uteketezaji?",
+      "subtitle": "Kwa kuweka usafirishaji huu wa uteketezaji kuwa umepokelewa, unathibitisha kuwa bidhaa na namba ya bechi zinalingana na rekodi zilizo kwenye programu.",
+      "submit": "Tuma",
+      "success_receive": "Upokeaji wa usafirishaji wa uteketezaji umekamilika."
+    },
+    "customer_vendor": {
+      "customer": {
+        "title": "Mpokeaji",
+        "name": "Jina la mpokeaji"
+      },
+      "vendor": {
+        "title": "Msambazaji",
+        "name": "Jina la msambazaji"
+      }
+    },
+    "material": {
+      "title_detail": "Maelezo ya bidhaa",
+      "view_detail": "Angalia maelezo"
+    },
+    "comment": {
+      "title": "Maoni",
+      "placeholder": "Tafadhali weka maoni...",
+      "success_submit": "Maoni yamewasilishwa.",
+      "status_at_posting": "Hali wakati wa kutuma maoni"
+    },
+    "receive_placeholder": "Tafadhali weka idadi iliyopokelewa",
+    "address": "Anwani",
+    "process_warning": "Ikiwa idadi ya bidhaa na namba ya bechi hazilingani, usibofye Pokea usafirishaji. Tafadhali toa taarifa kwa dawati la msaada.",
+    "proceed_shipment": "Endelea na usafirishaji",
+    "cancel_shipment": "Ghairi usafirishaji",
+    "receive_shipment": "Pokea usafirishaji",
+    "back_to_detail": "Rudi kwenye maelezo"
+  },
+  "receive": {
+    "title": "Uthibitisho wa upokeaji",
+    "meta": "SMILE | Uthibitisho wa upokeaji",
+    "description": "Ikiwa idadi ya bidhaa na namba ya bechi hazilingani, usibofye Pokea. Tafadhali toa taarifa kwa dawati la msaada.",
+    "validation": {
+      "not_same": "Idadi lazima iwe sawa na idadi iliyotumwa."
+    },
+    "success": "Usafirishaji wa uteketezaji umepokelewa."
+  },
+  "form": {
+    "meta": "SMILE | Unda usafirishaji wa uteketezaji",
+    "title": {
+      "detail": "Maelezo ya usafirishaji",
+      "create": "Unda usafirishaji wa uteketezaji",
+      "batch_from": "Bechi kutoka {{activity}}",
+      "detail_from": "Maelezo kutoka {{activity}}"
+    },
+    "label": {
+      "entity_receiver": "Mpokeaji",
+      "entity_sender": "Msambazaji",
+      "activity": "Chagua shughuli",
+      "no_document": "Namba ya ripoti ya uteketezaji"
+    },
+    "placeholder": {
+      "entity_receiver": "Chagua mpokeaji",
+      "entity_sender": "Chagua msambazaji",
+      "activity": "Chagua shughuli",
+      "no_document": "Weka namba ya ripoti ya uteketezaji"
+    },
+    "material": {
+      "title": "Bidhaa za {{sender}}",
+      "description": "Bofya kisanduku cha kuteua ili kuchagua bidhaa. Bidhaa zilizochaguliwa zitaonekana kwenye jedwali la usafirishaji hapa chini.",
+      "table_title": "Jedwali la usafirishaji",
+      "empty_detail": "Jaza kwanza maelezo ya usafirishaji",
+      "search": "Tafuta bidhaa"
+    },
+    "validation": {
+      "qty": {
+        "unit": "Idadi lazima iwe kigawe cha {{amount}}.",
+        "amount": "Idadi lazima iwe zaidi ya 0.",
+        "max": "Idadi haiwezi kuzidi kiwango cha juu cha urejeshaji.",
+        "cannot_more_than": "Idadi haiwezi kuzidi {{amount}}.",
+        "has_to_be_equal": "Idadi lazima iwe sawa na {{amount}}."
+      }
+    },
+    "add_other_activities": "Ongeza kutoka shughuli nyingine:",
+    "modal": {
+      "warning_item": "Hakuna bidhaa iliyochaguliwa. Tafadhali kagua bidhaa zilizoongezwa na ubonyeze kitufe cha kuhifadhi kwenye bechi ili kuhifadhi mabadiliko."
+    },
+    "success": "Usafirishaji wa uteketezaji umeundwa.",
+    "table": {
+      "column": {
+        "stock_discard": "Utupaji kutoka ndani",
+        "quantity_from_discard": "Idadi ya usafirishaji wa uteketezaji kutoka ndani",
+        "stock_received": "Utupaji kutoka nje",
+        "quantity_from_received": "Idadi ya usafirishaji wa uteketezaji kutoka nje"
+      }
+    }
+  },
+  "table_material": {
+    "column": {
+      "material": "Jina la bidhaa",
+      "stock_disposal": "Akiba katika {{activity}}",
+      "selection": "Uteuzi"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "meta": "Akiba",
+  "title": "Angalia akiba",
+  "filter": {
+    "label": {
+      "activity": "Shughuli",
+      "material_type": "Aina ya bidhaa",
+      "material_hirearchy": "Kiolezo cha bidhaa",
+      "expired_date": "Mwisho wa matumizi",
+      "entity": "Taasisi",
+      "entity_tag": "Lebo ya taasisi",
+      "province": "Mkoa",
+      "city": "Wilaya/Jiji",
+      "primary_health_care": "Kituo cha afya (Puskesmas)",
+      "primary_vendor": "Msambazaji mkuu"
+    },
+    "placeholder": {
+      "activity": "Tafuta shughuli",
+      "material_type": "Tafuta aina ya bidhaa",
+      "material": "Tafuta jina la bidhaa",
+      "expired_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "entity": "Tafuta jina la taasisi",
+      "entity_tag": "Chagua lebo ya taasisi",
+      "province": "Chagua mkoa",
+      "city": "Chagua wilaya/jiji",
+      "primary_health_care": "Chagua kituo cha afya (Puskesmas)",
+      "primary_vendor": "Chagua msambazaji mkuu",
+      "batch": "Chagua bechi"
+    }
+  },
+  "table": {
+    "title": {
+      "trademark": "Aina mahususi ya bidhaa",
+      "activity": "Shughuli",
+      "budget_source": "Chanzo cha bajeti cha bechi {{name}}"
+    },
+    "column": {
+      "material": {
+        "material_hirearchy": "Kiolezo cha bidhaa",
+        "enitity_name": "Jina la taasisi",
+        "stock_on_hand": "Akiba iliyopo",
+        "allocated": "Imetengwa",
+        "available_stock": "Akiba inayopatikana",
+        "in_transit": "Njiani",
+        "action": "Kitendo",
+        "updated_at": "Imesasishwa tarehe",
+        "vial": [
+          "{{value}} (kichupa kilichofunguliwa)",
+          "{{value}} (kichupa kisichofunguliwa)",
+          "{{value}} (Kichupa kilichofunguliwa)",
+          "{{value}} (Kichupa kisichofunguliwa)"
+        ],
+        "open_vial": "Kichupa kilichofunguliwa",
+        "close_vial": "Kichupa kisichofunguliwa"
+      },
+      "activity": {
+        "name": "Shughuli"
+      },
+      "batch": {
+        "info": "Taarifa za bechi",
+        "stock_info": "Taarifa za akiba",
+        "budget_info": "Taarifa za bajeti",
+        "production_date": "Tarehe ya kutengenezwa: {{value}}",
+        "expired_date": "Mwisho wa matumizi: {{value}}",
+        "manufacturer": "Mtengenezaji: {{value}}",
+        "stock": {
+          "on_hand": "Akiba iliyopo: {{value}}",
+          "allocated": "Iliyotengwa: {{value}}",
+          "available": "Akiba inayopatikana: {{value}}",
+          "in_transit": "Njiani: {{value}}"
+        }
+      },
+      "budget_source": {
+        "name": "Chanzo cha bajeti: {{value}}",
+        "price": "Bei ({{currency}}): {{value}}",
+        "total_price": "Jumla ya bei ({{currency}}): {{value}}"
+      }
+    },
+    "action": {
+      "trademark": "Angalia aina mahususi ya bidhaa",
+      "batch": "Angalia bechi",
+      "activity": "Angalia shughuli",
+      "budget_source": "Angalia chanzo cha bajeti",
+      "detail": "Maelezo"
+    }
+  },
+  "popup_batch": {
+    "title": "Maelezo ya bechi",
+    "hierarchy": [
+      "Bidhaa - Kiolezo cha bidhaa : {{material}}",
+      "Bechi ya aina mahususi ya bidhaa - {{batch}}"
+    ],
+    "non_hierarchy": "Shughuli {{activity}} na bidhaa {{material}}"
+  },
+  "detail": {
+    "title": "Maelezo ya akiba",
+    "entity": {
+      "title": "Taasisi",
+      "name": "Jina la taasisi",
+      "address": "Anwani",
+      "updated_at": "Imesasishwa tarehe"
+    },
+    "material": {
+      "name": [
+        "Jina la bidhaa (Kiolezo cha bidhaa)",
+        "Jina la bidhaa"
+      ],
+      "stock": {
+        "on_hand": "Akiba iliyopo",
+        "allocated": "Imetengwa",
+        "available": "Akiba inayopatikana",
+        "in_transit": "Njiani"
+      }
+    },
+    "title_table": [
+      "Aina mahususi ya bidhaa",
+      "Shughuli"
+    ],
+    "drawer": {
+      "title": [
+        "Orodha ya shughuli",
+        "Orodha ya bechi"
+      ],
+      "description": {
+        "hiearchy": [
+          "Kiolezo cha bidhaa",
+          "Aina mahususi ya bidhaa"
+        ],
+        "non_hiearchy": [
+          "Shughuli",
+          "Bidhaa"
+        ]
+      }
+    }
+  }
+}

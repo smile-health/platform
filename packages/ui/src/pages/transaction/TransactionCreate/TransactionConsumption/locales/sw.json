@@ -1,0 +1,313 @@
+{
+  "title": "Muamala",
+  "transaction_form": "Fomu ya muamala",
+  "transaction_detail": "Maelezo ya muamala",
+  "select_activity": "Chagua shughuli",
+  "placeholder_select_activity": "Chagua shughuli",
+  "caption_activity": "Shughuli zinazoonyeshwa ni zile tu ambazo bado zinatumika katika taasisi hii",
+  "entity_name": "Jina la taasisi",
+  "select_entity": "Chagua jina la taasisi",
+  "transaction_type": "Aina ya muamala",
+  "select_transaction_type": "Chagua aina ya muamala",
+  "transaction_table": "Jedwali la miamala",
+  "send": "Tuma",
+  "reset": "Weka upya",
+  "select_reason": "Chagua sababu",
+  "enter_reason": "Tafadhali weka sababu",
+  "batch": "Bechi",
+  "detail": "Maelezo",
+  "add_material": "Ongeza bidhaa",
+  "cancel": "Ghairi",
+  "save": "Hifadhi",
+  "from": "Kuanzia",
+  "select_status": "Chagua hali",
+  "delete": "Ondoa",
+  "max": "kiwango cha juu",
+  "close": "Funga",
+  "enter_qty": "Weka idadi",
+  "caption_detail_batch": "Orodha ya {{type}}",
+  "table": {
+    "column": {
+      "activity": "Shughuli",
+      "stock_on_hand": "Akiba iliyopo",
+      "available_stock": "Akiba inayopatikana",
+      "quantity": "Idadi",
+      "reason": "Sababu",
+      "action": "Kitendo",
+      "batch_code": "Namba ya bechi",
+      "production_date": "Tarehe ya kutengenezwa",
+      "manufacturer": "Mtengenezaji",
+      "expired_date": "Mwisho wa matumizi",
+      "allocated": "Imetengwa",
+      "material_status": "Hali ya bidhaa",
+      "unit": "Kipimo",
+      "budget_source": "Chanzo cha bajeti",
+      "budget_year": "Mwaka wa bajeti",
+      "total_price": "Jumla ya bei",
+      "purchase_per_unit": "Bei ya ununuzi",
+      "material_info": "Taarifa za bidhaa",
+      "stock_info": "Taarifa za akiba",
+      "batch_info": "Taarifa za {{type}}",
+      "budget_info": "Taarifa za bajeti",
+      "edit": "Hariri",
+      "vaccine_type": {
+        "label": "Aina ya chanjo",
+        "placeholder": "Chagua aina"
+      },
+      "method": {
+        "label": "Njia",
+        "placeholder": "Chagua njia"
+      },
+      "type": "Aina",
+      "transactions": "Miamala"
+    },
+    "button": {
+      "vaccination_patient": "Chanjo na mgonjwa"
+    },
+    "content": {
+      "dengue": {
+        "gender": "Jinsia",
+        "birthdate": "Tarehe ya kuzaliwa",
+        "had_dengue_fever_before": "Amewahi kuugua homa ya dengue",
+        "history": "Historia ya ugonjwa",
+        "reaction": [
+          "Athari",
+          "Athari (nyingine)"
+        ]
+      }
+    }
+  },
+  "patient_identity": {
+    "label": "Data ya chanjo na mgonjwa",
+    "description": "Tafadhali jaza fomu zote za wagonjwa",
+    "tab": [
+      "Chanjo",
+      "Utambulisho",
+      "Historia ya ugonjwa"
+    ],
+    "form_completion": "Ukamilishaji wa fomu",
+    "patient": "Mgonjwa {{counter}}",
+    "add_new_patient": "Ongeza mgonjwa mpya",
+    "identity_type": {
+      "label": "Aina ya kitambulisho",
+      "placeholder": "Chagua aina ya kitambulisho"
+    },
+    "patient_id": {
+      "label": "Namba ya kitambulisho",
+      "placeholder": "Tafadhali weka namba ya kitambulisho"
+    },
+    "phone_number": "Namba ya simu",
+    "vaccination_sequence": {
+      "label": "Mfuatano wa chanjo",
+      "placeholder": "Chagua mfuatano"
+    },
+    "sequence": "Mfuatano",
+    "warning_exist": "Data ya mgonjwa inapatikana kwenye SMILE.",
+    "warning_unmatch_method": "Ongeza mgonjwa mwingine mwenye {{type}} na njia ya ndani ya ngozi (intradermal)",
+    "warning_unmatch_method_new_patient": "Aina na njia ya chanjo si sahihi",
+    "reaction_id": {
+      "label": "Athari baada ya chanjo",
+      "placeholder": "Chagua athari baada ya chanjo"
+    },
+    "other_reaction": {
+      "label": "Athari nyingine",
+      "placeholder": "Tafadhali weka athari nyingine"
+    },
+    "dose": [
+      "dozi",
+      "Dozi"
+    ],
+    "dengue_sequence": [
+      "Dozi ya 1",
+      "Dozi ya 2"
+    ],
+    "identity": {
+      "generate_from_nik": "Data ya utambulisho kulingana na NIK",
+      "full_name": {
+        "label": "Jina kamili",
+        "placeholder": "Weka jina kamili"
+      },
+      "gender": {
+        "label": "Jinsia",
+        "placeholder": "Chagua jinsia",
+        "options": [
+          "Mwanaume",
+          "Mwanamke"
+        ]
+      },
+      "birth_date": {
+        "label": "Tarehe ya kuzaliwa",
+        "placeholder": "Chagua tarehe ya kuzaliwa"
+      },
+      "status": {
+        "label": "Hali",
+        "placeholder": "Chagua hali"
+      },
+      "last_education": {
+        "label": "Kiwango cha elimu",
+        "placeholder": "Chagua kiwango cha elimu"
+      },
+      "work": {
+        "label": "Kazi",
+        "placeholder": "Chagua kazi"
+      },
+      "religion": {
+        "label": "Dini",
+        "placeholder": "Chagua dini"
+      },
+      "ethnic": {
+        "label": "Kabila",
+        "placeholder": "Chagua kabila"
+      },
+      "phone_number": {
+        "label": "Namba ya simu",
+        "placeholder": "Weka namba ya simu"
+      },
+      "province": {
+        "label": "Mkoa",
+        "placeholder": "Chagua mkoa"
+      },
+      "district": {
+        "label": "Wilaya/Jiji",
+        "placeholder": "Chagua wilaya/jiji"
+      },
+      "registered_address": {
+        "label": "Anwani kamili iliyosajiliwa",
+        "placeholder": "Tafadhali weka anwani kamili iliyosajiliwa"
+      },
+      "is_matched_address": {
+        "label": "Anwani ya makazi ni sawa na anwani iliyosajiliwa",
+        "placeholder": "Tafadhali weka anwani ya makazi inayolingana na anwani iliyosajiliwa"
+      },
+      "residential_address_description": {
+        "label": "Anwani kamili ya makazi",
+        "placeholder": "Tafadhali weka anwani ya makazi"
+      },
+      "marital_status": [
+        "Hajaoa/Hajaolewa",
+        "Ameoa/Ameolewa",
+        "Ametalikiwa",
+        "Mjane/Mgane"
+      ]
+    },
+    "history_medical": {
+      "is_dengue_before": {
+        "label": "Je, mgonjwa amewahi kuugua homa ya dengue?",
+        "options": [
+          "Ndiyo",
+          "Hapana"
+        ]
+      },
+      "dengue_received_vaccine": {
+        "label": "Je, mgonjwa amewahi kupata chanjo ya homa ya dengue kwa hiari yake mwenyewe?",
+        "options": [
+          "Ndiyo",
+          "Hapana"
+        ]
+      },
+      "month": [
+        "Januari",
+        "Februari",
+        "Machi",
+        "Aprili",
+        "Mei",
+        "Juni",
+        "Julai",
+        "Agosti",
+        "Septemba",
+        "Oktoba",
+        "Novemba",
+        "Desemba"
+      ],
+      "last_dengue_diagnosis": {
+        "label": "Mara ya mwisho kuugua homa ya dengue ilikuwa lini?",
+        "placeholder": [
+          "Mwezi",
+          "Mwaka"
+        ]
+      }
+    },
+    "patient_has_record": {
+      "vaccination": "Mgonjwa mwenye NIK {{patient_no}} ana rekodi ya data ya chanjo:"
+    },
+    "warning_skip_sequence": {
+      "description": "Mgonjwa mwenye {{identity_type}} <strong>{{patient_id}}</strong> bado hana rekodi ya data ya chanjo {{next_sequence}}. Una uhakika unataka kuchagua mfuatano wa chanjo {{skip_sequence}}?"
+    },
+    "warning_duplicate_sequence": {
+      "description": "Mgonjwa mwenye NIK <strong>{{patient_id}}</strong> tayari ana rekodi ya data ya chanjo {{sequence}}. Una uhakika unataka kuingiza muamala wa {{sequence}}?"
+    },
+    "at": "katika"
+  },
+  "validation": {
+    "quantity_must_multiply": "Idadi lazima iwe kigawe cha {{number}}",
+    "required_materials": "Bado hakuna bidhaa zilizoongezwa",
+    "max_qty": "Idadi haiwezi kuzidi akiba inayopatikana",
+    "min_qty": "Idadi lazima iwe kubwa kuliko 0",
+    "max_qty_rabies": "Idadi haiwezi kuzidi {{number}}",
+    "min_qty_rabies": "Idadi haiwezi kuwa chini ya {{number}}",
+    "patient_id": "ID ya mgonjwa lazima iwe namba yenye tarakimu 16",
+    "required": "Lazima ijazwe",
+    "phone_min": "Namba ya simu iwe na angalau herufi 8",
+    "phone_max": "Namba ya simu isizidi herufi 15",
+    "uniq_patient_id": "ID ya mgonjwa tayari inatumika",
+    "max_open_vial_qty": "Idadi haiwezi kuzidi akiba inayopatikana ya vichupa vilivyofunguliwa",
+    "max_close_vial_qty": "Idadi haiwezi kuzidi akiba inayopatikana ya vichupa visivyofunguliwa",
+    "generate_nik": {
+      "month_not_valid": "Mwezi kwenye NIK si sahihi",
+      "date_not_valid": "Tarehe kwenye NIK si sahihi",
+      "birth_date_not_valid": "Tarehe ya kuzaliwa kwenye NIK si sahihi"
+    },
+    "close_qty_supporting_text": "Tumia kichupa kisichofunguliwa baada ya vichupa vyote vilivyofunguliwa kutumika kabisa",
+    "open_vial_still_available": "Bado kuna vichupa vilivyofunguliwa vilivyobaki. Tafadhali vitumie kabla ya kuongeza kichupa kisichofunguliwa.",
+    "history_medical": "Tarehe ya historia ya ugonjwa haiwezi kuwa baada ya tarehe ya leo"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "error_actual_date": "Tarehe ya usambazaji wa mwisho haiwezi kuwa kabla ya leo",
+  "take_stock_from_others_activities": "Chukua akiba kutoka shughuli nyingine:",
+  "error_message_complete_data": "Jaza data zote",
+  "toast": {
+    "success": {
+      "create": "Muamala wa usambazaji wa mwisho umehifadhiwa."
+    }
+  },
+  "nik": "Namba ya utambulisho ya Indonesia (NIK)",
+  "non_nik": "Namba ya utambulisho isiyo NIK",
+  "add": "Ongeza",
+  "completed_sequence": {
+    "confirmation": "Uthibitisho",
+    "second_title": {
+      "dengue": "Mgonjwa {{patient_no}} hana rekodi ya data ya chanjo ya {{dose}}. Tafadhali jaza data iliyo hapa chini."
+    },
+    "description": {
+      "rabies": "Namba ya kitambulisho uliyoweka ina mfuatano usio sahihi. Ongeza data ya tarehe ya chanjo kama mfuatano wa chanjo uliowekwa ni sahihi."
+    },
+    "validation": {
+      "date_sequence_not_valid": "Mfuatano wa tarehe si sahihi",
+      "date_not_valid": "Tarehe si sahihi",
+      "more_than_actual_date": "Tarehe ya kwanza haiwezi kuwa baada ya tarehe halisi ya usambazaji wa mwisho",
+      "less_then_previous_date": "Tarehe haiwezi kuwa kabla ya tarehe iliyotangulia"
+    },
+    "error": {
+      "date_sequence_empty": "Tafadhali jaza tarehe ya chanjo iliyotangulia ili kuendelea."
+    },
+    "information": {
+      "label": {
+        "entity": "Mahali pa chanjo"
+      },
+      "placeholder": {
+        "date": "Tarehe ya chanjo ya {{dose}}",
+        "entity": "Mahali pa chanjo ya {{dose}}"
+      },
+      "current": "Muamala wa sasa",
+      "missing": "Thibitisha tarehe ya chanjo iliyorekodiwa",
+      "dose": [
+        "Dozi ya kwanza",
+        "Dozi ya pili"
+      ]
+    }
+  },
+  "open_vial": "Kichupa kilichofunguliwa",
+  "close_vial": "Kichupa kisichofunguliwa"
+}

@@ -1,0 +1,49 @@
+{
+  "title": {
+    "monthly": "Ripoti ya kila mwezi",
+    "yearly": "Ripoti ya kila mwaka"
+  },
+  "form": {
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "subdistrict": {
+      "label": "Tarafa",
+      "placeholder": "Chagua tarafa"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "entity": {
+      "label": "Taasisi",
+      "placeholder": "Chagua taasisi"
+    },
+    "month-year": {
+      "label": "Mwezi na mwaka",
+      "placeholder": "Chagua mwezi na mwaka"
+    },
+    "year": {
+      "label": "Mwaka",
+      "placeholder": "Chagua mwaka"
+    }
+  },
+  "export_all_entities": "Hamisha data ya taasisi zote",
+  "column": {
+    "vaccine": "Chanjo/Vifaa",
+    "opening": "Akiba ya mwanzo wa mwezi",
+    "acceptance": "Upokeaji",
+    "stock": "Jumla ya akiba + upokeaji",
+    "usage": "Matumizi",
+    "disposal": "Utupaji",
+    "closing": "Vifaa vilivyobaki",
+    "total": "Jumla ya ufikiaji",
+    "vaccine_ip": "IP ya chanjo",
+    "no": "Na."
+  }
+}

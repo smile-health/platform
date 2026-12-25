@@ -1,0 +1,246 @@
+{
+  "title": "Calcul des besoins annuels",
+  "meta": "SMILE | Calcul des besoins annuels",
+  "list": {
+    "title": "Liste des calculs des besoins annuels",
+    "create": "Créer un calcul des besoins",
+    "min_max": {
+      "status_activation": "Statut d’activation min./max.",
+      "status_min_max": "Statut min./max.",
+      "activated": "Activé",
+      "not_yet_activated": "Pas encore activé",
+      "district_min_max_activation": "Activation min./max. du district/de la ville",
+      "item_selected": "Éléments sélectionnés : {{value}}",
+      "activate_selected_item": "Activer la sélection",
+      "already_activated": "Déjà activé",
+      "toast": {
+        "description": "Voulez-vous vraiment activer les seuils min./max. pour la province {{province}} ?",
+        "success": "Les seuils min./max. ont été activés"
+      }
+    },
+    "min_max_level": {
+      "province": "Niveau provincial :",
+      "district": "Niveau du district/de la ville :"
+    },
+    "activate": "Activer",
+    "filter": {
+      "program_plan": {
+        "label": "Plan de programme",
+        "placeholder": "Sélectionner un plan de programme"
+      },
+      "status": {
+        "placeholder": "Sélectionner un statut"
+      }
+    },
+    "column": {
+      "program_plan": "Plan de programme",
+      "city_district": "District/Ville",
+      "approval_status": "Statut d’approbation",
+      "min_max_status": "Statut min./max."
+    },
+    "action": {
+      "review_entry": "Examiner la saisie",
+      "continue_calculation": "Poursuivre le calcul",
+      "correct_data": "Corriger les données"
+    },
+    "empty": {
+      "title": "Aucun filtre sélectionné",
+      "description": "Aucune donnée pour le moment. Veuillez appliquer un filtre pour afficher les résultats."
+    },
+    "status": {
+      "approved": "Approuvé",
+      "desk": "En cours d’examen",
+      "draft": "Brouillon",
+      "revision": "À réviser"
+    }
+  },
+  "detail": {
+    "title": "Détails du calcul des besoins annuels",
+    "meta": "SMILE | Détails du calcul des besoins annuels",
+    "section": {
+      "area_program_plan": "Zone et plan du programme",
+      "population_adjustment": "Ajustement de la population",
+      "define_ip": "Définir l’indice d’utilisation (IP) du district/de la ville",
+      "result": "Résultats du calcul des besoins"
+    },
+    "export": {
+      "toast": {
+        "success": "Les résultats du calcul des besoins ont été exportés"
+      }
+    }
+  },
+  "table_title": {
+    "needs_calculation": "Tableau de calcul des besoins",
+    "material_list": "Liste des articles",
+    "health_care_list": "Liste des établissements de santé"
+  },
+  "status": {
+    "draft": "Brouillon",
+    "desk": "En cours d’examen",
+    "revision": "À réviser",
+    "approved": "Approuvé"
+  },
+  "create": {
+    "title": "Créer un calcul des besoins annuels",
+    "meta": "SMILE | Créer un calcul des besoins annuels",
+    "step": "Étape",
+    "stepper": {
+      "step_3": [
+        "Ajustement de la population",
+        "Définir l’indice d’utilisation (IP) du district/de la ville",
+        "Résultats du calcul des besoins"
+      ],
+      "step_4": [
+        "Zone et plan du programme",
+        "Ajustement de la population",
+        "Définir l’indice d’utilisation (IP) du district/de la ville",
+        "Résultats du calcul des besoins"
+      ]
+    },
+    "form": {
+      "area_program_plan": {
+        "program_plan": {
+          "label": "Plan de programme",
+          "placeholder": "Sélectionner un plan de programme"
+        }
+      },
+      "adjustment": "Ajustement",
+      "column": [
+        "Nom du centre de santé",
+        "Ajustement de la population",
+        "Dernière mise à jour par",
+        "Pourcentage",
+        "Quantité (Pusdatin)",
+        "Ajustement de la quantité"
+      ],
+      "info_correction": "Groupes cibles enregistrés : {{filled}} sur {{total}}",
+      "info_data_column": {
+        "all_approved": "Tout est approuvé",
+        "approved": "Approuvés : {{value}}",
+        "revision": "À réviser : {{value}}",
+        "revised": "Groupes cibles corrigés : {{revised}} sur {{revision}}"
+      },
+      "button": {
+        "process": "Traiter",
+        "correction": "Ajouter un ajustement",
+        "update_correction": "Mettre à jour l’ajustement",
+        "fix": "Corriger",
+        "update": "Mettre à jour"
+      },
+      "status": {
+        "placeholder": "Sélectionner un statut"
+      },
+      "drawer_correction_data": {
+        "title": "Ajouter des données d’ajustement",
+        "preview_title": "Aperçu de l’ajustement de la population",
+        "health_care_list": "Liste des centres de santé",
+        "health_care_name": "Nom du centre de santé",
+        "column": [
+          "Groupe cible",
+          "Pourcentage",
+          "Quantité (Pusdatin)",
+          "Ajustement de la qté"
+        ],
+        "qty_correction": {
+          "placeholder": "Saisir la quantité"
+        },
+        "button": {
+          "preview": "Aperçu",
+          "save_and_next": "Enregistrer et continuer"
+        },
+        "revision": "Révision"
+      },
+      "district_ip": {
+        "column": {
+          "material_name": "Nom de l’article",
+          "activity": "Activité",
+          "target_group": "Groupe cible",
+          "national_ip": "Indice d’utilisation national",
+          "district_ip": "IP du district/de la ville",
+          "data_status": "Statut des données",
+          "latest_updated_by": "Dernière mise à jour par"
+        },
+        "drawer": {
+          "title": "Modifier l’IP du district/de la ville",
+          "approve_all": "Tout approuver",
+          "revise_all": "Tout réviser",
+          "see_calculation_result": "Voir le résultat du calcul"
+        },
+        "validation": {
+          "district_ip": "L’IP du district/de la ville ne peut pas dépasser le SKU"
+        }
+      },
+      "calculation_result": {
+        "column": {
+          "health_care_name": "Nom du centre de santé",
+          "one_year": "1 an",
+          "one_month": "1 mois",
+          "one_week": "1 semaine",
+          "monthly_distribution": "Distribution mensuelle",
+          "latest_updated_by": "Dernière mise à jour par",
+          "month": "Mois",
+          "quantity": "Quantité",
+          "updated_by": "Mis à jour par",
+          "needs": "Besoins {{material}} - {{activity}}",
+          "needs_empty": "besoins"
+        },
+        "dose": "dose",
+        "dose_distribution": "{{dose}} (doses) par mois",
+        "activity": {
+          "label": "Activité",
+          "placeholder": "Sélectionner une activité"
+        },
+        "material": {
+          "label": "Article",
+          "placeholder": "Sélectionner un article"
+        },
+        "health_care": {
+          "label": "Centre de santé (Puskesmas)",
+          "placeholder": "Sélectionner un centre de santé (Puskesmas)"
+        },
+        "drawer": {
+          "title": "Détails de la distribution mensuelle"
+        },
+        "confirmation": {
+          "description": {
+            "submit": "Voulez-vous vraiment terminer ce processus de calcul ?",
+            "review": {
+              "approved": "Voulez-vous vraiment terminer cet examen et approuver toutes les données ?",
+              "revised": "Voulez-vous vraiment terminer cet examen et demander la révision de certaines données ?"
+            },
+            "revision": "Voulez-vous vraiment terminer ce processus de révision ?"
+          }
+        },
+        "information": {
+          "title": "Calcul des besoins"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Le calcul des besoins annuels a été créé",
+        "update": "Le calcul des besoins annuels a été mis à jour",
+        "create_population": "L’ajustement de la population a été créé",
+        "update_population": "L’ajustement de la population a été mis à jour",
+        "create_district_ip": "L’IP du district/de la ville a été créé",
+        "update_district_ip": "L’IP du district/de la ville a été mis à jour",
+        "update_status": "Le statut du calcul des besoins annuels a été mis à jour"
+      }
+    }
+  },
+  "review": {
+    "title": "Examen du calcul des besoins annuels",
+    "meta": "SMILE | Examen du calcul des besoins annuels"
+  },
+  "revision": {
+    "title": "Ajustement des données du calcul des besoins",
+    "meta": "SMILE | Ajustement des données du calcul des besoins"
+  },
+  "information": {
+    "description": {
+      "column": "<h6 class=\"ui-text-base ui-font-bold\">Description des colonnes</h6><ul class=\"ui-list-disc ui-ml-4\"><li><b>1 an :</b><div>Indique les besoins totaux en articles pour une année, obtenus en additionnant les besoins de tous les groupes cibles.</div></li><li><b>1 mois :</b><div>Indique les besoins mensuels moyens en articles. Cette valeur est donnée à titre indicatif et ne doit pas servir de base à un calcul inverse pour déterminer les besoins annuels.</div></li><li><b>1 semaine :</b><div>Indique les besoins hebdomadaires moyens en articles. Cette valeur est donnée à titre indicatif et ne doit pas servir de base à un calcul inverse pour déterminer les besoins annuels.</div></li><li><b>Min. :</b><div>Indique le stock minimum qui doit être disponible à chaque niveau d’entité, conformément aux règles de gestion logistique, afin d’éviter les ruptures de stock.</div></li><li><b>Max. :</b><div>Indique le stock maximum qui doit être disponible à chaque niveau d’entité, conformément aux règles de gestion logistique.</div></li><li><b>Distribution mensuelle :</b><div>Affiche la répartition des besoins en articles par mois. Pour en savoir plus, cliquez sur le bouton « Détails ».</div></li></ul>",
+      "formula": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">Formule des besoins annuels par type d’article</h6><ol style=\"list-style: decimal\" class=\"ui-ml-4\"><li class=\"ui-font-bold\"><b>Vaccin</b><ol style=\"list-style: lower-alpha\" class=\"ui-font-normal ui-ml-4\"><li>Besoins en flacons<div>Le nombre de flacons nécessaires se calcule selon la formule suivante : (Population × Couverture cible × Nombre de doses) ÷ Indice de vaccination</div></li><li>Besoins en doses<div>Le nombre de doses nécessaires se calcule ainsi : Flacons nécessaires × doses par flacon</div></li></ol></div></li><li class=\"ui-font-bold\"><b>Diluant</b><div class=\"ui-font-normal\">Les besoins en diluant se calculent ainsi : Flacons de vaccin nécessaires × ratio × doses par flacon</div></li><li class=\"ui-font-bold\"><b>Kit pour flacon de vaccin (compte-gouttes)</b><div class=\"ui-font-normal\">Les besoins en kits pour flacon de vaccin se calculent ainsi : Flacons de vaccin nécessaires × ratio</div></li><li class=\"ui-font-bold\"><b>Matériel d’injection</b><div class=\"ui-font-normal\">Les besoins en matériel d’injection se calculent ainsi : Flacons de vaccin nécessaires × ratio × indice d’utilisation</div></li><li class=\"ui-font-bold\"><b>Boîte de sécurité</b><div class=\"ui-font-normal\">Le besoin en boîte de sécurité se calcule ainsi : Seringues nécessaires × ratio</div></li></ol>",
+      "note": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">Remarques</h6><ul class=\"ui-list-disc ui-ml-4\"><li>Les valeurs min./max. ne concernent que les articles de sous-programme utilisés toute l’année.</li></ul>"
+    }
+  }
+}

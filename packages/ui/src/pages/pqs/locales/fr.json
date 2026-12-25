@@ -1,0 +1,90 @@
+{
+  "title": {
+    "pqs": "Paramètres des codes PQS de l’OMS",
+    "list": "Code PQS de l’OMS",
+    "add": "Ajouter un code PQS",
+    "detail": "Détails du code PQS",
+    "edit": "Modifier le code PQS"
+  },
+  "detail": {
+    "title": "Détails du code PQS",
+    "section": {
+      "detail": {
+        "header": "Détails",
+        "warning": "Modification non autorisée. Ce code PQS est déjà lié à un modèle d’équipement.",
+        "label": {
+          "pqs_code": "Code PQS",
+          "pqs_type": "Type PQS",
+          "cceigat_desc": "Description CCEIGAT",
+          "last_updated_at": "Dernière mise à jour le",
+          "last_updated_by": "Dernière mise à jour par"
+        }
+      },
+      "capacity": {
+        "header": "Capacité par seuil de température",
+        "label": {
+          "net_capacity": "Capacité nette {{ temperature }}"
+        },
+        "column": {
+          "category": "Catégorie",
+          "net_capacity": "Capacité nette",
+          "litre": "{{ value }} litres"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "search": "Rechercher"
+      },
+      "placeholder": {
+        "search": "Rechercher un code PQS"
+      }
+    },
+    "column": {
+      "pqs_code": "Code PQS",
+      "net_capacity": {
+        "label": "Capacité nette {{ temperature }}"
+      },
+      "last_updated_at": "Dernière mise à jour le",
+      "action": "Action"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "Supprimer le code PQS",
+      "confirmation": "Voulez-vous vraiment supprimer ce code PQS ?"
+    }
+  },
+  "form": {
+    "pqs_code": {
+      "label": "Code PQS",
+      "placeholder": "Saisir le code PQS",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    },
+    "pqs_type": {
+      "label": "Type PQS",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    },
+    "cceigat_desc": {
+      "label": "Description CCEIGAT",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "Champ obligatoire"
+      }
+    },
+    "capacity": {
+      "label": "Capacité nette {{ temperature }}",
+      "placeholder": "Ex. : 3,14",
+      "validation": {
+        "at_least_one_capacity_required": "Veuillez renseigner au moins une capacité"
+      }
+    }
+  }
+}

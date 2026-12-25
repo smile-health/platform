@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "Liste de surveillance de la température de stockage"
+  },
+  "filter": {
+    "search": {
+      "label": "Rechercher",
+      "placeholder": "Rechercher par numéro de série"
+    },
+    "asset_type": {
+      "label": "Type d’équipement",
+      "placeholder": "Sélectionner un type d’équipement"
+    },
+    "manufacturer": {
+      "label": "Fabricant",
+      "placeholder": "Sélectionner un fabricant"
+    },
+    "asset_relation": {
+      "label": "Relation",
+      "placeholder": "Sélectionner la relation"
+    },
+    "operational_status": {
+      "label": "État opérationnel",
+      "placeholder": "Sélectionner l’état opérationnel"
+    },
+    "device_status": {
+      "label": "Statut de l’appareil",
+      "placeholder": "Sélectionner le statut de l’appareil"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "temperature_filter": {
+      "label": "Filtre de température",
+      "placeholder": "Sélectionner le filtre de température"
+    },
+    "asset_model": {
+      "label": "Modèle d’équipement",
+      "placeholder": "Sélectionner le modèle d’équipement"
+    }
+  },
+  "table": {
+    "title": "Liste de surveillance de la température de stockage",
+    "column": {
+      "no": "N°",
+      "asset_name": "Nom de l’équipement",
+      "asset_type": "Type d’équipement",
+      "temperature_humidity": "Température et humidité",
+      "temperature": "Température",
+      "connection_power": "Connexion et alimentation",
+      "operational_status": "État opérationnel",
+      "not_related": "Non associé",
+      "not_detected": "Non détecté",
+      "device_status": "Statut de l’appareil"
+    }
+  },
+  "temperature_status": {
+    "normal": "Normal",
+    "above_threshold": "Au-dessus du seuil",
+    "below_threshold": "Au-dessous du seuil"
+  }
+}

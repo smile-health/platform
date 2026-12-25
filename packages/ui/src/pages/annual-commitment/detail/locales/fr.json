@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Détails de l’engagement annuel"
+  },
+  "section": {
+    "detail": {
+      "title": "Détails de l’engagement annuel"
+    },
+    "centralAllocation": {
+      "title": "Allocation centrale"
+    },
+    "buffer": {
+      "title": "Stock tampon"
+    }
+  },
+  "field": {
+    "contract_number": "Numéro de contrat",
+    "contractDate": "Date du contrat",
+    "contract_end_date": "Date de fin du contrat",
+    "year": "Année",
+    "supplier": "Fournisseur",
+    "information": "Informations"
+  },
+  "table": {
+    "column": {
+      "no": "N°",
+      "material": "Article",
+      "materialName": "Nom de l’article",
+      "provinceReceiver": "Province destinataire",
+      "numberVial": "Nombre (flacon/unité)",
+      "numberDose": "Nombre (dose/unité)",
+      "action": "Action"
+    }
+  },
+  "button": {
+    "edit": "Modifier"
+  }
+}

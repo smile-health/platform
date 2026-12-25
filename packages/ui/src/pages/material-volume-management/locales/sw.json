@@ -1,0 +1,129 @@
+{
+  "title": {
+    "material_volume": "Mipangilio ya ujazo wa vifungashio vya bidhaa",
+    "list": "Orodha ya ujazo wa vifungashio vya bidhaa",
+    "add": "Ongeza ujazo wa kifungashio cha bidhaa",
+    "detail": "Maelezo ya ujazo wa kifungashio cha bidhaa",
+    "edit": "Hariri ujazo wa kifungashio cha bidhaa"
+  },
+  "column": {
+    "material_name": "Jina la bidhaa",
+    "dimension": "Vipimo vya boksi (Urefu x Upana x Kimo)",
+    "last_updated_at": "Imesasishwa mwisho tarehe",
+    "action": "Kitendo"
+  },
+  "detail": {
+    "title": "Maelezo ya ujazo wa kifungashio cha bidhaa",
+    "section": {
+      "detail": {
+        "header": "Maelezo",
+        "label": {
+          "material_name": "Jina la bidhaa",
+          "manufacturer": "Mtengenezaji",
+          "dose_per_unit": "Dozi kwa kila kichupa/kipimo",
+          "unit_per_box": "Vipimo kwa kila boksi",
+          "last_updated_at": "Imesasishwa mwisho tarehe",
+          "last_updated_by": "Imesasishwa mwisho na"
+        }
+      },
+      "box_dimension": {
+        "header": "Vipimo vya boksi la pili",
+        "label": {
+          "length": "Urefu (cm)",
+          "width": "Upana (cm)",
+          "height": "Kimo (cm)"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "material": "Bidhaa",
+        "manufacturer": "Mtengenezaji",
+        "material_type": "Aina ya bidhaa"
+      },
+      "placeholder": {
+        "material": "Chagua bidhaa",
+        "manufacturer": "Chagua mtengenezaji",
+        "material_type": "Chagua aina ya bidhaa"
+      }
+    },
+    "column": {
+      "material_name": "Jina la bidhaa",
+      "manufacturer_name": "Mtengenezaji",
+      "material_type": "Aina ya bidhaa",
+      "box_dimension": {
+        "label": "Vipimo vya boksi la pili",
+        "length": "Urefu",
+        "width": "Upana",
+        "height": "Kimo",
+        "cm": " {{value}} cm",
+        "unit": " Vipimo {{value}}",
+        "doses": " Dozi {{value}}"
+      },
+      "last_updated_at": "Imesasishwa mwisho tarehe",
+      "action": "Kitendo"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "Futa ujazo wa kifungashio cha bidhaa",
+      "confirmation": "Ungependa kufuta ujazo huu wa kifungashio cha bidhaa?"
+    }
+  },
+  "form": {
+    "material": {
+      "label": "Jina la bidhaa",
+      "placeholder": "Andika ili kutafuta bidhaa",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    },
+    "unit_per_box": {
+      "label": "Vipimo kwa kila boksi",
+      "placeholder": "Mfano: 10",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    },
+    "pieces_per_unit": {
+      "label": "Dozi kwa kila kichupa/kipimo",
+      "placeholder": "Chagua bidhaa"
+    },
+    "dimension": {
+      "label": "Vipimo vya boksi (Urefu x Upana x Kimo)"
+    },
+    "dose_per_vial_unit": {
+      "label": "Dozi kwa kila kichupa/kipimo"
+    },
+    "manufacturer": {
+      "label": "Mtengenezaji",
+      "placeholder": "Andika ili kutafuta mtengenezaji",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    },
+    "box_length": {
+      "label": "Urefu (cm)",
+      "placeholder": "Mfano: 10.5cm",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    },
+    "box_width": {
+      "label": "Upana (cm)",
+      "placeholder": "Mfano: 10.5cm",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    },
+    "box_height": {
+      "label": "Kimo (cm)",
+      "placeholder": "Mfano: 10.5cm",
+      "validation": {
+        "required": "Lazima ijazwe"
+      }
+    }
+  }
+}

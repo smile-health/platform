@@ -1,0 +1,57 @@
+{
+  "title": "Kundi lengwa",
+  "add": "Ongeza kundi lengwa",
+  "edit": "Hariri kundi lengwa",
+  "target_group": "Kundi lengwa",
+  "search_by_keyword": "Tafuta kwa neno kuu",
+  "message": {
+    "import_success": "Data ya makundi lengwa imeingizwa."
+  },
+  "toast": {
+    "create_and_activate_success": "Kundi lengwa limeundwa na kuwashwa.",
+    "create_success": "Kundi lengwa limeundwa.",
+    "update_and_activate_success": "Kundi lengwa limesasishwa na kuwashwa.",
+    "update_success": "Kundi lengwa limesasishwa.",
+    "activate_success": "Kundi lengwa limewashwa.",
+    "deactivate_success": "Kundi lengwa limezimwa.",
+    "change_status_failed": "Imeshindikana kubadilisha hali ya kundi lengwa.",
+    "delete_success": "Kundi lengwa limefutwa."
+  },
+  "table": {
+    "target_group_name": "Jina la kundi lengwa",
+    "group_name": "Jina la kundi",
+    "year": "Mwaka",
+    "type": "Aina",
+    "age": "Umri",
+    "status": "Hali ya data",
+    "active": "Inatumika",
+    "inactive": "Haitumiki",
+    "activate": "Washa",
+    "deactivate": "Zima"
+  },
+  "add_target_group": "Ongeza kundi lengwa",
+  "select_target_group": "Chagua kundi lengwa",
+  "age": "Umri",
+  "years": "Miaka",
+  "months": "Miezi",
+  "days": "Siku",
+  "from": "Kuanzia",
+  "to": "Hadi",
+  "from_to_age": "Miaka {{fromYear}} miezi {{fromMonth}} siku {{fromDay}} - Miaka {{toYear}} miezi {{toMonth}} siku {{toDay}}",
+  "from_to_forever_age": "Miaka {{fromYear}} miezi {{fromMonth}} siku {{fromDay}} - Bila kikomo",
+  "validation": {
+    "month_max": "Mwezi hauwezi kuzidi 11. Ukitaka kuweka 12, weka mwaka 1.",
+    "day_max": "Siku haziwezi kuzidi 29. Ukitaka kuweka 30 au 31, weka mwezi 1.",
+    "cannot_greater_than_to": "Umri wa kuanzia hauwezi kuwa mkubwa kuliko umri wa mwisho."
+  },
+  "confirmation_activation": {
+    "description": "Ungependa kuendelea na kitendo hiki: {{status}}?",
+    "subdescription_activate": "Kundi hili lengwa litaonekana na litaweza kutumika.",
+    "description_deactivate": "Kundi hili lengwa halitaonekana wala kuweza kutumika."
+  },
+  "confirmation_deletion": {
+    "description": "Ungependa kufuta kundi hili lengwa?",
+    "subdescription": "Kitendo hiki hakiwezi kutenduliwa."
+  },
+  "programs": "Programu"
+}

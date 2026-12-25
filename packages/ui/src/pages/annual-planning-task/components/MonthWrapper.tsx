@@ -46,6 +46,36 @@ const MONTHS_RU = [
   'ДЕК',
 ]
 
+const MONTHS_FR = [
+  'JANV',
+  'FÉVR',
+  'MARS',
+  'AVR',
+  'MAI',
+  'JUIN',
+  'JUIL',
+  'AOÛT',
+  'SEPT',
+  'OCT',
+  'NOV',
+  'DÉC',
+]
+
+const MONTHS_SW = [
+  'JAN',
+  'FEB',
+  'MAC',
+  'APR',
+  'MEI',
+  'JUN',
+  'JUL',
+  'AGO',
+  'SEP',
+  'OKT',
+  'NOV',
+  'DES',
+]
+
 const MONTHS_ES = [
   'ENE',
   'FEB',
@@ -69,6 +99,8 @@ const MONTHS: Record<string, string[]> = {
   ru: MONTHS_RU,
   zh: MONTHS_NUMBERED,
   ja: MONTHS_NUMBERED,
+  fr: MONTHS_FR,
+  sw: MONTHS_SW,
   es: MONTHS_ES,
 }
 

@@ -1,0 +1,156 @@
+{
+  "page": {
+    "title": "Maelezo ya halijoto ya CCE",
+    "title_warehouse": "Maelezo ya halijoto ya ghala"
+  },
+  "section": {
+    "device_info": {
+      "title": "Taarifa za kifaa"
+    },
+    "operational_details": {
+      "title": "Maelezo ya uendeshaji"
+    },
+    "entity": {
+      "title": "Taasisi"
+    },
+    "budget": {
+      "title": "Bajeti"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "Uhusiano wa mali ya uendeshaji na kifaa cha kufuatilia halijoto"
+    }
+  },
+  "button": {
+    "more_details": "Maelezo zaidi",
+    "change_status": "Badilisha hali ya uendeshaji"
+  },
+  "modal": {
+    "change_status": {
+      "title": "Badilisha hali ya uendeshaji",
+      "fields": {
+        "operational_status": {
+          "label": "Hali ya uendeshaji",
+          "placeholder": "Chagua hali ya uendeshaji"
+        }
+      },
+      "button": {
+        "cancel": "Ghairi",
+        "save": "Badilisha"
+      }
+    },
+    "change_threshold": {
+      "title": "Uthibitisho wa onyo",
+      "description": "Ungependa kubadilisha kikomo hiki cha halijoto?",
+      "warning": "Ukibadilisha kikomo cha halijoto, hesabu za dashibodi ya makadirio ya uwezo zitaathirika.",
+      "button": {
+        "cancel": "Ghairi",
+        "yes": "Ndiyo, nina uhakika"
+      }
+    }
+  },
+  "message": {
+    "storage_temperature_monitoring": "ufuatiliaji wa halijoto ya hifadhi",
+    "temperature_threshold": "kikomo cha halijoto"
+  },
+  "data": {
+    "asset_type": "Aina ya mali",
+    "budget_source": "Chanzo cha bajeti",
+    "budget_year": "Mwaka wa bajeti",
+    "temperature_threshold": {
+      "label": "Kikomo cha halijoto",
+      "minimum": "Chini",
+      "maximum": "Juu",
+      "button": {
+        "change_threshold": "Badilisha kikomo cha halijoto",
+        "cancel": "Ghairi",
+        "save": "Hifadhi mabadiliko"
+      }
+    },
+    "humidity_threshold": {
+      "label": "Kikomo cha unyevu",
+      "minimum": "Chini",
+      "maximum": "Juu"
+    },
+    "operational_status": "Hali ya uendeshaji",
+    "contact_person": "Mhusika {{ number }}",
+    "production_year": "Mwaka wa kutengenezwa"
+  },
+  "relation_table": {
+    "title_cce": "Halijoto ya mali",
+    "title_warehouse": "Halijoto na unyevu wa mali",
+    "columns": {
+      "description": {
+        "label": "Ufafanuzi"
+      },
+      "sensor": {
+        "label": "Kihisi"
+      },
+      "asset_temperature": {
+        "label": "Halijoto",
+        "label_warehouse": "Halijoto na unyevu",
+        "temperature": "Halijoto",
+        "humidity": "Unyevu",
+        "description": "Ufafanuzi"
+      },
+      "connection_and_power": {
+        "label": "Hali ya kifaa",
+        "connection_status": {
+          "online": "Mtandaoni",
+          "offline": "Nje ya mtandao"
+        },
+        "power_status": {
+          "connected": "Imeunganishwa",
+          "disconnected": "Haijaunganishwa",
+          "on": "Umeme umewashwa",
+          "off": "Umeme umezimwa"
+        }
+      }
+    }
+  },
+  "logger_activity": {
+    "title": "Shughuli za kirekodi halijoto",
+    "tabs": {
+      "temperature": "Ufuatiliaji wa halijoto",
+      "humidity": "Ufuatiliaji wa unyevu"
+    },
+    "export": {
+      "title": "Shughuli za kirekodi cha {{ type }} - {{ device_information }}",
+      "type": {
+        "temperature": "Halijoto",
+        "humidity": "Unyevu"
+      }
+    },
+    "chart": {
+      "temperature": "Halijoto",
+      "humidity": "Unyevu",
+      "threshold": "Kikomo cha {{ type }} ({{ metric }})",
+      "lower_threshold": "Kikomo cha chini ({{ metric }})",
+      "upper_threshold": "Kikomo cha juu ({{ metric }})"
+    },
+    "filters": {
+      "logger": {
+        "label": "Kirekodi halijoto",
+        "placeholder": "Chagua kirekodi"
+      },
+      "date_range": {
+        "label": "Kipindi cha tarehe",
+        "placeholder": "Chagua kipindi cha tarehe"
+      }
+    },
+    "button": {
+      "search": "Tafuta",
+      "export": "Hamisha data"
+    },
+    "activity_table": {
+      "columns": {
+        "date": "Tarehe",
+        "temperature": "Halijoto (°C)",
+        "humidity": "Unyevu (%)",
+        "cold_chain_status": "Hali ya vifaa vya mnyororo baridi",
+        "room_status": "Hali ya chumba",
+        "temperature_threshold": "Kikomo cha halijoto",
+        "humidity_threshold": "Kikomo cha unyevu"
+      }
+    }
+  }
+}

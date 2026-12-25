@@ -1,0 +1,410 @@
+{
+  "title": {
+    "request": "Maelezo ya agizo",
+    "distribution": "Maelezo ya usambazaji",
+    "return": "Maelezo ya urejeshaji",
+    "central_distribution": "Maelezo ya usambazaji wa kitaifa",
+    "relocation": "Maelezo ya agizo la uhamisho",
+    "allocate_request": "Tenga agizo",
+    "allocate_relocation": "Tenga uhamisho",
+    "receive_order": "Pokea agizo",
+    "receive_distribution": "Pokea usambazaji",
+    "receive_return": "Pokea urejeshaji",
+    "receive_central_distribution": "Pokea usambazaji wa kitaifa",
+    "receive_relocation": "Pokea uhamisho"
+  },
+  "order_status": {
+    "title": "Hali ya agizo"
+  },
+  "customer": {
+    "title": "Mpokeaji"
+  },
+  "vendor": {
+    "title": "Msambazaji"
+  },
+  "details": {
+    "title": "Maelezo"
+  },
+  "item": {
+    "title": "Bidhaa"
+  },
+  "comment": {
+    "title": "Maoni"
+  },
+  "history": {
+    "title": "Historia ya agizo"
+  },
+  "modal": {
+    "hierarchy": {
+      "button": {
+        "show": "Onyesha idadi ya bechi",
+        "hide": "Ficha idadi ya bechi"
+      }
+    },
+    "add_item": {
+      "title": "Ongeza bidhaa",
+      "empty_data_title": "Hakuna data",
+      "empty_data_desc": "Orodha hii haina kitu kwa sasa. Tafadhali chagua bidhaa kwanza."
+    },
+    "edit_item": {
+      "title": "Hariri bidhaa"
+    },
+    "cancel_order": {
+      "title": "Ghairi agizo"
+    },
+    "validate_order": {
+      "title": "Hakiki agizo"
+    },
+    "confirm_order": {
+      "title": "Thibitisha agizo",
+      "trademark_popup": {
+        "title": "Aina mahususi ya bidhaa",
+        "button": {
+          "save": "Hifadhi"
+        }
+      },
+      "product_template": "Kiolezo cha bidhaa"
+    },
+    "cancel_confirmation": {
+      "title": "Ghairi uthibitisho",
+      "description": "Endelea kughairi uthibitisho na kurudisha agizo kwenye hali ya inasubiri.",
+      "submit_button": "Ndiyo, endelea kughairi uthibitisho"
+    },
+    "allocate": {
+      "title_batch": "Tenga bechi",
+      "title_non_batch": "Ongeza idadi",
+      "add_stock_from_other_activity": "Chukua akiba kutoka shughuli nyingine"
+    },
+    "quantity_detail": {
+      "title": "Maelezo ya idadi",
+      "title_hierarchy": "Maelezo ya idadi ya aina mahususi ya bidhaa"
+    },
+    "ship_order": {
+      "title": "Tuma agizo"
+    },
+    "order_history_detail": {
+      "title": "Maelezo ya historia ya agizo"
+    },
+    "input_qty": "Weka idadi"
+  },
+  "drawer": {
+    "hierarchy": {
+      "allocate": {
+        "button": {
+          "add_trademark": "Aina mahususi ya bidhaa"
+        }
+      }
+    },
+    "validate_order": {
+      "title": "Hakiki agizo"
+    },
+    "confirm_order": {
+      "title": "Thibitisha agizo"
+    },
+    "allocate": {
+      "title": "Tenga agizo"
+    },
+    "batch_list": {
+      "title": "Aina mahususi ya bidhaa"
+    }
+  },
+  "info": {
+    "receive": "Ikiwa idadi ya bidhaa na namba ya bechi hazilingani, usibofye Pokea. Tafadhali toa taarifa kwa dawati la msaada."
+  },
+  "data": {
+    "customer_name": "Jina la mpokeaji",
+    "address": "Anwani",
+    "required_by_date": "Inahitajika kufikia tarehe",
+    "vendor_name": "Jina la msambazaji",
+    "delivery_number": "Namba ya DO",
+    "do_number": "Namba ya DO",
+    "request_number": "Namba ya agizo",
+    "distribution_number": "Namba ya usambazaji",
+    "return_number": "Namba ya urejeshaji",
+    "central_distribution_number": "Namba ya usambazaji wa kitaifa",
+    "relocation_number": "Namba ya agizo la uhamisho",
+    "activity": "Shughuli",
+    "stock_from_activity": "Akiba kutoka shughuli",
+    "delivery_type": "Aina ya uwasilishaji",
+    "contract_number": "Namba ya mkataba",
+    "created_by": "Imeundwa na",
+    "created_at": "Imeundwa tarehe",
+    "release_date": "Tarehe ya kutolewa",
+    "actual_shipment_date": "Tarehe halisi ya kutumwa",
+    "actual_receipt_date": "Tarehe halisi ya kupokelewa",
+    "submit_comment": "Wasilisha maoni",
+    "status_at_posting": "Hali wakati wa kuchapishwa",
+    "batch_code": "Namba ya bechi",
+    "expired_date": "Mwisho wa matumizi",
+    "service_type": "Aina ya huduma",
+    "quantity": "Idadi"
+  },
+  "button": {
+    "letter_report": "Barua ya agizo",
+    "var_report": "Ripoti ya upokeaji wa bidhaa",
+    "batch_note": "Hati ya utengaji",
+    "sbbk": "Hati ya uwasilishaji",
+    "confirmation_note": "Hati ya uthibitisho",
+    "view_shipment_detail": "Angalia maelezo ya usafirishaji",
+    "cancel_order": "Ghairi agizo",
+    "cancel_confirmation": "Ghairi uthibitisho",
+    "allocate": "Tenga",
+    "ship_order": "Tuma agizo",
+    "confirm_order": "Thibitisha agizo",
+    "receive": "Wasilisha upokeaji",
+    "receive_order": "Pokea agizo",
+    "submit_comment": "Wasilisha maoni",
+    "submit_validation": "Wasilisha uhakiki",
+    "submit_confirmation": "Wasilisha uthibitisho",
+    "submit_allocation": "Wasilisha utengaji",
+    "quantity": "Idadi",
+    "batch_quantity": "Idadi ya bechi",
+    "update_quantity": "Sasisha idadi",
+    "update_batch_quantity": "Sasisha idadi ya bechi",
+    "validate": "Hakiki",
+    "copy_history": "Nakili historia",
+    "update_product_variant": "Sasisha aina mahususi ya bidhaa"
+  },
+  "table": {
+    "title": {
+      "item": "Bidhaa za agizo"
+    },
+    "column": {
+      "si_number": "Na.",
+      "material_name": "Bidhaa",
+      "product_variant": "Aina mahususi ya bidhaa",
+      "ordered": "Iliyoagizwa",
+      "validated": "Imehakikiwa",
+      "confirmed": "Imethibitishwa",
+      "allocated": "Imetengwa",
+      "shipped": "Imetumwa",
+      "received": "Imepokelewa",
+      "total_available_stock": "Jumla ya akiba inayopatikana",
+      "available_stock": "Akiba inayopatikana",
+      "available_stock_at": "Akiba inayopatikana katika {{ name }}",
+      "stock_on_hand": "Akiba iliyopo",
+      "allocation": "Utengaji",
+      "batch_info": "Taarifa za bechi",
+      "batch_detail": "Maelezo ya bechi",
+      "activity": "Shughuli",
+      "quantity": "Idadi",
+      "total_quantity": "Jumla ya idadi",
+      "material_status": "Hali ya bidhaa",
+      "reason": "Sababu",
+      "trademark_material": "Aina mahususi ya bidhaa"
+    },
+    "trademark": {
+      "batch": {
+        "production_date": "Tarehe ya kutengenezwa: {{ date }}",
+        "expired_date": "Mwisho wa matumizi: {{ date }}",
+        "manufacturer": "Mtengenezaji: {{ name }}"
+      },
+      "column": {
+        "received_qty": {
+          "placeholder": "Mfano: 100",
+          "validation": {
+            "multiply": "Idadi lazima iwe kigawe cha {{value}}"
+          }
+        },
+        "allocated_qty": {
+          "placeholder": "Mfano: 100",
+          "validation": {
+            "multiply": "Idadi lazima iwe kigawe cha {{value}}",
+            "less_than": "Idadi lazima iwe ndogo kuliko {{value}}"
+          }
+        },
+        "batch_from": "Bechi kutoka",
+        "non_batch": "Bila bechi kutoka",
+        "material_active_substance": "Kiolezo cha bidhaa",
+        "stock_on_hand_at": "Akiba iliyopo katika {{ name }}",
+        "available_stock_at": "Akiba inayopatikana katika {{ name }}",
+        "activity_name": "Shughuli {{ activity_name }}",
+        "material_name": "Bidhaa {{ material_name }} "
+      },
+      "validation": {
+        "min_qty": "Tafadhali jaza angalau idadi 1",
+        "required": "Tafadhali weka idadi"
+      },
+      "button": {
+        "close": "Funga",
+        "save": "Hifadhi"
+      }
+    },
+    "view_product_variant": "Angalia aina mahususi ya bidhaa",
+    "product_variant": "Aina mahususi ya bidhaa",
+    "enter_product_variant_qty": "Weka idadi ya aina mahususi ya bidhaa"
+  },
+  "form": {
+    "allocated_qty": {
+      "validation": {
+        "less_than": "Idadi lazima iwe ndogo kuliko {{value}}",
+        "multiply": "Idadi lazima iwe kigawe cha {{value}}",
+        "total_must_same_as_confirmed_qty": "Jumla ya idadi iliyotengwa lazima iwe sawa na idadi iliyothibitishwa ({{value}})"
+      }
+    },
+    "received_qty": {
+      "placeholder": "mfano: 100",
+      "validation": {
+        "multiply": "Idadi lazima iwe kigawe cha {{value}}"
+      }
+    },
+    "material": {
+      "label": "Ongeza bidhaa",
+      "placeholder": "Chagua bidhaa",
+      "validation": {
+        "required": "Tafadhali chagua bidhaa"
+      }
+    },
+    "letter_number": {
+      "label": "Namba ya barua",
+      "placeholder": "Weka namba ya barua",
+      "validation": {
+        "required": "Tafadhali weka namba ya barua"
+      }
+    },
+    "comment": {
+      "label": "Maoni",
+      "placeholder": "Tafadhali weka maoni",
+      "validation": {
+        "required": "Tafadhali weka maoni."
+      }
+    },
+    "ordered_qty": {
+      "label": "Idadi ya agizo",
+      "placeholder": "Tafadhali weka idadi ya agizo",
+      "helper": "Idadi inayopendekezwa",
+      "validation": {
+        "zero": "Idadi lazima iwe kubwa kuliko 0",
+        "required": "Tafadhali weka idadi ya agizo",
+        "multiply": "Idadi lazima iwe kigawe cha {{value}}",
+        "must_lesser_than_vendor_stock": "Idadi haipaswi kuzidi akiba ya msambazaji {{value}}"
+      },
+      "button": {
+        "update_trademark_material": "Sasisha aina mahususi ya bidhaa",
+        "add_trademark_material": "Aina mahususi ya bidhaa"
+      }
+    },
+    "reason": {
+      "label": "Sababu",
+      "placeholder": "Chagua sababu",
+      "validation": {
+        "required": "Tafadhali weka sababu"
+      }
+    },
+    "other_reason": {
+      "label": "Sababu nyingine",
+      "placeholder": "Tafadhali weka sababu nyingine",
+      "validation": {
+        "required": "Tafadhali weka sababu nyingine"
+      }
+    },
+    "validated_qty": {
+      "placeholder": "Tafadhali weka idadi",
+      "validation": {
+        "required": "Tafadhali weka idadi",
+        "multiply": "Idadi lazima iwe kigawe cha {{value}}",
+        "max": "Idadi haiwezi kuzidi akiba inayopatikana"
+      }
+    },
+    "confirmed_qty": {
+      "placeholder": "Tafadhali weka idadi",
+      "validation": {
+        "required": "Tafadhali weka idadi",
+        "multiply": "Idadi lazima iwe kigawe cha {{value}}",
+        "max": "Idadi haiwezi kuzidi akiba inayopatikana"
+      }
+    },
+    "receive_qty": {
+      "placeholder": "Tafadhali weka idadi",
+      "validation": {
+        "required": "Tafadhali weka idadi",
+        "equal": "Idadi lazima iwe sawa na idadi iliyotumwa ({{ value }})"
+      }
+    },
+    "material_status": {
+      "label": "Hali ya bidhaa",
+      "placeholder": "Chagua hali"
+    },
+    "allocations": {
+      "validation": {
+        "at_least_one": "Tafadhali jaza angalau utengaji mmoja",
+        "is_match_with_confirmed_qty": "Utengaji haulingani"
+      }
+    },
+    "sales_ref": {
+      "label": "Namba ya marejeleo",
+      "placeholder": "Weka namba ya marejeleo",
+      "validation": {
+        "required": "Tafadhali weka namba ya marejeleo"
+      }
+    },
+    "estimated_date": {
+      "label": "Tarehe inayokadiriwa ya kufika",
+      "placeholder": "Weka tarehe inayokadiriwa ya kufika",
+      "validation": {
+        "required": "Tafadhali weka tarehe inayokadiriwa ya kufika"
+      }
+    },
+    "taken_by_customer": {
+      "label": "Imechukuliwa na mpokeaji?",
+      "validation": {
+        "required": "Tafadhali chagua kama agizo limechukuliwa na mpokeaji"
+      }
+    },
+    "actual_shipment_date": {
+      "label": "Tarehe halisi ya kutumwa",
+      "placeholder": "Weka tarehe halisi ya kutumwa",
+      "validation": {
+        "required": "Tafadhali weka tarehe halisi ya kutumwa",
+        "max": "Tarehe halisi ya kutumwa lazima iwe ya leo au kabla ya leo"
+      }
+    },
+    "received_date": {
+      "label": "Tarehe ya kupokelewa",
+      "placeholder": "Weka tarehe ya kupokelewa",
+      "validation": {
+        "required": "Tafadhali weka tarehe ya kupokelewa",
+        "format": "Muundo wa tarehe ya kupokelewa si sahihi.",
+        "future_date": "Tarehe ya kupokelewa lazima iwe ya leo au kabla ya leo",
+        "past_date": "Tarehe iliyochaguliwa iko mbali mno na tarehe halisi ya kutumwa."
+      }
+    }
+  },
+  "text": {
+    "zero_stock": "Akiba sifuri"
+  },
+  "message": {
+    "add_item_success": "Bidhaa imeongezwa kwenye agizo",
+    "add_item_failed": "Imeshindikana kuongeza bidhaa kwenye agizo",
+    "edit_item_success": "Agizo limehaririwa",
+    "edit_item_failed": "Imeshindikana kuhariri agizo",
+    "comment_success": "Maoni yamewasilishwa.",
+    "comment_failed": "Imeshindikana kuwasilisha maoni.",
+    "cancel_order_success": "Agizo limeghairiwa",
+    "cancel_order_failed": "Imeshindikana kughairi agizo",
+    "validate_order_success": "Agizo limehakikiwa",
+    "validate_order_failed": "Imeshindikana kuhakiki agizo",
+    "confirm_order_success": "Agizo limethibitishwa",
+    "confirm_order_failed": "Imeshindikana kuthibitisha agizo",
+    "cancel_confirmation_success": "Uthibitisho umeghairiwa",
+    "cancel_confirmation_failed": "Imeshindikana kughairi uthibitisho",
+    "allocate_order_success": "Agizo limetengwa",
+    "allocate_order_failed": "Imeshindikana kutenga agizo",
+    "ship_order_success": "Agizo limetumwa",
+    "ship_order_failed": "Imeshindikana kutuma agizo",
+    "receive_order_success": "Agizo limepokelewa",
+    "receive_order_failed": "Imeshindikana kupokea agizo",
+    "status_not_eligible": "Kamilisha hali iliyotangulia kabla ya kuthibitisha hali hii",
+    "status_already_fulfilled": "Tayari imekamilika",
+    "status_already_allocated": "Tayari imetengwa"
+  },
+  "capacity_projection": {
+    "title": "Makadirio ya uwezo wa hifadhi baridi",
+    "projection_of_total_stock_volume": "Makadirio ya jumla ya ujazo wa agizo (Lita)",
+    "storage_net_capacity": "Uwezo halisi wa hifadhi baridi (lita)",
+    "projection_of_percentage_used": "Makadirio ya matumizi ya uwezo (%)",
+    "based_on_ordered_qty": "Kulingana na idadi iliyoagizwa",
+    "based_on_confirmed_qty": "Kulingana na idadi iliyothibitishwa",
+    "based_on_allocated_qty": "Kulingana na idadi iliyotengwa"
+  }
+}

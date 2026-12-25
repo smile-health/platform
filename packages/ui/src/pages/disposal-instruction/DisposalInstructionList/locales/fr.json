@@ -1,0 +1,15 @@
+{
+  "page": {
+    "title": "Instruction d’élimination"
+  },
+  "table": {
+    "title": "Instruction d’élimination",
+    "column": {
+      "no": "N°",
+      "action": "Action"
+    }
+  },
+  "button": {
+    "create": "Créer"
+  }
+}

@@ -1,8 +1,10 @@
 import dayjs, { type PluginFunc } from 'dayjs'
 import arLocale from 'dayjs/locale/ar'
-import esLocale from 'dayjs/locale/es'
+import frLocale from 'dayjs/locale/fr'
 import jaLocale from 'dayjs/locale/ja'
 import ruLocale from 'dayjs/locale/ru'
+import swLocale from 'dayjs/locale/sw'
+import esLocale from 'dayjs/locale/es'
 import zhLocale from 'dayjs/locale/zh-cn'
 
 // Nama bulan/hari bahasa Arab untuk dayjs. Locale `ar` bawaan dayjs mengubah
@@ -46,6 +48,8 @@ export function registerDayjsLocales() {
   dayjs.locale({ ...arLatinDigits, name: 'ar' }, undefined, true)
   dayjs.locale(ruLocale, undefined, true)
   dayjs.locale(jaLocale, undefined, true)
+  dayjs.locale(frLocale, undefined, true)
+  dayjs.locale(swLocale, undefined, true)
   dayjs.locale(esLocale, undefined, true)
   // Bernama `zh-cn` di dayjs, sedangkan kode bahasa aplikasi `zh`.
   dayjs.locale({ ...zhLocale, name: 'zh' }, undefined, true)

@@ -1,0 +1,109 @@
+{
+  "title": {
+    "page": "Dashibodi ya mipango midogo",
+    "tabs": {
+      "province": "Mkoa",
+      "regency": "Wilaya/Jiji",
+      "subdistrict": "Tarafa",
+      "village": "Kijiji"
+    },
+    "dashboard": {
+      "chart": {
+        "chart": "Chati",
+        "target": "Lengo",
+        "consumption": "Matumizi"
+      },
+      "table": "Jedwali",
+      "appearance": "Mwonekano",
+      "target-consumption-age": "Lengo dhidi ya matumizi",
+      "target-consumption-vaccination": "Lengo dhidi ya utekelezaji",
+      "distribution-coverage-achievement": "Mgawanyo wa mafanikio ya kiwango cha chanjo",
+      "proportion-of-aefi": "Uwiano wa AEFI",
+      "total-target": "Jumla ya lengo"
+    }
+  },
+  "subtitle": {
+    "dashboard": {
+      "target-consumption-age": "Marudio ya data yanayoonyeshwa yamejumlishwa kulingana na umri",
+      "target-consumption-vaccination": "Marudio ya data yanayoonyeshwa yamejumlishwa kulingana na utoaji wa chanjo",
+      "distribution-coverage-achievement": "Asilimia ya matumizi ikigawanywa kwa lengo",
+      "proportion-of-aefi": "Marudio ya data yanayoonyeshwa yamejumlishwa kulingana na jinsia",
+      "total-target": "Data inayoonyeshwa imejumlishwa kulingana na kundi lengwa na bidhaa ya chanjo"
+    }
+  },
+  "data": {
+    "region": "Eneo",
+    "receipts": "Upokeaji",
+    "target": "Lengo",
+    "consumption": "Matumizi"
+  },
+  "column": {
+    "age": "Umri",
+    "vaccine": "Chanjo",
+    "region": "Eneo",
+    "Bayi Baru Lahir": "Mtoto mchanga",
+    "Bayi Baru Lahir/Surviving Infant": "Watoto waliozaliwa/Watoto wachanga walio hai",
+    "Surviving Infant": "Mtoto mchanga aliye hai",
+    "Baduta": "Watoto chini ya miaka 2",
+    "BIAS": "BIAS",
+    "group": {
+      "< 24 hours": "< saa 24",
+      "1 month old": "Umri wa mwezi 1",
+      "0-1 month old": "Umri wa miezi 0-1",
+      "2 months old": "Umri wa miezi 2",
+      "3 months old": "Umri wa miezi 3",
+      "4 months old": "Umri wa miezi 4",
+      "9 months old": "Umri wa miezi 9",
+      "10 months old": "Umri wa miezi 10",
+      "12 months old": "Umri wa miezi 12",
+      "18 months old": "Umri wa miezi 18",
+      "Usia 7 tahun (Kelas 1)": "Umri wa miaka 7 (darasa la 1)",
+      "Usia 8 tahun (Kelas 2)": "Umri wa miaka 8 (darasa la 2)",
+      "Usia 11 tahun (Kelas 5)": "Umri wa miaka 11 (darasa la 5)"
+    }
+  },
+  "form": {
+    "period": {
+      "label": "Kipindi"
+    },
+    "target": {
+      "group": {
+        "label": "Kundi lengwa",
+        "placeholder": "Chagua kundi lengwa"
+      }
+    },
+    "gender": {
+      "label": "Jinsia",
+      "placeholder": "Chagua jinsia",
+      "options": {
+        "male": "Mwanaume",
+        "female": "Mwanamke"
+      }
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "city": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "sub-district": {
+      "label": "Tarafa",
+      "placeholder": "Chagua tarafa"
+    },
+    "village": {
+      "label": "Kijiji",
+      "placeholder": "Chagua kijiji"
+    },
+    "material": {
+      "label": "Bidhaa",
+      "placeholder": "Chagua bidhaa"
+    },
+    "batch": {
+      "label": "Kundi",
+      "placeholder": "Chagua kundi"
+    }
+  },
+  "close": "Funga"
+}

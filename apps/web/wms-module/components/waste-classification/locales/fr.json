@@ -1,0 +1,17 @@
+{
+  "list": {
+    "list": "Explication de la classification des déchets",
+    "column": {
+      "waste_type": "Type de déchets",
+      "waste_type_description": "Description du type de déchets",
+      "waste_group": "Groupe de déchets",
+      "waste_group_description": "Description du groupe de déchets",
+      "waste_characteristics": "Caractéristiques des déchets",
+      "waste_characteristics_description": "Description des caractéristiques des déchets"
+    },
+    "message": {
+      "no_characteristics": "Aucune caractéristique définie.",
+      "no_data": "Aucune spécification des déchets disponible."
+    }
+  }
+}

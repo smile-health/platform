@@ -1,0 +1,12 @@
+{
+  "index": {
+    "title": "Kikomo cha umbali"
+  },
+  "form": {
+    "distance": {
+      "label": "Kikomo cha umbali (mita)",
+      "placeholder": "Mita",
+      "helper_text": "Umbali wa juu uliowekwa kutoka mahali ambapo makabidhiano ya taka yanaweza kufanyika. Kikomo cha umbali kilichoonyeshwa ni kikomo ndani ya eneo linaloruhusiwa."
+    }
+  }
+}

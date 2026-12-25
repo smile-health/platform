@@ -1,0 +1,141 @@
+{
+  "title": {
+    "page": "Tableau de bord d’analyse de la capacité de la chaîne du froid"
+  },
+  "filter": {
+    "period": {
+      "label": "Période",
+      "placeholder": "Sélectionner une période"
+    },
+    "entity": {
+      "label": "Établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé"
+    }
+  },
+  "section": {
+    "last_updated_at": "Dernière mise à jour le",
+    "capacity_status": {
+      "title": "État de la capacité de stockage frigorifique",
+      "info": "État de la capacité des unités de stockage frigorifique utilisées pour conserver les vaccins, selon le volume occupé par les articles.",
+      "legend_label": "Capacité"
+    },
+    "number_of_entity": {
+      "title": "Nombre d’entités",
+      "title_by": "par état de la capacité de stockage frigorifique",
+      "info": "Répartition des entités selon le volume de stockage frigorifique occupé par les articles. Trois catégories : 0 %-15 %, >15 %-85 %, >85 %-100 %.",
+      "entities": "entités",
+      "category": {
+        "low": "Capacité occupée 0 % - 15 %",
+        "medium": "Capacité occupée >15 % - 85 %",
+        "high": "Capacité occupée >85 % - 100 %"
+      }
+    },
+    "avg_order_lead_time": {
+      "title": "Délai d’approvisionnement moyen des commandes",
+      "subtitle": "Données des 12 derniers mois",
+      "info": "Le délai d’approvisionnement est la durée nécessaire pour traiter une commande passée par l’entité destinataire, jusqu’à son expédition par l’entité fournisseur et sa réception par l’entité destinataire.<br/><br/>Le délai d’approvisionnement moyen est la moyenne des délais de toutes les commandes.<br/><br/>La durée maximale est la durée la plus longue enregistrée pour mener à bien une commande.",
+      "ideal_time": "Délai idéal",
+      "actual_time": "Délai réel",
+      "longest_time": "Délai le plus long",
+      "days": "jours"
+    },
+    "avg_monthly_consumption": {
+      "title": "Consommation mensuelle moyenne",
+      "subtitle": "Données des 12 derniers mois",
+      "info": "Quantités de stock utilisées ou distribuées en moyenne sur une période de 12 mois.",
+      "unit": "doses"
+    },
+    "day_of_supply": {
+      "title": "Jours de stock",
+      "subtitle": "Données du jour",
+      "info": "Estimation de la durée pendant laquelle le stock suffira, selon le taux de consommation calculé (sortie/distribution).",
+      "unit": "jour"
+    },
+    "details": {
+      "title": "Détails du stockage frigorifique",
+      "subtitle": "Cliquez sur une catégorie de couleur du graphique ou sur une ligne du tableau ci-dessous pour voir les données détaillées.",
+      "reset": "Réinitialiser",
+      "certification_status": {
+        "label": "Statut de certification du stockage frigorifique",
+        "who_pqs": "PQS de l’OMS",
+        "non_who_pqs": "Hors PQS de l’OMS"
+      }
+    },
+    "functional_status": {
+      "title": "État de fonctionnement",
+      "info": "Répartition des unités de stockage frigorifique selon leur état de fonctionnement actuel.",
+      "category": {
+        "standby": "En veille",
+        "well_functioning": "Fonctionnel",
+        "need_repair": "À réparer",
+        "broken": "En panne",
+        "under_repair": "En réparation"
+      },
+      "entities": "entités",
+      "assets": "équipements",
+      "temp_not_set_info": "Le signe « – » indique que la température active n’a pas été sélectionnée. Veuillez sélectionner la température active dans le menu Détails de la surveillance de la température."
+    },
+    "remaining_capacity": {
+      "title": "Capacité restante par seuil de température",
+      "subtitle": "État de fonctionnement : Fonctionnel",
+      "info": "Répartition de l’état de la capacité des unités de stockage frigorifique selon leur type et les catégories de volume occupé par les articles. Le volume restant est le volume de stockage frigorifique non utilisé pour conserver des vaccins.",
+      "category": {
+        "volume_used": "Volume utilisé",
+        "remaining_volume": "Volume restant"
+      },
+      "entities": "entités",
+      "to": "à"
+    },
+    "stored_materials": {
+      "title": "Articles stockés",
+      "info": "Types d’articles conservés dans le stockage frigorifique, selon le volume qu’ils occupent. Les informations sont présentées en volume, en litres (L), et en pourcentage (%).",
+      "has_volume": "Articles disposant d’informations de volume",
+      "no_volume": "Articles sans informations de volume"
+    },
+    "stock_of_materials": {
+      "title": "Stock d’articles",
+      "info": "Quantités de stock conservées dans le stockage frigorifique, présentées en nombre de doses et en volume.",
+      "column": {
+        "no": "N°",
+        "material_name": "Nom de l’article",
+        "stock_doses": "Stock (doses)",
+        "volume_litre": "Volume (litres)"
+      },
+      "total": "Total"
+    },
+    "annual_capacity": {
+      "title": "Capacité annuelle de stockage frigorifique",
+      "subtitle": "Année : {{year}}"
+    },
+    "facilities_by_capacity_status_dist_interval": {
+      "title": "Nombre d’établissements par état de la capacité",
+      "subtitle": "Par intervalle de distribution",
+      "info": "Capacité de stockage frigorifique de chaque établissement comparée à l’intervalle de distribution standard fixé pour son niveau.<br/><br/>Selon le calcul, les établissements sont classés en trois catégories : au-dessous de l’intervalle, idéal et au-dessus de l’intervalle.",
+      "entities": "entités",
+      "category": {
+        "below_interval": "Suffisant",
+        "above_interval": "Insuffisant"
+      }
+    },
+    "facilities_by_capacity_status_temp": {
+      "title": "Nombre d’établissements par état de la capacité",
+      "subtitle": "Par intervalle de distribution et température de stockage",
+      "info": "La capacité restante par seuil de température indique la capacité totale utilisée dans le stockage frigorifique, calculée selon le seuil de température. Le volume utilisé est calculé à partir des articles correspondant au seuil de température défini, sans ventilation par type de stockage frigorifique.",
+      "entities": "entités",
+      "to": "à",
+      "category": {
+        "below_interval": "Suffisant",
+        "above_interval": "Insuffisant"
+      }
+    },
+    "annual_target_coverage": {
+      "title": "Couverture de la cible annuelle",
+      "info": "Nombre de cibles converti en capacité de volume (en litres). <br/><br/>La couverture est le cumul des capacités utilisées depuis le début de l’année jusqu’à aujourd’hui.",
+      "unit": "L",
+      "category": {
+        "achievement": "Réalisation",
+        "annual_target": "Cible annuelle"
+      }
+    }
+  }
+}
