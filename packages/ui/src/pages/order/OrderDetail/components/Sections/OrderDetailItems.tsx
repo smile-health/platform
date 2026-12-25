@@ -50,7 +50,9 @@ export const OrderDetailItems = () => {
     <OrderDetailBox
       ref={containerRef}
       title={
-        data?.order_items?.length ? `Item (${data.order_items.length})` : 'Item'
+        data?.order_items?.length
+          ? `${t('orderDetail:item.title')} (${data.order_items.length})`
+          : t('orderDetail:item.title')
       }
       className="ui:space-y-4"
     >

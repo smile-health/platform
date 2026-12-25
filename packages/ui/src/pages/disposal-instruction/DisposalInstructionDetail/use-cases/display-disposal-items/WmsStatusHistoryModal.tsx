@@ -7,6 +7,7 @@ import {
   DialogHeader,
 } from '#components/dialog'
 import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import { useDisposalItems } from './useDisposalItems'
@@ -58,7 +59,7 @@ export const WmsStatusHistoryModal = () => {
                 >
                   <p className="ui:text-gray-500">{history.status_label}</p>
                   <p className="ui:uppercase ui:text-right ui:text-primary-800">
-                    {dayjs(history.updated_at).format('DD MMM YYYY HH:mm')}
+                    {parseDateTime(history.updated_at, 'DD MMM YYYY HH:mm')}
                   </p>
                 </div>
               ))}

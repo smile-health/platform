@@ -442,7 +442,11 @@ const AllocateFormHierarcy = () => {
 
   return (
     <OrderDetailBox
-      title={mappedOrderItems ? `Item (${mappedOrderItems.length})` : 'Item'}
+      title={
+        mappedOrderItems
+          ? `${t('orderDetail:item.title')} (${mappedOrderItems.length})`
+          : t('orderDetail:item.title')
+      }
       enableShowHide
     >
       <DataTable

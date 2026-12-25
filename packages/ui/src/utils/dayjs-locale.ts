@@ -23,7 +23,8 @@ const YEAR_FIRST_LOCALES = new Set(['zh', 'ja'])
 
 export const toYearFirstFormat = (format: string) =>
   format
-    .replace(/\bDD? MMMM? YYYY\b/g, 'YYYY年M月D日')
+    .replace(/\bDD?([ /])MMMM?\1YYYY\b/g, 'YYYY年M月D日')
+    .replace(/\bYYYY MMMM? DD?\b/g, 'YYYY年M月D日')
     .replace(/\bMMMM? YYYY\b/g, 'YYYY年M月')
     .replace(/\bDD? MMMM?\b/g, 'M月D日')
 

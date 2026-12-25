@@ -196,7 +196,11 @@ export const ReceiveForm = () => {
 
   return (
     <OrderDetailBox
-      title={mappedOrderItems ? `Item (${mappedOrderItems.length})` : 'Item'}
+      title={
+        mappedOrderItems
+          ? `${t('orderDetail:item.title')} (${mappedOrderItems.length})`
+          : t('orderDetail:item.title')
+      }
       enableShowHide
     >
       <form className="ui:space-y-6">

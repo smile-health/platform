@@ -5,7 +5,7 @@ import { Button } from '#components/button'
 import useSmileRouter from '#hooks/useSmileRouter'
 import MonitoringDeviceInventoryTitleBlock from '#pages/asset-managements/components/MonitoringDeviceInventoryTitleBlock'
 import { hasPermission } from '#shared/permission/index'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import { OperationalStatusBadge } from '../../../components/OperationalStatusBadge'
@@ -151,7 +151,10 @@ export const useListTable = () => {
               </div>
               <div className="ui:text-neutral-500">
                 {item?.updated_at
-                  ? dayjs(item?.updated_at).format('DD MMM YYYY HH:mm')
+                  ? parseDateTime(
+                      item?.updated_at?.toString(),
+                      'DD MMM YYYY HH:mm'
+                    )
                   : '-'}
               </div>
             </div>

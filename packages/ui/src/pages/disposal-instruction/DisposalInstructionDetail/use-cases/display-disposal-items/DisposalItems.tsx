@@ -26,8 +26,8 @@ export const DisposalItems = () => {
       <DisposalInstructionBox
         title={
           disposalInstructionDetail.isLoading
-            ? 'Item'
-            : `Item (${disposalInstructionDetail.data?.disposal_items.length})`
+            ? t('disposalInstructionDetail:item.title')
+            : `${t('disposalInstructionDetail:item.title')} (${disposalInstructionDetail.data?.disposal_items.length})`
         }
         buttons={[
           {

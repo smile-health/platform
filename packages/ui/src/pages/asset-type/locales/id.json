@@ -67,7 +67,7 @@
         "temp_treshold_max": "ex: 20"
       },
       "validation": {
-        "max_greater_min": "Maksimum temperatur harus lebih kecil atau sama dengan minimum temperatur",
+        "max_greater_min": "Maksimum temperatur harus lebih besar atau sama dengan minimum temperatur",
         "min_greater_max": "Minimum temperatur harus lebih kecil atau sama dengan maksimum temperatur"
       },
       "is_warehouse": {

@@ -2,6 +2,9 @@
   "page": {
     "title": "Detail Instruksi Pemusnahan"
   },
+  "item": {
+    "title": "Item"
+  },
   "section": {
     "handover_info": {
       "title": "Info Serah Terima"

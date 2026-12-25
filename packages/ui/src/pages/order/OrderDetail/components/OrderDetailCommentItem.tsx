@@ -1,6 +1,6 @@
 import { UserIcon } from '@heroicons/react/24/solid'
 import { getFullName } from '#utils/strings'
-import dayjs from 'dayjs'
+import { parseDateTime } from '#utils/date'
 import { useTranslation } from 'react-i18next'
 
 import { useOrder } from '../../hooks/useOrder'
@@ -29,7 +29,7 @@ export const OrderDetailCommentItem = ({
             {getFullName(user?.firstname, user?.lastname)}
           </span>
           <span className="ui:text-gray-500">
-            {dayjs(created_at).format('DD MMM YYYY HH:mm').toUpperCase()} |{' '}
+            {parseDateTime(created_at, 'DD MMM YYYY HH:mm').toUpperCase()} |{' '}
             {t('data.status_at_posting')}: {orderStatus[order_status].label}
           </span>
         </div>

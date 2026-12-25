@@ -25,6 +25,9 @@
   "details": {
     "title": "详情"
   },
+  "item": {
+    "title": "物资"
+  },
   "comment": {
     "title": "备注"
   },
