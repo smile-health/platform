@@ -1,0 +1,159 @@
+{
+  "title": {
+    "index": "Paramètres des utilisateurs",
+    "add": "Ajouter un utilisateur",
+    "edit": "Modifier l’utilisateur",
+    "list": {
+      "index": "Liste des utilisateurs",
+      "management": "Gestion des utilisateurs"
+    },
+    "user": "Utilisateur",
+    "detail": "Détails de l’utilisateur",
+    "main": "Informations principales",
+    "additional": "Informations complémentaires",
+    "status": "Statut de l’utilisateur",
+    "change_history": "Historique des modifications",
+    "log": "Informations sur l’activité de l’utilisateur",
+    "entity": "Informations sur l’entité"
+  },
+  "column": {
+    "username": "Nom d’utilisateur",
+    "fullname": "Nom complet",
+    "role": "Rôle",
+    "firstname": "Prénom",
+    "lastname": "Nom de famille",
+    "location": "Emplacement",
+    "entity": {
+      "index": "Entité",
+      "name": "Nom de l’entité",
+      "address": "Adresse de l’entité"
+    },
+    "mobile_phone": "Numéro de téléphone",
+    "birthdate": "Date de naissance",
+    "gender": "Sexe",
+    "last": {
+      "login": "Dernière connexion",
+      "device": "Dernier appareil utilisé"
+    },
+    "status": "Statut",
+    "action": "Action"
+  },
+  "form": {
+    "name": {
+      "placeholder": "Rechercher par nom d’utilisateur, prénom, nom",
+      "label": "Rechercher"
+    },
+    "role": {
+      "label": "Rôle",
+      "placeholder": "Sélectionner un rôle",
+      "validation": {
+        "required": "Le rôle est obligatoire"
+      }
+    },
+    "primary_vendor": {
+      "label": "Fournisseur principal",
+      "placeholder": "Sélectionner un fournisseur principal"
+    },
+    "date": {
+      "label": "Date"
+    },
+    "username": {
+      "label": "Nom d’utilisateur",
+      "placeholder": "Saisir le nom d’utilisateur",
+      "validation": {
+        "required": "Le nom d’utilisateur est obligatoire",
+        "invalid": "Le nom d’utilisateur ne peut contenir que des lettres, des chiffres, des points et des tirets bas."
+      }
+    },
+    "firstname": {
+      "label": "Prénom",
+      "placeholder": "Saisir le prénom",
+      "validation": {
+        "required": "Le prénom est obligatoire"
+      }
+    },
+    "lastname": {
+      "label": "Nom de famille",
+      "placeholder": "Saisir le nom de famille"
+    },
+    "email": {
+      "placeholder": "Saisir l’e-mail",
+      "validation": {
+        "required": "L’e-mail est obligatoire",
+        "invalid": "L’e-mail n’est pas valide"
+      }
+    },
+    "password": {
+      "label": "Mot de passe",
+      "placeholder": "Saisir le mot de passe",
+      "validation": {
+        "required": "Le mot de passe est obligatoire",
+        "invalid": "Le mot de passe doit contenir au moins 1 majuscule, 1 minuscule, 1 chiffre et 1 caractère spécial"
+      }
+    },
+    "password_confirmation": {
+      "label": "Confirmation du mot de passe",
+      "placeholder": "Confirmer le mot de passe",
+      "validation": {
+        "required": "La confirmation du mot de passe est obligatoire",
+        "match": "Les mots de passe ne correspondent pas"
+      }
+    },
+    "manufacturer": {
+      "label": "Fabricant/Fournisseur IoT",
+      "placeholder": "Sélectionner un fabricant/fournisseur IoT",
+      "validation": {
+        "required": "Le fabricant/fournisseur IoT est obligatoire"
+      }
+    },
+    "address": {
+      "label": "Adresse",
+      "placeholder": "Saisir l’adresse",
+      "other_label": "Emplacement"
+    },
+    "mobile_phone": {
+      "label": "Numéro de téléphone mobile",
+      "placeholder": "Saisir le numéro de téléphone mobile"
+    },
+    "birthdate": {
+      "label": "Date de naissance",
+      "placeholder": "Saisir la date de naissance"
+    },
+    "gender": {
+      "label": "Sexe",
+      "male": "Homme",
+      "female": "Femme",
+      "validation": {
+        "required": "Le sexe est obligatoire"
+      }
+    },
+    "view_only": {
+      "label": "Lecture seule"
+    },
+    "entity": {
+      "program": "L’espace de travail est disponible après la sélection d’une entité.",
+      "validation": {
+        "required": "L’entité est obligatoire"
+      }
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "question": "Voulez-vous vraiment activer cet élément ?"
+    },
+    "deactivate": {
+      "question": "Voulez-vous vraiment désactiver cet élément ?",
+      "description": "Cet utilisateur perdra l’accès à SMILE."
+    }
+  },
+  "action": {
+    "see_changes": "Voir les modifications"
+  },
+  "history": {
+    "information": "Informations modifiées",
+    "add": "Ajout",
+    "changed": "Remplacé par",
+    "removed": "Supprimé",
+    "password": "Votre mot de passe a été mis à jour le {{date}}"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "page": {
+    "title": "Liste des dispositifs de surveillance"
+  },
+  "filter": {
+    "serial_number": {
+      "label": "Numéro de série",
+      "placeholder": "Rechercher par numéro de série"
+    },
+    "manufacturer": {
+      "label": "Fabricant",
+      "placeholder": "Sélectionner un fabricant"
+    },
+    "operational_status": {
+      "label": "État opérationnel de l’appareil",
+      "placeholder": "Sélectionner l’état opérationnel de l’appareil"
+    },
+    "asset_relation": {
+      "label": "Relation équipement",
+      "placeholder": "Sélectionner la relation équipement"
+    },
+    "device_status": {
+      "label": "Statut de l’appareil",
+      "placeholder": "Sélectionner le statut de l’appareil"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "asset_model": {
+      "label": "Modèle d’équipement",
+      "placeholder": "Sélectionner le modèle d’équipement"
+    }
+  },
+  "table": {
+    "title": "Liste des dispositifs de surveillance"
+  },
+  "button": {
+    "create": "Ajouter un dispositif de surveillance"
+  },
+  "message": {
+    "import_success": "Les données des dispositifs de surveillance ont été importées"
+  }
+}

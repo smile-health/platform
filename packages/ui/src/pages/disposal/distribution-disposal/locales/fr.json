@@ -1,0 +1,213 @@
+{
+  "meta": "SMILE | Expédition pour élimination",
+  "title": "Expédition pour élimination",
+  "sectionTitle": "Liste des expéditions pour élimination",
+  "create": "Créer",
+  "tab": {
+    "all": "Tous",
+    "vendor": "Fournisseur",
+    "customer": "Destinataire"
+  },
+  "filter": {
+    "label": {
+      "activity": "Activité",
+      "shipment_date": "Date d’expédition",
+      "primary_vendor": "Fournisseur principal",
+      "primary_health_care": "Centre de santé (Puskesmas)",
+      "entity_tag": "Étiquette d’entité",
+      "province": "Province",
+      "city": "District/Ville",
+      "search": "N° d’expédition pour élimination"
+    },
+    "placeholder": {
+      "activity": "Sélectionner une activité",
+      "shipment_date": "jj/mm/aaaa - jj/mm/aaaa",
+      "primary_vendor": "Sélectionner un fournisseur principal",
+      "primary_health_care": "Sélectionner un centre de santé (Puskesmas)",
+      "entity_tag": "Sélectionner une étiquette d’entité",
+      "province": "Sélectionner une province",
+      "city": "Sélectionner un district/une ville",
+      "search": "Rechercher un n° d’expédition pour élimination",
+      "status": "Tous"
+    },
+    "value": {
+      "status": [
+        "Expédié",
+        "Reçu",
+        "Annulé"
+      ]
+    },
+    "status": {
+      "shipped": "Expédié",
+      "fulfilled": "Reçu",
+      "cancelled": "Annulé"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "N° d’expédition pour élimination",
+      "activity": "Activité",
+      "total": "Article",
+      "sender": "Fournisseur",
+      "created_by": "Créé par",
+      "receiver": "Destinataire",
+      "device_user": "Appareil de l’utilisateur",
+      "device_type": "Type d’appareil",
+      "expired_date": "Date de péremption",
+      "production_date": "Date de production",
+      "distribution_discard": "Expédition depuis le stock au rebut",
+      "distribution_received": "Expédition depuis le stock reçu",
+      "shipped": "Expédié",
+      "received": "Reçu",
+      "quantity": "Quantité",
+      "material": "Nom de l’article",
+      "stock_disposal": "Total au rebut",
+      "selection": "Sélection",
+      "material_info": "Infos article",
+      "batch_info": "Infos lot",
+      "batch": {
+        "batch_code": "Numéro de lot : {{value}}",
+        "stock_from_activity": "Stock de l’activité : {{value}}",
+        "production_date": "Date de production : {{value}}",
+        "manufacturer": "Fabricant : {{value}}",
+        "expired_date": "Date de péremption : {{value}}",
+        "qty": "Qté : {{value}}"
+      },
+      "stock_discard": "Mise au rebut interne",
+      "stock_received": "Mise au rebut externe",
+      "quantity_from_discard": "Mise au rebut interne",
+      "quantity_from_received": "Mise au rebut externe",
+      "total_discard": "Total au rebut"
+    }
+  },
+  "detail": {
+    "title": "Détails de l’expédition pour élimination",
+    "meta": "SMILE | Détails de l’expédition pour élimination",
+    "disposal_shipment_status": "Statut de l’expédition pour élimination",
+    "action": {
+      "download_memorandum": "Télécharger le procès-verbal",
+      "received": "Accepter",
+      "cancel": "Annuler la commande",
+      "receive_shipment": "Réceptionner l’expédition",
+      "cancel_shipment": "Annuler l’expédition",
+      "proceed_shipment": "Poursuivre l’expédition",
+      "submit_comment": "Envoyer le commentaire",
+      "back_to_detail": "Retour aux détails",
+      "batch_quantity": "Quantité par lot",
+      "quantity": "Quantité",
+      "update_batch_quantity": "Modifier la quantité par lot",
+      "update_quantity": "Modifier la quantité"
+    },
+    "info": {
+      "no": "Expédition pour élimination n° {{no}}",
+      "created": "Créé le {{date}} par {{name}}",
+      "created_at": "Créé le",
+      "no_memorandum": "N° du procès-verbal"
+    },
+    "status_confirmation": {
+      "title": "Annuler l’expédition pour élimination ?",
+      "subtitle": "Voulez-vous vraiment annuler cette expédition pour élimination ? Elle ne pourra plus être traitée par la suite.",
+      "submit": "Envoyer",
+      "success_cancel": "L’expédition pour élimination a été annulée"
+    },
+    "status_confirmation_receive": {
+      "title": "Réceptionner l’expédition pour élimination ?",
+      "subtitle": "En marquant cette expédition pour élimination comme reçue, vous confirmez que les articles et les numéros de lot correspondent physiquement aux données de l’application.",
+      "submit": "Envoyer",
+      "success_receive": "La réception de l’expédition pour élimination est terminée"
+    },
+    "customer_vendor": {
+      "customer": {
+        "title": "Destinataire",
+        "name": "Nom du destinataire"
+      },
+      "vendor": {
+        "title": "Fournisseur",
+        "name": "Nom du fournisseur"
+      }
+    },
+    "material": {
+      "title_detail": "Détails de l’article",
+      "view_detail": "Voir les détails"
+    },
+    "comment": {
+      "title": "Commentaire",
+      "placeholder": "Saisir un commentaire…",
+      "success_submit": "Le commentaire a été envoyé",
+      "status_at_posting": "Statut lors de la publication"
+    },
+    "receive_placeholder": "Saisir la quantité reçue",
+    "address": "Adresse",
+    "process_warning": "Si le nombre d’articles ou le numéro de lot ne correspond pas, ne cliquez pas sur « Réceptionner l’expédition » et signalez-le à l’assistance",
+    "proceed_shipment": "Poursuivre l’expédition",
+    "cancel_shipment": "Annuler l’expédition",
+    "receive_shipment": "Réceptionner l’expédition",
+    "back_to_detail": "Retour aux détails"
+  },
+  "receive": {
+    "title": "Confirmation de réception",
+    "meta": "SMILE | Confirmation de réception",
+    "description": "Si le nombre d’articles et le numéro de lot ne correspondent pas, ne cliquez pas sur le bouton de réception et veuillez le signaler au service d’assistance",
+    "validation": {
+      "not_same": "La quantité doit être identique à la quantité expédiée"
+    },
+    "success": "L’expédition pour élimination a été réceptionnée"
+  },
+  "form": {
+    "meta": "SMILE | Créer une expédition pour élimination",
+    "title": {
+      "detail": "Détails de l’expédition",
+      "create": "Créer une expédition pour élimination",
+      "batch_from": "Lots de l’activité {{activity}}",
+      "detail_from": "Détails de l’activité {{activity}}"
+    },
+    "label": {
+      "entity_receiver": "Destinataire",
+      "entity_sender": "Fournisseur",
+      "activity": "Sélectionner une activité",
+      "no_document": "N° du procès-verbal d’élimination"
+    },
+    "placeholder": {
+      "entity_receiver": "Sélectionner un destinataire",
+      "entity_sender": "Sélectionner un fournisseur",
+      "activity": "Sélectionner une activité",
+      "no_document": "Saisir le n° du procès-verbal d’élimination"
+    },
+    "material": {
+      "title": "Articles de l’entité {{sender}}",
+      "description": "Cochez la case pour sélectionner l’article. Les articles sélectionnés apparaîtront dans le tableau des expéditions ci-dessous",
+      "table_title": "Tableau des expéditions",
+      "empty_detail": "Veuillez d’abord compléter les détails de l’expédition",
+      "search": "Rechercher un article"
+    },
+    "validation": {
+      "qty": {
+        "unit": "La quantité doit être un multiple de {{amount}}",
+        "amount": "La quantité doit être supérieure à 0",
+        "max": "La quantité ne peut pas dépasser le retour maximal",
+        "cannot_more_than": "La quantité ne peut pas dépasser {{amount}}",
+        "has_to_be_equal": "La quantité doit être égale à {{amount}}"
+      }
+    },
+    "add_other_activities": "Ajouter depuis une autre activité :",
+    "modal": {
+      "warning_item": "Aucun article à enregistrer. Veuillez vérifier les articles ajoutés et appuyer sur le bouton Enregistrer du lot pour enregistrer les modifications."
+    },
+    "success": "L’expédition pour élimination a été créée",
+    "table": {
+      "column": {
+        "stock_discard": "Mise au rebut interne",
+        "quantity_from_discard": "Qté expédiée pour élimination (interne)",
+        "stock_received": "Mise au rebut externe",
+        "quantity_from_received": "Qté expédiée pour élimination (externe)"
+      }
+    }
+  },
+  "table_material": {
+    "column": {
+      "material": "Nom de l’article",
+      "stock_disposal": "Stock pour {{activity}}",
+      "selection": "Sélection"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "title": {
+    "page": "Tableau de bord du suivi de la production de déchets",
+    "month": "Mois",
+    "province": "Province",
+    "regency": "District/Ville",
+    "total": "Production totale de déchets ({{informationType}})",
+    "waste_bag_group": "Production par groupe de déchets ({{informationType}})",
+    "waste_bag_characteristic": "Production par caractéristique de déchets ({{informationType}})",
+    "trend_waste_bag_month": "Évolution mensuelle de la production de déchets ({{informationType}})",
+    "characteristic": "Caractéristique de déchets",
+    "by": "Production de déchets par {{title}} ({{informationType}})",
+    "sort": {
+      "id": "Trier par ID ({{type}})",
+      "name": "Trier par nom ({{type}})",
+      "title": "Trier par titre ({{type}})"
+    },
+    "sort_province": "Trier par ID de province",
+    "entity": {
+      "main": "Entité",
+      "group": "Groupe de déchets par entité",
+      "complete": "Entité complète"
+    }
+  },
+  "description": {
+    "information": "Les données de production de déchets affichées sont cumulées par {{title}}"
+  },
+  "data": {
+    "information_type": {
+      "bag": "Sac",
+      "weight": "Poids"
+    }
+  },
+  "column": {
+    "province": "Province",
+    "regency": "District/Ville",
+    "activity": "Activité",
+    "material": "Nom de l’article",
+    "manufacturer": "Nom du fabricant",
+    "vendor": "Fournisseur",
+    "customer": "Destinataire",
+    "created_at": "Créé le",
+    "transaction_type": "Type de transaction",
+    "unit": "Unité",
+    "total": "Production totale de déchets",
+    "waste_group": "Groupe de déchets",
+    "waste_characteristic": "Type / Groupe / Caractéristique de déchets",
+    "projection_waste_bag": "Production de déchets prévue (mois)",
+    "max_waste_bag": "Production de déchets max. (mois)",
+    "gap_waste_bag": "Écart de production de déchets",
+    "entity": {
+      "tag": "Étiquette d’entité",
+      "id": "ID de l’entité",
+      "name": "Nom de l’entité"
+    },
+    "batch": {
+      "code": "N° de lot",
+      "expired": "Date de péremption du lot"
+    },
+    "no": "N°"
+  },
+  "filter": {
+    "date_range": {
+      "label": "Plage de dates"
+    },
+    "waste_type": {
+      "label": "Type de déchets",
+      "placeholder": "Sélectionner un type de déchets"
+    },
+    "waste_group": {
+      "label": "Groupe de déchets",
+      "placeholder": "Sélectionner un groupe de déchets"
+    },
+    "waste_characteristic": {
+      "label": "Caractéristique de déchets",
+      "placeholder": "Sélectionner une caractéristique de déchets"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "information_type": {
+      "label": "Type d’information"
+    }
+  },
+  "all_regions": "Toutes les régions",
+  "empty": "Données introuvables",
+  "export_as": "Exporter en {{type}}",
+  "last_updated_at": "Dernière mise à jour le",
+  "sort": {
+    "asc": "Ordre croissant",
+    "desc": "Ordre décroissant"
+  },
+  "information": {
+    "title": "Tableau de bord du suivi de la production de déchets",
+    "description": "Le tableau de bord du suivi de la production de déchets présente les données de production (quantité et type de déchets produits) de manière visuelle et interactive, en temps réel, par période, lieu et catégorie de source."
+  }
+}

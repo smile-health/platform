@@ -1,0 +1,123 @@
+{
+  "list": {
+    "list": "Gestion des équipements par fabricant",
+    "tab": {
+      "list": "Liste des entités",
+      "create": "Ajouter une entité"
+    },
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un modèle d’équipement"
+      },
+      "asset_type": {
+        "label": "Type d’équipement",
+        "placeholder": "Sélectionner un type d’équipement"
+      },
+      "manufacture": {
+        "label": "Fabricant",
+        "placeholder": "Sélectionner le fabricant"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "asset_type": "Type d’équipement",
+      "manufacture": "Fabricant",
+      "asset_model": "Modèle d’équipement",
+      "description": "Description",
+      "updated_at": "Mis à jour le",
+      "updated_by": "Mis à jour par",
+      "action": "Action"
+    },
+    "options": {
+      "tag": "Sélectionner une étiquette",
+      "type": "Sélectionner un type"
+    },
+    "action": {
+      "activate": {
+        "title": "Activer"
+      },
+      "deactivate": {
+        "title": "Désactiver"
+      }
+    },
+    "button": {
+      "add": "Ajouter un équipement de fabricant"
+    }
+  },
+  "title": {
+    "manufacture": "Équipement de fabricant",
+    "list": "Liste des équipements par fabricant",
+    "create": "Équipement de fabricant",
+    "edit": "Modifier l’équipement de fabricant"
+  },
+  "detail": {
+    "title": "Détails de la caractéristique de déchets",
+    "waste_code": "Code de déchets",
+    "waste_characteristic": "Caractéristique de déchets",
+    "waste_bag_color": "Couleur du sac de déchets",
+    "use_cold_storage": "Utiliser le stockage frigorifique",
+    "cold_storage_max_processing": "Durée max. de stockage frigorifique",
+    "temporary_storage_min_processing": "Durée min. de stockage temporaire",
+    "temporary_storage_max_processing": "Durée max. de stockage temporaire",
+    "internal_treatment": "Traitement interne",
+    "third_party_treatment": "Traitement par un tiers",
+    "vehicle_type": "Type de véhicule",
+    "storage_rule": "Règle de stockage",
+    "created_at": "Créé le",
+    "created_by": "Créé par",
+    "updated_at": "Mis à jour le",
+    "updated_by": "Mis à jour par"
+  },
+  "action": {
+    "activate": {
+      "button": "Activer",
+      "confirmation": "Voulez-vous vraiment activer ce produit ?"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "confirmation": "Voulez-vous vraiment désactiver ce produit ?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Modèle de produit",
+    "trademark": "Variante de produit",
+    "non_hierarchy": "Non hiérarchique"
+  },
+  "form": {
+    "asset_type": {
+      "label": "Type d’équipement",
+      "placeholder": "Sélectionner un type d’équipement",
+      "validation": {
+        "required": "Le type d’équipement est obligatoire"
+      }
+    },
+    "manufacture": {
+      "label": "Nom du fabricant",
+      "placeholder": "Sélectionner le nom du fabricant",
+      "validation": {
+        "required": "Le fabricant est obligatoire"
+      },
+      "description": "Vous pouvez sélectionner un fabricant existant ou en créer un nouveau. Saisissez d’abord le nom de l’entreprise. S’il est introuvable, l’option Créer « nom saisi » s’affiche."
+    },
+    "model": {
+      "label": "Modèle",
+      "placeholder": "Saisir le modèle"
+    },
+    "description": {
+      "label": "Description",
+      "placeholder": "Saisir une description"
+    }
+  },
+  "scroll_list": {
+    "title": "Article",
+    "description": "Veuillez d’abord sélectionner l’entité et le type de transaction",
+    "column": {
+      "material_name": "Nom de l’article",
+      "available_stock": "Stock disponible",
+      "current_stock": "Stock actuel"
+    }
+  }
+}

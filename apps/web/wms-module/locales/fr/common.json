@@ -1,0 +1,618 @@
+{
+  "item": "Élément(s)",
+  "action": "Action",
+  "all": "Tous",
+  "name": "Nom",
+  "address": "Adresse",
+  "at": "Le",
+  "on_for_date": "le",
+  "at_for_time": "à",
+  "attach_file": "Joindre un fichier",
+  "back": "Retour",
+  "back_to_list": "Retour à la liste",
+  "by": "Par",
+  "cancel": "Annuler",
+  "confirmation": "Confirmation",
+  "contact_name": "Nom du contact",
+  "delete": "Supprimer",
+  "remove": "Retirer",
+  "approval": "Approbation",
+  "loading": "Chargement",
+  "description": "Description",
+  "detail": "Détails",
+  "download_template": "Télécharger le modèle",
+  "edit": "Modifier",
+  "add": "Ajouter",
+  "empty": "Vide",
+  "hours": "Heures",
+  "days": "Jours",
+  "delete_confirmation": "Voulez-vous vraiment supprimer ces données ?",
+  "delete_all_selected": "Supprimer la sélection",
+  "data_has_been_selected": "Données sélectionnées : {{selectedRows}}",
+  "created_at": "Créé le",
+  "updated_at": "Mis à jour le",
+  "created_by": "Créé par",
+  "updated_by": "Mis à jour par",
+  "see_more": "Voir plus",
+  "see_less": "Voir moins",
+  "submit": "Envoyer",
+  "example": "Exemple",
+  "send": "Envoyer",
+  "add_item": "Ajouter un article",
+  "view_detail": "Voir les détails",
+  "form": {
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "city": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "subdistrict": {
+      "label": "Sous-district",
+      "placeholder": "Sélectionner un sous-district"
+    },
+    "primary_health_care": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner un centre de santé (Puskesmas)"
+    },
+    "village": {
+      "label": "Village",
+      "placeholder": "Sélectionner le village"
+    },
+    "entity": {
+      "label": "Entité",
+      "placeholder": "Sélectionner une entité"
+    },
+    "healthcare_facility_name": {
+      "label": "Nom de l’établissement de santé",
+      "placeholder": "Sélectionner l’établissement de santé"
+    },
+    "entity_type": {
+      "label": "Type d’entité",
+      "placeholder": "Sélectionner un type d’entité"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "integrated_healthcare": {
+      "label": "Centre de santé (Puskesmas)",
+      "placeholder": "Sélectionner un centre de santé"
+    },
+    "program": {
+      "title": "Programmes",
+      "information": "Les programmes sélectionnés ne peuvent plus être décochés une fois que des données y sont associées",
+      "no_program": "Aucun programme",
+      "placeholder": {
+        "name": "Rechercher un programme",
+        "select": "Sélectionner des programmes"
+      }
+    },
+    "date_range": {
+      "label": "Plage de dates",
+      "placeholder": "Sélectionner la plage de dates"
+    },
+    "color": {
+      "placeholder": "Choisir une couleur"
+    }
+  },
+  "validation": {
+    "min": "Minimum : {{value}} ",
+    "max": "Maximum : {{value}} ",
+    "char": {
+      "min": "{{char}} caractères minimum",
+      "max": "{{char}} caractères maximum"
+    },
+    "phone_start_with": "Doit commencer par {{local}} ou {{international}}",
+    "numeric_only": "Chiffres uniquement",
+    "required": "Champ obligatoire",
+    "numeric_cannot_negative": "Les valeurs ne peuvent pas être négatives",
+    "message_invalid_date": "Format de date non valide, veuillez saisir une date valide",
+    "message_invalid_year": "Le format de l’année n’est pas valide. Veuillez saisir une année valide",
+    "date_must_be_after_start_date": "La date de fin doit être égale ou postérieure à la date de début",
+    "max_range_contract": "La durée du contrat est limitée à 1 an",
+    "min_date_today": "La date de fin du contrat ne peut pas être antérieure à la date du jour.",
+    "email": "Format d’e-mail non valide",
+    "coordinate": "Format non valide",
+    "percentage": "Format de pourcentage non valide"
+  },
+  "export": "Exporter",
+  "gender": {
+    "male": "Homme",
+    "female": "Femme"
+  },
+  "import": "Importer",
+  "litre": "Litre",
+  "logistic": "Consommables (BHP)",
+  "message": {
+    "common": {
+      "error": "Une erreur s’est produite. Veuillez réessayer dans quelques instants"
+    },
+    "empty": {
+      "title": "Aucune donnée disponible",
+      "description": "Cette liste est vide pour le moment. Veuillez contacter l’assistance pour demander l’ajout de nouvelles entrées."
+    },
+    "success": {
+      "add": "Ajout réussi : {{type}}",
+      "create": "Création réussie : {{type}}",
+      "update": "Mise à jour réussie : {{type}}",
+      "update_status": "Mise à jour du statut réussie : {{type}}",
+      "delete": "Suppression réussie : {{type}}",
+      "download": "Téléchargement réussi : {{type}}"
+    },
+    "failed": {
+      "add": "Échec de l’ajout : {{type}}",
+      "create": "Échec de la création : {{type}}",
+      "update": "Échec de la mise à jour : {{type}}",
+      "update_status": "Échec de la mise à jour du statut : {{type}}",
+      "delete": "Échec de la suppression : {{type}}",
+      "download": "Échec du téléchargement : {{type}}"
+    }
+  },
+  "phone_number": "Numéro de téléphone",
+  "reference": "Référence",
+  "refrigerator": "Réfrigérateur",
+  "to": "Au",
+  "from": "Du",
+  "save": "Enregistrer",
+  "reset": "Réinitialiser",
+  "search": "Rechercher",
+  "search_by": "Rechercher par",
+  "select_activity": "Sélectionner une activité",
+  "select_type": "Sélectionner un type",
+  "status": {
+    "active": "Actif",
+    "inactive": "Inactif",
+    "activate": "Activer",
+    "deactivate": "Désactiver",
+    "success": "Réussi",
+    "failed": "Échoué"
+  },
+  "temperature": {
+    "min": "Température min.",
+    "max": "Température max."
+  },
+  "type": "Type",
+  "vaccine": "Vaccin",
+  "yes": "Oui",
+  "no": "Non",
+  "close": "Fermer",
+  "accept": "Accepter",
+  "reject": "Rejeter",
+  "selected": "Sélectionné",
+  "updated": {
+    "by": "Mis à jour par",
+    "at": "Mis à jour le"
+  },
+  "expand_filter": {
+    "hide": "Masquer tous les filtres",
+    "show": "Afficher tous les filtres"
+  },
+  "expand_active_filter": {
+    "less": "Afficher moins",
+    "show": "Tout afficher"
+  },
+  "active_filter": "Filtres actifs",
+  "filtered_at": "Filtré le",
+  "pagination": {
+    "empty": "affichage de 0 résultat sur 0",
+    "data": "affichage de {{start}} à {{end}} sur {{result}} résultats",
+    "showing": "Affichage de",
+    "items_per_page": "éléments par page",
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "show_report": "Afficher le rapport",
+  "tab": {
+    "asset_type": "Type d’équipement",
+    "entity": "Entité",
+    "user": "Utilisateur",
+    "budget_source": "Source de financement",
+    "manufacturer": "Fabricant",
+    "model_asset_management": "Modèle d’équipement",
+    "asset_vendor": "Fournisseur d’équipements"
+  },
+  "dropdown_setting": {
+    "view_profile": "Voir le profil",
+    "global_settings": "Paramètres généraux",
+    "logout": "Se déconnecter",
+    "back_to_smile": "Retour à SMILE"
+  },
+  "file": {
+    "title": "Choisir un fichier",
+    "placeholder": "Aucun fichier choisi",
+    "file_size": "La taille du fichier doit être inférieure ou égale à {{size}} Mo",
+    "cannot_file_type": "Type de fichier non autorisé"
+  },
+  "error": {
+    "403": {
+      "title": "L’accès à cette page est interdit",
+      "description": "Vous n’avez pas l’autorisation d’accéder à cette page <strong>(erreur 403).</strong>",
+      "list": {
+        "title": "Veuillez essayer ce qui suit :",
+        "description": "",
+        "content": [
+          "Vérifiez que vous avez saisi la bonne URL.",
+          "Contactez votre administrateur système si vous pensez qu’il s’agit d’une erreur."
+        ]
+      },
+      "button": "Retour à l’accueil"
+    },
+    "500": {
+      "title": "Le système rencontre une erreur interne du serveur",
+      "description": "Le système ne fonctionne pas correctement pour le moment <strong>(erreur 500).</strong> Notre équipe travaille activement à la résolution du problème.",
+      "list": {
+        "title": "En attendant, vous pouvez essayer ce qui suit :",
+        "description": "Merci de votre compréhension et de votre patience.",
+        "content": [
+          "<strong>Actualisez la page</strong> plusieurs fois.",
+          "<strong>Réessayez</strong> dans quelques instants."
+        ]
+      },
+      "button": "Actualiser"
+    },
+    "502": {
+      "title": "Le système rencontre une erreur de passerelle",
+      "description": "Un problème de communication entre serveurs est en cours <strong>(erreur 502).</strong> Notre équipe travaille activement à sa résolution.",
+      "list": {
+        "title": "En attendant, vous pouvez essayer ce qui suit :",
+        "description": "Merci de votre compréhension et de votre patience.",
+        "content": [
+          "<strong>Actualisez la page</strong> plusieurs fois.",
+          "<strong>Réessayez</strong> dans quelques instants."
+        ]
+      },
+      "button": "Actualiser"
+    },
+    "504": {
+      "title": "Le système est saturé",
+      "description": "Le système connaît actuellement un pic de demandes et la récupération des données prend plus de temps que d’habitude <strong>(erreur 504).</strong> Notre équipe travaille activement à la résolution du problème.",
+      "list": {
+        "title": "En attendant, vous pouvez essayer ce qui suit :",
+        "description": "Merci de votre compréhension et de votre patience.",
+        "content": [
+          "<strong>Actualisez la page</strong> plusieurs fois.",
+          "<strong>Réessayez</strong> dans quelques instants.",
+          "Accédez à d’autres fonctionnalités."
+        ]
+      },
+      "button": "Actualiser"
+    },
+    "404_pages": {
+      "title": "Cette page n’existe pas",
+      "description": "La page que vous recherchez a peut-être été supprimée ou renommée, ou est temporairement indisponible <strong>(erreur 404).</strong>",
+      "list": {
+        "title": "Veuillez essayer ce qui suit :",
+        "description": "",
+        "content": [
+          "Vérifiez que vous avez saisi la bonne URL.",
+          "Utilisez le menu de navigation pour revenir à une page connue."
+        ]
+      },
+      "button": "Retour à l’accueil"
+    },
+    "404_data": {
+      "title": "Ces données n’existent pas",
+      "description": "Les données que vous recherchez ont peut-être été supprimées ou sont temporairement indisponibles <strong>(erreur 404).</strong>",
+      "list": {
+        "title": "Veuillez essayer ce qui suit :",
+        "description": "",
+        "content": [
+          "Vérifiez que vous avez saisi la bonne URL.",
+          "Utilisez le menu de navigation pour revenir à une page connue."
+        ]
+      },
+      "button": "Retour à l’accueil"
+    },
+    "connection": {
+      "title": "Aucune connexion Internet",
+      "description": "Vous semblez être hors ligne.",
+      "list": {
+        "title": "Veuillez essayer ce qui suit :",
+        "description": "",
+        "content": [
+          "Vérifiez votre connexion Internet et réessayez.",
+          "Vérifiez les paramètres réseau de votre appareil."
+        ]
+      },
+      "button": "Actualiser"
+    }
+  },
+  "modal_import_error": {
+    "title": "Lignes non importées : {{total}}",
+    "description": "Après avoir corrigé l’erreur, essayez d’importer à nouveau le fichier.",
+    "list": {
+      "title": "Ligne {{row}}"
+    }
+  },
+  "loading_popup": {
+    "title": "Un instant !",
+    "description": "Votre demande est en cours de traitement"
+  },
+  "download_async_popup": {
+    "title": "Votre demande est en cours de traitement",
+    "description": "Consultez régulièrement la cloche de notification",
+    "action": "Voir l’historique des exports"
+  },
+  "modal_export_async_popup": {
+    "title": "Votre demande est en cours de traitement",
+    "description": "Consultez régulièrement l’historique des exports",
+    "action": "Voir l’historique des exports"
+  },
+  "up_to_abbr": "au",
+  "programs": "Programmes",
+  "item_selected": "élément(s) sélectionné(s)",
+  "order": {
+    "type": {
+      "order": "Commande",
+      "distribution": "Distribution",
+      "return": "Retour",
+      "central_distribution": "Distribution centrale",
+      "relocation": "Redéploiement"
+    }
+  },
+  "date": {
+    "preset": {
+      "today": "Aujourd’hui",
+      "this": {
+        "week": "Cette semaine",
+        "month": "Ce mois-ci",
+        "year": "Cette année"
+      },
+      "last": {
+        "days": "{{day}} derniers jours",
+        "month": "Mois dernier",
+        "months": "{{month}} derniers mois",
+        "year": "Année dernière"
+      }
+    }
+  },
+  "menu": {
+    "dashboard": {
+      "title": "Tableau de bord",
+      "item": {
+        "inventory_overview": "Aperçu des stocks",
+        "in_transit": "En transit",
+        "stock_taking": "Inventaire physique",
+        "asset_ownership": "Inventaire des équipements",
+        "download": "Télécharger le rapport",
+        "storage_capacity": "Capacité de stockage",
+        "monitoring": "Suivi des transactions",
+        "planning": "Planification",
+        "stock": "Stock",
+        "compliance_transaction_input": "Conformité de la saisie des transactions",
+        "transaction": {
+          "title": "Transaction",
+          "item": {
+            "general": "Transaction générale",
+            "detail": "Transactions détaillées"
+          }
+        },
+        "consumed": {
+          "item": {
+            "asik": "Tableau de bord SMILE vs ASIK"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "title": "Inventaire",
+      "item": {
+        "transaction": "Liste des transactions",
+        "reconciliation": "Rapprochement",
+        "stock": {
+          "view": "Voir le stock",
+          "opname": "Inventaire physique"
+        }
+      }
+    },
+    "order": {
+      "title": "Commande",
+      "item": {
+        "list": "Liste des commandes",
+        "ticketing": "Signalement d’incidents"
+      }
+    },
+    "disposal": {
+      "title": "Élimination",
+      "item": {
+        "view": "Voir le total des mises au rebut",
+        "distribution": "Expédition pour élimination",
+        "self": "Auto-élimination"
+      }
+    },
+    "report": {
+      "title": "Rapport",
+      "item": {
+        "monthly": "Rapport mensuel",
+        "yearly": "Rapport annuel",
+        "stock_book": "Rapport du registre des stocks",
+        "activity": {
+          "title": "Activité",
+          "item": {
+            "user": "Activité des utilisateurs",
+            "immunization": "Activité des postes de vaccination",
+            "count_transaction": "Nombre de transactions",
+            "adjust_stock": "Ajout/Retrait de stock",
+            "reconciliation": "Activité de rapprochement"
+          }
+        },
+        "inventory": {
+          "title": "Inventaire",
+          "item": {
+            "supply_consumption": "Approvisionnement et consommation",
+            "discard": "Mise au rebut",
+            "stock": {
+              "abnormal": "Stock anormal",
+              "zero": "Stock nul",
+              "filling": "Réapprovisionnement",
+              "availability": "Disponibilité du stock"
+            }
+          }
+        },
+        "order": {
+          "title": "Commande",
+          "item": {
+            "time": "Délai de réponse aux commandes",
+            "difference": "Écart de commande"
+          }
+        },
+        "asset": {
+          "title": "Équipement",
+          "item": {
+            "excursion": "Excursions de température"
+          }
+        },
+        "planning": {
+          "title": "Planification",
+          "item": {
+            "annual": "Planification annuelle"
+          }
+        }
+      }
+    },
+    "asset": {
+      "title": "Inventaire des équipements",
+      "item": {
+        "temperature": "Température",
+        "inventory": "Inventaire des équipements",
+        "storage_capacity_dashboard": "Voir le tableau de bord de la capacité de stockage des vaccins",
+        "capacity_annual_planning": "Capacité pour la planification annuelle",
+        "healthcare": "Établissement de santé",
+        "healthcare_hf": "Établissement de santé",
+        "manufacture": "Fabricant"
+      }
+    },
+    "setting": {
+      "title": "Paramètres",
+      "item": {
+        "about": "À propos",
+        "user": "Utilisateur",
+        "activity": "Activité",
+        "entity": "Entité",
+        "material_volume": "Volume des articles",
+        "manufacturer": "Fabricant",
+        "communication_provider": "Opérateur de télécommunications",
+        "temperature_device": "Dispositif de surveillance à distance de la température",
+        "budget_source": "Source de financement",
+        "stocktacking_period": "Période d’inventaire",
+        "freeze_transaction": "Geler les transactions",
+        "import_material_entity": "Importer les articles des entités",
+        "asset": {
+          "model": "Modèle d’équipement",
+          "vendor": "Fournisseur d’équipements",
+          "type": "Type d’équipement"
+        },
+        "annual_planning": {
+          "title": "Planification annuelle",
+          "item": {
+            "pusdatin_target": "Données de référence : cibles Pusdatin",
+            "national_ip": "Données de référence : indice d’utilisation national",
+            "group_target": "Données de référence : groupes cibles",
+            "amount_of_giving": "Données de référence : nombre d’administrations"
+          }
+        },
+        "distance": "Distance limite de remise",
+        "waste_source_group": "Groupe de sources de déchets",
+        "partnership": "Partenariat",
+        "healthcare_storage_location": "Lieu de stockage des déchets",
+        "treatment_location": "Lieu de traitement",
+        "healthcare_partner": "Établissement de santé partenaire",
+        "third_party_partner": "Partenaire tiers",
+        "transport_vehicle": "Véhicule de transport",
+        "user_operator": "Opérateur",
+        "user_setting": "Utilisateur",
+        "asset_dongle": "Balance à déchets"
+      }
+    },
+    "home": {
+      "title": "Tableau de bord"
+    },
+    "logistic_kesling": {
+      "title": "Logistique de santé environnementale"
+    },
+    "reporting": {
+      "title": "Rapports et analyses",
+      "item": {
+        "transaction": "Transactions de déchets",
+        "tracking": "Suivi des déchets",
+        "waste_disposal": "Suivi des déchets sortants",
+        "logbook": "Registre",
+        "user_activity": "Activité des utilisateurs",
+        "transaction_monitoring": "Tableau de bord du suivi de la production de déchets"
+      }
+    },
+    "waste": {
+      "title": "Gestion des déchets",
+      "item": {
+        "waste_hierarchy": "Hiérarchie des déchets",
+        "waste_specification": "Classification des déchets",
+        "waste_source": "Source de déchets",
+        "print_label": "Imprimer l’étiquette",
+        "manual_scale": "Approbation des pesées manuelles",
+        "bast": "Procès-verbal de remise (BAST)"
+      }
+    }
+  },
+  "notification": {
+    "title": "Notification",
+    "no_data": "Aucune notification",
+    "more": "Voir plus",
+    "mark_all_as_read": "Tout marquer comme lu",
+    "loading": "Chargement…",
+    "error": "Une erreur s’est produite",
+    "refreshing": "Actualisation…"
+  },
+  "titleHeader": "Gestion des déchets",
+  "waste_status": {
+    "IN_TEMPORARY_STORAGE": "En stockage temporaire",
+    "IN_COLD_STORAGE": "En stockage frigorifique",
+    "INTERNAL_LANDFILLED": "Enfoui en interne",
+    "INCINERATED": "Incinéré",
+    "INCINERATION_IN_PROCESS": "Incinération en cours",
+    "STERILISED": "Stérilisé",
+    "STERILIZATION_IN_PROCESS": "Stérilisation en cours",
+    "IN_TRANSIT": "En transit",
+    "HANDOVER_TO_TREATMENT": "Remis pour traitement",
+    "READY_FOR_TRANSPORT": "Prêt pour le transport",
+    "TRANSPORTATION_REQUEST_CREATED": "Remis au transporteur",
+    "READY_FOR_TREATMENT": "Reçu pour traitement",
+    "RECYCLED": "{{recycledEn}}",
+    "LANDFILLED": "{{landfilledEn}}",
+    "COLLECTED": "Collecté",
+    "DISPOSED": "Éliminé",
+    "IN_THIRD_PARTY_STORAGE": "En stockage chez un tiers"
+  },
+  "asset_type": {
+    "COLD_STORAGE": "Stockage frigorifique",
+    "INCINERATOR": "Incinérateur",
+    "AUTOCLAVE": "Autoclave",
+    "SCALE": "Balance"
+  },
+  "excel_filename": {
+    "logbook": "registre",
+    "recap_characteristics": "recapitulatif-caracteristiques",
+    "recap_waste_source": "recapitulatif-sources-dechets",
+    "recap_waste_bag": "recapitulatif-sacs-dechets",
+    "waste_tracking_all": "suivi-dechets",
+    "waste_disposal": "suivi-dechets-sortants",
+    "user_activity": "activite-utilisateurs",
+    "wastebag_monitoring_dashboard": "tableau-de-bord-suivi-sacs-dechets-{{typeInfo}}",
+    "partnership_vehicle": "vehicules-partenaires",
+    "params": {
+      "bag": "sac",
+      "weight": "poids"
+    }
+  },
+  "setting_latlong": {
+    "title": "Tutoriel : déterminer la latitude et la longitude"
+  },
+  "text_direction": {
+    "label": "Sens du texte",
+    "auto": "Automatique",
+    "ltr": "De gauche à droite",
+    "rtl": "De droite à gauche"
+  }
+}

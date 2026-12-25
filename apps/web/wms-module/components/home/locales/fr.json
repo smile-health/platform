@@ -1,0 +1,154 @@
+{
+  "title": "Accueil",
+  "group": "Groupe",
+  "home_superadmin": {
+    "filter": {
+      "date_range": {
+        "label": "Plage de dates"
+      },
+      "waste_type": {
+        "label": "Type de déchets",
+        "placeholder": "Sélectionner un type de déchets"
+      },
+      "date_type": {
+        "label": "Type de date",
+        "placeholder": "Sélectionner le type de date"
+      },
+      "healthcare_facility": {
+        "label": "Nom de l’établissement de santé",
+        "placeholder": "Sélectionner l’établissement de santé"
+      }
+    },
+    "column": {
+      "province": "Province",
+      "total_transaction": "Total des transactions",
+      "city": "Ville",
+      "healthcare_facility": "Nom de l’établissement de santé",
+      "total_weight": "Poids total ({{ unit }})",
+      "view_detail_transaction": "Voir le détail des transactions",
+      "view_detail_district": "Voir le détail du district/de la ville",
+      "view_detail_healthcare": "Voir le détail de l’établissement",
+      "view_history": "Voir l’historique",
+      "view_detail": "Voir les détails",
+      "waste_type": "Type de déchets",
+      "waste_weight": "Poids des déchets ({{ unit }})"
+    },
+    "column_transaction": {
+      "waste_group_number": "N° de groupe de déchets",
+      "waste_transporter": "Transporteur de déchets",
+      "waste_treatment_facilitator": "Opérateur de traitement",
+      "waste_characteristic": "Type / Groupe / Caractéristique de déchets",
+      "waste_source": "Source de déchets",
+      "waste_in_date": "Date d’entrée des déchets",
+      "storage_limit": "Limite de stockage",
+      "last_follow_up": "Dernier suivi",
+      "waste_weight": "Poids des déchets ({{ unit }})",
+      "action": "Action"
+    },
+    "modal": {
+      "waste_status": "Statut des déchets",
+      "updated_status": "Date de changement de statut"
+    },
+    "modal_waste_characteristics_summary": {
+      "waste_characteristic": "Caractéristiques des déchets",
+      "waste_weight": "Poids des déchets ({{ unit }})"
+    }
+  },
+  "home_hf": {
+    "title": "Résumé des transactions",
+    "modal": {
+      "title": "Historique des transactions",
+      "waste_status": "Statut des déchets",
+      "updated_status": "Date de changement de statut"
+    },
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher une transaction"
+      },
+      "waste_group": {
+        "label": "Groupe de déchets",
+        "placeholder": "Sélectionner un groupe de déchets"
+      },
+      "waste_type": {
+        "label": "Type de déchets",
+        "placeholder": "Sélectionner un type de déchets"
+      },
+      "waste_characteristic": {
+        "label": "Caractéristique de déchets",
+        "placeholder": "Sélectionner une caractéristique de déchets"
+      },
+      "waste_status": {
+        "label": "Statut des déchets",
+        "placeholder": "Sélectionner le statut des déchets"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "waste_group_number": "N° de groupe de déchets",
+      "waste_number": "N° de groupe de déchets",
+      "waste_code": "N° de sac de déchets",
+      "waste_transporter": "Transporteur de déchets",
+      "waste_treatment": "Traitement des déchets",
+      "waste_hierarchy": "Type/Groupe/Caractéristique de déchets",
+      "waste_source": "Source de déchets",
+      "waste_date": "Date d’entrée",
+      "storage_date_limit": "Stockage maximal (jours)",
+      "last_follow_up": "Dernier suivi",
+      "weight": "Poids ({{ unit }})",
+      "action": "Action"
+    }
+  },
+  "home_tp": {
+    "filter": {
+      "date_range": {
+        "label": "Plage de dates"
+      },
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher une entité, un n° de groupe de déchets, un agent de transport ou un n° d’immatriculation"
+      },
+      "healthcare_facility": {
+        "label": "Nom de l’établissement de santé",
+        "placeholder": "Sélectionner l’établissement de santé"
+      }
+    },
+    "transport_tab": {
+      "column": {
+        "entity_name": "Nom de l’entité",
+        "waste_group_number": "N° de groupe de déchets",
+        "waste_weight": "Poids des déchets ({{ unit }})",
+        "transport_officer": "Agent de transport",
+        "treatment_operator": "Opérateur de traitement",
+        "vehicle_number": "N° d’immatriculation",
+        "handover_time_to_transport": "Heure de remise : {{ handover }}",
+        "action": "Action"
+      }
+    },
+    "recyle_tab": {
+      "column": {
+        "entity_name": "Nom de l’entité",
+        "waste_group_number": "N° de groupe de déchets",
+        "waste_weight": "Poids des déchets ({{ unit }})",
+        "transport_officer": "Agent de transport",
+        "vehicle_number": "N° d’immatriculation",
+        "manifest_number": "N° de bordereau",
+        "handover_time_to_transport": "Heure de remise : {{ handover }}",
+        "on_site_recyler": "Recycleur sur site",
+        "handover_time_to_recyle": "Heure de remise au recycleur",
+        "action": "Action"
+      }
+    },
+    "tab": {
+      "transport": "Transport",
+      "recycle": "Recyclage",
+      "landfill": "Opérateur d’enfouissement",
+      "treatment": "Opérateur de traitement",
+      "government": "Service public",
+      "waste_bank": "Banque de déchets",
+      "specialized": "Spécialisé"
+    }
+  }
+}

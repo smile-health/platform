@@ -1,0 +1,72 @@
+{
+  "list": {
+    "list": "Suivi des déchets",
+    "waste_source": "Récapitulatif par source de déchets",
+    "waste_bag": "Récapitulatif par sac de déchets",
+    "waste_characteristic": "Récapitulatif par caractéristique de déchets",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un code de sac de déchets"
+      },
+      "date_range": {
+        "label": "Plage de dates",
+        "placeholder": "Sélectionner une période"
+      },
+      "healthcare_facility_name": {
+        "label": "Nom de l’établissement de santé",
+        "placeholder": "Sélectionner un établissement de santé"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column_waste_source": {
+      "source_type": "Type de source",
+      "waste_source_name": "Nom de la source de déchets",
+      "total_waste_bag": "Total des sacs de déchets",
+      "total_weight_in_kgs": "Poids total ({{ unit }})"
+    },
+    "column_waste_bag": {
+      "waste_bag_code": "Code du sac de déchets",
+      "healthcare_facility": "Établissement de santé",
+      "carrier": "Transporteur",
+      "waste_treatment_facilitator": "Opérateur de traitement",
+      "waste_characteristic": "Type / Groupe / Caractéristique de déchets",
+      "waste_source": "Source de déchets",
+      "waste_in_date": "Date d’entrée",
+      "storage_date_limit": "Stockage maximal (jours)",
+      "status": "Statut",
+      "weight_kg": "Poids ({{ unit }})",
+      "healthcare_facility_operator": "Opérateur de l’établissement de santé",
+      "action": "Action"
+    },
+    "column_waste_characteristics": {
+      "healthcare_facility": "Établissement de santé",
+      "waste_characteristic": "Type / Groupe / Caractéristique de déchets",
+      "waste_action": "Suivi",
+      "total_weight": "Poids total ({{ unit }})",
+      "average_weight": "Poids moyen par jour ({{ unit }})",
+      "total_bag": "Nombre de sacs (sacs)",
+      "average_bag": "Nombre moyen de sacs par jour (sacs)"
+    },
+    "emptyDescription": "Sélectionner la période de suivi des déchets"
+  },
+  "modal": {
+    "title": "Historique des transactions",
+    "info": {
+      "transaction_code": "Code de suivi",
+      "healthcare_facility": "Nom de l’établissement de santé",
+      "waste_characteristic": "Caractéristique de déchets"
+    },
+    "column": {
+      "updated_status": "Date de changement de statut",
+      "waste_action": "Action sur les déchets",
+      "waste_status": "Statut des déchets"
+    }
+  },
+  "information": {
+    "title": "Suivi des déchets",
+    "description": "Le suivi des déchets permet de surveiller et d’enregistrer les données des sources de déchets, y compris le nombre total de sacs et le poids total des déchets."
+  }
+}

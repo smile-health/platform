@@ -1,0 +1,349 @@
+{
+  "list": {
+    "title": "Paramètres des articles",
+    "tab": {
+      "list": "Liste des entités",
+      "create": "Ajouter une entité"
+    },
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un article"
+      },
+      "activity": {
+        "label": "Activité",
+        "placeholder": "Sélectionner une activité"
+      },
+      "hierarchical": {
+        "label": "Hiérarchique"
+      },
+      "material_type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "material_level": {
+        "label": "Niveau d’article",
+        "placeholder": "Sélectionner un niveau d’article",
+        "radio": {
+          "all": "Tous",
+          "active_substance": "Modèle de produit",
+          "trademark": "Variante de produit",
+          "non_hierarchy": "Non hiérarchique"
+        }
+      },
+      "program": {
+        "label": "Programme",
+        "placeholder": "Sélectionner un programme"
+      },
+      "without_program": "Aucun programme",
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "material_name": "Nom de l’article",
+      "material_type": "Type d’article",
+      "material_subtype": "Sous-type d’article",
+      "updated_by": "Mis à jour par",
+      "managed_by_batch": "Géré par lot ?",
+      "activity_name": "Nom de l’activité",
+      "min_temperature": "Température min.",
+      "max_temperature": "Température max.",
+      "action": "Action",
+      "material_level": {
+        "label": "Niveau d’article",
+        "kfa_93": "Variante de produit",
+        "kfa_92": "Modèle de produit",
+        "non_hierarchy": "Non hiérarchique"
+      }
+    },
+    "options": {
+      "tag": "Sélectionner une étiquette",
+      "type": "Sélectionner un type"
+    },
+    "action": {
+      "activate": {
+        "title": "Activer"
+      },
+      "deactivate": {
+        "title": "Désactiver"
+      }
+    },
+    "button": {
+      "add": "Ajouter un article"
+    }
+  },
+  "title": {
+    "material": "Article",
+    "list": "Liste des articles",
+    "create": "Ajouter un article",
+    "edit": "Modifier l’article"
+  },
+  "detail": {
+    "title": "Détails de l’article",
+    "active_substance": "Modèle de produit",
+    "active_substance_and_strength": "Modèle de produit",
+    "trademark": "Variante de produit",
+    "packaging": "Emballage",
+    "name": "Nom de l’article",
+    "level": "Niveau d’article",
+    "description": "Description",
+    "code": "Code de l’article",
+    "kfa_92_code": "Code du modèle de produit",
+    "kfa_93_code": "Code de la variante de produit",
+    "unit": {
+      "consumption": "Unité de consommation",
+      "distribution": "Unité de distribution",
+      "distribution_pieces": "Nombre d’unités de consommation par unité de distribution"
+    },
+    "retail": {
+      "price_min": "Prix de détail minimum",
+      "price_max": "Prix de détail maximum",
+      "validation": {
+        "max_greater_min": "Le prix de détail max. ne peut pas être inférieur au prix de détail min.",
+        "min_greater_max": "Le prix de détail min. ne peut pas être supérieur au prix de détail max."
+      }
+    },
+    "temperature": {
+      "sensitive": "Sensible à la température",
+      "min": "Température min.",
+      "max": "Température max.",
+      "validation": {
+        "max_greater_min": "La température max. ne peut pas être inférieure à la température min.",
+        "min_greater_max": "La température min. ne peut pas être supérieure à la température max."
+      }
+    },
+    "batch": "Géré par lot",
+    "manufacture": "Fabricant",
+    "manufactured": "Fabriqué par",
+    "activity": "Activité",
+    "material": {
+      "type": "Type d’article",
+      "subtype": "Sous-type d’article",
+      "companion": "Article associé",
+      "vaccine": "Article vaccinal",
+      "sequence": "Séquence requise"
+    },
+    "patient": "Patient",
+    "stock": {
+      "adjust": "Ajout/retrait de stock possible",
+      "entity": "Entités pour l’ajout/retrait de stock",
+      "role": "Rôles pour l’ajout/retrait de stock"
+    },
+    "so_required": "Obligatoire pour l’inventaire physique"
+  },
+  "action": {
+    "activate": {
+      "button": "Activer",
+      "confirmation": "Voulez-vous vraiment activer ce produit ?"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "confirmation": "Voulez-vous vraiment désactiver ce produit ?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Modèle de produit",
+    "trademark": "Variante de produit",
+    "non_hierarchy": "Non hiérarchique"
+  },
+  "form": {
+    "title": "Infos article",
+    "global_info": "Informations générales",
+    "material_name": {
+      "label": "Nom de l’article",
+      "placeholder": "Nom de l’article",
+      "validation": {
+        "required": "Le nom de l’article est obligatoire"
+      }
+    },
+    "hierarchical": {
+      "label": "Méthode de classification",
+      "placeholder": "Méthode de classification",
+      "option": {
+        "yes": "KFA",
+        "no": "Sans classification"
+      },
+      "validation": {
+        "required": "La méthode de classification est obligatoire"
+      }
+    },
+    "material_level": {
+      "label": "Niveau d’article",
+      "placeholder": "Niveau d’article",
+      "validation": {
+        "required": "Le niveau d’article est obligatoire"
+      },
+      "radio": {
+        "active_substance": "Modèle de produit",
+        "trademark": "Variante de produit"
+      }
+    },
+    "material_active_substance": {
+      "label": "Modèle de produit de l’article",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "Le modèle de produit de l’article est obligatoire"
+      }
+    },
+    "kfa_93_code": {
+      "label": "Code de la variante de produit",
+      "placeholder": "Exemple : 93766587",
+      "validation": {
+        "required": "Le code de la variante de produit est obligatoire"
+      }
+    },
+    "kfa_92_code": {
+      "label": "Code du modèle de produit",
+      "placeholder": "Exemple : 92766587",
+      "validation": {
+        "required": "Le code du modèle de produit est obligatoire"
+      }
+    },
+    "material_code": {
+      "label": "Code de l’article",
+      "placeholder": "Exemple : 123ABC",
+      "validation": {
+        "required": "Le code de l’article est obligatoire"
+      }
+    },
+    "unit_of_consumption": {
+      "label": "Unité de consommation",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "L’unité de consommation est obligatoire"
+      }
+    },
+    "unit_of_distribution": {
+      "label": "Unité de distribution",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "L’unité de distribution est obligatoire"
+      }
+    },
+    "number_of_unit_consumption_per_unit_distribution": {
+      "label": "Nombre d’unités de consommation par unité de distribution",
+      "placeholder": "Exemple : 1",
+      "validation": {
+        "required": "Le nombre d’unités de consommation par unité de distribution est obligatoire"
+      }
+    },
+    "minimum_retail_price": {
+      "label": "Prix de détail minimum",
+      "placeholder": "Exemple : 1000",
+      "validation": {
+        "required": "Le prix de détail minimum est obligatoire"
+      }
+    },
+    "maximum_retail_price": {
+      "label": "Prix de détail maximum",
+      "placeholder": "Exemple : 5000",
+      "validation": {
+        "required": "Le prix de détail maximum est obligatoire"
+      }
+    },
+    "temperature_sensitive": {
+      "label": "Sensible à la température",
+      "placeholder": "Sensible à la température",
+      "validation": {
+        "required": "La sensibilité à la température est obligatoire"
+      }
+    },
+    "minimum_temperature": {
+      "label": "Température min.",
+      "placeholder": "Exemple : 5",
+      "validation": {
+        "numeric": "La température min. doit être un nombre"
+      }
+    },
+    "maximum_temperature": {
+      "label": "Température max.",
+      "placeholder": "Exemple : 15",
+      "validation": {
+        "numeric": "La température max. doit être un nombre",
+        "diff": "La température max. doit être supérieure à la température min."
+      }
+    },
+    "material_type": {
+      "label": "Type d’article",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "Le type d’article est obligatoire"
+      }
+    },
+    "material_subtype": {
+      "label": "Sous-type d’article",
+      "placeholder": "Sélectionner un sous-type d’article"
+    },
+    "managed_by_batch": {
+      "label": "Géré par lot ?",
+      "placeholder": "Géré par lot"
+    },
+    "description": {
+      "label": "Description",
+      "placeholder": "Description",
+      "validation": {
+        "required": "La description de l’article est obligatoire"
+      }
+    },
+    "manufacture": {
+      "label": "Fabriqué par",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "Le fabricant est obligatoire"
+      }
+    },
+    "activity": {
+      "label": "Activité",
+      "description": "Les activités qui nécessitent des données de patient afficheront l’option « Séquence »",
+      "placeholder": "Rechercher une activité",
+      "is_sequence": "Séquence",
+      "requires_patient_data": "Données de patient requises",
+      "validation": {
+        "required": "L’activité est obligatoire"
+      },
+      "error": {
+        "not_found": "Activité introuvable"
+      }
+    },
+    "companion_material": {
+      "label": "Article associé",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "L’article associé est obligatoire"
+      }
+    },
+    "add_remove_stock": {
+      "label": "Ajout/retrait de stock",
+      "validation": {
+        "required": "L’option d’ajout/retrait de stock est obligatoire"
+      }
+    },
+    "entity_type": {
+      "label": "Type d’entité",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "Le type d’entité est obligatoire"
+      }
+    },
+    "role": {
+      "label": "Sélectionner un rôle",
+      "placeholder": "Saisir pour rechercher",
+      "validation": {
+        "required": "Le rôle est obligatoire"
+      }
+    },
+    "so_required": {
+      "label": "Obligatoire pour l’inventaire physique"
+    }
+  },
+  "scroll_list": {
+    "title": "Article",
+    "description": "Veuillez d’abord sélectionner l’entité et le type de transaction",
+    "column": {
+      "material_name": "Nom de l’article",
+      "available_stock": "Stock disponible",
+      "current_stock": "Stock actuel"
+    }
+  }
+}

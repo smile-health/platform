@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "Lieu de traitement",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un nom de lieu"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "location_name": "Nom du lieu",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "address": "Adresse",
+      "province": "Province",
+      "city": "Ville",
+      "action": "Action"
+    },
+    "button": {
+      "add": "Ajouter un lieu",
+      "distance_limit": "Définir la distance limite"
+    }
+  },
+  "title": {
+    "create": "Créer un lieu de traitement",
+    "edit": "Modifier le lieu de traitement"
+  },
+  "form": {
+    "location_name": {
+      "label": "Nom du lieu",
+      "placeholder": "Saisir le nom du lieu"
+    },
+    "latitude": {
+      "label": "Latitude",
+      "placeholder": "Saisir la latitude"
+    },
+    "longitude": {
+      "label": "Longitude",
+      "placeholder": "Saisir la longitude"
+    },
+    "address": {
+      "label": "Adresse",
+      "placeholder": "Saisir l’adresse"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "city": {
+      "label": "Ville",
+      "placeholder": "Sélectionner la ville"
+    },
+    "distance_limit": {
+      "label": "Distance limite",
+      "placeholder": "Saisir la distance limite (en mètres)"
+    }
+  },
+  "information": {
+    "title": "Lieu de traitement",
+    "description": "Les lieux de traitement permettent de suivre et de gérer les données de gestion des déchets, y compris le statut des partenariats."
+  }
+}

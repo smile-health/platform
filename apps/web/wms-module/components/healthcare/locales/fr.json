@@ -1,0 +1,165 @@
+{
+  "list": {
+    "list": "Gestion des équipements de santé",
+    "tab": {
+      "list": "Liste des entités",
+      "create": "Ajouter une entité"
+    },
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un modèle"
+      },
+      "healthcare_facility": {
+        "label": "Établissement de santé",
+        "placeholder": "Sélectionner un établissement de santé"
+      },
+      "asset_type": {
+        "label": "Type d’équipement",
+        "placeholder": "Sélectionner un type d’équipement"
+      },
+      "manufacture": {
+        "label": "Fabricant",
+        "placeholder": "Sélectionner le fabricant"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "healthcare_facility": "Établissement de santé",
+      "asset_type": "Type d’équipement",
+      "manufacture": "Fabricant",
+      "model": "Modèle",
+      "asset_id": "ID de l’équipement",
+      "sync_status": "Synchronisation",
+      "last_maintenance": "Dernière maintenance",
+      "last_calibration": "Dernier étalonnage",
+      "asset_status": "Statut",
+      "year_production": "Année de production",
+      "warranty_start": "Date de début de garantie",
+      "warranty_end": "Date de fin de garantie",
+      "action": "Action"
+    },
+    "column_maintenance": {
+      "operator_name": "Nom de l’opérateur",
+      "maintenance_date": "Date de maintenance"
+    },
+    "column_calibration": {
+      "operator_name": "Nom de l’opérateur",
+      "calibration_start_date": "Date de début de l’étalonnage",
+      "calibration_end_date": "Date de fin de l’étalonnage"
+    },
+    "button": {
+      "add": "Ajouter un équipement de santé"
+    }
+  },
+  "title": {
+    "healthcare": "Équipement de santé",
+    "list": "Liste des équipements de santé",
+    "create": "Créer un équipement de santé",
+    "edit": "Modifier l’équipement de santé"
+  },
+  "title_asset_activity": {
+    "maintenance": "Activité de maintenance",
+    "calibration": "Activité d’étalonnage"
+  },
+  "action": {
+    "activate": {
+      "button": "Activer",
+      "confirmation": "Voulez-vous vraiment activer ce produit ?"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "confirmation": "Voulez-vous vraiment désactiver ce produit ?"
+    }
+  },
+  "button": {
+    "add_maintenance": "Ajouter une maintenance",
+    "add_calibration": "Ajouter un étalonnage"
+  },
+  "form": {
+    "healthcare_facility": {
+      "label": "Établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé",
+      "validation": {
+        "required": "L’établissement de santé est obligatoire"
+      }
+    },
+    "asset_type": {
+      "label": "Type d’équipement",
+      "placeholder": "Sélectionner un type d’équipement",
+      "validation": {
+        "required": "Le type d’équipement est obligatoire"
+      }
+    },
+    "manufacture": {
+      "label": "Fabricant",
+      "placeholder": "Sélectionner le fabricant",
+      "validation": {
+        "required": "Le fabricant est obligatoire"
+      }
+    },
+    "model": {
+      "label": "Modèle",
+      "placeholder": "Sélectionner un modèle",
+      "validation": {
+        "required": "Le modèle est obligatoire"
+      }
+    },
+    "asset_id": {
+      "label": "ID de l’équipement",
+      "placeholder": "Saisir l’ID de l’équipement"
+    },
+    "asset_status": {
+      "label": "Statut de l’équipement",
+      "placeholder": "Saisir le statut de l’équipement"
+    },
+    "sync": {
+      "label": "Synchronisation"
+    },
+    "year_production": {
+      "label": "Année de production",
+      "placeholder": "Saisir l’année de production (exemple : 2024)"
+    },
+    "warranty_start": {
+      "label": "Date de début de garantie",
+      "placeholder": "Saisir la date de début de la garantie"
+    },
+    "warranty_end": {
+      "label": "Date de fin de garantie",
+      "placeholder": "Saisir la date de fin de la garantie"
+    }
+  },
+  "form_asset_activity": {
+    "operator_name": {
+      "label": "Nom de l’opérateur",
+      "placeholder": "Saisir le nom de l’opérateur"
+    },
+    "calibration_start_date": {
+      "label": "Date de début de l’étalonnage",
+      "placeholder": "Sélectionner une date"
+    },
+    "calibration_end_date": {
+      "label": "Date de fin de l’étalonnage",
+      "placeholder": "Sélectionner une date"
+    },
+    "maintenance_date": {
+      "label": "Date de maintenance",
+      "placeholder": "Sélectionner une date"
+    }
+  },
+  "detail": {
+    "title": "À propos de l’équipement de santé",
+    "calibration_act": "Activité d’étalonnage",
+    "maintenance_act": "Activité de maintenance"
+  },
+  "asset_status": {
+    "OPERATIONAL": "Fonctionnel",
+    "UNDER_MAINTAINENCE": "En réparation",
+    "OUT_OF_SERVICE": "Endommagé",
+    "IDLE": "En veille",
+    "NEED_REPAIR": "À réparer",
+    "RETIRED": "Mis au rebut"
+  }
+}

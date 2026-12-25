@@ -20,6 +20,7 @@ describe('defaultPickerLocale', () => {
     expect(defaultPickerLocale('ru')).toBe('ru')
     expect(defaultPickerLocale('zh-CN')).toBe('zh-CN')
     expect(defaultPickerLocale('ja-JP')).toBe('ja-JP')
+    expect(defaultPickerLocale('fr-FR')).toBe('fr-FR')
     expect(defaultPickerLocale('sw-KE')).toBe('sw-KE')
     expect(defaultPickerLocale('xx')).toBe('en-UK')
     expect(defaultPickerLocale('ar-SA')).toBe('ar-SA')
@@ -37,6 +38,7 @@ describe('dashboardIntlLocale', () => {
     expect(dashboardIntlLocale('ru')).toBe('ru')
     expect(dashboardIntlLocale('zh')).toBe('zh')
     expect(dashboardIntlLocale('ja')).toBe('ja')
+    expect(dashboardIntlLocale('fr')).toBe('fr')
     expect(dashboardIntlLocale('sw')).toBe('sw')
     expect(dashboardIntlLocale('xx')).toBe('en-US')
     expect(dashboardIntlLocale(undefined)).toBe('en-US')
@@ -45,7 +47,7 @@ describe('dashboardIntlLocale', () => {
 
 describe('isLanguageCode', () => {
   it('only accepts languages shown in the language menu', () => {
-    expect(['id', 'en', 'ar', 'ru', 'zh', 'ja', 'sw'].every(isLanguageCode)).toBe(true)
+    expect(['id', 'en', 'ar', 'ru', 'zh', 'ja', 'fr', 'sw'].every(isLanguageCode)).toBe(true)
     expect(isLanguageCode('xx')).toBe(false)
     expect(isLanguageCode(null)).toBe(false)
   })

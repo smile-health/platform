@@ -1,0 +1,91 @@
+{
+  "title": "Liste des tâches",
+  "add": "Ajouter une tâche",
+  "list": {
+    "columns": {
+      "task_id": "ID de la tâche",
+      "material_name": "Nom de l’article",
+      "activity": "Activité",
+      "national_ip": "Indice d’utilisation national",
+      "monthly_distribution": "Distribution mensuelle",
+      "group_target": "Groupe cible",
+      "number_of_doses": "Nombre de doses",
+      "target_coverage": "Couverture cible"
+    },
+    "all_province": "Toutes les provinces",
+    "all_month": "Tous les mois"
+  },
+  "import": {
+    "description": "Téléverser un fichier .xls ou .xlsx (max. 10 Mo)",
+    "success": "La tâche a été importée",
+    "error": "Impossible d’importer la tâche"
+  },
+  "delete": {
+    "description": "Voulez-vous vraiment supprimer cette tâche ?",
+    "success": "La tâche a été supprimée",
+    "error": "Impossible de supprimer la tâche"
+  },
+  "create": {
+    "success": "La tâche a été ajoutée",
+    "error": "Impossible d’ajouter la tâche"
+  },
+  "edit": {
+    "title": "Modifier la tâche",
+    "success": "La tâche a été modifiée",
+    "error": "Impossible de modifier la tâche"
+  },
+  "coverage": {
+    "title": "Détails de la couverture",
+    "province": {
+      "list": "Liste des provinces",
+      "placeholder": "Rechercher une province",
+      "name": "Nom de la province"
+    }
+  },
+  "form": {
+    "material_util_index": "Indice d’utilisation de l’article",
+    "amount_of_giving": {
+      "title": "Nombre d’administrations",
+      "add": "Ajouter un nombre d’administrations",
+      "edit": "Modifier le nombre d’administrations",
+      "invalid": "Le nombre d’administrations doit être au moins égal à 1",
+      "confirmation": {
+        "cancel": {
+          "title": "Voulez-vous vraiment annuler ce nombre d’administrations ?",
+          "description": "Le nombre d’administrations ne sera pas enregistré"
+        }
+      }
+    },
+    "national_ip": {
+      "label": "Indice d’utilisation national",
+      "placeholder": "Exemple : 1.00",
+      "invalid": "L’indice d’utilisation national doit être un nombre décimal avec 3 décimales au maximum",
+      "should_not_exceed_sku": "L’indice d’utilisation national ne doit pas dépasser le SKU",
+      "not_negative": "L’indice d’utilisation national ne doit pas être négatif"
+    },
+    "monthly_distribution": {
+      "invalid": "La distribution mensuelle doit être au moins égale à 1"
+    },
+    "select_all_month": "Sélectionner tous les mois",
+    "group_target": {
+      "add": "Ajouter un groupe cible",
+      "placeholder": "Sélectionner un groupe cible",
+      "edit": "Modifier le groupe cible"
+    },
+    "number_of_doses": {
+      "placeholder": "Saisir le nombre de doses",
+      "edit": "Modifier le nombre de doses"
+    },
+    "coverage": {
+      "label": "Couverture",
+      "update": "Modifier la couverture",
+      "add": "Ajouter une couverture",
+      "edit": "Modifier la couverture",
+      "placeholder": "Saisir la quantité",
+      "saved": "Provinces enregistrées : {{coverage}} sur {{total}}",
+      "target": {
+        "invalid": "Saisir un pourcentage de 1 à 100"
+      }
+    }
+  }
+}

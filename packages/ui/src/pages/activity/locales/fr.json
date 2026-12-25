@@ -1,0 +1,56 @@
+{
+  "title": {
+    "activity": "Activité",
+    "settings": "Paramètres des activités",
+    "list": "Liste des activités",
+    "create": "Ajouter une activité",
+    "edit": "Modifier l’activité",
+    "information": "Détails de l’activité",
+    "search": "Rechercher une activité"
+  },
+  "column": {
+    "name": "Nom de l’activité",
+    "activity_process": "Processus de l’activité",
+    "protocol": "Protocole"
+  },
+  "action": {
+    "delete": {
+      "button": "Supprimer l’activité",
+      "confirmation": "Voulez-vous vraiment supprimer cette activité ?",
+      "description": "Un élément supprimé ne peut pas être récupéré"
+    },
+    "status": {
+      "confirmation": [
+        "Voulez-vous vraiment activer cette activité ?",
+        "Voulez-vous vraiment désactiver cette activité ?"
+      ],
+      "description": "Vous ne pourrez plus utiliser cette activité pour les transactions ou l’inventaire",
+      "success": {
+        "activate": "L’activité a été activée",
+        "deactivate": "L’activité a été désactivée"
+      }
+    }
+  },
+  "form": {
+    "name": {
+      "label": "Nom de l’activité",
+      "placeholder": "Nom de l’activité",
+      "validation": {
+        "required": "Le nom de l’activité est obligatoire"
+      }
+    },
+    "process": {
+      "label": "Processus de l’activité",
+      "validation": {
+        "required": "Le processus de l’activité est obligatoire"
+      }
+    },
+    "protocol": {
+      "label": "Protocole",
+      "placeholder": "Sélectionner un protocole"
+    },
+    "is_final_distribution": {
+      "label": "Distribution finale"
+    }
+  }
+}

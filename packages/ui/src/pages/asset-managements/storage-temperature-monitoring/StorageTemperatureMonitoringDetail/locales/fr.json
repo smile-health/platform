@@ -1,0 +1,156 @@
+{
+  "page": {
+    "title": "Détails de la température du CCE",
+    "title_warehouse": "Détails de la température de l’entrepôt"
+  },
+  "section": {
+    "device_info": {
+      "title": "Informations sur l’appareil"
+    },
+    "operational_details": {
+      "title": "Détails opérationnels"
+    },
+    "entity": {
+      "title": "Entité"
+    },
+    "budget": {
+      "title": "Budget"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "Relation entre équipement opérationnel et dispositif de surveillance"
+    }
+  },
+  "button": {
+    "more_details": "Plus de détails",
+    "change_status": "Modifier l’état opérationnel"
+  },
+  "modal": {
+    "change_status": {
+      "title": "Modifier l’état opérationnel",
+      "fields": {
+        "operational_status": {
+          "label": "État opérationnel",
+          "placeholder": "Sélectionner l’état opérationnel"
+        }
+      },
+      "button": {
+        "cancel": "Annuler",
+        "save": "Modifier"
+      }
+    },
+    "change_threshold": {
+      "title": "Avertissement",
+      "description": "Voulez-vous vraiment modifier ce seuil de température ?",
+      "warning": "La modification du seuil de température aura une incidence sur les calculs du tableau de bord de projection de la capacité",
+      "button": {
+        "cancel": "Annuler",
+        "yes": "Oui, confirmer"
+      }
+    }
+  },
+  "message": {
+    "storage_temperature_monitoring": "surveillance de la température de stockage",
+    "temperature_threshold": "seuil de température"
+  },
+  "data": {
+    "asset_type": "Type d’équipement",
+    "budget_source": "Source de financement",
+    "budget_year": "Exercice budgétaire",
+    "temperature_threshold": {
+      "label": "Seuil de température",
+      "minimum": "Min.",
+      "maximum": "Max.",
+      "button": {
+        "change_threshold": "Modifier le seuil de température",
+        "cancel": "Annuler",
+        "save": "Enregistrer les modifications"
+      }
+    },
+    "humidity_threshold": {
+      "label": "Seuil d’humidité",
+      "minimum": "Min.",
+      "maximum": "Max."
+    },
+    "operational_status": "État opérationnel",
+    "contact_person": "Responsable {{ number }}",
+    "production_year": "Année de production"
+  },
+  "relation_table": {
+    "title_cce": "Température de l’équipement",
+    "title_warehouse": "Température et humidité de l’équipement",
+    "columns": {
+      "description": {
+        "label": "Description"
+      },
+      "sensor": {
+        "label": "Capteur"
+      },
+      "asset_temperature": {
+        "label": "Température",
+        "label_warehouse": "Température et humidité",
+        "temperature": "Température",
+        "humidity": "Humidité",
+        "description": "Description"
+      },
+      "connection_and_power": {
+        "label": "Statut de l’appareil",
+        "connection_status": {
+          "online": "En ligne",
+          "offline": "Hors ligne"
+        },
+        "power_status": {
+          "connected": "Connecté",
+          "disconnected": "Déconnecté",
+          "on": "Sous tension",
+          "off": "Hors tension"
+        }
+      }
+    }
+  },
+  "logger_activity": {
+    "title": "Activité de l’enregistreur de température",
+    "tabs": {
+      "temperature": "Surveillance de la température",
+      "humidity": "Surveillance de l’humidité"
+    },
+    "export": {
+      "title": "Activité de l’enregistreur ({{ type }}) - {{ device_information }}",
+      "type": {
+        "temperature": "Température",
+        "humidity": "Humidité"
+      }
+    },
+    "chart": {
+      "temperature": "Température",
+      "humidity": "Humidité",
+      "threshold": "Seuil : {{ type }} ({{ metric }})",
+      "lower_threshold": "Seuil inférieur ({{ metric }})",
+      "upper_threshold": "Seuil supérieur ({{ metric }})"
+    },
+    "filters": {
+      "logger": {
+        "label": "Enregistreur",
+        "placeholder": "Sélectionner l’enregistreur"
+      },
+      "date_range": {
+        "label": "Période",
+        "placeholder": "Sélectionner la plage de dates"
+      }
+    },
+    "button": {
+      "search": "Rechercher",
+      "export": "Exporter"
+    },
+    "activity_table": {
+      "columns": {
+        "date": "Date",
+        "temperature": "Température (°C)",
+        "humidity": "Humidité (%)",
+        "cold_chain_status": "Statut de l’équipement de la chaîne du froid",
+        "room_status": "Statut de la salle",
+        "temperature_threshold": "Seuil de température",
+        "humidity_threshold": "Seuil d’humidité"
+      }
+    }
+  }
+}

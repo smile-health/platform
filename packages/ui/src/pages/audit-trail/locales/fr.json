@@ -1,0 +1,132 @@
+{
+  "title": {
+    "index": "Piste d’audit"
+  },
+  "tab": {
+    "smile": "SMILE",
+    "wms": "WMS"
+  },
+  "column": {
+    "created_at": "Horodatage",
+    "actor": "Auteur",
+    "module": "Module",
+    "action": "Action",
+    "description": "Description",
+    "wms_waste_bag": "ID du sac de déchets",
+    "wms_status": "Statut",
+    "wms_source": "Source",
+    "service": "Service",
+    "detail": "Détails"
+  },
+  "form": {
+    "module": {
+      "label": "Module",
+      "placeholder": "Sélectionner le module"
+    },
+    "actor": {
+      "label": "Auteur",
+      "placeholder": "Rechercher un auteur"
+    },
+    "program": {
+      "label": "Programme",
+      "placeholder": "Sélectionner un programme"
+    },
+    "date_range": {
+      "label": "Date"
+    },
+    "wms_search": {
+      "placeholder": "Rechercher l’ID du sac de déchets"
+    },
+    "service": {
+      "label": "Service",
+      "placeholder": "Sélectionner le service"
+    },
+    "action": {
+      "label": "Action",
+      "placeholder": "Sélectionner l’action"
+    }
+  },
+  "empty_state": {
+    "title": "Aucun journal d’audit"
+  },
+  "action": {
+    "view_detail": "Voir les détails"
+  },
+  "detail": {
+    "title": "Détails du journal d’audit",
+    "metadata": "Métadonnées",
+    "no_metadata": "Aucune métadonnée enregistrée",
+    "ip": "Adresse IP",
+    "role": "Rôle",
+    "changes": "Résumé des modifications",
+    "entity_id": "ID de l’enregistrement"
+  },
+  "retention": {
+    "title": "Conservation des journaux",
+    "description": "Les journaux d’audit antérieurs à ce nombre de jours sont supprimés automatiquement.",
+    "label": "Conservation (jours)",
+    "hint": "Entre 1 et 90 jours",
+    "save": "Enregistrer",
+    "success": "Le paramètre de conservation a été enregistré",
+    "error": "Impossible d’enregistrer le paramètre de conservation",
+    "invalid": "Veuillez saisir un nombre entier compris entre 1 et 90"
+  },
+  "description": {
+    "create": "Création : {{module}}",
+    "create_labeled": "Création : {{module}} « {{label}} »",
+    "update": "Modification : {{module}}",
+    "update_labeled": "Modification : {{module}} « {{label}} »",
+    "delete": "Suppression : {{module}}",
+    "delete_labeled": "Suppression : {{module}} « {{label}} »",
+    "update_status": "Changement de statut : {{module}}",
+    "update_status_labeled": "Changement de statut : {{module}} « {{label}} »",
+    "activate": "Activation ou désactivation : {{module}}",
+    "activate_labeled": "Activation ou désactivation : {{module}} « {{label}} »",
+    "login": "Connexion",
+    "login_labeled": "Connexion",
+    "logout": "Déconnexion",
+    "logout_labeled": "Déconnexion",
+    "export": "Export de données : {{module}}",
+    "export_labeled": "Export de données : {{module}}",
+    "refresh": "Actualisation : {{module}}",
+    "refresh_labeled": "Actualisation : {{module}} « {{label}} »",
+    "more": "+{{count}} de plus",
+    "items": "(éléments : {{count}})",
+    "no_changes": "Aucun détail de modification"
+  },
+  "info": {
+    "title": "À propos des données de la piste d’audit",
+    "source_title": "Source des données",
+    "source": [
+      "Toutes les demandes de création, de modification et de suppression réussies sur les modules répertoriés des services SMILE (core, main, auth, interop, WMS), ainsi que les connexions, les déconnexions et les exports de données.",
+      "La valeur « après » correspond aux données envoyées par l’utilisateur.",
+      "La valeur « avant » est lue dans la base de données juste avant la modification, uniquement pour les données de référence de core (utilisateurs, comptes de direction, programmes, articles, entités, fabricants, sources de financement, types/modèles/fournisseurs d’équipements), les suppressions d’articles d’entité et les changements de statut des commandes (allocation, annulation, confirmation, expédition, réception, mise en attente, validation).",
+      "Les mots de passe et les jetons sont masqués ; les données personnelles, comme le téléphone, l’e-mail, l’adresse et les numéros d’identité, sont partiellement masquées.",
+      "Les journaux sont conservés selon le paramètre de conservation ci-dessous, puis supprimés automatiquement."
+    ],
+    "excluded_title": "Non inclus",
+    "excluded": [
+      "La consultation des données (sauf les exports), les demandes échouées et les connexions échouées.",
+      "Les modules absents des options du filtre Module.",
+      "La valeur « avant » pour les nouveaux enregistrements, pour auth, interop et WMS, et pour les modifications dont l’ID est envoyé dans le corps de la demande (p. ex. relations destinataire/fournisseur).",
+      "Les autres tables modifiées par la même demande (p. ex. historiques, relations d’espace de travail, articles enfants) et les données des utilisateurs dans Keycloak.",
+      "Les modifications effectuées directement dans la base de données, par des tâches d’arrière-plan ou par des tâches cron."
+    ],
+    "wms": "Les données de cet onglet proviennent de l’historique des sacs de déchets propre à WMS, et non du journal d’audit de SMILE. Les modifications des paramètres et des données de référence de WMS sont enregistrées dans l’onglet SMILE, sous le service WMS."
+  },
+  "field": {
+    "order_status_id": "Statut de la commande"
+  },
+  "value": {
+    "order_status_id": {
+      "1": "En attente",
+      "2": "Confirmé",
+      "3": "Alloué",
+      "4": "Expédié",
+      "5": "Reçu",
+      "6": "Annulé",
+      "7": "Auto-élimination",
+      "8": "Brouillon"
+    }
+  }
+}

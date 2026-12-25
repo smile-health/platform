@@ -1,0 +1,56 @@
+{
+  "list": {
+    "list": "Véhicule de transport",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un n° d’immatriculation"
+      },
+      "healthcare_partner": {
+        "label": "Établissement de santé partenaire",
+        "placeholder": "Sélectionner un établissement de santé partenaire"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "vehicle_type ": "Type de véhicule",
+      "vehicle_number": "N° d’immatriculation",
+      "capacity": "Capacité (kg)",
+      "healthcare_consumer": "Établissement de santé",
+      "action": "Action"
+    },
+    "button": {
+      "add": "Ajouter un véhicule partenaire"
+    }
+  },
+  "title": {
+    "partnership_vehicle": "Véhicule de transport",
+    "list": "Liste des véhicules de transport",
+    "create": "Créer un véhicule de transport",
+    "edit": "Modifier le véhicule de transport"
+  },
+  "form": {
+    "healthcare_consumer": {
+      "label": "Établissement de santé",
+      "placeholder": "Sélectionner un établissement de santé"
+    },
+    "vehicle_number": {
+      "label": "N° d’immatriculation",
+      "placeholder": "Saisir le n° d’immatriculation",
+      "validation": {
+        "duplicate": "Ce numéro d’immatriculation existe déjà dans cette entité.",
+        "invalid_format": "Format du numéro d’immatriculation non valide"
+      }
+    },
+    "capacity": {
+      "label": "Capacité (kg)",
+      "placeholder": "Saisir la capacité (kg)"
+    },
+    "vehicle_type": {
+      "label": "Type de véhicule",
+      "placeholder": "Saisir le type de véhicule"
+    }
+  }
+}

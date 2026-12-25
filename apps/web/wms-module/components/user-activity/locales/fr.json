@@ -1,0 +1,99 @@
+{
+  "title": {
+    "page": "Activité des utilisateurs",
+    "tab": {
+      "overview": "Vue d’ensemble",
+      "entity": "Par entité"
+    },
+    "type": {
+      "active": "Actif",
+      "inactive": "Inactif"
+    },
+    "type_processing": {
+      "internal": "Interne",
+      "external": "Externe"
+    }
+  },
+  "export": "Exporter en {{type}}",
+  "empty": "Aucune donnée à afficher",
+  "percentage": "{b} : {d} % ({c} sur {{total}} entités)",
+  "form": {
+    "period": {
+      "label": "Période",
+      "placeholder": "Sélectionner le mois et l’année"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    }
+  },
+  "information": {
+    "title": "Rapport d’activité des utilisateurs",
+    "close": "Fermer",
+    "description": "L’activité des utilisateurs présente un rapport sur le niveau d’activité des entités en matière de pesée des déchets au cours d’un mois donné. Le jaune signale une pesée manuelle.",
+    "item": {
+      "chart": {
+        "title": "Données du diagramme circulaire",
+        "description": "L’activité est mesurée à partir des transactions de sortie de l’article sélectionné dans le filtre. Une entité qui effectue au moins une transaction de sortie au cours du mois est comptée comme active. La partie verte du diagramme représente les entités actives et la partie rouge les entités inactives."
+      },
+      "table": {
+        "title": "Tableau de données",
+        "description": [
+          "Chaque ligne représente une entité qui possède l’article sélectionné dans le filtre.",
+          "Chaque colonne du mois correspond à une date de ce mois, et la valeur affichée est le nombre de transactions de sortie de ce jour.",
+          "Le total des jours actifs est le nombre de jours avec au moins une transaction de sortie.",
+          "Le total des jours inactifs est le nombre de jours sans transaction de sortie.",
+          "La fréquence totale est le nombre cumulé de transactions de sortie au cours du mois.",
+          "La fréquence moyenne est la fréquence totale divisée par le nombre de jours actifs. Elle indique le nombre moyen de transactions par jour actif."
+        ]
+      }
+    }
+  },
+  "column": {
+    "no": "N°",
+    "healthcare_facility": "Établissement de santé",
+    "province": "Province",
+    "regency": "District/Ville",
+    "active": "Total de jours actifs",
+    "inactive": "Total de jours inactifs",
+    "manual_scale": "Nombre de jours de pesée manuelle",
+    "frequency": {
+      "total": "Fréquence totale",
+      "average": "Fréquence moyenne"
+    }
+  },
+  "filter": {
+    "waste_type": {
+      "label": "Type de déchets",
+      "placeholder": "Sélectionner un type de déchets"
+    },
+    "waste_group": {
+      "label": "Groupe de déchets",
+      "placeholder": "Sélectionner un groupe de déchets"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "type_processing": {
+      "label": "Type de traitement",
+      "placeholder": "Sélectionner le type de traitement"
+    }
+  },
+  "tag": {
+    "hospital": "Hôpital",
+    "clinic": "Clinique",
+    "health_center": "Centre de santé (Puskesmas)",
+    "health_post": "Poste de santé communautaire (Posyandu)",
+    "pharmacy": "Pharmacie",
+    "laboratory": "Laboratoire"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "list": {
+    "list": "Partenariat",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un numéro de contrat"
+      },
+      "company_name": {
+        "label": "Nom de l’entreprise",
+        "placeholder": "Sélectionner une entreprise"
+      },
+      "waste_characteristic": {
+        "label": "Caractéristique",
+        "placeholder": "Sélectionner une caractéristique"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "partnership_type": "Type de partenariat",
+      "company_name": "Nom de l’entreprise",
+      "entitas_name": "Nom de l’entité",
+      "entity_name": "Nom de l’entité",
+      "contract_date": "Date du contrat",
+      "contract_start_date": "Date de début du contrat",
+      "contract_end_date": "Date de fin du contrat",
+      "contract_id": "Numéro de contrat",
+      "partnership_status": "Statut du partenariat",
+      "pic_name": "Nom du responsable",
+      "phone_number": "Numéro de téléphone",
+      "position": "Fonction",
+      "price_kg": "Prix/kg",
+      "province": "Province",
+      "city": "District/Ville",
+      "address": "Adresse",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "waste_type": "Type de déchets",
+      "waste_group": "Groupe de déchets",
+      "waste_characteristic": "Caractéristique de déchets",
+      "last_updated": "Dernière mise à jour",
+      "waste_code": "Code KLHK",
+      "nib": "NIB",
+      "action": "Action"
+    },
+    "column_third_party": {
+      "treatment_company ": "Entreprise de traitement",
+      "landfill_company": "Entreprise d’enfouissement",
+      "recycle_company": "Entreprise de recyclage"
+    },
+    "column_vehicle": {
+      "vehicle_type ": "Type de véhicule",
+      "vehicle_number": "N° d’immatriculation",
+      "capacity": "Capacité (kg)"
+    },
+    "column_operator": {
+      "username ": "Nom d’utilisateur",
+      "name": "Nom",
+      "role": "Rôle",
+      "company_name": "Nom de l’entreprise",
+      "company_type": "Type d’entreprise",
+      "email": "E-mail",
+      "phone": "Téléphone"
+    },
+    "column_classification_partnership": {
+      "waste_characteristics": "Caractéristique de déchets",
+      "waste_code": "Code KLHK",
+      "price": "Prix/kg",
+      "partnership_type": "Type de partenariat",
+      "contract_date": "Date du contrat",
+      "contract_start_date": "Date de début du contrat",
+      "contract_end_date": "Date de fin du contrat",
+      "contract_id": "Numéro de contrat",
+      "partnership_status": "Statut du partenariat"
+    },
+    "button": {
+      "add": "Ajouter un partenariat",
+      "add_specification": "Ajouter une spécification des déchets",
+      "edit_specification": "Modifier la spécification des déchets"
+    }
+  },
+  "title": {
+    "partnership": "Partenariat",
+    "list": "Liste des partenariats",
+    "create": "Créer un partenariat",
+    "edit": "Modifier le partenariat"
+  },
+  "form": {
+    "waste_specification": {
+      "label": "Spécification des déchets",
+      "placeholder": "Sélectionner une spécification des déchets"
+    },
+    "waste_type": {
+      "label": "Type de déchets",
+      "placeholder": "Sélectionner un type de déchets"
+    },
+    "waste_group": {
+      "label": "Groupe de déchets",
+      "placeholder": "Sélectionner un groupe de déchets"
+    },
+    "waste_characteristic": {
+      "label": "Caractéristique de déchets",
+      "placeholder": "Sélectionner une caractéristique"
+    },
+    "partnership_type": {
+      "label": "Type de partenariat",
+      "placeholder": "Sélectionner un type de partenariat"
+    },
+    "waste_category": {
+      "label": "Catégorie de déchets",
+      "placeholder": "Sélectionner une catégorie de déchets"
+    },
+    "company_name": {
+      "label": "Nom de l’entreprise",
+      "placeholder": "Saisir le nom de l’entreprise"
+    },
+    "pic_name": {
+      "label": "Nom du responsable",
+      "placeholder": "Saisir le nom du responsable"
+    },
+    "nib": {
+      "label": "NIB",
+      "placeholder": "NIB"
+    },
+    "phone_number": {
+      "label": "Numéro de téléphone",
+      "placeholder": "Saisir le numéro de téléphone"
+    },
+    "position": {
+      "label": "Fonction",
+      "placeholder": "Saisir la fonction"
+    },
+    "price_kg": {
+      "label": "Prix/kg (Rp)",
+      "placeholder": "Saisir le prix/kg"
+    },
+    "contract_date": {
+      "label": "Date du contrat",
+      "placeholder": "Saisir la date du contrat"
+    },
+    "contract_id": {
+      "label": "Numéro de contrat",
+      "placeholder": "Saisir le numéro de contrat"
+    },
+    "partnership_status": {
+      "label": "Statut du partenariat",
+      "placeholder": "Sélectionner un statut de partenariat"
+    },
+    "help_text_characteristic": "Laissez vide pour sélectionner toutes les caractéristiques de ce groupe"
+  },
+  "detail": {
+    "healthcare_info": "Informations sur le partenariat avec l’établissement de santé",
+    "operator_info": "Informations sur l’opérateur partenaire",
+    "vehicle_info": "Informations sur le véhicule partenaire",
+    "third_party_info": "Informations sur le partenariat avec le tiers",
+    "classification_partnership_info": "Informations sur les caractéristiques"
+  },
+  "status_partnership": {
+    "ACTIVE": "Actif",
+    "SUSPENDED": "Suspendu",
+    "PENDING": "En attente",
+    "TERMINATED": "Résilié",
+    "EXPIRED": "Expiré"
+  },
+  "status_partnership_info": {
+    "ACTIVE": "Le contrat est en cours",
+    "SUSPENDED": "Le contrat est temporairement suspendu",
+    "PENDING": "Le contrat est en attente d’approbation",
+    "TERMINATED": "Le contrat a été résilié ou n’a pas été renouvelé",
+    "EXPIRED": "Le contrat a dépassé sa période de validité"
+  },
+  "provider_type": {
+    "TRANSPORTER": "Transport seul",
+    "TRANSPORTER_TREATMENT": "Transport - Traitement",
+    "TRANSPORTER_LANDFILL": "Transport - Enfouissement",
+    "TRANSPORTER_RECYCLER": "Transport - Recyclage",
+    "SPECIALIZED_TREATMENT_PROVIDER": "Transport - Traitement spécialisé",
+    "TRANSPORTER_GOVERNMENT": "Transporteur local de déchets - Décharge",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Transporteur local de déchets - Banque de déchets"
+  },
+  "information": {
+    "title": "Partenariat",
+    "description": "Les partenariats permettent de suivre et de gérer les données des tiers qui interviennent dans la gestion des déchets"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Population",
+  "import": {
+    "form": {
+      "year": {
+        "label": "Année du plan",
+        "placeholder": "Sélectionner l’année du plan",
+        "error": "L’année de planification est obligatoire"
+      },
+      "file": {
+        "error": "Le fichier est obligatoire"
+      }
+    }
+  },
+  "toast": {
+    "download": {
+      "success": "Le modèle de données de population a été téléchargé"
+    },
+    "import": {
+      "success": "Les données de population ont été importées",
+      "error": "Impossible d’importer les données de population"
+    },
+    "export": {
+      "success": "Les données de population ont été exportées",
+      "error": "Impossible d’exporter les données de population"
+    }
+  },
+  "empty": {
+    "no_filter": {
+      "title": "Aucun filtre sélectionné",
+      "description": "Aucune donnée pour le moment. Veuillez appliquer un filtre pour afficher les données de population."
+    }
+  },
+  "active": {
+    "confirmation": {
+      "description": "Voulez-vous vraiment activer cette population ?",
+      "success": "La population a été activée"
+    }
+  }
+}

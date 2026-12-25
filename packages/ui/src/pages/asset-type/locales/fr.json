@@ -1,0 +1,132 @@
+{
+  "list": {
+    "title": "Type d’équipement",
+    "list": "Paramètres des types d’équipement",
+    "add": "Ajouter un type d’équipement",
+    "status": "Statut du type d’équipement",
+    "tab": {
+      "list": "Liste des types d’équipement",
+      "create": "Ajouter un type d’équipement"
+    },
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher un type d’équipement"
+      },
+      "program": {
+        "label": "Programme",
+        "placeholder": "Sélectionner un programme"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "name": "Nom du type d’équipement",
+      "workspace": "Programme",
+      "update_at": "Mis à jour le",
+      "update_by": "Mis à jour par",
+      "action": "Action"
+    },
+    "import": {
+      "asset_type_cce": "Équipement de la chaîne du froid",
+      "asset_type_warehouse": "Entrepôt"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ajouter un type d’équipement",
+      "detail": "Détails du type d’équipement",
+      "edit": "Modifier le type d’équipement"
+    },
+    "detail": {
+      "header": {
+        "asset_utilization": "Utilisation de l’équipement",
+        "warning": "Modification non autorisée. Ce type d’équipement est déjà lié à un modèle d’équipement.",
+        "detail": "Détails"
+      },
+      "label": {
+        "name": "Nom du type d’équipement",
+        "description": "Description",
+        "last_updated_at": "Dernière mise à jour le",
+        "last_updated_by": "Dernière mise à jour par",
+        "is_cce_equipment": "Équipement de la chaîne du froid (CCE) ?",
+        "is_warehouse": "Entrepôt ?",
+        "temperature_threshold": "Seuil de température",
+        "is_adjustable": "Seuil de température réglable ?",
+        "humidity_threshold": {
+          "label": "Seuil d’humidité",
+          "min_humidity": "Humidité min.",
+          "max_humidity": "Humidité max."
+        }
+      },
+      "placeholder": {
+        "name": "Nom du type d’équipement",
+        "description": "Description",
+        "temp_treshold_min": "ex. : 10",
+        "temp_treshold_max": "ex. : 20"
+      },
+      "validation": {
+        "max_greater_min": "La température maximale doit être supérieure ou égale à la température minimale",
+        "min_greater_max": "La température minimale doit être inférieure ou égale à la température maximale"
+      },
+      "is_warehouse": {
+        "label": "Entrepôt ?",
+        "radio": {
+          "yes": "Oui",
+          "no": "Non"
+        }
+      },
+      "is_cce_equipment": {
+        "label": "Équipement de la chaîne du froid (CCE) ?",
+        "radio": {
+          "yes": "Oui",
+          "no": "Non"
+        }
+      },
+      "temperature_threshold": {
+        "label": "Seuil de température",
+        "warning": "Le seuil de température sélectionné ne peut plus être décoché une fois envoyé",
+        "column": {
+          "min_temperature": "Température min.",
+          "max_temperature": "Température max."
+        }
+      },
+      "humidity_threshold": {
+        "label": "Seuil d’humidité",
+        "warning": "Le seuil d’humidité sélectionné ne peut plus être décoché une fois envoyé",
+        "column": {
+          "min_humidity": "Humidité min.",
+          "max_humidity": "Humidité max."
+        }
+      },
+      "is_adjustable": {
+        "label": "Seuil de température réglable ?",
+        "radio": {
+          "yes": "Oui",
+          "no": "Non"
+        }
+      }
+    },
+    "program": {
+      "title": "Programmes",
+      "without_program": "Aucun programme"
+    }
+  },
+  "detail": {
+    "title": "Détails du type d’équipement"
+  },
+  "action": {
+    "delete": {
+      "button": "Supprimer",
+      "confirmation": "Voulez-vous vraiment supprimer ce type d’équipement ?",
+      "description": "Un élément supprimé ne peut pas être récupéré"
+    },
+    "activate": {
+      "confirmation": "Voulez-vous vraiment activer ce type d’équipement ?"
+    },
+    "deactivate": {
+      "confirmation": "Voulez-vous vraiment désactiver ce type d’équipement ?"
+    }
+  }
+}

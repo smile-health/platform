@@ -11,6 +11,7 @@ const STATUS_TERMS: Record<string, typeof EN_TERMS> = {
   ru: { residue: 'Остаток', landfilled: 'Захоронено', recycled: 'Переработано' },
   zh: { residue: '残余物', landfilled: '已填埋', recycled: '已回收利用' },
   ja: { residue: '残渣', landfilled: '埋立済み', recycled: 'リサイクル済み' },
+  fr: { residue: 'Résidus', landfilled: 'Enfoui', recycled: 'Recyclé' },
   sw: { residue: 'Mabaki', landfilled: 'Imefukiwa', recycled: 'Imerejelezwa' },
 };
 

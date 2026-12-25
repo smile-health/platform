@@ -1,0 +1,150 @@
+{
+  "title": "Créer une distribution",
+  "section": {
+    "detail": "Détails de la commande",
+    "material": "Articles de l’entité {{form}}",
+    "distribution_table": "Tableau de distribution",
+    "batch": "Liste des lots"
+  },
+  "info": {
+    "confirmation": {
+      "reset": "Voulez-vous vraiment supprimer les données saisies ?",
+      "submit": "Voulez-vous vraiment enregistrer ces données ?"
+    },
+    "material": {
+      "empty": "Veuillez d’abord compléter les détails de la commande",
+      "available": "Cochez la case pour sélectionner l’article. L’article sélectionné apparaîtra dans le tableau de distribution ci-dessous"
+    },
+    "empty": {
+      "title": "Aucune donnée disponible",
+      "description": {
+        "material": "Cette liste est vide pour le moment. Veuillez sélectionner des articles.",
+        "stock": "Cette liste est vide pour le moment. Veuillez prélever du stock sur d’autres activités"
+      }
+    },
+    "message": {
+      "new_distribution": "nouvelle distribution"
+    }
+  },
+  "action": {
+    "save": "Enregistrer",
+    "remove": "Retirer",
+    "quantity": {
+      "batch": {
+        "add": "Quantité par lot",
+        "update": "Modifier la quantité par lot"
+      },
+      "non_batch": {
+        "add": "Quantité",
+        "update": "Modifier la quantité"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "Fournisseur",
+      "placeholder": "Sélectionner un fournisseur",
+      "validation": {
+        "required": "Le fournisseur est obligatoire"
+      }
+    },
+    "customer": {
+      "label": "Destinataire",
+      "placeholder": "Sélectionner un destinataire",
+      "validation": {
+        "required": "Le destinataire est obligatoire"
+      }
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité",
+      "info": "Seules les activités encore actives dans cette entité sont affichées",
+      "other": "Prélever du stock sur d’autres activités",
+      "validation": {
+        "required": "L’activité est obligatoire"
+      }
+    },
+    "date": {
+      "label": "Date de besoin",
+      "validation": {
+        "invalid": "La date ne peut pas être antérieure à aujourd’hui"
+      }
+    },
+    "comment": {
+      "label": "Commentaire",
+      "placeholder": "Saisir un commentaire"
+    },
+    "material": {
+      "search": {
+        "placeholder": "Rechercher un article"
+      },
+      "add": {
+        "placeholder": "Ajouter un article"
+      }
+    },
+    "status": {
+      "placeholder": "Sélectionner un statut"
+    },
+    "order_items": {
+      "validation": {
+        "required": "Vous n’avez sélectionné aucun article"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "Les données du lot sont obligatoires",
+        "empty": "La quantité est obligatoire"
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "Saisir la quantité",
+      "validation": {
+        "required": "La quantité est obligatoire",
+        "min": "La quantité minimale doit être au moins égale à 0",
+        "multiple": "La quantité doit être un multiple de {{value}}",
+        "max": "La quantité ne peut pas dépasser le stock disponible"
+      }
+    },
+    "order_stock_status": {
+      "validation": {
+        "required": "L’état de l’article est obligatoire"
+      }
+    }
+  },
+  "column": {
+    "material": {
+      "name": "Nom de l’article",
+      "info": "Infos article",
+      "status": "État de l’article"
+    },
+    "selection": "Sélection",
+    "stock": {
+      "activity": "Stock pour {{activity}}",
+      "available": "Stock disponible total",
+      "info": "Infos stock"
+    },
+    "batch_info": "Infos lot",
+    "activity": "Activité",
+    "quantity": "Quantité",
+    "action": "Action"
+  },
+  "label": {
+    "activity": "Activité",
+    "stock": {
+      "on_hand": "Stock physique",
+      "available": "Stock disponible",
+      "from_activity": "Stock de l’activité"
+    },
+    "batch_code": "N° de lot",
+    "manufacturer": "Fabricant",
+    "allocated": "Alloué",
+    "date": {
+      "expired": "Date de péremption",
+      "production": "Date de production"
+    },
+    "material_batch": {
+      "valid": "Lot de l’article",
+      "expired": "Lot d’article périmé"
+    }
+  }
+}

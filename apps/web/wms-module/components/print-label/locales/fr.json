@@ -1,0 +1,174 @@
+{
+  "list": {
+    "list": "Imprimer l’étiquette",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher une source ou une caractéristique de déchets"
+      },
+      "activity": {
+        "label": "Activité",
+        "placeholder": "Sélectionner une activité"
+      },
+      "hierarchical": {
+        "label": "Hiérarchique"
+      },
+      "source_type": {
+        "label": "Type de source",
+        "placeholder": "Sélectionner un type de source"
+      },
+      "material_type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "material_level": {
+        "label": "Niveau d’article",
+        "placeholder": "Sélectionner un niveau d’article",
+        "radio": {
+          "all": "Tous",
+          "active_substance": "Modèle de produit",
+          "trademark": "Variante de produit",
+          "non_hierarchy": "Non hiérarchique"
+        }
+      },
+      "program": {
+        "label": "Programme",
+        "placeholder": "Sélectionner un programme"
+      },
+      "without_program": "Aucun programme",
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "select": "Sélectionner",
+      "source_type": "Type de source",
+      "waste_source_group": "Groupe de sources de déchets",
+      "waste_source": "Source de déchets",
+      "waste_classification": "Classification des déchets",
+      "waste_characteristic": "Caractéristique de déchets",
+      "total_label": "Nombre d’étiquettes",
+      "updated_at": "Mis à jour le",
+      "updated_by": "Mis à jour par",
+      "print": "Imprimer",
+      "action": "Action"
+    },
+    "options": {
+      "tag": "Sélectionner une étiquette",
+      "type": "Sélectionner un type"
+    },
+    "action": {
+      "activate": {
+        "title": "Activer"
+      },
+      "deactivate": {
+        "title": "Désactiver"
+      }
+    },
+    "button": {
+      "add": "Ajouter une impression d’étiquettes"
+    }
+  },
+  "title": {
+    "master_waste": "Imprimer l’étiquette",
+    "list": "Liste des impressions d’étiquettes",
+    "create": "Créer une impression d’étiquettes",
+    "edit": "Modifier l’impression d’étiquettes"
+  },
+  "detail": {
+    "title": "Détails de la caractéristique de déchets",
+    "waste_code": "Code de déchets",
+    "waste_characteristic": "Caractéristique de déchets",
+    "waste_bag_color": "Couleur du sac de déchets",
+    "use_cold_storage": "Utiliser le stockage frigorifique",
+    "cold_storage_max_processing": "Durée max. de stockage frigorifique",
+    "temporary_storage_min_processing": "Durée min. de stockage temporaire",
+    "temporary_storage_max_processing": "Durée max. de stockage temporaire",
+    "internal_treatment": "Traitement interne",
+    "third_party_treatment": "Traitement par un tiers",
+    "vehicle_type": "Type de véhicule",
+    "storage_rule": "Règle de stockage",
+    "created_at": "Créé le",
+    "created_by": "Créé par",
+    "updated_at": "Mis à jour le",
+    "updated_by": "Mis à jour par"
+  },
+  "action": {
+    "activate": {
+      "button": "Activer",
+      "confirmation": "Voulez-vous vraiment activer ce produit ?"
+    },
+    "deactivate": {
+      "button": "Désactiver",
+      "confirmation": "Voulez-vous vraiment désactiver ce produit ?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Modèle de produit",
+    "trademark": "Variante de produit",
+    "non_hierarchy": "Non hiérarchique",
+    "print": "Imprimer l’étiquette",
+    "explain_waste_classification": "Explication de la classification des déchets"
+  },
+  "form": {
+    "source_type": {
+      "label": "Type de source",
+      "placeholder": "Sélectionner un type de source",
+      "validation": {
+        "required": "Le type de source est obligatoire"
+      }
+    },
+    "waste_source": {
+      "label": "Source de déchets",
+      "placeholder": "Sélectionner une source de déchets",
+      "validation": {
+        "required": "La source de déchets est obligatoire"
+      }
+    },
+    "waste_type": {
+      "label": "Type de déchets",
+      "placeholder": "Sélectionner un type de déchets",
+      "validation": {
+        "required": "Le type de déchets est obligatoire"
+      }
+    },
+    "waste_group": {
+      "label": "Groupe de déchets",
+      "placeholder": "Sélectionner un groupe de déchets",
+      "validation": {
+        "required": "Le groupe de déchets est obligatoire"
+      }
+    },
+    "waste_characteristic": {
+      "label": "Caractéristique de déchets",
+      "placeholder": "Sélectionner une caractéristique",
+      "validation": {
+        "required": "La caractéristique de déchets est obligatoire"
+      }
+    },
+    "total_number": {
+      "label": "Nombre total d’impressions",
+      "placeholder": "Saisir le nombre total d’impressions",
+      "validation": {
+        "required": "Le nombre total est obligatoire"
+      }
+    }
+  },
+  "scroll_list": {
+    "title": "Article",
+    "description": "Veuillez d’abord sélectionner l’entité et le type de transaction",
+    "column": {
+      "material_name": "Nom de l’article",
+      "available_stock": "Stock disponible",
+      "current_stock": "Stock actuel"
+    }
+  },
+  "modal": {
+    "confirmation": "Confirmation",
+    "description": "L’étiquette va être imprimée, veuillez la coller à un endroit bien visible",
+    "copies": "Nombre de copies"
+  },
+  "message": {
+    "max_characteristics": "Vous pouvez imprimer au maximum {{max}} caractéristiques de déchets à la fois."
+  }
+}
