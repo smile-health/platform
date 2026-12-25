@@ -1,0 +1,15 @@
+{
+  "page": {
+    "title": "処分指示"
+  },
+  "table": {
+    "title": "処分指示",
+    "column": {
+      "no": "番号",
+      "action": "操作"
+    }
+  },
+  "button": {
+    "create": "新規作成"
+  }
+}

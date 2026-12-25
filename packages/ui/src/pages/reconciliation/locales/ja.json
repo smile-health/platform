@@ -1,0 +1,136 @@
+{
+  "title": {
+    "reconciliation": "照合",
+    "tab": {
+      "list": "一覧",
+      "report": "レポート"
+    },
+    "list": "照合一覧",
+    "report": {
+      "reconciliation_activity": "照合レポート"
+    },
+    "create": {
+      "reconciliation": "照合を追加"
+    },
+    "history": {
+      "reconciliation": "履歴を見る"
+    }
+  },
+  "filter": {
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "label": "品目",
+      "placeholder": "品目を選択"
+    },
+    "material_type": {
+      "label": "品目種別",
+      "placeholder": "品目種別を選択"
+    },
+    "period": {
+      "label": "期間"
+    },
+    "created_date": {
+      "label": "作成日"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "city": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "primary_health_care": {
+      "label": "保健センター（Puskesmas）",
+      "placeholder": "保健センター（Puskesmas）を選択"
+    },
+    "material_kfa_level": {
+      "label": "KFA品目レベル",
+      "placeholder": "KFA品目レベルを選択"
+    },
+    "search": "検索",
+    "export": "エクスポート"
+  },
+  "list": {
+    "table": {
+      "column": {
+        "no": "番号",
+        "entity": "機関",
+        "entity_name": "機関名",
+        "material_info": "品目情報",
+        "activity": "活動",
+        "period": "期間",
+        "remaining_stock": "残在庫",
+        "created_by": "作成者",
+        "action": "操作"
+      },
+      "view_history": "履歴を見る",
+      "from": "開始日",
+      "to": "終了日",
+      "real": "実数",
+      "at": "：",
+      "close": "閉じる",
+      "description": "説明",
+      "reason_action": "理由・対応",
+      "reason": "理由",
+      "action": "操作",
+      "add_reconciliation": "照合を追加"
+    }
+  },
+  "create": {
+    "title_material_select": "{{entity_name}}の品目",
+    "caption_choose_material": "ラジオボタンをクリックして品目を選択してください。選択した品目は下の照合表に表示されます。",
+    "search_material": "品目を検索",
+    "material_name": "品目名",
+    "selection": "選択",
+    "reconciliation_detail": "照合の詳細",
+    "entity": {
+      "label": "機関",
+      "placeholder": "機関を選択"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "table": {
+      "title": "照合表",
+      "material_selected": "選択した品目"
+    },
+    "reset": "リセット",
+    "send": "送信",
+    "real_placeholder": "数量を入力",
+    "add": "追加",
+    "reason": {
+      "label": "理由",
+      "placeholder": "理由を選択"
+    },
+    "action": {
+      "label": "操作",
+      "placeholder": "操作を選択"
+    },
+    "add_new_reason": "新しい理由を追加",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "validation": {
+      "required": "必須項目です。",
+      "error_combination": "理由と対応の組み合わせが重複しています。",
+      "numeric_only": "数字のみ"
+    },
+    "reset_dialog": {
+      "title": "確認",
+      "description": "入力したデータをすべて削除しますか？"
+    },
+    "change_dialog": {
+      "question_material": "品目を変更しますか？",
+      "question_detail": "この内容を変更しますか？",
+      "description": "この品目に入力した情報はすべて失われます。"
+    }
+  }
+}

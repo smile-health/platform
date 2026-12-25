@@ -1,5 +1,6 @@
 import dayjs, { type PluginFunc } from 'dayjs'
 import arLocale from 'dayjs/locale/ar'
+import jaLocale from 'dayjs/locale/ja'
 import ruLocale from 'dayjs/locale/ru'
 import zhLocale from 'dayjs/locale/zh-cn'
 
@@ -17,8 +18,8 @@ const {
 }
 
 // Pola tanggal di aplikasi ditulis berurutan hari-bulan-tahun (`DD MMM YYYY`).
-// Bahasa Cina menulis tahun dulu, jadi polanya disusun ulang di satu tempat.
-const YEAR_FIRST_LOCALES = new Set(['zh'])
+// Bahasa Cina dan Jepang menulis tahun dulu, jadi polanya disusun ulang di satu tempat.
+const YEAR_FIRST_LOCALES = new Set(['zh', 'ja'])
 
 export const toYearFirstFormat = (format: string) =>
   format
@@ -42,6 +43,7 @@ export function registerDayjsLocales() {
   dayjs.extend(yearFirstFormat)
   dayjs.locale({ ...arLatinDigits, name: 'ar' }, undefined, true)
   dayjs.locale(ruLocale, undefined, true)
+  dayjs.locale(jaLocale, undefined, true)
   // Bernama `zh-cn` di dayjs, sedangkan kode bahasa aplikasi `zh`.
   dayjs.locale({ ...zhLocale, name: 'zh' }, undefined, true)
 }

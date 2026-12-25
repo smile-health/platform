@@ -1,0 +1,313 @@
+{
+  "title": "入出庫",
+  "transaction_form": "入出庫フォーム",
+  "transaction_detail": "入出庫詳細",
+  "select_activity": "活動を選択",
+  "placeholder_select_activity": "活動を選択",
+  "caption_activity": "この機関で現在有効な活動のみが表示されます。",
+  "entity_name": "機関名",
+  "select_entity": "機関名を選択",
+  "transaction_type": "入出庫種別",
+  "select_transaction_type": "入出庫種別を選択",
+  "transaction_table": "入出庫表",
+  "send": "送信",
+  "reset": "リセット",
+  "select_reason": "理由を選択",
+  "enter_reason": "理由を入力してください。",
+  "batch": "ロット",
+  "detail": "詳細",
+  "add_material": "品目を追加",
+  "cancel": "キャンセル",
+  "save": "保存",
+  "from": "開始日",
+  "select_status": "ステータスを選択",
+  "delete": "削除",
+  "max": "最大",
+  "close": "閉じる",
+  "enter_qty": "数量を入力",
+  "caption_detail_batch": "{{type}}一覧",
+  "table": {
+    "column": {
+      "activity": "活動",
+      "stock_on_hand": "現在庫",
+      "available_stock": "利用可能在庫",
+      "quantity": "数量",
+      "reason": "理由",
+      "action": "操作",
+      "batch_code": "ロット番号",
+      "production_date": "製造日",
+      "manufacturer": "製造業者",
+      "expired_date": "使用期限",
+      "allocated": "引当済み",
+      "material_status": "品目ステータス",
+      "unit": "単位",
+      "budget_source": "財源",
+      "budget_year": "予算年度",
+      "total_price": "合計金額",
+      "purchase_per_unit": "購入価格",
+      "material_info": "品目情報",
+      "stock_info": "在庫情報",
+      "batch_info": "{{type}}情報",
+      "budget_info": "予算情報",
+      "edit": "編集",
+      "vaccine_type": {
+        "label": "ワクチン接種種別",
+        "placeholder": "種別を選択"
+      },
+      "method": {
+        "label": "方法",
+        "placeholder": "方法を選択"
+      },
+      "type": "種別",
+      "transactions": "入出庫"
+    },
+    "button": {
+      "vaccination_patient": "ワクチン接種・患者"
+    },
+    "content": {
+      "dengue": {
+        "gender": "性別",
+        "birthdate": "生年月日",
+        "had_dengue_fever_before": "デング熱の既往あり",
+        "history": "病歴",
+        "reaction": [
+          "反応",
+          "反応（その他）"
+        ]
+      }
+    }
+  },
+  "patient_identity": {
+    "label": "ワクチン接種・患者データ",
+    "description": "患者フォームをすべて入力してください。",
+    "tab": [
+      "ワクチン接種",
+      "本人情報",
+      "病歴"
+    ],
+    "form_completion": "フォームの入力状況",
+    "patient": "患者{{counter}}",
+    "add_new_patient": "新しい患者を追加",
+    "identity_type": {
+      "label": "身分証種別",
+      "placeholder": "身分証種別を選択"
+    },
+    "patient_id": {
+      "label": "身分証番号",
+      "placeholder": "身分証番号を入力してください。"
+    },
+    "phone_number": "電話番号",
+    "vaccination_sequence": {
+      "label": "接種順序",
+      "placeholder": "順序を選択"
+    },
+    "sequence": "順序",
+    "warning_exist": "患者データはSMILEに登録されています。",
+    "warning_unmatch_method": "{{type}}・皮内接種の患者をほかにも追加してください。",
+    "warning_unmatch_method_new_patient": "ワクチン接種の種別と方法が正しくありません。",
+    "reaction_id": {
+      "label": "ワクチン接種後の反応",
+      "placeholder": "ワクチン接種後の反応を選択"
+    },
+    "other_reaction": {
+      "label": "その他の反応",
+      "placeholder": "その他の反応を入力してください。"
+    },
+    "dose": [
+      "回分",
+      "回分"
+    ],
+    "dengue_sequence": [
+      "1回目",
+      "2回目"
+    ],
+    "identity": {
+      "generate_from_nik": "NIKに基づく本人情報",
+      "full_name": {
+        "label": "氏名",
+        "placeholder": "氏名を入力"
+      },
+      "gender": {
+        "label": "性別",
+        "placeholder": "性別を選択",
+        "options": [
+          "男性",
+          "女性"
+        ]
+      },
+      "birth_date": {
+        "label": "生年月日",
+        "placeholder": "生年月日を選択"
+      },
+      "status": {
+        "label": "ステータス",
+        "placeholder": "ステータスを選択"
+      },
+      "last_education": {
+        "label": "最終学歴",
+        "placeholder": "最終学歴を選択"
+      },
+      "work": {
+        "label": "職業",
+        "placeholder": "職業を選択"
+      },
+      "religion": {
+        "label": "宗教",
+        "placeholder": "宗教を選択"
+      },
+      "ethnic": {
+        "label": "民族",
+        "placeholder": "民族を選択"
+      },
+      "phone_number": {
+        "label": "電話番号",
+        "placeholder": "電話番号を入力"
+      },
+      "province": {
+        "label": "州",
+        "placeholder": "州を選択"
+      },
+      "district": {
+        "label": "県・市",
+        "placeholder": "県・市を選択"
+      },
+      "registered_address": {
+        "label": "登録住所（詳細）",
+        "placeholder": "登録住所を省略せずに入力してください。"
+      },
+      "is_matched_address": {
+        "label": "居住地は登録住所と同じ",
+        "placeholder": "登録住所と同じ居住地住所を入力してください。"
+      },
+      "residential_address_description": {
+        "label": "居住地住所（詳細）",
+        "placeholder": "居住地住所を入力してください。"
+      },
+      "marital_status": [
+        "未婚",
+        "既婚",
+        "離婚",
+        "死別"
+      ]
+    },
+    "history_medical": {
+      "is_dengue_before": {
+        "label": "患者はこれまでにデング熱にかかったことがありますか？",
+        "options": [
+          "はい",
+          "いいえ"
+        ]
+      },
+      "dengue_received_vaccine": {
+        "label": "患者は自主的にデング熱のワクチン接種を受けたことがありますか？",
+        "options": [
+          "はい",
+          "いいえ"
+        ]
+      },
+      "month": [
+        "1月",
+        "2月",
+        "3月",
+        "4月",
+        "5月",
+        "6月",
+        "7月",
+        "8月",
+        "9月",
+        "10月",
+        "11月",
+        "12月"
+      ],
+      "last_dengue_diagnosis": {
+        "label": "最後にデング熱にかかったのはいつですか？",
+        "placeholder": [
+          "月",
+          "年"
+        ]
+      }
+    },
+    "patient_has_record": {
+      "vaccination": "NIK {{patient_no}}の患者には、次のワクチン接種データが記録されています："
+    },
+    "warning_skip_sequence": {
+      "description": "{{identity_type}} <strong>{{patient_id}}</strong>の患者には、{{next_sequence}}のワクチン接種データがまだ記録されていません。接種順序として{{skip_sequence}}を選択しますか？"
+    },
+    "warning_duplicate_sequence": {
+      "description": "NIK <strong>{{patient_id}}</strong>の患者には、{{sequence}}のワクチン接種データがすでに記録されています。{{sequence}}の入出庫を挿入しますか？"
+    },
+    "at": "場所"
+  },
+  "validation": {
+    "quantity_must_multiply": "数量は{{number}}の倍数で入力してください。",
+    "required_materials": "品目がまだ追加されていません。",
+    "max_qty": "数量は利用可能在庫を超えることはできません。",
+    "min_qty": "数量は0より大きい値を入力してください。",
+    "max_qty_rabies": "数量は{{number}}以下にしてください。",
+    "min_qty_rabies": "数量は{{number}}以上にしてください。",
+    "patient_id": "患者IDは16桁の数字で入力してください。",
+    "required": "必須項目です。",
+    "phone_min": "電話番号は8文字以上で入力してください。",
+    "phone_max": "電話番号は15文字以内で入力してください。",
+    "uniq_patient_id": "この患者IDはすでに使用されています。",
+    "max_open_vial_qty": "数量は開封済みバイアルの利用可能在庫以下にしてください。",
+    "max_close_vial_qty": "数量は未開封バイアルの利用可能在庫以下にしてください。",
+    "generate_nik": {
+      "month_not_valid": "NIKの月が正しくありません。",
+      "date_not_valid": "NIKの日付が正しくありません。",
+      "birth_date_not_valid": "NIKの生年月日が正しくありません。"
+    },
+    "close_qty_supporting_text": "未開封バイアルは、開封済みバイアルをすべて使い切ってから使用してください。",
+    "open_vial_still_available": "開封済みバイアルが残っています。未開封バイアルを追加する前に使用してください。",
+    "history_medical": "病歴の日付に今日より後の日付は指定できません。"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "error_actual_date": "ラストマイル配布日に今日より前の日付は指定できません。",
+  "take_stock_from_others_activities": "ほかの活動の在庫を使用：",
+  "error_message_complete_data": "すべてのデータを入力してください。",
+  "toast": {
+    "success": {
+      "create": "ラストマイル配布の入出庫を保存しました。"
+    }
+  },
+  "nik": "国民識別番号（NIK）",
+  "non_nik": "NIK以外",
+  "add": "追加",
+  "completed_sequence": {
+    "confirmation": "確認",
+    "second_title": {
+      "dengue": "患者{{patient_no}}には、{{dose}}のワクチン接種データが記録されていません。以下のデータを入力してください。"
+    },
+    "description": {
+      "rabies": "入力した身分証番号は接種順序が合っていません。入力した接種順序が正しい場合は、接種日のデータを追加してください。"
+    },
+    "validation": {
+      "date_sequence_not_valid": "日付の順序が正しくありません。",
+      "date_not_valid": "日付が正しくありません。",
+      "more_than_actual_date": "最初の日付はラストマイル配布の実施日以前にしてください。",
+      "less_then_previous_date": "前の日付より前の日付は指定できません。"
+    },
+    "error": {
+      "date_sequence_empty": "続行するには、前回の接種日を入力してください。"
+    },
+    "information": {
+      "label": {
+        "entity": "接種場所"
+      },
+      "placeholder": {
+        "date": "{{dose}}の接種日",
+        "entity": "{{dose}}の接種場所"
+      },
+      "current": "現在の入出庫",
+      "missing": "記録された接種日を確認",
+      "dose": [
+        "1回目",
+        "2回目"
+      ]
+    }
+  },
+  "open_vial": "開封済みバイアル",
+  "close_vial": "未開封バイアル"
+}

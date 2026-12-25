@@ -1,0 +1,61 @@
+{
+  "title": "機関品目のインポート設定",
+  "list": {
+    "column": {
+      "import": "インポート実行者",
+      "entities": "機関",
+      "file": "ファイル名",
+      "date": "日時",
+      "notes": "備考"
+    },
+    "filter": {
+      "label": {
+        "date": "インポート日"
+      }
+    }
+  },
+  "export": {
+    "title": "機関品目インポート準備用テンプレートをダウンロード",
+    "description": "ダウンロードを最適化するため、テンプレートのデータは選択内容に応じて絞り込まれます。絞り込み条件が正しいことを確認してください。",
+    "form": {
+      "title": {
+        "entity": "機関の絞り込み",
+        "material": "品目の絞り込み"
+      },
+      "label": {
+        "entity": "機関名を検索",
+        "entity_type": "種別",
+        "entity_tag": "タグ",
+        "material": "品目名を検索",
+        "material_type": "品目種別",
+        "activity": "活動",
+        "level_material": "品目レベル",
+        "option_level_material": [
+          "製品テンプレート",
+          "製品バリアント"
+        ],
+        "city": "県・市"
+      },
+      "placeholder": {
+        "entity": "機関名",
+        "entity_type": "すべての種別",
+        "entity_tag": "すべてのタグ",
+        "province": "すべての州",
+        "regency": "すべての県・市",
+        "subdistrict": "すべての郡",
+        "village": "すべての村",
+        "material": "品目名",
+        "material_type": "すべての品目種別",
+        "activity": "すべての活動"
+      },
+      "result": {
+        "entity": "機関データの結果：",
+        "material": "品目データの結果："
+      }
+    },
+    "toast": {
+      "success": "機関品目テンプレートをエクスポートしました。",
+      "import": "機関品目データをインポートしました。"
+    }
+  }
+}

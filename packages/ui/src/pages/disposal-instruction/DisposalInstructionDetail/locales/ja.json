@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "処分指示の詳細"
+  },
+  "section": {
+    "handover_info": {
+      "title": "引き渡し情報"
+    },
+    "sender": {
+      "title": "供給元"
+    },
+    "receiver": {
+      "title": "納入先"
+    },
+    "details": {
+      "title": "詳細"
+    },
+    "comment": {
+      "title": "コメント"
+    },
+    "view_qty_detail": {
+      "title": "数量の詳細を見る"
+    },
+    "view_wms_detail": {
+      "title": "WMSの詳細を見る"
+    },
+    "opening_and_closing_of_total_discard": {
+      "title": "廃棄合計の期首・期末"
+    },
+    "view_wms_status_history": {
+      "title": "WMSステータス履歴を見る"
+    }
+  },
+  "data": {
+    "name": "名称",
+    "unit": "部署",
+    "entity": "機関",
+    "address": "住所",
+    "bast_no": "引渡書（BAST）番号",
+    "instruction_type": "処分指示種別",
+    "activity": "活動",
+    "created_at": "作成日時",
+    "created_by": "作成者",
+    "batch_info": "ロット情報",
+    "disposal_instruction_from_internal": "内部からの処分指示",
+    "disposal_instruction_from_external": "外部からの処分指示",
+    "opening_of_total_discard": "廃棄合計の期首",
+    "closing_of_total_discard": "廃棄合計の期末",
+    "total_weight": "総重量（kg）",
+    "waste_bag_code": "廃棄物袋コード",
+    "waste_type": "廃棄物種別",
+    "weight_per_bag": "1袋あたりの重量（kg）",
+    "landfilled": "埋立済み",
+    "ready_for_treatment": "処理準備完了",
+    "in_transit": "運搬中",
+    "incinerated": "焼却済み",
+    "in_temporary_storage": "一時保管中",
+    "wms_status_history": "WMSステータス履歴"
+  },
+  "form": {
+    "field": {
+      "comment": {
+        "label": "コメント",
+        "placeholder": "コメントを入力してください…",
+        "validation": {
+          "required": "コメントを入力してください。"
+        }
+      }
+    }
+  },
+  "info": {
+    "wms_not_available": "WMSのデータはまだありません。"
+  },
+  "button": {
+    "submit_comment": "コメントを送信",
+    "view_qty_detail": "数量の詳細を見る",
+    "view_wms_detail": "WMSの詳細を見る",
+    "download_handover_report_letter": "引渡書（BAST）",
+    "view_history": "履歴を見る"
+  },
+  "api_response": {
+    "comment_success": "コメントを送信しました。",
+    "comment_failed": "コメントの送信中にエラーが発生しました。"
+  }
+}

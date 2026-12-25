@@ -1,0 +1,95 @@
+{
+  "list": {
+    "list": "提携保健医療施設",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "提携ステータスを検索"
+      },
+      "healthcare_partner": {
+        "label": "保健医療施設",
+        "placeholder": "保健医療施設を選択"
+      },
+      "partnership_status": {
+        "label": "提携ステータス",
+        "placeholder": "提携ステータスを選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "partnership_type": "提携種別",
+      "healthcare_facility": "保健医療施設",
+      "company_name": "会社名",
+      "entity_name": "機関名",
+      "contract_start_date": "契約開始日",
+      "contract_end_date": "契約終了日",
+      "partnership_status": "提携ステータス",
+      "pic_name": "担当者名",
+      "phone_number": "電話番号",
+      "position": "役職",
+      "price_kg": "価格/kg",
+      "province": "州",
+      "city": "県・市",
+      "address": "事務所住所",
+      "latitude": "緯度",
+      "longitude": "経度",
+      "last_updated": "最終更新",
+      "waste_characteristic": "廃棄物特性",
+      "action": "操作"
+    }
+  },
+  "title": {
+    "partnership": "提携保健医療施設",
+    "list": "保健医療施設の提携先一覧"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "同じ会社ですか？"
+    },
+    "partnership_type": {
+      "label": "提携種別",
+      "placeholder": "提携種別を選択"
+    },
+    "company_name": {
+      "label": "会社名",
+      "placeholder": "会社名を選択"
+    },
+    "healthcare_partner": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "pic_name": {
+      "label": "担当者名",
+      "placeholder": "担当者名を入力"
+    },
+    "phone_number": {
+      "label": "電話番号",
+      "placeholder": "電話番号を入力"
+    },
+    "position": {
+      "label": "役職",
+      "placeholder": "役職を入力"
+    },
+    "price_kg": {
+      "label": "価格/kg",
+      "placeholder": "価格/kgを入力"
+    },
+    "contract_start_date": {
+      "label": "契約開始日",
+      "placeholder": "契約開始日を入力"
+    },
+    "contract_end_date": {
+      "label": "契約終了日",
+      "placeholder": "契約終了日を入力"
+    },
+    "partnership_status": {
+      "label": "提携ステータス",
+      "placeholder": "提携ステータスを選択"
+    }
+  },
+  "detail": {
+    "healthcare_partner_info": "保健医療施設の提携情報"
+  }
+}

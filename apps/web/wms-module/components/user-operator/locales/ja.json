@@ -1,0 +1,36 @@
+{
+  "list": {
+    "list": "オペレーターユーザー",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "オペレーターを検索"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "username": "ユーザー名",
+      "healthcare_facility_consumer": "保健医療施設",
+      "action": "操作"
+    },
+    "button": {
+      "add": "オペレーターを追加"
+    }
+  },
+  "title": {
+    "create": "オペレーターユーザーを作成",
+    "edit": "オペレーターユーザーを編集"
+  },
+  "form": {
+    "operator": {
+      "label": "オペレーターのユーザー名を選択",
+      "placeholder": "オペレーターを選択"
+    },
+    "healthcare_facility": {
+      "label": "保健医療施設を選択",
+      "placeholder": "保健医療施設を選択"
+    }
+  }
+}

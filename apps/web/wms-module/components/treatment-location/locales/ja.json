@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "処理場所",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "場所名を検索"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "location_name": "場所名",
+      "latitude": "緯度",
+      "longitude": "経度",
+      "address": "住所",
+      "province": "州",
+      "city": "市",
+      "action": "操作"
+    },
+    "button": {
+      "add": "場所を追加",
+      "distance_limit": "距離制限を設定"
+    }
+  },
+  "title": {
+    "create": "処理場所を作成",
+    "edit": "処理場所を編集"
+  },
+  "form": {
+    "location_name": {
+      "label": "場所名",
+      "placeholder": "場所名を入力"
+    },
+    "latitude": {
+      "label": "緯度",
+      "placeholder": "緯度を入力"
+    },
+    "longitude": {
+      "label": "経度",
+      "placeholder": "経度を入力"
+    },
+    "address": {
+      "label": "住所",
+      "placeholder": "住所を入力"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "city": {
+      "label": "市",
+      "placeholder": "市を選択"
+    },
+    "distance_limit": {
+      "label": "距離制限",
+      "placeholder": "距離制限を入力（メートル）"
+    }
+  },
+  "information": {
+    "title": "処理場所",
+    "description": "処理場所では、提携ステータスを含む廃棄物処理業者のデータを監視・管理します。"
+  }
+}

@@ -329,3 +329,19 @@ describe('Chinese names', () => {
     )
   })
 })
+
+describe('Japanese names', () => {
+  it('translates names from Indonesian or English labels', () => {
+    expect(
+      getLocalizedProgramName({ key: 'immunization', name: 'IMUNISASI' }, 'ja')
+    ).toBe('予防接種')
+    expect(getLocalizedRoleName('Operator Pengangkut', 'ja')).toBe('運搬オペレーター')
+    expect(getLocalizedActivityName('Rutin', 'ja-JP')).toBe('定期接種')
+    expect(getLocalizedMasterName('Pembuangan', 'ja')).toBe('廃棄')
+    expect(getLocalizedMasterName('Last Mile', 'ja')).toBe('ラストマイル配布')
+    expect(getLocalizedStaticLabel('Select regency', 'ja')).toBe('県・市を選択')
+    expect(getLocalizedCompositeName('Domestic - Inorganic - Metal', 'ja')).toBe(
+      '一般廃棄物 - 無機 - 金属'
+    )
+  })
+})

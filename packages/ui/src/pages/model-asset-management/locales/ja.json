@@ -1,0 +1,130 @@
+{
+  "list": {
+    "title": "資産モデル設定",
+    "list": "資産モデル設定",
+    "add": "資産モデルを追加",
+    "status": "資産モデルのステータス",
+    "tab": {
+      "list": "資産モデル一覧",
+      "create": "資産モデルを追加"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "資産モデルを検索"
+      },
+      "asset_type": {
+        "label": "資産種別",
+        "placeholder": "資産種別を選択"
+      },
+      "manufacturer": {
+        "label": "製造業者",
+        "placeholder": "製造業者を選択"
+      },
+      "program": {
+        "label": "プログラム",
+        "placeholder": "プログラムを選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "name": "資産モデル名",
+      "type": "種別：{{ type }}",
+      "manufacturer": "製造業者：{{ manufacturer }}",
+      "workspace": "プログラム",
+      "update_at": "更新日時",
+      "update_by": "更新者",
+      "action": "操作",
+      "asset_gross_capacity": "資産の総容量（リットル）",
+      "asset_netto_capacity": "資産の正味容量（リットル）",
+      "capacity": "{{ 1st_value }}容量（{{ 2nd_value }}）"
+    },
+    "import": {
+      "model_asset_cce_with_pqs": "PQSありの資産モデル",
+      "model_asset_cce_without_pqs": "PQSなしの資産モデル",
+      "model_asset_non_cce": "CCE以外の資産モデル",
+      "model_asset_warehouse": "倉庫の資産モデル"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "資産モデルを追加",
+      "detail": "資産モデルの詳細",
+      "edit": "資産モデルを編集",
+      "capacity": "資産モデルの容量"
+    },
+    "detail": {
+      "capacity": {
+        "header": "容量",
+        "warning": "変更できません。この資産モデルはすでに資産に関連付けられています。",
+        "header_pqs": "WHO PQS容量",
+        "column": {
+          "gross_capacity": "総容量",
+          "net_capacity": "正味容量",
+          "category": "カテゴリー"
+        }
+      },
+      "label": {
+        "name": "資産モデル名",
+        "type": "資産種別",
+        "manufacturer": "製造業者",
+        "gross_capacity": "総容量（リットル）",
+        "netto_capacity": "正味容量（リットル）",
+        "last_updated_at": "最終更新日時",
+        "last_updated_by": "最終更新者",
+        "pqs_code": "PQSコード",
+        "is_capacity_required": "容量データは必要ですか？",
+        "add_more": "容量を追加",
+        "asset_utilization": {
+          "label": "資産の用途",
+          "is_warehouse": "倉庫",
+          "is_cce": "コールドチェーン機器（CCE）",
+          "other": "一般資産"
+        }
+      },
+      "placeholder": {
+        "name": "例：試験機",
+        "type": "種別を選択",
+        "manufacturer": "製造業者を選択",
+        "gross_capacity": "例：3.14",
+        "netto_capacity": "例：3.14",
+        "pqs_code": "PQSコードを選択"
+      },
+      "validation": {
+        "gross_capacity": {
+          "greater_than": "総容量は正味容量より大きい値を入力してください。",
+          "min": "総容量は{{ min }}より大きい値を入力してください。"
+        },
+        "net_capacity": {
+          "less_than": "正味容量は総容量より小さい値を入力してください。",
+          "min": "正味容量は{{ min }}より大きい値を入力してください。"
+        },
+        "name": {
+          "duplicate": "この資産モデル名はすでに存在します。保存を続けるには、別の資産種別と製造業者を選択してください。"
+        }
+      }
+    },
+    "program": {
+      "title": "プログラム",
+      "without_program": "プログラムなし"
+    }
+  },
+  "detail": {
+    "title": "資産モデルの詳細"
+  },
+  "action": {
+    "delete": {
+      "button": "削除",
+      "confirmation": "この資産モデルを削除しますか？",
+      "description": "削除した項目は元に戻せません。"
+    },
+    "activate": {
+      "confirmation": "この資産モデルを有効化しますか？"
+    },
+    "deactivate": {
+      "confirmation": "この資産モデルを無効化しますか？"
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "asset_inventory": "温度監視機器台帳",
+  "asset_inventory_list": "温度監視機器一覧",
+  "disable": "無効化",
+  "enable": "有効化",
+  "create_inventory_asset": "温度監視機器を追加",
+  "create": "作成",
+  "working_status": {
+    "unsubscribed": "未契約",
+    "not_used": "未使用",
+    "defrosting": "霜取り中",
+    "unrepairable": "修理不能",
+    "damaged": "全損",
+    "repair": "修理中",
+    "standby": "正常・未使用（待機中）",
+    "function": "正常・使用中",
+    "need_repair": "要修理"
+  },
+  "form": {
+    "title": {
+      "asset_specifications": "資産仕様",
+      "working_status": "ロガーの状況",
+      "entity": "機関",
+      "ownership": "所有",
+      "budget": "予算",
+      "electricity": "電力供給",
+      "warranty": "保証",
+      "calibration": "校正",
+      "maintenance": "保守"
+    },
+    "validation": {
+      "group_validation": "このセクションの項目をすべて入力してください。",
+      "not_same": "{{ field_1 }}と{{ field_2 }}には異なる値を入力してください。",
+      "must_be_higher_or_same": "{{ field_1 }}は{{ field_2 }}以上にしてください。",
+      "must_be_lower_or_same": "{{ field_1 }}は{{ field_2 }}以下にしてください。"
+    }
+  },
+  "columns": {
+    "other_option": "（その他の{{ option }}）",
+    "asset_name": "資産名",
+    "asset_type": {
+      "label": "資産種別",
+      "placeholder": "資産種別を選択",
+      "other_option": "その他の資産種別"
+    },
+    "temperature_threshold": "温度しきい値",
+    "other_asset_type": "その他の資産種別",
+    "other_temperature_threshold": "その他の温度しきい値",
+    "production_year": "製造年",
+    "manufacture": {
+      "label": "製造業者",
+      "placeholder": "製造業者を選択"
+    },
+    "other_manufacture": "その他の製造業者",
+    "relation": "関連付け",
+    "working_status": {
+      "label": "ロガーの状況",
+      "placeholder": "ロガーの状況を選択"
+    },
+    "entity_tag": "機関タグ",
+    "entity": "機関",
+    "contact_person": {
+      "label": "担当者{{ number }}",
+      "placeholder": "例：山田太郎"
+    },
+    "phone_number": {
+      "label": "電話番号{{ number }}",
+      "placeholder": "例：081234567890"
+    },
+    "temperature_filter": "温度の絞り込み",
+    "vendor": "サプライヤー",
+    "communication_provider": "通信事業者",
+    "asset_model": "資産モデル",
+    "asset_model_name": "資産モデル名",
+    "other_asset_model": "その他の資産モデル",
+    "temperature": "温度",
+    "view_temperature": "温度を見る",
+    "device_status": "機器の状態",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "connected": "接続中",
+    "disconnected": "切断",
+    "done": "実施済み",
+    "not_yet": "未実施",
+    "verified": "検証済み",
+    "capacity": "容量",
+    "pqs_code": "PQSコード",
+    "netto_capacity": "正味容量{{temperature}}",
+    "serial_number": "シリアル番号",
+    "owned_amount": {
+      "label": "{{ type }}数量",
+      "placeholder": "例：10",
+      "type": {
+        "owned": "自己所有",
+        "borrowed": "借用"
+      }
+    },
+    "electricity": "電力供給時間（1日あたり）",
+    "own_status": "所有状況",
+    "borrowed_from": "借用元",
+    "borrowed_from_others": "借用元（その他）",
+    "maintainers": "保守担当者",
+    "budget_year": "予算年度",
+    "budget_source": "財源",
+    "other_budget_source": "その他の財源",
+    "asset_temperature": "資産の温度",
+    "asset_status": "稼働状況",
+    "ownership_qty": "所有数量",
+    "electricity_available": "電力供給",
+    "status": {
+      "label": "ステータス",
+      "placeholder": "ステータスを選択"
+    },
+    "warranty": {
+      "start_date": "保証開始日",
+      "end_date": "保証終了日"
+    },
+    "calibration": {
+      "last_calibration_date": "最終校正日",
+      "schedule": {
+        "label": "校正スケジュール",
+        "placeholder": "校正スケジュールを選択"
+      }
+    },
+    "maintenance": {
+      "last_maintenance_date": "最終保守日",
+      "schedule": {
+        "label": "保守スケジュール",
+        "placeholder": "保守スケジュールを選択"
+      }
+    }
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "ワクチン冷蔵庫",
+    "cold_room": "冷蔵室",
+    "freezer": "冷凍庫"
+  },
+  "relationship": {
+    "with_relation": "関連付けあり",
+    "without_relation": "関連付けなし"
+  },
+  "ownership": {
+    "owned": "自己所有",
+    "borrowed": "借用",
+    "status": "ステータス"
+  },
+  "temperature_logger": {
+    "normal": "正常",
+    "above_maximum": "最大値超過",
+    "below_minimum": "最小値未満",
+    "maximum": "最大",
+    "minimum": "最小"
+  },
+  "capacity": {
+    "netto_capacity": "正味容量",
+    "gross_capacity": "総容量",
+    "litres": "リットル"
+  },
+  "deletion": {
+    "delete_confirmation": "この資産を削除しますか？",
+    "send_it": "送信",
+    "reason": "理由",
+    "reason_placeholder": "ここに理由を入力"
+  },
+  "asset_inventory_detail": "温度監視機器の詳細",
+  "detail": {
+    "asset_type": "資産種別",
+    "production_year": "製造年",
+    "maintainer": "保守担当者",
+    "asset_status": "ロガーの状況",
+    "temperature_threshold": "温度しきい値",
+    "asset_inventory": "資産の温度",
+    "change_status": "ステータスを変更",
+    "asset_logger_name": "資産・ロガー名",
+    "asset_logger_relation": "資産とロガーの関連付け",
+    "sensor": "センサー",
+    "logger": "ロガー",
+    "from_date": "開始日",
+    "to_date": "終了日",
+    "date": "日付",
+    "status": "ステータス",
+    "cold_chain_equipment_status": "コールドチェーン機器の状況",
+    "pqs_code": "PQSコード",
+    "net_capacity": "正味容量{{ temperature }}",
+    "more_details": "その他の詳細を見る"
+  },
+  "disable_confirmation": "この資産を無効化しますか？",
+  "toast": {
+    "change_status_success": "資産のステータスを変更しました。",
+    "change_status_failed": "資産のステータスを変更できませんでした。",
+    "create_success": "温度監視機器を作成しました。",
+    "create_failed": "温度監視機器を作成できませんでした。",
+    "update_success": "温度監視機器を更新しました。",
+    "update_failed": "温度監視機器を更新できませんでした。",
+    "delete_success": "温度監視機器を削除しました。",
+    "delete_failed": "温度監視機器を削除できませんでした。"
+  },
+  "type_to_search": "入力して検索",
+  "input_qty": "数量を入力してください。",
+  "back_to_detail": "資産台帳の詳細に戻る",
+  "add_another_option": "他の選択肢を追加",
+  "other_inputs": {
+    "other_asset_type": "その他の資産種別",
+    "other_manufacture": "その他の製造業者",
+    "other_asset_model": "その他の資産モデル",
+    "other_budget_source": "その他の財源",
+    "asset_type_name": "資産種別名",
+    "minimum_temperature": "最低温度しきい値",
+    "maximum_temperature": "最高温度しきい値",
+    "manufacture_name": "製造業者名",
+    "asset_model_name": "資産モデル名",
+    "gross_capacity": "総容量",
+    "netto_capacity": "正味容量",
+    "budget_source_name": "財源名",
+    "cannot_more_than": "{{max}}以下で入力してください。",
+    "cannot_less_than": "{{min}}以上で入力してください。",
+    "must_more_than": "{{min}}より大きい値を入力してください。",
+    "borrowed_from_entity_name": "機関名"
+  },
+  "add_relation_asset_logger": "資産とロガーの関連付けを追加",
+  "input_sensor": "センサー数を入力（1〜10）",
+  "relation": {
+    "delete_relation_confirmation": "この関連付けを削除しますか？",
+    "yes_sure": "はい、実行します",
+    "toast": {
+      "success_delete": "関連付けを削除しました。",
+      "failed_delete": "関連付けを削除できませんでした。",
+      "success_create": "関連付けを作成しました。",
+      "create_failed": "関連付けを作成できませんでした。"
+    },
+    "sensor_1_10": "1〜10の数字のみ入力できます。"
+  },
+  "filter": {
+    "primary_health_care": {
+      "label": "保健センター（Puskesmas）",
+      "placeholder": "保健センター（Puskesmas）を選択"
+    }
+  },
+  "device_relation": {
+    "title": {
+      "table": "運用資産と温度監視機器の関連付け",
+      "form": "関連付けを追加"
+    },
+    "form": {
+      "asset_type": {
+        "label": "資産種別",
+        "placeholder": "資産種別を選択"
+      },
+      "sensor": {
+        "label": "センサー",
+        "placeholder": "センサーを選択"
+      },
+      "monitoring_device_name": {
+        "label": "温度監視機器名",
+        "placeholder": "温度監視機器を選択"
+      }
+    },
+    "table": {
+      "no": "番号",
+      "name": "名称",
+      "sensor": "センサー",
+      "asset_type": "資産種別",
+      "asset_temperature": "資産の温度",
+      "action": "操作"
+    },
+    "button": {
+      "add": "関連付けを追加",
+      "delete": "削除",
+      "save_relation": "関連付けを保存"
+    }
+  }
+}

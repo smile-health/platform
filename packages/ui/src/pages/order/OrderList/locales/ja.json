@@ -1,0 +1,76 @@
+{
+  "title": "注文一覧",
+  "tab": {
+    "all": "すべて",
+    "vendor": "供給元",
+    "customer": "納入先"
+  },
+  "create": {
+    "title": "新規作成",
+    "order": "注文",
+    "distribution": "配布",
+    "return": "返品",
+    "central": "中央配布",
+    "relocation": "移管"
+  },
+  "form": {
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "date_range": {
+      "label": "日付範囲"
+    },
+    "order_number": {
+      "label": "注文番号",
+      "placeholder": "注文番号を入力"
+    },
+    "status": {
+      "label": "ステータス",
+      "placeholder": "ステータスを選択"
+    },
+    "delivery": {
+      "label": "出荷種別",
+      "placeholder": "出荷種別を選択"
+    },
+    "type": {
+      "label": "注文種別",
+      "placeholder": "注文種別を選択"
+    },
+    "integration_type": {
+      "label": "連携種別",
+      "placeholder": "連携種別を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "district": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "primary": {
+      "vendor": {
+        "label": "主要供給元",
+        "placeholder": "主要供給元を選択"
+      },
+      "health_care": {
+        "label": "保健センター（Puskesmas）",
+        "placeholder": "保健センター（Puskesmas）を選択"
+      }
+    }
+  },
+  "column": {
+    "order_number": "注文番号",
+    "activity": "活動",
+    "vendor": "供給元",
+    "created": "作成者",
+    "customer": "納入先",
+    "device": "端末種別",
+    "action": "操作"
+  }
+}

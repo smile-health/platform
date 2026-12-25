@@ -6,6 +6,7 @@ import id from "./id";
 import ar from "./ar";
 import ru from "./ru";
 import zh from "./zh";
+import ja from "./ja";
 import { registerDayjsLocales } from "../utils/dayjs-locale";
 import type { LanguageCode } from "../utils/locale";
 
@@ -19,6 +20,7 @@ const resources = {
   ar,
   ru,
   zh,
+  ja,
 } as const satisfies Record<LanguageCode, unknown>;
 
 i18n

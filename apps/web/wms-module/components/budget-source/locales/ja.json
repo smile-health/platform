@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "財源管理",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "財源を検索"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "name": "財源名",
+      "description": "説明",
+      "updated_at": "更新日時",
+      "updated_by": "更新者",
+      "action": "操作"
+    },
+    "button": {
+      "add": "財源を追加"
+    }
+  },
+  "title": {
+    "budget_source": "財源",
+    "list": "財源一覧",
+    "create": "財源",
+    "edit": "財源を編集"
+  },
+  "form": {
+    "budget_source": {
+      "label": "財源",
+      "placeholder": "財源を入力"
+    },
+    "description": {
+      "label": "説明",
+      "placeholder": "説明を入力"
+    }
+  }
+}

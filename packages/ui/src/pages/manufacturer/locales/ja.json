@@ -1,0 +1,55 @@
+{
+  "title": {
+    "manufacturer": "製造業者設定",
+    "list": "製造業者一覧",
+    "create": "製造業者を追加",
+    "edit": "製造業者を編集",
+    "detail": "製造業者の詳細",
+    "status": "製造業者のステータス"
+  },
+  "column": {
+    "name": "製造業者名"
+  },
+  "action": {
+    "activate": {
+      "confirmation": "この製造業者を有効化しますか？"
+    },
+    "deactivate": {
+      "confirmation": "この製造業者を無効化しますか？"
+    }
+  },
+  "form": {
+    "search": {
+      "placeholder": "製造業者を検索"
+    },
+    "name": {
+      "label": "製造業者名",
+      "placeholder": "製造業者名",
+      "validation": {
+        "required": "製造業者名は必須です。"
+      }
+    },
+    "type": {
+      "validation": {
+        "required": "種別は必須です。"
+      }
+    },
+    "phone": {
+      "validation": {
+        "match": "電話番号は数字のみで入力してください。",
+        "min": "電話番号は10桁以上で入力してください。",
+        "max": "電話番号は14桁以内で入力してください。"
+      }
+    },
+    "email": {
+      "validation": {
+        "invalid": "メールアドレスの形式が正しくありません。"
+      }
+    },
+    "reference_id": {
+      "validation": {
+        "required": "参照IDは必須です。"
+      }
+    }
+  }
+}

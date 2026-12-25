@@ -1,0 +1,68 @@
+{
+  "list": {
+    "list": "保健医療資産の管理",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "シリアル番号を検索"
+      },
+      "working_status": {
+        "label": "運用状況",
+        "placeholder": "運用状況を選択"
+      },
+      "status": {
+        "label": "ステータス",
+        "placeholder": "ステータスを選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "asset_type": "資産種別",
+      "manufacture": "製造業者",
+      "model": "資産モデル",
+      "asset_id": "資産ID",
+      "serial_number": "シリアル番号",
+      "asset_status": "ステータス",
+      "working_status": "運用状況",
+      "ownership_status": "所有状況",
+      "ownership_qty": "保有数",
+      "action": "操作"
+    }
+  },
+  "title": {
+    "healthcare": "保健医療資産",
+    "list": "保健医療資産一覧",
+    "create": "保健医療資産を作成",
+    "edit": "保健医療資産を編集",
+    "detail": "保健医療資産の詳細"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "IoTドングルID",
+      "placeholder": "IoTドングルIDを入力"
+    },
+    "error_dongle_id": "IoT IDが認証されていません。保健省に承認を申請してください。"
+  },
+  "asset_status": {
+    "OPERATIONAL": "正常",
+    "UNDER_MAINTAINENCE": "修理中",
+    "OUT_OF_SERVICE": "損傷",
+    "IDLE": "待機中",
+    "NEED_REPAIR": "要修理",
+    "RETIRED": "廃棄済み"
+  },
+  "working_status": {
+    "function": "正常",
+    "standby": "待機中",
+    "repair": "修理中",
+    "damaged": "損傷",
+    "need_repair": "要修理",
+    "disposed": "廃棄済み"
+  },
+  "modal": {
+    "title": "警告",
+    "description": "不一致があります。ID {{dongleId}}が一致しないか、設定に失敗しました。提供ベンダーにお問い合わせください。"
+  }
+}

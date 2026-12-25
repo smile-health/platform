@@ -1,0 +1,32 @@
+{
+  "title": "比率",
+  "add": "比率を追加",
+  "add_material_ratio": "品目比率を追加",
+  "edit_material_ratio": "品目比率を編集",
+  "material_a": "品目A",
+  "material_b": "品目B",
+  "source_material": "基準品目",
+  "affected_material": "影響を受ける品目",
+  "subtype": "サブ種別",
+  "select_subtype": "サブ種別を選択",
+  "select_material": "品目を選択",
+  "material": "品目",
+  "ratio_number": "比率の値",
+  "example_1": "例：1",
+  "toast": {
+    "create_success": "品目比率を作成しました。",
+    "update_success": "品目比率を更新しました。",
+    "delete_success": "品目比率を削除しました。"
+  },
+  "material_ratio": "品目比率",
+  "import": {
+    "description": ".xls/.xlsxファイルをアップロード（最大10MB）",
+    "success": "品目比率をインポートしました。",
+    "error": "品目比率をインポートできませんでした。"
+  },
+  "delete": {
+    "description": "この品目比率を削除しますか？",
+    "success": "品目比率を削除しました。",
+    "error": "品目比率を削除できませんでした。"
+  }
+}

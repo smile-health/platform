@@ -1,0 +1,104 @@
+{
+  "meta": "SMILE | 廃棄合計",
+  "title": "廃棄合計",
+  "filter": {
+    "label": {
+      "activity": "活動",
+      "material_type": "品目種別",
+      "material_hirearchy": "製品テンプレート",
+      "expired_date": "使用期限",
+      "expired_from": "使用期限（開始）",
+      "expired_to": "使用期限（終了）",
+      "entity": "機関",
+      "entity_tag": "機関タグ",
+      "province": "州",
+      "city": "県・市",
+      "primary_health_care": "保健センター（Puskesmas）",
+      "primary_vendor": "主要供給元"
+    },
+    "placeholder": {
+      "activity": "活動を検索",
+      "material_type": "品目種別を選択",
+      "material": "品目を選択",
+      "expired_date": "dd/mm/yyyy〜dd/mm/yyyy",
+      "expired_from": "dd/mm/yyyy",
+      "expired_to": "dd/mm/yyyy",
+      "entity": "機関名を検索",
+      "entity_tag": "機関タグを選択",
+      "province": "州を選択",
+      "city": "県・市を選択",
+      "primary_health_care": "保健センター（Puskesmas）を選択",
+      "primary_vendor": "主要供給元を選択",
+      "batch": "ロットを選択"
+    },
+    "button": {
+      "close_all_filters": "すべての絞り込みを閉じる"
+    },
+    "value": {
+      "material_type": [
+        "ワクチン",
+        "消耗品（BHP）"
+      ]
+    }
+  },
+  "table": {
+    "column": {
+      "si_no": "No.",
+      "enitity_name": "機関名",
+      "stock_from_discard": "内部からの廃棄",
+      "stock_from_received": "外部からの廃棄",
+      "action": "操作",
+      "updated_at": "最終更新",
+      "activity_name": "活動",
+      "production_date": "製造日",
+      "expired_date": "使用期限",
+      "manufacture_name": "製造業者名"
+    },
+    "action": {
+      "detail": "詳細",
+      "reason": "理由を見る"
+    }
+  },
+  "modal": {
+    "batch_detail_title": "ロット詳細を見る",
+    "batch_disposal_history": "廃棄履歴",
+    "batch_total_shipment": "処分輸送の合計",
+    "batch_total_self_disposal": "自己処分の合計"
+  },
+  "detail": {
+    "title": "廃棄の詳細",
+    "meta": "SMILE | 廃棄の詳細",
+    "entity": {
+      "title": "機関",
+      "name": "機関名",
+      "address": "住所",
+      "updated_at": "更新日時"
+    },
+    "material": {
+      "title": "品目",
+      "active_ingredient": "製品テンプレート品目",
+      "total_stock_disposal": "廃棄合計",
+      "stock_from_discard_transaction": "内部からの廃棄",
+      "stock_from_received_disposal": "外部からの廃棄",
+      "stock_from_discard": "内部からの廃棄",
+      "stock_from_received": "外部からの廃棄"
+    },
+    "trademark": {
+      "title": "製品バリアント",
+      "table": {
+        "column": {
+          "sl_no": "番号",
+          "material": "品目",
+          "stock_from_discard": "内部からの廃棄",
+          "stock_from_received": "外部からの廃棄",
+          "updated_at": "更新日時",
+          "action": "操作",
+          "batch_info": "ロット情報"
+        },
+        "action": {
+          "view_detail": "詳細を見る"
+        }
+      }
+    }
+  }
+}

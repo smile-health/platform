@@ -1,0 +1,51 @@
+{
+  "title": {
+    "page": "照合実施状況",
+    "tab": {
+      "all": "全体",
+      "entity": "機関別"
+    },
+    "chart": "照合実施状況レポート",
+    "yLabel": "実施件数",
+    "xLabel": "月"
+  },
+  "export": "エクスポート",
+  "export_as": "{{type}}形式でエクスポート",
+  "form": {
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "period": {
+      "label": "期間",
+      "placeholder": "対象年月を選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "created_data": {
+      "label": "作成日",
+      "placeholder": "作成日を選択"
+    }
+  },
+  "columns": {
+    "entity": "機関",
+    "frequency": {
+      "total": "合計頻度",
+      "average": "平均頻度"
+    }
+  }
+}

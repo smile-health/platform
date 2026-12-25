@@ -1,0 +1,165 @@
+{
+  "title": {
+    "form": "注文の詳細",
+    "list": "注文表",
+    "material_in": "品目の所在：",
+    "meta": "注文フォーム",
+    "create": "返品を新規作成",
+    "new_return": "返品"
+  },
+  "form": {
+    "customer_id": {
+      "label": "納入先",
+      "placeholder": "納入先を選択"
+    },
+    "activity_id": {
+      "label": "活動を選択",
+      "placeholder": "活動を選択",
+      "activity_entity_relation_info": "この機関で現在有効な活動のみが表示されます。"
+    },
+    "vendor_id": {
+      "label": "供給元",
+      "placeholder": "供給元を選択"
+    },
+    "required_date": {
+      "label": "返品日",
+      "placeholder": "日付を選択"
+    },
+    "order_comment": {
+      "label": "コメント",
+      "placeholder": "コメントを入力"
+    },
+    "search": {
+      "placeholder": "品目を検索"
+    }
+  },
+  "material_table": {
+    "click_to_select": "チェックボックスをクリックして品目を選択してください。選択した品目は下の返品表に表示されます。",
+    "complete_detail_transaction": "先に注文の詳細を入力してください。"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "活動：{{activity}}",
+        "material_info": "品目情報",
+        "stock_info": {
+          "label": "在庫情報",
+          "stock_on_hand": "現在庫：{{stock_on_hand}}",
+          "available_stock": "利用可能在庫：{{available_stock}}",
+          "min": "最小：{{value}}",
+          "max": "最大：{{value}}"
+        },
+        "quantity": {
+          "label": "数量",
+          "button": {
+            "batch": {
+              "qty": "ロット数量",
+              "update": "ロットを更新"
+            },
+            "non_batch": {
+              "qty": "数量",
+              "update": "数量を更新"
+            }
+          },
+          "recommendation": "推奨：{{value}}",
+          "input": "推奨数量に従って入力",
+          "error": {
+            "zero": "数量は0より大きい値を入力してください。",
+            "multiply": "数量は{{value}}の倍数で入力してください。",
+            "required": "数量を入力してください。"
+          },
+          "detail": {
+            "batch_code": "ロット番号：{{ code }}",
+            "expired_date": "使用期限：{{ date }}",
+            "stock_from_activity": "在庫元の活動：{{ activity }}",
+            "qty": "数量：{{ value }}"
+          }
+        },
+        "add_material": "品目を追加",
+        "reason": {
+          "placeholder": "理由を選択"
+        },
+        "other_reason": {
+          "placeholder": "理由を入力"
+        },
+        "action": {
+          "label": "操作",
+          "remove": "削除"
+        }
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "品目名",
+        "available_stock": "利用可能在庫合計",
+        "stock_on_activity": "{{activity_name}}の在庫",
+        "selection": "選択"
+      }
+    }
+  },
+  "button": {
+    "send": "送信",
+    "reset": "リセット"
+  },
+  "modal": {
+    "companion": {
+      "title": "付随品目なしで注文しますか？",
+      "description": "「はい」をクリックすると、以下の付随品目なしでこの品目を注文することを了承したものとみなされます。",
+      "button": {
+        "order": "はい、注文を続けます。"
+      }
+    },
+    "reset": {
+      "title": "確認",
+      "description": "入力したデータをすべて削除しますか？"
+    },
+    "save": {
+      "title": "確認",
+      "description": "このデータを保存しますか？"
+    }
+  },
+  "drawer": {
+    "header": "ロット一覧",
+    "stock_on_hand": "現在庫",
+    "available_stock": "利用可能在庫",
+    "take_stock_from_other_activities": {
+      "label": "他の活動から在庫を取得：",
+      "placeholder": "活動を選択"
+    },
+    "table": {
+      "valid_material": "品目ロット",
+      "expired_material": "期限切れの品目ロット",
+      "column": {
+        "batch_info": {
+          "label": "ロット情報",
+          "production_date": "製造日：{{date}}",
+          "manufacturer": "製造業者：{{manufacturer}}",
+          "expired_date": "使用期限："
+        },
+        "stock_info": {
+          "label": "在庫情報",
+          "stock_on_hand": "現在庫：{{value}}",
+          "available_stock": "利用可能在庫：{{value}}",
+          "allocated": "引当済み：{{value}}"
+        },
+        "activity": {
+          "label": "活動"
+        },
+        "quantity": {
+          "label": "数量",
+          "placeholder": "数量を入力",
+          "validation": {
+            "max": "利用可能在庫を超える数量は入力できません。",
+            "multiply": "数量は{{value}}の倍数で入力してください。"
+          }
+        },
+        "material_status": {
+          "label": "品目ステータス",
+          "placeholder": "ステータスを選択"
+        }
+      },
+      "validation": "品目が選択されていません。追加した品目を確認し、ロットの保存ボタンを押して変更を保存してください。",
+      "empty": "この一覧は現在空です。他の活動から在庫を取得してください。"
+    }
+  }
+}

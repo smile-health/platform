@@ -1,0 +1,109 @@
+{
+  "title": {
+    "page": "マイクロプランニングダッシュボード",
+    "tabs": {
+      "province": "州",
+      "regency": "県・市",
+      "subdistrict": "郡",
+      "village": "村"
+    },
+    "dashboard": {
+      "chart": {
+        "chart": "グラフ",
+        "target": "目標",
+        "consumption": "消費"
+      },
+      "table": "表",
+      "appearance": "表示",
+      "target-consumption-age": "目標と消費",
+      "target-consumption-vaccination": "目標と実績",
+      "distribution-coverage-achievement": "カバー率達成状況の分布",
+      "proportion-of-aefi": "予防接種後有害事象（KIPI）の割合",
+      "total-target": "目標合計"
+    }
+  },
+  "subtitle": {
+    "dashboard": {
+      "target-consumption-age": "データの頻度は年齢別に集計して表示しています。",
+      "target-consumption-vaccination": "データの頻度はワクチン接種別に集計して表示しています。",
+      "distribution-coverage-achievement": "消費を目標で割った割合",
+      "proportion-of-aefi": "データの頻度は性別に集計して表示しています。",
+      "total-target": "データは対象グループとワクチン品目別に集計して表示しています。"
+    }
+  },
+  "data": {
+    "region": "地域",
+    "receipts": "受領",
+    "target": "目標",
+    "consumption": "消費"
+  },
+  "column": {
+    "age": "年齢",
+    "vaccine": "ワクチン",
+    "region": "地域",
+    "Bayi Baru Lahir": "新生児",
+    "Bayi Baru Lahir/Surviving Infant": "新生児・生存乳児",
+    "Surviving Infant": "生存乳児",
+    "Baduta": "2歳未満児",
+    "BIAS": "BIAS",
+    "group": {
+      "< 24 hours": "24時間未満",
+      "1 month old": "生後1か月",
+      "0-1 month old": "生後0〜1か月",
+      "2 months old": "生後2か月",
+      "3 months old": "生後3か月",
+      "4 months old": "生後4か月",
+      "9 months old": "生後9か月",
+      "10 months old": "生後10か月",
+      "12 months old": "生後12か月",
+      "18 months old": "生後18か月",
+      "Usia 7 tahun (Kelas 1)": "7歳（1年生）",
+      "Usia 8 tahun (Kelas 2)": "8歳（2年生）",
+      "Usia 11 tahun (Kelas 5)": "11歳（5年生）"
+    }
+  },
+  "form": {
+    "period": {
+      "label": "期間"
+    },
+    "target": {
+      "group": {
+        "label": "対象グループ",
+        "placeholder": "対象グループを選択"
+      }
+    },
+    "gender": {
+      "label": "性別",
+      "placeholder": "性別を選択",
+      "options": {
+        "male": "男性",
+        "female": "女性"
+      }
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "city": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "sub-district": {
+      "label": "郡",
+      "placeholder": "郡を選択"
+    },
+    "village": {
+      "label": "村",
+      "placeholder": "村を選択"
+    },
+    "material": {
+      "label": "品目",
+      "placeholder": "品目を選択"
+    },
+    "batch": {
+      "label": "グループ",
+      "placeholder": "グループを選択"
+    }
+  },
+  "close": "閉じる"
+}

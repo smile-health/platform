@@ -1,0 +1,13 @@
+{
+  "policy": "プライバシーポリシー",
+  "password": "パスワード",
+  "forgot": "パスワードを忘れた場合",
+  "login": "ログイン",
+  "help": "お困りですか？",
+  "processing": "処理中",
+  "about": "このアプリについて",
+  "success_login": "ログインしました。ホームページに移動します。",
+  "invalid_login": "ユーザー名またはパスワードが正しくありません。",
+  "success_logout": "ログアウトしました。ご利用ありがとうございました。",
+  "success_back_to_smile": "SMILEのホームページに移動しています。"
+}

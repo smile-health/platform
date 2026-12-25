@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "引渡書（BAST）",
+    "filter": {
+      "handover_document": {
+        "search": {
+          "label": "検索",
+          "placeholder": "引渡書を検索"
+        }
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "no_handover_document": "引渡書番号",
+      "entity_name": "機関名",
+      "created_by": "作成者",
+      "handover_document": "引渡書（BAST）",
+      "description": "説明",
+      "status": "ステータス",
+      "created_at": "申請日",
+      "material_name": "品目名",
+      "qty": "数量",
+      "material_id": "品目ID",
+      "action": "操作"
+    },
+    "action": {
+      "approve": "承認",
+      "reject": "却下",
+      "description": "この引渡書{{bast}}を承認しますか？"
+    }
+  },
+  "title": {
+    "handover_document": "引渡書（BAST）",
+    "handover_document_list": "引渡書一覧",
+    "handover_document_detail": "引渡書の詳細",
+    "handover_document_approval": "引渡書の承認"
+  },
+  "bast_status": {
+    "PENDING": "承認待ち",
+    "APPROVED": "承認済み",
+    "REJECTED": "却下"
+  }
+}

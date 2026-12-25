@@ -1,0 +1,429 @@
+{
+  "common": {
+    "user-info-not-found": "ユーザー情報が見つかりません。",
+    "missing-token": "認証トークンが必要です。",
+    "entity-invalid": "機関が正しくありません。",
+    "server-error": "サーバー内部エラーが発生しました。",
+    "limit": "リクエスト数の上限を超えました。",
+    "validate-token": "トークンを検証できませんでした。",
+    "not-found": "データが見つかりません。",
+    "invalid-boolean-param": "{{params}}はtrueまたはfalseで指定してください。"
+  },
+  "region": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthfacility": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste": {
+    "error": {
+      "QR_CODE_CANCELLED": "このQRコードはキャンセル済みです。新しいQRコードを使用してください。",
+      "QR_CODE_NOT_FOUND": "廃棄物袋のQRコードが見つかりません。",
+      "ALREADY_REGISTERED": "このQRコードはすでに廃棄物袋に登録されています。",
+      "WASTE_WEIGHT_UNCHANGED": "廃棄物の重量が変更されていません。新しい重量を確認してください。",
+      "WASTE_CHARACTERISTIC_UNCHANGED": "廃棄物特性が変更されていません。新しい特性を確認してください。",
+      "WASTE_TRANSPORTATION_GROUP_NOT_FOUND": "廃棄物運搬の外部グループIDとQRコードIDを入力してください。",
+      "TRANSPORTATION_GROUP_NOT_FOUND": "廃棄物運搬の外部グループが見つかりません。",
+      "GROUP_ID_NOT_FOUND": "グループIDが見つかりません。",
+      "VEHICLE_NOT_FOUND": "車両登録番号が見つかりません。",
+      "UNSUCCESS_HANDOVER_TREATMENT_WG": "引き渡し用の廃棄物袋処理グループを作成できませんでした。",
+      "INVALID_ARRAY_WBQC": "廃棄物袋のQRコードIDは必須です。配列で指定してください。",
+      "DUPLICATE_WASTE_BAG_QR_CODE": "送信できませんでした。廃棄物袋のQRコードが重複しています。",
+      "WG_TRANSPORTATION_EXTERNAL_NOT_FOUND": "廃棄物運搬の外部グループIDが見つかりません。",
+      "MISSING_FIELD": "廃棄物袋の作成に必要な項目が不足しています。",
+      "MANUAL_REQUEST_REJECT": "手動計量が申請されていないか、却下されています。",
+      "INVALID_BIN": "容器番号が正しくありません。",
+      "INVALID_ACTION_TYPE": "指定された操作種別が正しくありません。",
+      "UNCOMPLETED_ACTION_TYPE": "フォローアップが完了していません。",
+      "WASTE_CLASSIFICATION_NOT_FOUND": "廃棄物分類が見つかりません。",
+      "MIXED_CLASSIFICATION_NOT_ALLOWED": "同じバッチに含める廃棄物袋は、すべて同じ廃棄物分類である必要があります。",
+      "MAX_STORAGE_TIME_NOT_FOUND": "一時保管の最大時間が設定されていません。",
+      "MAX_COLD_STORAGE_TIME_NOT_FOUND": "保冷設備での最大保管時間が設定されていません。",
+      "NOT_USE_COLD_STORAGE": "この廃棄物分類では保冷設備を使用しません。",
+      "FACILITY_COLD_STORAGE_NOT_FOUND": "この保健医療施設には保冷設備がありません。",
+      "UNSUCCESS_CREATE_COLD_STORAGE_WG": "保冷保管用の廃棄物袋処理グループを作成できませんでした。",
+      "UNSUCCESS_CREATE_STERILISE_WG": "滅菌用の廃棄物袋処理グループを作成できませんでした。",
+      "UNSUCCESS_CREATE_INCINERATION_WG": "焼却用の廃棄物袋処理グループを作成できませんでした。",
+      "UNSUCCESS_CREATE_INTERNAL_LANDFILL_WG": "施設内埋立用の廃棄物袋処理グループを作成できませんでした。",
+      "UNSUCCESS_CREATE_TP1_WG": "運搬グループ1用の廃棄物袋処理グループを作成できませんでした。",
+      "UNSUCCESS_CREATE_TP2_WG": "運搬グループ2用の廃棄物袋処理グループを作成できませんでした。",
+      "PARTNERSHIP_TRANSPORTER_NOT_FOUND": "次の廃棄物特性に対応する運搬業者との提携が見つかりません：{{waste_characteristic_en}}",
+      "PARTNERSHIP_THIRD_PARTY_NOT_FOUND": "次の廃棄物特性に対応する外部業者との提携が見つかりません：{{waste_characteristic_en}}",
+      "NOT_FOUND_WG": "廃棄物袋グループが見つかりません。",
+      "MUST_BE_NUMBER": "{{data}}は数値で入力してください。",
+      "ALREADY_REQUESTED": "廃棄物袋{{waste_bag_qr_code_id}}はすでにグループ{{group_id}}に含まれているため、再度グループ化できません。",
+      "NOT_FOUND": "廃棄物袋が見つかりません。"
+    },
+    "success": {
+      "DETAIL": "廃棄物袋の詳細を取得しました。",
+      "RETRIEVED": "廃棄物袋のデータを取得しました。",
+      "FOLLOW_UP_COMPLETED": "フォローアップを完了しました。",
+      "NOT_FOUND": "廃棄物袋が見つかりません。"
+    }
+  },
+  "asset": {
+    "error": {
+      "NOT_FOUND_MANUFACTURER": "資産の製造業者が見つかりません。",
+      "NOT_FOUND": "資産が見つかりません。"
+    },
+    "success": ""
+  },
+  "asset-model": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "asset-dongle": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_ASSET_ID": "この資産IDはすでに存在します。"
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-asset": {
+    "error": {
+      "NOT_FOUND": "",
+      "ERROR_DONGLE_ID": "IoT IDが認証されていません。保健省に承認を申請してください。",
+      "ALREADY_EXIST_IN_ASSET_ID": "この資産IDはすでに別の資産で使用されています。"
+    },
+    "success": ""
+  },
+  "healthcare-facility-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-source-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership": {
+    "error": {
+      "NOT_FOUND": "",
+      "ALREADY_EXIST_IN_WASTE_BAG": "関連する廃棄物記録があるため、提携データを削除できません。"
+    },
+    "success": "",
+    "partnership_created": "新しい提携を作成しました。",
+    "partnership_expired": "提携期限が近づいています。",
+    "partnership_expired_exceed": "提携期限切れ",
+    "partnership_updated": "提携データを更新しました。"
+  },
+  "partnership-operator-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partnership-vehicle-map": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-hierarchy": {
+    "error": {
+      "ALREADY_EXIST_IN_HIERARCHY": "廃棄物区分が関連付けられている廃棄物種別は削除できません。ヘルプデスクにお問い合わせください。",
+      "ALREADY_EXIST_IN_CLASSIFICATION": "廃棄物分類が関連付けられている廃棄物種別は削除できません。ヘルプデスクにお問い合わせください。",
+      "NOT_VALID": "リクエストが正しくありません。",
+      "NOT_FOUND": "廃棄物階層が見つかりません。"
+    },
+    "success": "廃棄物階層を処理しました。"
+  },
+  "waste-classification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "qr-code-config": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "scale-data": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "transporter-operator-coordinates": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "partner-vehicle": {
+    "error": {
+      "NOT_FOUND": "",
+      "DUPLICATE_VEHICLE_NUMBER": "車両番号{{vehicle_number}}は、次の保健医療施設ですでに登録されています：{{entity_names}}"
+    },
+    "success": ""
+  },
+  "waste-bag-qrcode": {
+    "error": {
+      "CANCELLED": "このQRコードはキャンセル済みです。新しいQRコードを使用してください。",
+      "NOT_IN_REWEIGH_LIST": "このQRコードは再計量リストにありません。",
+      "CANCELLED_WRONG_CHARACTERISTIC": "この廃棄物袋は、特性の誤りによりキャンセルされました。新しいラベルをスキャンして再計量してください。",
+      "CANCELLED_REPLACED": "このQRコードはキャンセル済みです。",
+      "RADIOACTIVE_STILL_IN_STORAGE": "この放射性廃棄物は保管期間中のため、まだ処理できません。",
+      "ALREADY_REGISTERED": "このQRコードはすでに廃棄物袋に登録されています。",
+      "NOT_FOUND_WS": "発生源が見つかりません。",
+      "NOT_FOUND_CLASSIFICATION": "廃棄物分類が見つかりません。",
+      "NOT_FOUND": "廃棄物袋のQRコードが見つかりません。"
+    },
+    "success": ""
+  },
+  "waste-transportation-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transportation-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-bag-treatment-request": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "healthcare-facility-asset-activity": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "entity-location": {
+    "error": {
+      "ENTITY_TAG_MISSING": "機関タグがありません。",
+      "ALREADY_EXIST": "データはすでに存在します。",
+      "NOT_FOUND": "機関の所在地が見つかりません。"
+    },
+    "success": ""
+  },
+  "global-settings": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "roles": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "audit-trail": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "manual-scale": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-treatment-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-transport-external-group": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dashboard": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "notification": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": "",
+    "inactive_entity": {
+      "title": "活動のない機関",
+      "message": "{{regency_name}}の{{entity_name}}は{{age_days}}日間活動がありません。速やかに廃棄物を計量してください。"
+    },
+    "maximum_temporary_storage": {
+      "title": "廃棄物の一時保管期間の上限超過（2日間）",
+      "message": "{{healthcare_facility_name}}の廃棄物袋{{waste_bag_qr_code_id}}が、一時保管期間の上限（2日間）を超えています。速やかに対応してください。"
+    },
+    "waste_generartion_below_monthly_projection": {
+      "title": "廃棄物発生量が月間予測を下回っています。",
+      "message": "{{entity_name}}における{{waste_characteristic}}の廃棄物発生量は、今月15日時点で{{total_weight}} kgであり、予測の{{projection_weight}} kgを下回っています（過去3か月の平均：{{avg_weight}} kg/月）。"
+    },
+    "waste_bag_cancelled": {
+      "title": "廃棄物袋のキャンセル",
+      "message": "{{cancelled_by_name}}さんが廃棄物袋{{waste_bag_id}}のキャンセルを申請しました。"
+    },
+    "waste_bag_cancellation_acknowledged": {
+      "title": "廃棄物袋のキャンセル確認済み",
+      "message": "{{acknowledged_by_name}}さんが廃棄物袋{{waste_bag_id}}のキャンセルを確認しました。"
+    },
+    "update_status_manual_weighing_approval": {
+      "title": "手動計量の申請の期限切れ",
+      "message": "24時間以内に承認の対応がなかったため、手動計量の申請は期限切れになりました。"
+    }
+  },
+  "bast": {
+    "create_request": "引渡書（BAST）番号を申請しました。"
+  },
+  "manual_request": {
+    "manual_request_approved": "手動計量の申請が承認されました。",
+    "manual_request_created": "手動計量が申請されました。",
+    "manual_request_rejected": "手動計量の申請の却下"
+  },
+  "waste_bag": {
+    "waste_bag_in_external_temporary_storage": "廃棄物が外部一時保管場所に搬入されました。",
+    "waste_bag_cancelled": "廃棄物袋のキャンセル"
+  },
+  "waste_bag_group": {
+    "waste_bag_group_in_cold_storage": "廃棄物グループが保冷設備に搬入されました。"
+  },
+  "waste_bag_group_transport": {
+    "waste_bag_group_handover_to_treatment": "廃棄物が外部処理施設に引き渡されました。",
+    "waste_bag_group_transport_follow_up": "廃棄物の運搬に対応が必要です。",
+    "waste_bag_group_transport_handover": "廃棄物の引き渡しが完了しました。",
+    "waste_bag_group_transport_pickup": "廃棄物の収集が予定されました。"
+  },
+  "waste_bag_group_treatment": {
+    "waste_bag_group_treatment_receivment": "処理施設が廃棄物を受領しました。"
+  },
+  "waste_bag_treatment_group": {
+    "waste_bag_treatment_group_end_status": "廃棄物の処理が最終ステータスに達しました。",
+    "waste_bag_treatment_group_incinerated": "廃棄物の焼却が完了しました。",
+    "waste_bag_treatment_group_incinerate_in_process": "廃棄物を焼却中です。",
+    "waste_bag_treatment_group_sterilised": "滅菌完了",
+    "waste_bag_treatment_group_sterilise_in_process": "滅菌処理中"
+  },
+  "fcm-token": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "dispose": {
+    "error": {
+      "NOT_FOUND": ""
+    },
+    "success": ""
+  },
+  "waste-status": {
+    "INTERNAL_LANDFILL_IN_PROCESS": "内部埋立中",
+    "INTERNAL_LANDFILLED": "内部埋立済み",
+    "IN_TEMPORARY_STORAGE": "一時保管中",
+    "IN_COLD_STORAGE": "保冷保管中",
+    "INCINERATION_IN_PROCESS": "焼却中",
+    "STERILIZATION_IN_PROCESS": "滅菌処理中",
+    "INCINERATED": "焼却済み（施設内）",
+    "STERILISED": "滅菌済み",
+    "READY_FOR_TRANSPORT": "運搬準備完了",
+    "TRANSPORTATION_REQUEST_CREATED": "運搬業者へ引き渡し済み",
+    "IN_TRANSIT": "運搬中",
+    "HANDOVER_TO_TREATMENT": "処理・埋立・リサイクル業者へ引き渡し済み",
+    "STORED_FOR_TREATMENT": "処理待ち保管中",
+    "READY_FOR_TREATMENT": "処理・埋立・リサイクル業者が受領済み",
+    "IN_THIRD_PARTY_STORAGE": "外部業者で保管中",
+    "RECYCLED": "リサイクル済み",
+    "LANDFILLED": "埋立済み",
+    "COLLECTED": "専門運搬業者が受領済み",
+    "DISPOSED": "ごみ銀行処理済み"
+  },
+  "waste-bag-cancellation": {
+    "error": {
+      "WASTE_BAG_NOT_FOUND": "廃棄物袋が見つかりません。",
+      "FORBIDDEN_ENTITY_MISMATCH": "この廃棄物袋は所属する保健医療施設のものではありません。",
+      "FORBIDDEN_ROLE": "現在の役割では、この操作を実行できません。",
+      "INVALID_WASTE_BAG_STATUS": "キャンセルできるのは、保管中の廃棄物袋のみです。",
+      "WASTE_BAG_ALREADY_GROUPED": "この廃棄物袋はすでにグループ化されているため、キャンセルできません。",
+      "CANCELLATION_NOT_FOUND": "廃棄物袋のキャンセル記録が見つかりません。",
+      "ACKNOWLEDGE_EXPIRED": "確認期限を過ぎたため、キャンセルはシステムにより確認済みになりました。",
+      "PREVIOUS_WASTE_BAG_NOT_CANCELLED": "以前の廃棄物袋は、特性の誤りによるキャンセルではありません。",
+      "PREVIOUS_WASTE_BAG_ALREADY_CORRECTED": "以前の廃棄物袋はすでに再入力されています。",
+      "PREVIOUS_WASTE_BAG_REPLACED": "このQRコードはキャンセル済みです。"
+    }
+  },
+  "entity_tag": {
+    "label": {
+      "central_health_crisis_center": "中央 - 健康危機管理センター",
+      "central_pharmacy_installation": "中央 - 医薬品管理所",
+      "central_vaccine_warehouse": "中央 - ワクチン倉庫",
+      "city_district_health_office": "県・市保健局",
+      "clinic": "診療所",
+      "clinic_hiv": "HIV診療所",
+      "community_health_center": "保健センター（Puskesmas）",
+      "community_health_post": "地域保健ポスト（Posyandu）",
+      "emergency_department": "救急部門（ER）",
+      "government_waste_transporter": "行政廃棄物運搬業者",
+      "hospital": "病院",
+      "in_building": "施設内",
+      "independent_midwife": "開業助産師",
+      "intelligence_agency": "国家情報庁（BIN）",
+      "laboratory": "検査室",
+      "landfill": "埋立業者",
+      "main_supplier": "主要サプライヤー",
+      "mass_vaccination": "集団接種",
+      "military": "国軍（TNI）",
+      "ministry_of_health": "保健省",
+      "pharmacy_room": "薬局",
+      "police": "警察",
+      "port_health_services": "検疫所",
+      "producer": "製造業者",
+      "provincial_health_office": "州保健局",
+      "recycle": "リサイクル",
+      "school": "学校",
+      "specialized_transporter": "専門運搬業者",
+      "sub_community_health_center": "補助保健センター（Pustu）",
+      "transporter": "運搬業者",
+      "treatment": "処理業者",
+      "village_community_health_center": "村保健センター（PKL）"
+    }
+  }
+}

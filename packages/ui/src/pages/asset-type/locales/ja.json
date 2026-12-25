@@ -1,0 +1,132 @@
+{
+  "list": {
+    "title": "資産種別",
+    "list": "資産種別設定",
+    "add": "資産種別を追加",
+    "status": "資産種別ステータス",
+    "tab": {
+      "list": "資産種別一覧",
+      "create": "資産種別を追加"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "資産種別を検索"
+      },
+      "program": {
+        "label": "プログラム",
+        "placeholder": "プログラムを選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "name": "資産種別名",
+      "workspace": "プログラム",
+      "update_at": "更新日時",
+      "update_by": "更新者",
+      "action": "操作"
+    },
+    "import": {
+      "asset_type_cce": "コールドチェーン機器（CCE）",
+      "asset_type_warehouse": "倉庫"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "資産種別を追加",
+      "detail": "資産種別詳細",
+      "edit": "資産種別を編集"
+    },
+    "detail": {
+      "header": {
+        "asset_utilization": "資産の用途",
+        "warning": "変更できません。この資産種別はすでに資産モデルと関連付けられています。",
+        "detail": "詳細"
+      },
+      "label": {
+        "name": "資産種別名",
+        "description": "説明",
+        "last_updated_at": "最終更新日時",
+        "last_updated_by": "最終更新者",
+        "is_cce_equipment": "コールドチェーン機器（CCE）ですか？",
+        "is_warehouse": "倉庫ですか？",
+        "temperature_threshold": "温度しきい値",
+        "is_adjustable": "温度のしきい値は変更できますか？",
+        "humidity_threshold": {
+          "label": "湿度しきい値",
+          "min_humidity": "最低湿度",
+          "max_humidity": "最高湿度"
+        }
+      },
+      "placeholder": {
+        "name": "資産種別名",
+        "description": "説明",
+        "temp_treshold_min": "例：10",
+        "temp_treshold_max": "例：20"
+      },
+      "validation": {
+        "max_greater_min": "最高温度は最低温度以上にしてください。",
+        "min_greater_max": "最低温度は最高温度以下にしてください。"
+      },
+      "is_warehouse": {
+        "label": "倉庫ですか？",
+        "radio": {
+          "yes": "はい",
+          "no": "いいえ"
+        }
+      },
+      "is_cce_equipment": {
+        "label": "コールドチェーン機器（CCE）ですか？",
+        "radio": {
+          "yes": "はい",
+          "no": "いいえ"
+        }
+      },
+      "temperature_threshold": {
+        "label": "温度しきい値",
+        "warning": "選択した温度のしきい値は、送信後に解除できません（チェックを外せません）",
+        "column": {
+          "min_temperature": "最低温度",
+          "max_temperature": "最高温度"
+        }
+      },
+      "humidity_threshold": {
+        "label": "湿度しきい値",
+        "warning": "選択した湿度のしきい値は、送信後に解除できません（チェックを外せません）",
+        "column": {
+          "min_humidity": "最低湿度",
+          "max_humidity": "最高湿度"
+        }
+      },
+      "is_adjustable": {
+        "label": "温度のしきい値は変更できますか？",
+        "radio": {
+          "yes": "はい",
+          "no": "いいえ"
+        }
+      }
+    },
+    "program": {
+      "title": "プログラム",
+      "without_program": "プログラムなし"
+    }
+  },
+  "detail": {
+    "title": "資産種別詳細"
+  },
+  "action": {
+    "delete": {
+      "button": "削除",
+      "confirmation": "この資産種別を削除しますか？",
+      "description": "削除した項目は元に戻せません。"
+    },
+    "activate": {
+      "confirmation": "この資産種別を有効化しますか？"
+    },
+    "deactivate": {
+      "confirmation": "この資産種別を無効化しますか？"
+    }
+  }
+}

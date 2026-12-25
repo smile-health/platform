@@ -1,0 +1,30 @@
+{
+  "title": "代替一覧",
+  "material": "品目",
+  "select_material": "品目を選択",
+  "add_substitution": "代替を追加",
+  "edit_substitution": "代替を編集",
+  "substitute_material": "代替品目",
+  "add_material": "品目を追加",
+  "actual_distribution_material": "実配布品目",
+  "select_actual_distribution_material": "実配布品目を選択",
+  "select_planned_material": "計画品目を選択",
+  "table": {
+    "planned_material": "計画品目",
+    "substitute_material": "代替品目"
+  },
+  "deletion": {
+    "description": "この年間計画の代替設定を削除しますか？",
+    "subdescription": "削除した年間計画の代替設定は元に戻せません。"
+  },
+  "toast": {
+    "create_success": "年間計画の代替設定を作成しました。",
+    "update_success": "年間計画の代替設定を更新しました。",
+    "delete_success": "年間計画の代替設定を削除しました。",
+    "download_template_success": "年間計画の代替設定テンプレートをダウンロードしました。",
+    "download_template_error": "年間計画の代替設定テンプレートをダウンロードできませんでした。",
+    "import_success": "年間計画の代替設定をインポートしました。",
+    "import_error": "年間計画の代替設定をインポートできませんでした。",
+    "validation_error": "インポートしたファイルに検証エラーがあります。"
+  }
+}

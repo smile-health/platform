@@ -1,0 +1,129 @@
+{
+  "title": {
+    "material_volume": "品目包装容積設定",
+    "list": "品目包装容積一覧",
+    "add": "品目包装容積を追加",
+    "detail": "品目包装容積詳細",
+    "edit": "品目包装容積を編集"
+  },
+  "column": {
+    "material_name": "品目名",
+    "dimension": "箱の寸法（長さ×幅×高さ）",
+    "last_updated_at": "最終更新日時",
+    "action": "操作"
+  },
+  "detail": {
+    "title": "品目包装容積詳細",
+    "section": {
+      "detail": {
+        "header": "詳細",
+        "label": {
+          "material_name": "品目名",
+          "manufacturer": "製造業者",
+          "dose_per_unit": "1バイアル/単位あたりの回分数",
+          "unit_per_box": "1箱あたりの入数",
+          "last_updated_at": "最終更新日時",
+          "last_updated_by": "最終更新者"
+        }
+      },
+      "box_dimension": {
+        "header": "二次包装箱の寸法",
+        "label": {
+          "length": "長さ（cm）",
+          "width": "幅（cm）",
+          "height": "高さ（cm）"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "material": "品目",
+        "manufacturer": "製造業者",
+        "material_type": "品目種別"
+      },
+      "placeholder": {
+        "material": "品目を選択",
+        "manufacturer": "製造業者を選択",
+        "material_type": "品目種別を選択"
+      }
+    },
+    "column": {
+      "material_name": "品目名",
+      "manufacturer_name": "製造業者",
+      "material_type": "品目種別",
+      "box_dimension": {
+        "label": "二次包装箱の寸法",
+        "length": "長さ",
+        "width": "幅",
+        "height": "高さ",
+        "cm": " {{value}} cm",
+        "unit": " {{value}}単位",
+        "doses": " {{value}}回分"
+      },
+      "last_updated_at": "最終更新日時",
+      "action": "操作"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "品目包装容積を削除",
+      "confirmation": "この品目包装容積を削除しますか？"
+    }
+  },
+  "form": {
+    "material": {
+      "label": "品目名",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    },
+    "unit_per_box": {
+      "label": "1箱あたりの入数",
+      "placeholder": "例：10",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    },
+    "pieces_per_unit": {
+      "label": "1バイアル/単位あたりの回分数",
+      "placeholder": "品目を選択"
+    },
+    "dimension": {
+      "label": "箱の寸法（長さ×幅×高さ）"
+    },
+    "dose_per_vial_unit": {
+      "label": "1バイアル/単位あたりの回分数"
+    },
+    "manufacturer": {
+      "label": "製造業者",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    },
+    "box_length": {
+      "label": "長さ（cm）",
+      "placeholder": "例：10.5 cm",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    },
+    "box_width": {
+      "label": "幅（cm）",
+      "placeholder": "例：10.5 cm",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    },
+    "box_height": {
+      "label": "高さ（cm）",
+      "placeholder": "例：10.5 cm",
+      "validation": {
+        "required": "必須項目です。"
+      }
+    }
+  }
+}

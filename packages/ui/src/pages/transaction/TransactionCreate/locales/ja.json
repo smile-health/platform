@@ -1,0 +1,368 @@
+{
+  "title": "{{type}}の入出庫",
+  "transaction_form": "入出庫フォーム",
+  "transaction_detail": "入出庫詳細",
+  "select_activity": "活動を選択",
+  "placeholder_select_activity": "活動を選択",
+  "caption_activity": "この機関で現在有効な活動のみが表示されます。",
+  "entity_name": "機関名",
+  "select_entity": "機関名を選択",
+  "transaction_type": "入出庫種別",
+  "select_transaction_type": "入出庫種別を選択",
+  "transaction_table": "入出庫表",
+  "send": "送信",
+  "reset": "リセット",
+  "search_material": "品目を検索",
+  "caption_choose_material": "チェックボックスをクリックして品目を選択してください。選択した品目は下の入出庫表に表示されます。",
+  "table": {
+    "column": {
+      "material_name": "品目名",
+      "activity": "活動",
+      "stock_on_hand": "現在庫",
+      "available_stock": "利用可能在庫",
+      "quantity": "数量",
+      "action": "操作",
+      "stock_on_acitvity": "{{activity_name}}の在庫",
+      "total_available_stock": "利用可能在庫合計",
+      "selection": "選択"
+    },
+    "placeholder": {
+      "reason": "理由を選択",
+      "material_status": "品目の状態を選択",
+      "add_material": "品目を追加"
+    }
+  },
+  "transaction_remove_stock": {
+    "title": "在庫減少の入出庫",
+    "batch_list": "ロット一覧",
+    "material_detail": "品目詳細",
+    "input_table": {
+      "column": {
+        "activity": "活動",
+        "material": "品目",
+        "material_info": "品目情報",
+        "stock_info": "在庫情報",
+        "stock_on_hand": "現在庫",
+        "available_stock": "利用可能在庫",
+        "quantity": "数量",
+        "reason": "理由",
+        "action": "操作",
+        "batch": "ロット",
+        "other": "その他",
+        "placeholder": {
+          "reason": "理由を選択",
+          "other": "その他の内容を入力"
+        },
+        "validation": {
+          "min_qty": "数量を1つ以上入力してください。",
+          "max_input_qty": "利用可能在庫を超える数量は入力できません。",
+          "quantity_must_multiply": "数量は{{number}}の倍数で入力してください。"
+        },
+        "toast": {
+          "success": {
+            "create": "在庫減少の入出庫を保存しました。"
+          }
+        },
+        "reset": "リセット",
+        "budget_source": "財源",
+        "restricted_budget_source": "制限付き財源"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{source}}の{{batchOrDetail}}",
+        "batch_code": "ロット番号",
+        "batch_info": "ロット情報",
+        "stock_info": "在庫情報",
+        "production_date": "製造日",
+        "manufacturer": "製造業者",
+        "expired_date": "使用期限",
+        "allocated": "引当済み",
+        "material_status": "品目ステータス",
+        "placeholder": {
+          "status": "ステータスを選択",
+          "qty": "数量を入力"
+        }
+      }
+    }
+  },
+  "transaction_return_from_facility": {
+    "title_table": "ラストマイル配布からの返品",
+    "batch_list": "ロット一覧",
+    "material_detail": "品目詳細",
+    "take_stock_from_ohter_activities": "他の活動から在庫を取得",
+    "taken_from": "取得元",
+    "transaction_date": "入出庫日",
+    "taken_from_activity": "取得元の活動",
+    "description_select_transaction": "返品する入出庫を表示するには、絞り込み条件を選択してください。",
+    "description_consumption_table": "表の行をクリックして、返品する入出庫を選択してください。",
+    "patient_part": {
+      "patient_id": "患者ID",
+      "vaccination_sequence": "接種順序",
+      "identity_type": "身分証種別",
+      "phone_number": "電話番号",
+      "nik": "NIK",
+      "passport": "パスポート",
+      "vaccination_info": "ワクチン接種情報",
+      "type": "種別",
+      "method": "方法"
+    },
+    "input_table": {
+      "column": {
+        "activity": "活動",
+        "material": "品目",
+        "material_info": "品目情報",
+        "stock_info": "在庫情報",
+        "stock_on_hand": "現在庫",
+        "available_stock": "利用可能在庫",
+        "quantity": "数量",
+        "quantity_info": "数量情報",
+        "max_return_qty": "最大返品数量",
+        "max_consumption_qty": "最大ラストマイル配布数量",
+        "returned_amount": "返品数量",
+        "discarded_amount": "廃棄数量",
+        "discard_reason": "廃棄理由",
+        "number_or_returns_in_stock": "在庫への返品数",
+        "reason": "理由",
+        "action": "操作",
+        "batch": "ロット",
+        "patient_info": "患者情報",
+        "stock_from_activity": "在庫元の活動",
+        "other": "その他",
+        "open_vial": "開封済みバイアル",
+        "close_vial": "未開封バイアル",
+        "placeholder": {
+          "reason": "廃棄理由を選択",
+          "other": "その他の内容を入力"
+        },
+        "validation": {
+          "max_input_qty": "{{input}}は{{target}}以下にしてください。",
+          "quantity_must_multiply": "{{target}}は{{number}}の倍数にしてください。",
+          "error_actual_date": "実施日に今日より前の日付は指定できません。",
+          "minimum_1": "数量は0より大きくしてください。",
+          "cannot_more_than": "数量は{{max}}以下にしてください。",
+          "must_less_than": "数量は{{max}}未満にしてください。",
+          "must_equal_open_vial": "廃棄する開封済みバイアルの数は、返品された開封済みバイアルの数と同じにしてください。"
+        },
+        "toast": {
+          "success": {
+            "create": "返品を保存しました。"
+          }
+        },
+        "reset": "リセット"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{source}}の{{batchOrDetail}}",
+        "batch_code": "ロット番号",
+        "batch_info": "ロット情報",
+        "max_return": "最大返品数",
+        "return_amount": "返品数量",
+        "close_vial": "未開封バイアル",
+        "open_vial": "開封済みバイアル",
+        "is_anything_discarded": "廃棄するものはありますか？",
+        "qty_discarded": "廃棄数量",
+        "close_vial_discarded": "未開封バイアルの廃棄数",
+        "discard_reason": "廃棄理由",
+        "number_of_returns_in_stock": "在庫への返品数",
+        "production_date": "製造日",
+        "manufacturer": "製造業者",
+        "expired_date": "使用期限",
+        "allocated": "引当済み",
+        "material_status": "品目ステータス",
+        "placeholder": {
+          "status": "ステータスを選択",
+          "qty": "数量を入力"
+        }
+      }
+    }
+  },
+  "transaction_discard": {
+    "detail": {
+      "title": "活動「{{activity}}」・品目「{{material}}」のロット"
+    },
+    "form": {
+      "validation": {
+        "qty": {
+          "unit": "数量は{{amount}}の倍数で入力してください。",
+          "amount": "数量は0より大きくしてください。",
+          "max": "数量は返品可能な最大数を超えることはできません。"
+        },
+        "open_vial": "開封済みバイアルの数は、在庫の開封済みバイアルの数と同じにしてください。",
+        "close_vial": "未開封バイアルは{{value}}の倍数にしてください。",
+        "qty_cannot_more_than": "数量は{{value}}以下にしてください。",
+        "close_vial_cannot_more_than": "未開封バイアルは{{value}}以下にしてください。"
+      },
+      "table": {
+        "title": {
+          "detail": "詳細一覧",
+          "batch": "ロット一覧"
+        },
+        "column": {
+          "material": "品目情報",
+          "batch": "ロット情報",
+          "stock": "在庫情報",
+          "activity": "活動",
+          "quantity": "数量",
+          "material_status": "品目ステータス",
+          "reason": "理由",
+          "action": "操作",
+          "open_vial": "開封済みバイアル",
+          "close_vial": "未開封バイアル",
+          "open_close_vial": "{{open}}（開封済みバイアル）{{close}}（未開封バイアル）"
+        },
+        "description": {
+          "stock": {
+            "on_hand": [
+              "現在庫：{{value}}",
+              "現在庫"
+            ],
+            "available": [
+              "利用可能在庫：{{value}}",
+              "利用可能在庫"
+            ],
+            "allocated": "引当済み：{{value}}"
+          },
+          "batch": {
+            "production_date": "製造日：{{value}}",
+            "manufacturer": "製造業者：{{value}}",
+            "expired_date": "使用期限：{{value}}",
+            "code": "ロット番号：{{value}}",
+            "reason": "理由：{{value}}"
+          }
+        },
+        "placeholder": {
+          "qty": "数量を入力",
+          "status": "ステータスを選択",
+          "reason": "理由を選択"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "廃棄の入出庫を保存しました。"
+      }
+    }
+  },
+  "transaction_type_list": {
+    "stock_count": "棚卸",
+    "last_mile": "ラストマイル配布",
+    "receive": "受領",
+    "discard": "廃棄",
+    "return_of_health_facilities": "ラストマイル配布からの返品",
+    "open_vial_acceptance": "開封済みバイアルの受領",
+    "add_stock": "在庫追加",
+    "remove_stock": "在庫減少",
+    "cancellation_of_discard": "廃棄取消",
+    "transfer_stock": "プログラム間移管"
+  },
+  "cancel_transaction_discard": {
+    "description": "取り消す入出庫を表示するには、絞り込み条件を選択してください。",
+    "table": {
+      "discard": {
+        "title": "廃棄入出庫表",
+        "description": "表の行をクリックして、取り消す入出庫を選択してください。",
+        "column": {
+          "transaction_date": "入出庫日",
+          "activity": "活動",
+          "reason": "理由",
+          "quantity": "数量",
+          "batch": "ロット情報",
+          "selection": "選択",
+          "taken": "取得元：{{value}}",
+          "taken_activity": "取得元の活動",
+          "manufacture": "製造業者：{{value}}",
+          "expired_date": "使用期限：{{value}}",
+          "quantity_accumulation": "累計数量",
+          "action": "操作",
+          "detail": "詳細",
+          "remove": "削除"
+        }
+      },
+      "cancel": {
+        "title": "廃棄取消入出庫表"
+      },
+      "detail": {
+        "title": [
+          "ロット番号",
+          "製造業者",
+          "使用期限",
+          "累計数量"
+        ]
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "廃棄取消の入出庫を保存しました。"
+      }
+    }
+  },
+  "label_back": "入出庫一覧に戻る",
+  "title_material_select": "{{entity_name}}の品目",
+  "customer": "納入先",
+  "select_customer": "納入先を選択",
+  "actual_last_mile_date": "ラストマイル配布実施日",
+  "actual_return_date": "返品実施日",
+  "remove_dialog": {
+    "question_one": "これを削除しますか？",
+    "question_two": "この品目に入力した情報はすべて失われます。"
+  },
+  "reset_dialog": {
+    "title": "確認",
+    "description": "入力したデータをすべて削除しますか？"
+  },
+  "alert_save_batch": "品目が選択されていません。追加した品目を確認し、ロットの保存ボタンを押して変更を保存してください。",
+  "transaction_transfer_stock": {
+    "destination_program": {
+      "label": "移管先プログラム",
+      "placeholder": "プログラム名を検索"
+    },
+    "table_material": {
+      "caption_table_material": "先に機関と移管先プログラムを選択してください。",
+      "warning": "選択した両方のプログラムで利用できる品目のみが一覧に表示されます。",
+      "material_name": "品目名",
+      "total_available_stock": "利用可能在庫合計",
+      "selection": "選択"
+    },
+    "validation": {
+      "quantity_must_multiply": "数量は{{number}}の倍数で入力してください。",
+      "required_materials": "品目がまだ追加されていません。",
+      "max_qty": "数量は利用可能在庫を超えることはできません。",
+      "min_qty": "数量は0より大きい値を入力してください。"
+    },
+    "table": {
+      "material_info": "品目情報",
+      "available_stock": "利用可能在庫",
+      "quantity": "数量",
+      "destination_activity": "移管先の活動",
+      "action": "操作"
+    },
+    "table_batch": {
+      "batch_info": "{{type}}情報",
+      "activity": "活動",
+      "total_available_stock": "利用可能在庫合計",
+      "budget_info": "予算情報",
+      "quantity": "数量",
+      "production_date": "製造日",
+      "manufacturer": "製造業者",
+      "expired_date": "使用期限",
+      "budget_source": "財源",
+      "price": "価格",
+      "total_price": "合計金額"
+    },
+    "caption_detail_batch": "{{type}}一覧",
+    "enter_qty": "数量を入力",
+    "stock_from_activity": "活動の在庫",
+    "batch_code": "ロット番号",
+    "toast": {
+      "success": {
+        "create": "プログラム間移管の入出庫を保存しました。"
+      }
+    },
+    "empty_material": "一覧にデータがありません。条件に合う品目がありません。",
+    "empty_program": "一覧にデータがありません。機関を選択してください。",
+    "empty_transaction_table": "一覧にデータがありません。品目を選択してください。",
+    "empty_program_already_requested": "一覧にデータがありません。新規登録を依頼するには、ヘルプデスクに連絡してください。",
+    "no_data_found": "データが見つかりません。",
+    "desc_acknowledge_one": "この移管について、移管先プログラムの了承を得ていることを確認してください。",
+    "desc_acknowledge_two": "この移管は、すべての移管先プログラムに周知済みです。"
+  },
+  "save": "保存"
+}

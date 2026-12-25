@@ -1,0 +1,93 @@
+{
+  "title": {
+    "page": "ユーザー活動状況",
+    "tab": {
+      "overview": "概要",
+      "entity": "機関別"
+    },
+    "type": {
+      "active": "活動あり",
+      "inactive": "活動なし"
+    }
+  },
+  "export": "{{type}}形式でエクスポート",
+  "empty": "表示するデータがありません。",
+  "percentage": "{b}：{d}%（{{total}}機関中{c}機関）",
+  "form": {
+    "period": {
+      "label": "期間",
+      "placeholder": "対象年月を選択"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "material": {
+      "type": {
+        "label": "品目種別",
+        "placeholder": "品目種別を選択"
+      },
+      "name": {
+        "label": "品目",
+        "placeholder": "品目を選択"
+      }
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "show_customer_activity": {
+      "label": "納入先の活動を表示"
+    },
+    "customer_tag": {
+      "label": "納入先タグ",
+      "placeholder": "納入先タグを選択"
+    }
+  },
+  "information": {
+    "title": "ユーザー活動状況レポート",
+    "description": "ユーザー活動状況レポートは、特定の品目に関する機関の活動状況を示します。活動状況は、対象月に機関が行った払出に基づいて判定されます。",
+    "item": {
+      "chart": {
+        "title": "円グラフのデータ",
+        "description": "活動状況は、絞り込みで選択した品目の払出に基づいて判定されます。対象月に払出を1回以上行った機関は、活動中の機関として集計されます。グラフの緑色は活動中の機関、赤色は活動のない機関を示します。"
+      },
+      "table": {
+        "title": "データ表",
+        "description": [
+          "各行は、絞り込みで選択した品目を持つ機関を示します。",
+          "月の各列はその月の日付を示し、表示される値はその日の払出件数です。",
+          "合計活動日数は、払出が1件以上あった日数です。",
+          "合計非活動日数は、払出がなかった日数です。",
+          "合計頻度は、対象月の払出件数の合計です。",
+          "平均頻度は、合計頻度を活動日数で割った値で、活動日1日あたりの平均払出件数を示します。"
+        ]
+      }
+    }
+  },
+  "column": {
+    "entity": "機関",
+    "customer": "納入先機関",
+    "active": "利用日数合計",
+    "inactive": "未利用日数合計",
+    "frequency": {
+      "total": "合計頻度",
+      "average": "平均頻度"
+    }
+  },
+  "yes": "はい",
+  "no": "いいえ",
+  "community_health_post": "地域保健ポスト（Posyandu）"
+}

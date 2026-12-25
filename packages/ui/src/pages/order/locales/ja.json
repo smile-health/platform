@@ -1,0 +1,34 @@
+{
+  "back": "一覧に戻る",
+  "close": "閉じる",
+  "status": {
+    "draft": "下書き",
+    "pending": "処理待ち",
+    "confirmed": "確認済み",
+    "allocated": "引当済み",
+    "shipped": "出荷済み",
+    "fulfilled": "完了",
+    "cancelled": "キャンセル済み"
+  },
+  "reason": {
+    "dwindling_supplies": "在庫の減少",
+    "population_increase": "人口増加",
+    "plague": "アウトブレイク",
+    "supplies_sufficient": "在庫充足",
+    "others": "その他"
+  },
+  "batch_warning": {
+    "title": "確認",
+    "description": "保存する品目がありません。追加した品目を確認し、ロットの保存ボタンを押して変更を保存してください。"
+  },
+  "modal_companion": {
+    "title": "付随品目なしで続行しますか？",
+    "description": "<bold>「はい」</bold>をクリックすると、以下の付随品目なしでこの品目を処理することを了承したものとみなされます。",
+    "button": {
+      "order": "はい、続行します"
+    }
+  },
+  "placeholder": {
+    "search_material": "品目を検索"
+  }
+}

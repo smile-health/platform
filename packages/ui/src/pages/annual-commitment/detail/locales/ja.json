@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "年間コミットメントの詳細"
+  },
+  "section": {
+    "detail": {
+      "title": "年間コミットメントの詳細"
+    },
+    "centralAllocation": {
+      "title": "中央配分"
+    },
+    "buffer": {
+      "title": "バッファー"
+    }
+  },
+  "field": {
+    "contract_number": "契約番号",
+    "contractDate": "契約日",
+    "contract_end_date": "契約終了日",
+    "year": "年",
+    "supplier": "サプライヤー",
+    "information": "情報"
+  },
+  "table": {
+    "column": {
+      "no": "No.",
+      "material": "品目",
+      "materialName": "品目名",
+      "provinceReceiver": "受領州",
+      "numberVial": "数量（バイアル/単位）",
+      "numberDose": "数量（回分/単位）",
+      "action": "操作"
+    }
+  },
+  "button": {
+    "edit": "編集"
+  }
+}

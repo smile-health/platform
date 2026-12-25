@@ -1,0 +1,111 @@
+{
+  "title": {
+    "form": "注文の詳細",
+    "list": "注文表",
+    "material_in": "品目の所在：",
+    "meta": "注文フォーム",
+    "create": "注文を新規作成",
+    "new_order": "新規注文"
+  },
+  "form": {
+    "customer_id": {
+      "label": "納入先",
+      "placeholder": "納入先を選択"
+    },
+    "activity_id": {
+      "label": "活動を選択",
+      "placeholder": "活動を選択",
+      "activity_entity_relation_info": "この機関で現在有効な活動のみが表示されます。"
+    },
+    "vendor_id": {
+      "label": "供給元",
+      "placeholder": "供給元を選択"
+    },
+    "required_date": {
+      "label": "希望納期",
+      "placeholder": "日付を選択"
+    },
+    "order_comment": {
+      "label": "コメント",
+      "placeholder": "コメントを入力"
+    },
+    "search": {
+      "placeholder": "品目を検索"
+    }
+  },
+  "material_table": {
+    "click_to_select": "チェックボックスをクリックして品目を選択してください。選択した品目は下の注文表に表示されます。",
+    "complete_detail_transaction": "先に注文の詳細を入力してください。"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "活動",
+        "material_info": {
+          "label": "品目",
+          "activity": "活動：{{activity}}"
+        },
+        "stock_on_hand": "現在庫",
+        "stock_available": {
+          "label": "利用可能在庫"
+        },
+        "quantity": {
+          "label": "数量",
+          "recommendation": "推奨：{{value}}",
+          "input": "推奨数量に従って入力",
+          "error": {
+            "zero": "数量は0より大きい値を入力してください。",
+            "multiply": "数量は{{value}}の倍数で入力してください。",
+            "required": "数量を入力してください。"
+          },
+          "detail": {
+            "material_name": "品目：{{name}}",
+            "qty": "数量：{{value}}"
+          }
+        },
+        "add_material": "品目を追加",
+        "reason": {
+          "label": "理由",
+          "placeholder": "理由を選択"
+        },
+        "other_reason": {
+          "placeholder": "理由を入力"
+        },
+        "action": "操作"
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "品目名",
+        "available_stock": "利用可能在庫合計",
+        "stock_on_activity": "{{activity_name}}の在庫",
+        "selection": "選択"
+      }
+    }
+  },
+  "button": {
+    "send": "送信",
+    "reset": "リセット",
+    "trademark": {
+      "add": "製品バリアント",
+      "update": "製品バリアントを更新"
+    }
+  },
+  "modal": {
+    "reset": {
+      "title": "確認",
+      "description": "入力したデータをすべて削除しますか？"
+    },
+    "save": {
+      "title": "確認",
+      "description": "このデータを保存しますか？"
+    }
+  },
+  "drawer": {
+    "header": "製品バリアント",
+    "stock_on_hand": "現在庫",
+    "available_stock": "利用可能在庫",
+    "min": "最小",
+    "max": "最大"
+  }
+}

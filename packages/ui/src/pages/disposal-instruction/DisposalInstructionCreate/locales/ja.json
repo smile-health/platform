@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "処分指示を作成"
+  },
+  "section": {
+    "detail_form": {
+      "title": "処分の詳細"
+    },
+    "select_material": {
+      "title": "品目",
+      "title_in_entity": "{{entity}}の品目",
+      "instruction": "先に処分の詳細を入力してください。",
+      "description": "チェックボックスをクリックして品目を選択してください。選択した品目は下の処分表に表示されます。"
+    },
+    "disposal_table": {
+      "title": "処分表"
+    },
+    "batch_qty_drawer": {
+      "title": "ロット数量"
+    },
+    "add_batch_qty": {
+      "title": "ロット数量を追加"
+    }
+  },
+  "table": {
+    "column": {
+      "activity": "活動",
+      "si_no": "番号",
+      "material_name": "品目名",
+      "material_info": "品目情報",
+      "stock_qty_on": "{{activity}}の在庫",
+      "selection": "選択",
+      "total_discard": "廃棄合計",
+      "quantity": "数量",
+      "action": "操作",
+      "batch_info": "ロット情報",
+      "production_date": "製造日",
+      "manufacturer": "製造業者",
+      "expired_date": "使用期限",
+      "discard_from_internal": "内部からの廃棄",
+      "disposal_instruction_qty_from_internal": "内部からの処分指示数量",
+      "discard_from_external": "外部からの廃棄",
+      "disposal_instruction_qty_from_external": "外部からの処分指示数量"
+    }
+  },
+  "field": {
+    "discard_qty": {
+      "validation": {
+        "max_qty": "数量は返品可能な最大数を超えることはできません。"
+      }
+    },
+    "received_qty": {
+      "validation": {
+        "max_qty": "数量は返品可能な最大数を超えることはできません。"
+      }
+    },
+    "bast_no": {
+      "label": "引渡書（BAST）番号",
+      "placeholder": "引渡書（BAST）番号を入力"
+    },
+    "comment": {
+      "label": "コメント",
+      "placeholder": "コメントを入力してください…"
+    }
+  },
+  "form": {
+    "activity": {
+      "info": "この機関で現在有効な活動のみが表示されます。"
+    },
+    "validation": {
+      "stock_at_least_one_qty": "保存する品目がありません。追加した品目を確認し、ロットの保存ボタンを押して変更を保存してください。",
+      "qty_unit": "数量は{{amount}}の倍数で入力してください。"
+    }
+  },
+  "button": {
+    "add_batch_quantity": "ロット数量",
+    "add_quantity": "数量",
+    "update_batch_quantity": "ロット数量を更新",
+    "update_quantity": "数量を更新",
+    "submit_confirmation": "送信"
+  },
+  "api": {
+    "create_success": "処分指示を作成しました。"
+  }
+}

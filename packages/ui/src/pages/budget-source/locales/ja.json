@@ -1,0 +1,73 @@
+{
+  "list": {
+    "title": "財源",
+    "list": "財源設定",
+    "add": "財源を追加",
+    "status": "財源ステータス",
+    "tab": {
+      "list": "財源一覧",
+      "create": "財源を追加"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "財源を検索"
+      },
+      "program": {
+        "label": "プログラム",
+        "placeholder": "プログラムを選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "name": "財源名",
+      "workspace": "プログラム",
+      "update_at": "更新日時",
+      "update_by": "更新者",
+      "action": "操作"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "財源を追加",
+      "detail": "財源の詳細",
+      "edit": "財源を編集"
+    },
+    "detail": {
+      "label": {
+        "name": "財源名",
+        "description": "説明",
+        "restricted_usage": "使用制限"
+      },
+      "placeholder": {
+        "name": "財源名",
+        "description": "説明",
+        "restricted_usage": "関連するロットは在庫の追加も減少もできなくなります。"
+      }
+    },
+    "program": {
+      "title": "プログラム",
+      "without_program": "プログラムなし"
+    }
+  },
+  "detail": {
+    "title": "財源の詳細"
+  },
+  "action": {
+    "delete": {
+      "button": "削除",
+      "confirmation": "この財源を削除しますか？",
+      "description": "削除した項目は元に戻せません。"
+    },
+    "activate": {
+      "confirmation": "この財源を有効化しますか？"
+    },
+    "deactivate": {
+      "confirmation": "この財源を無効化しますか？"
+    }
+  },
+  "yes": "はい",
+  "no": "いいえ"
+}

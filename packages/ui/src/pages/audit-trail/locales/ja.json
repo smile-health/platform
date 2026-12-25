@@ -1,0 +1,132 @@
+{
+  "title": {
+    "index": "監査証跡"
+  },
+  "tab": {
+    "smile": "SMILE",
+    "wms": "WMS"
+  },
+  "column": {
+    "created_at": "日時",
+    "actor": "操作者",
+    "module": "モジュール",
+    "action": "操作",
+    "description": "説明",
+    "wms_waste_bag": "廃棄物袋ID",
+    "wms_status": "ステータス",
+    "wms_source": "発生元",
+    "service": "サービス",
+    "detail": "詳細"
+  },
+  "form": {
+    "module": {
+      "label": "モジュール",
+      "placeholder": "モジュールを選択"
+    },
+    "actor": {
+      "label": "操作者",
+      "placeholder": "操作者を検索"
+    },
+    "program": {
+      "label": "プログラム",
+      "placeholder": "プログラムを選択"
+    },
+    "date_range": {
+      "label": "日付"
+    },
+    "wms_search": {
+      "placeholder": "廃棄物袋IDを検索"
+    },
+    "service": {
+      "label": "サービス",
+      "placeholder": "サービスを選択"
+    },
+    "action": {
+      "label": "操作",
+      "placeholder": "操作を選択"
+    }
+  },
+  "empty_state": {
+    "title": "監査ログがありません。"
+  },
+  "action": {
+    "view_detail": "詳細を見る"
+  },
+  "detail": {
+    "title": "監査ログの詳細",
+    "metadata": "メタデータ",
+    "no_metadata": "メタデータの記録がありません。",
+    "ip": "IPアドレス",
+    "role": "役割",
+    "changes": "変更の概要",
+    "entity_id": "レコードID"
+  },
+  "retention": {
+    "title": "ログの保存期間",
+    "description": "この日数を過ぎた監査ログは自動的に削除されます。",
+    "label": "保存期間（日）",
+    "hint": "1〜90日",
+    "save": "保存",
+    "success": "保存期間の設定を保存しました。",
+    "error": "保存期間の設定を保存できませんでした。",
+    "invalid": "1〜90の整数を入力してください。"
+  },
+  "description": {
+    "create": "{{module}}を作成",
+    "create_labeled": "{{module}}「{{label}}」を作成",
+    "update": "{{module}}を更新",
+    "update_labeled": "{{module}}「{{label}}」を更新",
+    "delete": "{{module}}を削除",
+    "delete_labeled": "{{module}}「{{label}}」を削除",
+    "update_status": "{{module}}のステータスを変更",
+    "update_status_labeled": "{{module}}「{{label}}」のステータスを変更",
+    "activate": "{{module}}の有効・無効を変更",
+    "activate_labeled": "{{module}}「{{label}}」の有効・無効を変更",
+    "login": "ログイン",
+    "login_labeled": "ログイン",
+    "logout": "ログアウト",
+    "logout_labeled": "ログアウト",
+    "export": "{{module}}のデータをエクスポート",
+    "export_labeled": "{{module}}のデータをエクスポート",
+    "refresh": "{{module}}を再読み込み",
+    "refresh_labeled": "{{module}}「{{label}}」を再読み込み",
+    "more": "他{{count}}件",
+    "items": "（{{count}}件）",
+    "no_changes": "変更の詳細はありません。"
+  },
+  "info": {
+    "title": "監査証跡データについて",
+    "source_title": "データソース",
+    "source": [
+      "SMILEの各サービス（core、main、auth、interop、WMS）の対象モジュールで成功した作成・更新・削除のリクエストすべてと、ログイン、ログアウト、データのエクスポート。",
+      "「変更後」の値は、ユーザーが送信したデータです。",
+      "「変更前」の値は、変更の直前にデータベースから読み取ります。対象は、coreのマスターデータ（ユーザー、エグゼクティブアカウント、プログラム、品目、機関、製造業者、財源、資産の種別・モデル・サプライヤー）、機関の品目の削除、注文ステータスの変更（引当、キャンセル、確認、出荷、完了、処理待ち、検証）のみです。",
+      "パスワードとトークンは表示されません。電話番号、メールアドレス、住所、身分証番号などの個人情報は一部を伏せて表示します。",
+      "ログは下の保存期間の設定に従って保存され、その後自動的に削除されます。"
+    ],
+    "excluded_title": "対象外",
+    "excluded": [
+      "データの閲覧（エクスポートを除く）、失敗したリクエスト、失敗したログイン。",
+      "モジュールの絞り込みの選択肢にないモジュール。",
+      "新規レコード、auth・interop・WMS、およびIDがリクエスト本文で送信される変更（納入先・供給元の関連付けなど）の「変更前」の値。",
+      "同じリクエストで変更されるその他のテーブル（履歴、ワークスペースの関連付け、子品目など）と、Keycloakのユーザーデータ。",
+      "データベースでの直接の変更、バックグラウンドジョブやcronによる変更。"
+    ],
+    "wms": "このタブのデータは、SMILEの監査ログではなく、WMS独自の廃棄物袋の履歴から取得しています。WMSの設定とマスターデータの変更は、SMILEタブにWMSサービスとして記録されます。"
+  },
+  "field": {
+    "order_status_id": "注文ステータス"
+  },
+  "value": {
+    "order_status_id": {
+      "1": "処理待ち",
+      "2": "確認済み",
+      "3": "引当済み",
+      "4": "出荷済み",
+      "5": "完了",
+      "6": "キャンセル済み",
+      "7": "自己処分",
+      "8": "下書き"
+    }
+  }
+}

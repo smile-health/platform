@@ -1,0 +1,143 @@
+{
+  "title": {
+    "page": "温度監視ダッシュボード",
+    "sub_title": "温度監視ダッシュボードに表示できるデータの期間は最長1か月です。",
+    "number_of_cold_storages": "保冷設備数",
+    "number_of_rtmds": "RTMD数"
+  },
+  "form": {
+    "date": {
+      "label": "日付",
+      "placeholder": "期間を選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "city": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "entity": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "asset_model": {
+      "label": "資産モデル",
+      "placeholder": "資産モデルを選択"
+    }
+  },
+  "summary": {
+    "total": "合計",
+    "relation_to_rtmd": "RTMD設置済み",
+    "online": "オンライン",
+    "last_updated_at": "最終更新：{{time}}",
+    "cold_storages_info": {
+      "total": "SMILEアプリに登録されている保冷設備の数です。受動型の保冷用品（コールドボックスとワクチンキャリア）は含みません。",
+      "relation_to_rtmd": "SMILEアプリに登録され、ユーザーが更新した設定に従って遠隔温度監視装置（RTMD）に接続されている能動型の保冷設備（冷蔵庫、冷凍冷蔵庫、冷蔵庫/冷凍庫、冷凍庫、冷凍室）の数です。"
+    },
+    "rtmds_info": {
+      "total": "SMILEアプリに登録されているRTMDの数です。",
+      "online": "SMILEアプリに温度記録を正常に送信したRTMDの数です。"
+    }
+  },
+  "filter": {
+    "active": {
+      "start_date": "開始日",
+      "end_date": "終了日"
+    }
+  },
+  "rtmd_status": {
+    "title": "RTMDの状況",
+    "info": "選択した期間内にSMILEアプリへ送信された温度記録の有無に基づき、RTMDをオンライン・オフラインに分類したものです。期間内に温度記録が1件もないRTMDは、オフラインとみなされます。",
+    "online": "オンライン",
+    "offline": "オフライン"
+  },
+  "offline_duration": {
+    "title": "1日あたりの平均オフライン時間",
+    "info": "オンラインのRTMDにおける平均オフライン時間（温度記録がない時間）です。",
+    "less_than_one_hour": "1時間未満",
+    "one_to_ten_hours": "1〜10時間",
+    "more_than_ten_hours": "10時間超",
+    "x_axis": "データ送信日",
+    "y_axis": "1日あたりの平均オフライン時間（時間）",
+    "number_of_rtmd": "RTMD数",
+    "hours_unit": "時間"
+  },
+  "temperature_excursion": {
+    "title": "温度逸脱",
+    "info": "温度が、ワクチンの保管に推奨される温度範囲（2°C〜8°Cおよび-25°C〜-15°C）から外れた事象です。温度逸脱は、RTMDから送信された温度の測定記録を、保管設備の種類ごとの適正・推奨温度と比較して判定します。\n\n逸脱は次のように分類されます。\n範囲を上回る温度：8°Cを超える場合、または冷凍温度で-15°Cを超える場合。冷凍温度はさらに次のように分類されます。\n• -15°C超〜-0.5°C\n• -0.5°C超\n範囲を下回る温度：2°C未満または-15°C未満の場合。2°C〜8°Cの温度範囲はさらに次のように分類されます。\n• -0.5°C以上2°C未満\n• -0.5°C未満",
+    "filter": {
+      "duration": {
+        "label": "温度逸脱時間",
+        "less_than_one_hour": "1時間未満",
+        "one_to_ten_hours": "1〜10時間",
+        "more_than_ten_hours": "10時間超"
+      },
+      "temperature_range": {
+        "label": "温度範囲",
+        "placeholder": "温度範囲を選択",
+        "2_to_8": "2°C〜8°C",
+        "minus_25_to_minus_15": "-25°C〜-15°C"
+      },
+      "certification_status": {
+        "label": "保冷設備の認証状況"
+      },
+      "who_pqs": {
+        "who_pqs": "WHO PQS",
+        "non_who_pqs": "WHO PQS以外"
+      },
+      "reset": "リセット",
+      "hint": "詳細データを表示するには、下のグラフの色区分をクリックしてください。"
+    },
+    "charts": {
+      "excursion_episodes": {
+        "title": "逸脱の発生件数",
+        "subtitle": "逸脱区分・年間週別",
+        "info": "温度逸脱の発生件数（頻度）を、区分と年間の週ごとに示します。",
+        "y_axis": "発生件数"
+      },
+      "cold_storages_excursion": {
+        "title": "温度逸脱が発生した保冷設備の数",
+        "subtitle": "逸脱区分・年間週別",
+        "info": "温度逸脱が発生した保冷設備の数を、区分と年間の週ごとに示します。",
+        "y_axis": "保冷設備数"
+      },
+      "excursion_by_type": {
+        "title": "温度逸脱の発生件数",
+        "subtitle": "保冷設備の種別ごと",
+        "info": "温度逸脱の発生件数（頻度）を、逸脱区分ごとに保冷設備の種別で示します。"
+      },
+      "entities_excursion": {
+        "title": "機関数",
+        "subtitle": "温度逸脱が発生した保冷設備のある機関",
+        "info": "温度逸脱が発生した保冷設備のある機関の数を、逸脱区分ごとに示します。"
+      },
+      "readings_distribution": {
+        "title": "温度測定状況の分布",
+        "subtitle": "州別",
+        "info": "RTMDから送信された温度測定状況の平均時間の分布です。測定記録に基づき、状況は正常と逸脱（推奨温度範囲ごとの逸脱区分別）に分類されます。オフラインは、RTMDに温度の測定記録がない時間です。",
+        "tooltip": {
+          "cold_storages_count": "保冷設備数：{{count}}",
+          "facilities_count": "施設数：{{count}}"
+        }
+      },
+      "legend": {
+        "below": "-0.5°C未満",
+        "between": "-0.5°C〜2°C",
+        "above": "8°C超",
+        "above_minus_half": "-0.5°C超",
+        "normal": "正常（2°C〜8°C）",
+        "offline": "オフライン"
+      }
+    }
+  },
+  "charts": {
+    "week": "第{{week}}週",
+    "temp_range": "{{min}}°C〜{{max}}°C"
+  }
+}

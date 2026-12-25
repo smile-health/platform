@@ -1,0 +1,231 @@
+{
+  "global": {
+    "title": "機関設定"
+  },
+  "list": {
+    "list": "機関設定",
+    "tab": {
+      "list": "機関一覧",
+      "create": "機関を追加"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "機関名を入力"
+      },
+      "type": {
+        "label": "種別",
+        "placeholder": "種別を選択"
+      },
+      "tag": {
+        "placeholder": "タグを選択"
+      },
+      "button": {
+        "search": "検索"
+      },
+      "program": {
+        "placeholder": "プログラムを選択"
+      },
+      "without_program": "プログラムなし"
+    },
+    "column": {
+      "name": "機関名",
+      "location": "場所",
+      "tag": "機関タグ",
+      "code": "機関コード",
+      "update": "最終更新",
+      "action": "操作",
+      "configuration": "詳細と設定"
+    },
+    "options": {
+      "tag": "タグを選択",
+      "type": "種別を選択"
+    },
+    "action": {
+      "activate": {
+        "title": "有効化"
+      },
+      "deactivate": {
+        "title": "無効化"
+      }
+    }
+  },
+  "form": {
+    "title": {
+      "add": "機関を追加",
+      "detail": "機関詳細",
+      "edit": "機関を編集"
+    },
+    "information": {
+      "title": "機関情報",
+      "label": {
+        "code": "機関コード",
+        "name": "機関名",
+        "type": "種別",
+        "vendor": "供給元ですか？",
+        "hc": "保健センター（Puskesmas）ですか？",
+        "asik": "ASIKと連携しますか？"
+      },
+      "placeholder": {
+        "code": "機関コード",
+        "name": "機関名",
+        "type": "種別を選択",
+        "tag": "タグを選択"
+      }
+    },
+    "location": {
+      "title": "場所",
+      "label": {
+        "province": "州",
+        "city": "県・市",
+        "district": "郡",
+        "subdistrict": "村",
+        "postal": "郵便番号",
+        "address": "住所"
+      },
+      "placeholder": {
+        "select": "選択"
+      }
+    },
+    "time": {
+      "title": "活動実施期間",
+      "label": {
+        "start": "開始日",
+        "end": "終了日"
+      },
+      "setup_data": "データを設定"
+    },
+    "programs": {
+      "description": "データを保存すると、選択したプログラムは解除できません（チェックを外せません）",
+      "search": "プログラム名を検索",
+      "selected": "選択済み",
+      "logistics": "物流"
+    },
+    "users": {
+      "search": "ユーザー氏名"
+    },
+    "errors": {
+      "at_least_one_required": "データを保存できません。開始日を1つ以上入力してください。",
+      "invalid_date_format": "日付の形式が正しくありません。",
+      "invalid_only_end_date": "終了日を入力した場合は、開始日も入力してください。",
+      "invalid_end_date": "終了日は開始日より後の日付にしてください。",
+      "invalid_start_date": "開始日は終了日より前の日付にしてください。",
+      "invalid_current_start_date": "開始日は前の終了日より後の日付にしてください。",
+      "prev_end_date_required": "次の開始日がある場合は、前の終了日を入力してください。",
+      "max_greater_than_min": "最大値は最小値より大きくしてください。",
+      "min_less_than_max": "最小値は最大値より小さくしてください。",
+      "insert_with_number": "数字を入力してください。",
+      "error_fetching_data": "データの取得中にエラーが発生しました。"
+    },
+    "success": {
+      "activity_implementation_time": "活動実施期間のデータを更新しました。",
+      "success_update_customer": "{{customerType}}のデータを更新しました。",
+      "success_import_customer": "納入先データをインポートしました。",
+      "success_delete_customer": "納入先データを削除しました。",
+      "success_update_material_entity": "機関品目の関連データを編集しました。",
+      "success_add_material_entity": "機関品目の関連データを追加しました。",
+      "success_delete_material_entity": "機関品目の関連データを削除しました。",
+      "save": "機関を保存しました。",
+      "update": "機関を更新しました。",
+      "import": "機関データをインポートしました。"
+    }
+  },
+  "detail": {
+    "title": "機関詳細",
+    "details": {
+      "title": "詳細",
+      "tag": "機関タグ",
+      "last_update": "最終更新"
+    },
+    "users": {
+      "title": "ユーザー",
+      "placeholder": "ユーザー名を検索"
+    },
+    "tabs_title": {
+      "detail": "詳細",
+      "activity_implementation_time": "活動実施期間",
+      "customer_vendor": "納入先・供給元",
+      "entity_material_activity_relation": "機関品目管理"
+    },
+    "information": {
+      "table_title": {
+        "distribution_customer": "配布納入先",
+        "consumption_customer": "ラストマイル納入先",
+        "vendor": "供給元"
+      },
+      "entity_type": "機関種別"
+    },
+    "additional": {
+      "title": "追加情報",
+      "vendor": "供給元",
+      "is_primary_health_care": "保健センター（Puskesmas）",
+      "asik": "ASIK連携",
+      "relocation": "移管権限",
+      "active_transaction": "入出庫が有効な機関"
+    },
+    "customer_vendor": {
+      "customer_add": "{{type}}を追加",
+      "activity": "活動",
+      "customer": "納入先",
+      "add_customer": "納入先を追加",
+      "customer_name": "納入先名",
+      "edit_activity": "活動を編集",
+      "delete_confirmation": "この納入先を削除しますか？",
+      "delete_description": "削除した項目は元に戻せません。",
+      "edit_activity_on_customer": "{{type}}の活動を編集",
+      "are_you_sure_discard_customer": "納入先の設定を破棄しますか？",
+      "your_change_will_not_saved": "キャンセルすると変更内容は破棄されます。キャンセルしますか？",
+      "import_data_customer": "納入先データをインポート",
+      "vendor_name": "供給元名",
+      "customer_cannot_same": "同じ納入先は指定できません。",
+      "select_customer": "納入先を選択",
+      "select_activity": "活動を選択"
+    },
+    "material_entity": {
+      "title": "機関品目管理",
+      "add_relation": "関連付けを追加",
+      "temp_min": "最低温度",
+      "temp_max": "最高温度",
+      "view_details": "詳細を見る",
+      "confirmation_ensure_save": "この内容を保存しますか？",
+      "edit_material_entity": "機関品目を編集",
+      "detail_of_material_on_activities": "機関品目詳細",
+      "consumption_rate": "消費率",
+      "retailer_price": "小売価格",
+      "tax": "税",
+      "min": "最小",
+      "max": "最大",
+      "edit_data": "データを編集",
+      "delete_confirmation": "この機関品目を削除しますか？",
+      "delete_material_activity_warning": "活動[{{activityName}}]の品目[{{materialName}}]は、ここに表示されなくなります。",
+      "edit_relation": "関連を編集",
+      "go_to_material_bulk": "機関品目の一括操作へ移動",
+      "select_material": "品目を選択"
+    }
+  },
+  "action": {
+    "activate": {
+      "button": "有効化",
+      "confirmation": "この項目を有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "confirmation": "これを無効化しますか？"
+    },
+    "description": "操作の説明またはリスク"
+  },
+  "message": {
+    "data_currently_empty": "データがありません。設定してデータを入力してください。"
+  },
+  "import": {
+    "description": ".xls/.xlsxファイルをアップロード（最大10MB）"
+  },
+  "modal_relocation": {
+    "title": "供給元を無効化しますか？",
+    "description": "この操作を行うと、品目の<strong>移管権限</strong>も無効になります。<br />機関が供給元ではなくなるため、移管権限は自動的に無効化されます。",
+    "submit": "供給元を無効化する"
+  },
+  "satu_sehat_code": "SATUSEHATコード",
+  "placeholder_satu_sehat_code": "SATUSEHATコード",
+  "filter_placeholder_satu_sehat_code": "SATUSEHATコードを入力"
+}

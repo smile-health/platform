@@ -1,0 +1,130 @@
+{
+  "title": "保冷容量",
+  "info": {
+    "colorCoding": "保冷容量の使用率は色で表示されます。20%未満は黄、20%〜80%は緑、80%超は赤です。"
+  },
+  "detail": {
+    "title": "保冷容量の詳細",
+    "program": {
+      "label": "プログラム",
+      "placeholder": "プログラムを選択"
+    },
+    "headerInfo": {
+      "entityName": "機関名",
+      "program": "プログラム"
+    },
+    "realCapacity": {
+      "title": "実際の総容量",
+      "totalVolumeStock": "総在庫容積（リットル）",
+      "assetNetoCapacity": "資産の正味容量（リットル）",
+      "usedPercentage": "使用率"
+    },
+    "projectedCapacity": {
+      "title": "最大値に基づく総容量の予測",
+      "totalStockVolume": "総在庫容積の予測（リットル）",
+      "assetNettoCapacity": "資産の正味容量の予測（リットル）",
+      "percentageUsed": "使用率の予測（リットル）"
+    },
+    "warning": {
+      "message": "使用率が100%を超える場合は、該当機関に確認してください。"
+    },
+    "material": {
+      "title": "品目",
+      "subtitle": "冷蔵庫に保管"
+    },
+    "temperatureStorage": {
+      "assetName": "資産名",
+      "capacity": "容量",
+      "temperature": "温度",
+      "totalVolumeStock": "総在庫容積（リットル）",
+      "assetNetoCapacity": "資産の正味容量（リットル）",
+      "usedPercentage": "使用率",
+      "table": {
+        "no": "番号",
+        "material": "品目",
+        "stockDose": "在庫（回分）",
+        "stockVial": "在庫（バイアル）",
+        "stockBox": "在庫（箱）",
+        "stockVolume": "在庫容積（L）",
+        "maxFillBox": "いずれか1品目で収納できる最大数（箱）",
+        "maxDose": "最大回分数",
+        "orderRecommendation": "最大値に基づく注文推奨数量（回分）",
+        "stockQuantityProjection": "在庫数量の予測",
+        "tooltip": "この品目は複数の製造業者から供給されています。製造業者によって、包装形態、1回分の容量、容量の計算方法が異なる場合があります。システムは、現在在庫に記録されているロットに基づいて計算します。"
+      },
+      "emptyState": {
+        "title": "温度管理された保管設備が見つかりません。",
+        "description": "この機関で利用できる温度管理された保管設備はありません。"
+      }
+    }
+  },
+  "table": {
+    "title": "保冷容量一覧",
+    "column": {
+      "no": "番号",
+      "entityName": "機関名",
+      "totalUtilizationVolume": "総使用容積（リットル）",
+      "coldStorageNetCapacity": "保冷設備の正味容量（リットル）",
+      "capacityUtilization": "容量使用率（%）",
+      "action": "操作"
+    }
+  },
+  "field": {
+    "capacityStatus": {
+      "label": "容量ステータス",
+      "placeholder": "容量ステータスを選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "cityDistrict": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "healthFacility": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "entityTag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "period": {
+      "label": "期間",
+      "placeholder": "期間を選択"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "materialType": {
+      "label": "品目種別",
+      "placeholder": "品目種別を選択"
+    },
+    "materialName": {
+      "label": "品目名",
+      "placeholder": "品目名を選択"
+    },
+    "batch": {
+      "label": "ロット",
+      "placeholder": "ロットを選択"
+    },
+    "expiredDate": {
+      "label": "使用期限",
+      "placeholder": "使用期限を選択"
+    }
+  },
+  "button": {
+    "export": "エクスポート",
+    "reset": "リセット",
+    "showReport": "レポートを表示",
+    "detail": "詳細"
+  },
+  "tooltip": {
+    "capacityWarning": "使用率が100%を超える場合は、該当機関に確認してください。"
+  },
+  "activeFilter": {
+    "filteredAt": "絞り込み日時"
+  }
+}

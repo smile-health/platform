@@ -1,0 +1,96 @@
+{
+  "last_login_info": "最終ログイン：{{info}}",
+  "via": "{{device}}から",
+  "information_updated": "情報の更新",
+  "see_changes": "変更内容を見る",
+  "title": {
+    "edit_profile": "プロフィールを編集",
+    "edit_password": "パスワードを変更",
+    "profile_detail": "ユーザー情報",
+    "info_login_device": "ユーザー利用状況",
+    "entity": "機関",
+    "history_change_data": "変更履歴",
+    "workspace_entity_info": "プログラムと機関の情報",
+    "profile_title": "マイアカウント",
+    "main_info": "基本情報",
+    "additional_info": "追加情報"
+  },
+  "button": {
+    "edit_profile": "プロフィールを編集",
+    "edit_password": "パスワードを変更"
+  },
+  "change_history": {
+    "firstname": "名",
+    "lastname": "姓",
+    "gender": "性別",
+    "phone_number": "電話番号",
+    "password": {
+      "label": "パスワード",
+      "changed": "パスワードは{{date}}に更新されました。"
+    }
+  },
+  "form": {
+    "label": {
+      "mobile_phone": "電話番号",
+      "email": "メールアドレス",
+      "password": "現在のパスワード",
+      "new_password": "新しいパスワード",
+      "password_confirmation": "新しいパスワード（確認）",
+      "firstname": "名",
+      "lastname": "姓",
+      "gender": "性別",
+      "date_of_birth": "生年月日",
+      "address": "住所"
+    },
+    "placeholder": {
+      "mobile_phone": "電話番号",
+      "email": "メールアドレス",
+      "password": "現在のパスワード",
+      "new_password": "新しいパスワード",
+      "password_confirmation": "新しいパスワード（確認）",
+      "firstname": "名",
+      "lastname": "姓",
+      "gender": "性別",
+      "address": "住所を入力"
+    },
+    "validation": {
+      "empty_field": "すべての項目が必須です。現在のパスワード、新しいパスワード、確認用パスワードを入力してください。",
+      "empty_old_password": "現在のパスワードは必須です。",
+      "empty_new_password": "新しいパスワードは必須です。",
+      "empty_confirmation_password": "確認用パスワードは必須です。",
+      "password_validation_text": "パスワード：8文字以上、A-Z、a-z、0-9、記号を含み、スペースなし。",
+      "password_confirmation_validation": "新しいパスワードと確認用パスワードが一致しません。",
+      "old_password_same_with_new": "新しいパスワードは現在のパスワードと異なるものにしてください。",
+      "first_name_required": "名は必須です。",
+      "email_required": "メールアドレスを入力してください。",
+      "email": "メールアドレスの形式が正しくありません。",
+      "phone_number": "電話番号は10桁以上で、08または628で始まる必要があります。"
+    },
+    "message": {
+      "change_profile_success": "プロフィールを更新しました。"
+    }
+  },
+  "field": {
+    "firstname": "名",
+    "lastname": "姓",
+    "username": "ユーザー名",
+    "name": "名称",
+    "role": "役割",
+    "gender": "性別",
+    "birth_date": "生年月日",
+    "phone_number": "電話番号",
+    "address": "住所",
+    "last_login": "最終ログイン",
+    "last_device_access": "最終利用端末",
+    "entity": {
+      "name": "名称",
+      "address": "住所",
+      "type": "種別"
+    },
+    "workspace": {
+      "entity_name": "機関",
+      "entity_address": "機関の住所",
+      "entity_type": "種別"
+    }
+  }
+}

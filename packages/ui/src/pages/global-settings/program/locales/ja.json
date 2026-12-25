@@ -1,0 +1,79 @@
+{
+  "title": {
+    "list": "プログラム設定",
+    "create": "プログラムを追加",
+    "edit": "プログラムを編集",
+    "detail": "プログラムの詳細"
+  },
+  "create": "プログラムを追加",
+  "column": {
+    "name": "名称",
+    "classification_material": "品目分類",
+    "updated_by": "更新者",
+    "updated_at": "更新日時",
+    "activity_name": "活動名",
+    "activity_process": "活動プロセス",
+    "protocol": "プロトコル"
+  },
+  "filter": {
+    "search": {
+      "label": "検索",
+      "placeholder": "プログラム名を入力"
+    },
+    "classification_material": {
+      "label": "品目分類",
+      "placeholder": "品目分類を選択"
+    }
+  },
+  "form": {
+    "success": {
+      "create": "プログラムを作成しました。",
+      "update": "プログラムを更新しました。"
+    },
+    "label": {
+      "key": "プログラムキー",
+      "name": "プログラム名",
+      "description": "説明",
+      "classification_material": "品目分類",
+      "color": "プログラムの色",
+      "protocol": "プロトコル"
+    },
+    "placeholder": {
+      "classification_material": "品目分類を選択",
+      "description": "説明を入力…",
+      "protocol": "プロトコルを検索"
+    },
+    "error": {
+      "protocol": "プロトコルを1つ以上選択してください。"
+    },
+    "options": {
+      "classification_material": {
+        "hierarchy": "KFA分類（階層あり）",
+        "non_hierarchy": "分類なし（階層なし）"
+      },
+      "activity_process": {
+        "bottom_up": "ボトムアップ",
+        "top_down": "トップダウン"
+      },
+      "protocol": {
+        "default": "標準",
+        "custom": "狂犬病",
+        "dengue": "デング熱"
+      }
+    }
+  },
+  "details": {
+    "title": {
+      "detail": "詳細",
+      "activity": "活動一覧"
+    },
+    "button": {
+      "activate": "有効化",
+      "deactivate": "無効化"
+    },
+    "tabs_title": {
+      "detail": "詳細",
+      "activity": "活動"
+    }
+  }
+}

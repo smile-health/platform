@@ -1,0 +1,54 @@
+{
+  "title": "年間コミットメントと実績ダッシュボード",
+  "information": {
+    "title": "年間コミットメントと実績",
+    "description": "「コミットメントと実績」では、保健省が各州に対して定めた品目の配分とバッファーのコミットメントについて、予算年度を通じた数量面の達成状況を監視します。"
+  },
+  "filter": {
+    "label": {
+      "year": "年",
+      "material_type": "品目種別",
+      "material": "品目",
+      "contract_number": "契約番号"
+    },
+    "placeholder": {
+      "year": "年を選択",
+      "material_type": "品目種別を選択",
+      "material": "品目を選択",
+      "contract_number": "契約番号を選択"
+    },
+    "default_value": {
+      "vaccine": "ワクチン"
+    }
+  },
+  "box_title": {
+    "total_annual_needs": "年間必要量合計",
+    "total_annual_commitment": "年間コミットメント合計",
+    "annual_requirements_and_remaining_stock": "年間必要量と残在庫",
+    "annual_commitment_vs_realization_national": "年間コミットメントと実績 - 国レベル",
+    "realization_and_target": "実績と目標",
+    "annual_commitment_vs_realization_province": "年間コミットメントと実績 - 州レベル"
+  },
+  "box_description": {
+    "total_annual_needs": "年間計画のデータから、対象人口、1人あたりの回数、目標接種率、使用指数（IP）を考慮して算出した品目の必要量の合計です。",
+    "total_annual_commitment": "選択した年に供給元と結んだすべての契約のコミットメントの合計です。コミットメントの数量は、契約に定められた配分とバッファーの合計です。",
+    "annual_requirements_and_remaining_stock": "必要量の合計、現在の在庫、消費による払出に基づいて、品目の充足状況の全体的な進捗を表示します。",
+    "annual_commitment_vs_realization_national": "契約に記載されたコミットメントの数量に基づき、品目の調達実績の全体的な進捗を配分とバッファーについて表示します。品目調達のコミットメントの数量は、承認済みの年間契約に基づきます。契約のコミットメントの数量は、配分とバッファーに分けて示します。充足・実績は、契約のコミットメントのうち出荷済みの数量です。未出荷の数量は、契約に記載されたコミットメントの数量と、実施済みのコミットメントの数量との差です。",
+    "realization_and_target": "品目の調達実績の全体的な進捗を、出荷済みの配分と出荷済みのバッファーについて表示します。未出荷のコミットメントは、契約上の配分のうち、まだ出荷されていない調達分です。",
+    "annual_commitment_vs_realization_province": "契約に記載されたコミットメントの数量に基づき、品目の調達実績の進捗を州ごとに配分とバッファーについて表示します。"
+  },
+  "label": {
+    "last_updated": "最終更新",
+    "regency_city": "県・市",
+    "stage": "段階"
+  },
+  "columns": {
+    "province": "州",
+    "total_commitment": "コミットメント合計",
+    "central_buffer_receipt": "中央バッファー受領",
+    "allocation_shipped": "出荷済み配分",
+    "allocation_not_shipped_yet": "未出荷配分",
+    "total_needs": "必要量合計",
+    "no": "番号"
+  }
+}

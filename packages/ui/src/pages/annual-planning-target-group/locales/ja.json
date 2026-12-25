@@ -1,0 +1,57 @@
+{
+  "title": "対象グループ",
+  "add": "対象グループを追加",
+  "edit": "対象グループを編集",
+  "target_group": "対象グループ",
+  "search_by_keyword": "キーワードで検索",
+  "message": {
+    "import_success": "対象グループのデータをインポートしました。"
+  },
+  "toast": {
+    "create_and_activate_success": "対象グループを作成し、有効化しました。",
+    "create_success": "対象グループを作成しました。",
+    "update_and_activate_success": "対象グループを更新し、有効化しました。",
+    "update_success": "対象グループを更新しました。",
+    "activate_success": "対象グループを有効化しました。",
+    "deactivate_success": "対象グループを無効化しました。",
+    "change_status_failed": "対象グループのステータスを変更できませんでした。",
+    "delete_success": "対象グループを削除しました。"
+  },
+  "table": {
+    "target_group_name": "対象グループ名",
+    "group_name": "グループ名",
+    "year": "年",
+    "type": "種別",
+    "age": "年齢",
+    "status": "データの状態",
+    "active": "有効",
+    "inactive": "無効",
+    "activate": "有効化",
+    "deactivate": "無効化"
+  },
+  "add_target_group": "対象グループを追加",
+  "select_target_group": "対象グループを選択",
+  "age": "年齢",
+  "years": "年",
+  "months": "か月",
+  "days": "日",
+  "from": "開始日",
+  "to": "終了",
+  "from_to_age": "{{fromYear}}年{{fromMonth}}か月{{fromDay}}日〜{{toYear}}年{{toMonth}}か月{{toDay}}日",
+  "from_to_forever_age": "{{fromYear}}年{{fromMonth}}か月{{fromDay}}日〜上限なし",
+  "validation": {
+    "month_max": "月数は11以下で入力してください。12か月の場合は1年と入力してください。",
+    "day_max": "日数は29以下で入力してください。30日または31日の場合は1か月と入力してください。",
+    "cannot_greater_than_to": "開始年齢は終了年齢以下にしてください。"
+  },
+  "confirmation_activation": {
+    "description": "この項目を{{status}}しますか？",
+    "subdescription_activate": "この対象グループは表示され、使用できるようになります。",
+    "description_deactivate": "この対象グループは表示されず、使用できなくなります。"
+  },
+  "confirmation_deletion": {
+    "description": "この対象グループを削除しますか？",
+    "subdescription": "この操作は元に戻せません。"
+  },
+  "programs": "プログラム"
+}

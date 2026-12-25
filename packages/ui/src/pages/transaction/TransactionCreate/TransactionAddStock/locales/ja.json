@@ -1,0 +1,78 @@
+{
+  "title": "入出庫",
+  "transaction_form": "入出庫フォーム",
+  "transaction_detail": "入出庫詳細",
+  "select_activity": "活動を選択",
+  "placeholder_select_activity": "活動を選択",
+  "caption_activity": "この機関で現在有効な活動のみが表示されます。",
+  "entity_name": "機関名",
+  "select_entity": "機関名を選択",
+  "transaction_type": "入出庫種別",
+  "select_transaction_type": "入出庫種別を選択",
+  "transaction_table": "入出庫表",
+  "send": "送信",
+  "reset": "リセット",
+  "select_reason": "理由を選択",
+  "enter_reason": "理由を入力してください。",
+  "batch": "ロット",
+  "detail": "詳細",
+  "add_material": "品目を追加",
+  "cancel": "キャンセル",
+  "save": "保存",
+  "from": "開始日",
+  "select_status": "ステータスを選択",
+  "delete": "削除",
+  "max": "最大",
+  "close": "閉じる",
+  "enter_qty": "数量を入力",
+  "choose_manufacture": "製造業者を選択",
+  "enter_batch_code": "ロット番号を入力してください。",
+  "choose_budget_source": "財源を選択",
+  "choose_budget_year": "予算年度を選択",
+  "enter_total_price": "合計金額を入力してください。",
+  "caption_detail_batch": "{{type}}一覧",
+  "info_purchase_price": "情報：数量と合計金額を入力すると、価格が計算されます（合計金額÷数量）。",
+  "error_message_complete_data": "すべてのデータを入力してください。",
+  "table": {
+    "column": {
+      "activity": "活動",
+      "stock_on_hand": "現在庫",
+      "available_stock": "利用可能在庫",
+      "quantity": "数量",
+      "reason": "理由",
+      "action": "操作",
+      "batch_code": "ロット番号",
+      "production_date": "製造日",
+      "manufacturer": "製造業者",
+      "expired_date": "使用期限",
+      "allocated": "引当済み",
+      "material_status": "品目ステータス",
+      "unit": "単位",
+      "budget_source": "財源",
+      "budget_year": "予算年度",
+      "total_price": "合計金額",
+      "purchase_per_unit": "価格",
+      "material_info": "品目情報",
+      "stock_info": "在庫情報",
+      "batch_info": "{{type}}情報",
+      "budget_info": "予算情報",
+      "edit": "編集"
+    }
+  },
+  "validation": {
+    "quantity_must_multiply": "数量は{{number}}の倍数で入力してください。",
+    "required_materials": "品目がまだ追加されていません。"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "add_new_batch": "新しいロットを追加",
+  "error_production_date": "製造日に今日より後の日付は指定できません。",
+  "error_expired_date": "使用期限に今日より前の日付は指定できません。",
+  "toast": {
+    "success": {
+      "create": "在庫追加の入出庫を保存しました。"
+    }
+  },
+  "restricted": "制限あり"
+}

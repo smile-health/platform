@@ -1,0 +1,46 @@
+{
+  "title": "医薬品使用報告・請求票（LPLPO）",
+  "form": {
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "subdistrict": {
+      "label": "郡",
+      "placeholder": "郡を選択"
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択"
+    },
+    "entity": {
+      "label": "機関",
+      "placeholder": "機関を選択"
+    },
+    "month-year": {
+      "label": "期間",
+      "placeholder": "期間を選択"
+    },
+    "year": {
+      "label": "年",
+      "placeholder": "年を選択"
+    }
+  },
+  "export_all_entities": "全機関をエクスポート",
+  "export_with_filter": "絞り込んでエクスポート",
+  "column": {
+    "material": "品目情報",
+    "unit": "単位",
+    "opening_stock": "期首在庫",
+    "closing_stock": "期末在庫",
+    "receive": "受領",
+    "usage": "使用量",
+    "budget_source": "財源",
+    "description": "説明"
+  },
+  "yes": "はい"
+}

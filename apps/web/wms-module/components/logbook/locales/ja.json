@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "廃棄物搬出の追跡",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "廃棄物グループ番号を検索"
+      },
+      "date_range": {
+        "label": "日付範囲",
+        "placeholder": "期間を選択"
+      },
+      "healthcare_facility_name": {
+        "label": "保健医療施設名",
+        "placeholder": "保健医療施設名を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "waste_group_number": "廃棄物グループ番号",
+      "healthcare_facility": "保健医療施設",
+      "weight": "重量（{{ unit }}）",
+      "third_party": "外部業者",
+      "transport_officer": "運搬担当者",
+      "vehicle_number": "車両番号",
+      "pickup_time": "収集日時",
+      "drop_time": "搬出日時",
+      "process_time": "処理日時",
+      "landfill_time": "埋立日時",
+      "recycle_time": "リサイクル収集日時",
+      "action": "操作"
+    },
+    "column_detail": {
+      "waste_bag": "廃棄物袋番号",
+      "waste_group": "廃棄物グループ番号",
+      "waste_characteristic": "廃棄物種別 / 区分 / 特性",
+      "weight": "廃棄物重量（{{ unit }}）"
+    }
+  },
+  "modal": {
+    "title": "廃棄物区分"
+  }
+}

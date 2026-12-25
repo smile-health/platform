@@ -1,0 +1,161 @@
+{
+  "title": "自己処分",
+  "create_title": "自己処分を作成",
+  "tab": {
+    "list": "自己処分一覧",
+    "create": "新規作成"
+  },
+  "filter": {
+    "all_placeholder": "すべて",
+    "activity": "活動",
+    "material_type": "品目種別",
+    "material_hirearchy": "製品テンプレート",
+    "transaction_type": "入出庫種別",
+    "transaction_reason": "入出庫理由",
+    "created_from": "作成日（開始）",
+    "created_to": "作成日（終了）",
+    "created_at": "作成日時",
+    "entity_tag": "機関タグ",
+    "primary_vendor": "主要供給元",
+    "province": "州",
+    "city": "県・市",
+    "primary_health_care": "保健センター（Puskesmas）",
+    "flow": "処分方法",
+    "search": "検索",
+    "reason": "理由"
+  },
+  "placeholder": {
+    "activity": "活動を検索",
+    "material_type": "品目種別を検索",
+    "material": "品目名を検索",
+    "entity": "機関名を検索",
+    "entity_tag": "機関タグを選択",
+    "province": "州を選択",
+    "city": "県・市を選択",
+    "primary_health_care": "保健センター（Puskesmas）を選択",
+    "primary_vendor": "主要供給元を選択",
+    "reason": "理由を選択",
+    "flow": "処分方法を選択"
+  },
+  "table": {
+    "entity": "機関",
+    "activity": "活動",
+    "material_info": "品目情報",
+    "transaction_reason": "入出庫理由",
+    "opening_stock": "期首在庫（回分・個）",
+    "operation": "操作",
+    "self_disposal_info": "自己処分情報",
+    "disposal_number": "処分番号",
+    "quantity": "数量（回分・個）",
+    "self_disposal_qty": "自己処分数量（回分・個）",
+    "disposal_method": "処分方法",
+    "closing_stock": "期末在庫（回分・個）",
+    "created_at": "作成日時",
+    "created_by": "作成者",
+    "device_type": "端末種別",
+    "batch_of": "ロットの取得元",
+    "detail_of": "詳細の取得元",
+    "take_activity_from": "取得元の活動",
+    "batch_id": "ロットID",
+    "production_date": "製造日（dd/mm/yyyy）",
+    "manufacturer": "製造業者",
+    "expired_date": "使用期限（dd/mm/yyyy）",
+    "description": "備考",
+    "disposal_report_number": "処分記録書番号",
+    "comment": "コメント",
+    "see_batch": "ロットを見る",
+    "close": "閉じる"
+  },
+  "material_type": {
+    "vaccine": "ワクチン",
+    "logistic_bhp": "医療消耗品（BHP）"
+  },
+  "order_status": {
+    "shipped": "出荷済み",
+    "fulfilled": "完了",
+    "cancelled": "キャンセル済み",
+    "not_yet_received": "未受領"
+  },
+  "to": "終了日",
+  "from": "開始日",
+  "mobile_phone": "携帯電話",
+  "web": "Web",
+  "create": {
+    "disposal_detail": "処分の詳細",
+    "entity": {
+      "label": "機関",
+      "placeholder": "機関を選択"
+    },
+    "activity": {
+      "label": "活動を選択",
+      "placeholder": "活動を選択",
+      "note": "この機関で現在有効な活動のみが表示されます。"
+    },
+    "flow": {
+      "label": "処分方法",
+      "placeholder": "処分方法を選択"
+    },
+    "title_material_select": "{{entity_name}}の品目",
+    "caption_choose_material": "表の列をクリックして品目を選択してください。",
+    "search_material": "品目を検索",
+    "material_table": {
+      "material_name": "品目名",
+      "stock_of_disposal": "{{value}}の在庫"
+    },
+    "disposal_table": {
+      "material_info": "品目情報",
+      "title": "処分表",
+      "activity": "活動",
+      "stock_of_disposal": "廃棄合計",
+      "quantity": "数量",
+      "action": "操作"
+    },
+    "disposal_batch_table": {
+      "title": "数量",
+      "title_batch": "ロット数量",
+      "batch_info": "ロット情報",
+      "batch_id": "ロットID",
+      "production_date": "製造日",
+      "manufacturer": "製造業者",
+      "expired_date": "使用期限",
+      "stock_from_discard": "内部からの廃棄",
+      "qty_stock_from_discard": "内部からの自己処分数量",
+      "quantity": "数量",
+      "stock_from_received": "外部からの廃棄",
+      "qty_stock_from_received": "外部からの自己処分数量",
+      "take_from_another_activity": "他の活動から取得",
+      "enter_qty": "数量を入力"
+    },
+    "validation": {
+      "material_items": "品目が選択されていません。追加した品目を確認し、ロットの保存ボタンを押して変更を保存してください。",
+      "quantity_must_multiply": "数量は{{number}}の倍数で入力してください。",
+      "required_materials": "品目がまだ追加されていません。",
+      "max_qty": "数量は利用可能在庫を超えることはできません。",
+      "min_qty": "数量は0より大きい値を入力してください。"
+    },
+    "warning_changes": [
+      "これを削除しますか？",
+      "この品目に入力した情報はすべて失われます。"
+    ],
+    "comment": "コメント",
+    "placeholder_comment": "コメントを入力してください…",
+    "disposal_report_number": "処分記録書番号",
+    "placeholder_disposal_report_number": "処分記録書番号を入力",
+    "send": "送信",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "add": "追加",
+    "action": {
+      "add_batch_quantity": "ロット数量",
+      "update_batch_quantity": "ロット数量を更新",
+      "add_detail_quantity": "詳細",
+      "update_detail_quantity": "詳細を更新"
+    }
+  },
+  "reset": {
+    "description": "入力したデータをすべて削除しますか？"
+  },
+  "toast": {
+    "create_success": "自己処分を作成しました。"
+  }
+}

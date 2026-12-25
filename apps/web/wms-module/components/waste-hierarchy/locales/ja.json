@@ -1,0 +1,129 @@
+{
+  "list": {
+    "list": "廃棄物階層",
+    "tab": {
+      "waste_type": "廃棄物種別",
+      "waste_group": "廃棄物区分",
+      "waste_characteristic": "廃棄物特性"
+    },
+    "filter": {
+      "waste_type": {
+        "search": {
+          "label": "検索",
+          "placeholder": "廃棄物種別を検索"
+        },
+        "waste_type": {
+          "label": "廃棄物種別",
+          "placeholder": "廃棄物種別を選択"
+        }
+      },
+      "waste_group": {
+        "search": {
+          "label": "検索",
+          "placeholder": "廃棄物区分を検索"
+        },
+        "waste_group": {
+          "label": "廃棄物区分",
+          "placeholder": "廃棄物区分を選択"
+        }
+      },
+      "waste_characteristic": {
+        "search": {
+          "label": "検索",
+          "placeholder": "廃棄物特性を検索"
+        }
+      },
+      "is_active": {
+        "label": "ステータス",
+        "placeholder": "ステータスを選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "waste_type": "廃棄物種別",
+      "waste_group": "廃棄物区分",
+      "waste_characteristic": "廃棄物特性",
+      "residue": "残渣",
+      "description": "説明",
+      "status": "ステータス",
+      "updated_at": "更新日時",
+      "updated_by": "更新者",
+      "action": "操作",
+      "is_active": {
+        "0": "無効",
+        "1": "有効"
+      }
+    },
+    "action": {
+      "activate": {
+        "title": "有効化"
+      },
+      "deactivate": {
+        "title": "無効化"
+      }
+    },
+    "button": {
+      "add_waste_type": "廃棄物種別を追加",
+      "add_waste_group": "廃棄物区分を追加",
+      "add_waste_characteristic": "廃棄物特性を追加"
+    }
+  },
+  "title": {
+    "waste_type": "廃棄物種別",
+    "waste_group": "廃棄物区分",
+    "waste_characteristic": "廃棄物特性",
+    "list_waste_type": "廃棄物種別一覧",
+    "list_waste_group": "廃棄物区分一覧",
+    "list_waste_characteristic": "廃棄物特性一覧",
+    "create_waste_type": "廃棄物種別",
+    "create_waste_group": "廃棄物区分",
+    "create_waste_characteristic": "廃棄物特性",
+    "explain_waste_classification": "廃棄物分類の説明"
+  },
+  "action": {
+    "activate": {
+      "button": "有効化",
+      "confirmation": "この製品を有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "confirmation": "この製品を無効化しますか？"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "製品テンプレート",
+    "trademark": "製品バリアント",
+    "non_hierarchy": "階層なし"
+  },
+  "form": {
+    "waste_group": {
+      "label": "廃棄物区分",
+      "placeholder": "廃棄物区分を入力",
+      "placeholder_select": "廃棄物区分を選択"
+    },
+    "waste_type": {
+      "label": "廃棄物種別",
+      "placeholder": "廃棄物種別を入力",
+      "placeholder_select": "廃棄物種別を選択"
+    },
+    "waste_characteristic": {
+      "label": "廃棄物特性",
+      "placeholder": "廃棄物特性を入力"
+    },
+    "status": {
+      "label": "ステータス",
+      "active": "有効",
+      "non_active": "無効"
+    },
+    "description": {
+      "label": "説明",
+      "placeholder": "説明を入力"
+    }
+  },
+  "information": {
+    "title": "廃棄物階層",
+    "description": "廃棄物階層では、種別、区分、特性に基づいて廃棄物データを分類、記録、監視、管理します。"
+  }
+}

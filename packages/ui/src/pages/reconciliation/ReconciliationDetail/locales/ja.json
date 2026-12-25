@@ -1,0 +1,17 @@
+{
+  "reconciliation_period": {
+    "title": "照合期間",
+    "from": "開始日",
+    "to": "終了日"
+  },
+  "list": {
+    "title": "照合の詳細",
+    "column": {
+      "description": "説明",
+      "smile_qty": "SMILE",
+      "real_qty": "実数",
+      "reason": "入出庫理由",
+      "action": "操作"
+    }
+  }
+}

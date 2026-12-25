@@ -1,0 +1,130 @@
+{
+  "list": {
+    "list": "外部提携先",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "契約番号を検索"
+      },
+      "healthcare_partner": {
+        "label": "提携保健医療施設",
+        "placeholder": "提携保健医療施設を選択"
+      },
+      "third_party_patner": {
+        "label": "外部提携先",
+        "placeholder": "外部提携先を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "partnership_type": "提携種別",
+      "third_party_name": "外部提携先",
+      "healthcare_partner": "提携保健医療施設",
+      "company_name": "会社名",
+      "healthcare_facility": "保健医療施設名",
+      "entity_name": "機関名",
+      "contract_date": "契約日",
+      "contract_start_date": "契約開始日",
+      "contract_end_date": "契約終了日",
+      "contract_id": "契約番号",
+      "partnership_status": "提携ステータス",
+      "pic_name": "担当者名",
+      "phone_number": "電話番号",
+      "position": "役職",
+      "price_kg": "価格/kg",
+      "province": "州",
+      "city": "県・市",
+      "address": "事務所住所",
+      "latitude": "緯度",
+      "longitude": "経度",
+      "last_updated": "最終更新",
+      "waste_characteristic": "廃棄物特性",
+      "nib": "NIB",
+      "action": "操作"
+    },
+    "column_operator": {
+      "username ": "ユーザー名",
+      "name": "名称",
+      "role": "役割",
+      "company_name": "会社名",
+      "email": "メールアドレス",
+      "phone": "電話番号"
+    },
+    "button": {
+      "add": "提携を追加",
+      "add_characteristic": "廃棄物特性を追加",
+      "edit_characteristic": "廃棄物特性を編集"
+    }
+  },
+  "title": {
+    "partnership": "外部提携先",
+    "list": "外部提携先一覧",
+    "create": "外部提携先を作成",
+    "edit": "外部提携先を編集"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "同じ会社ですか？"
+    },
+    "partnership_type": {
+      "label": "提携種別",
+      "placeholder": "提携種別を選択"
+    },
+    "company_name": {
+      "label": "会社名",
+      "placeholder": "会社名を選択"
+    },
+    "healthcare_partner": {
+      "label": "保健医療施設",
+      "placeholder": "保健医療施設を選択"
+    },
+    "pic_name": {
+      "label": "担当者名",
+      "placeholder": "担当者名を入力"
+    },
+    "phone_number": {
+      "label": "電話番号",
+      "placeholder": "電話番号を入力"
+    },
+    "position": {
+      "label": "役職",
+      "placeholder": "役職を入力"
+    },
+    "nib": {
+      "label": "NIB番号",
+      "placeholder": "NIB番号"
+    },
+    "price_kg": {
+      "label": "価格/kg",
+      "placeholder": "価格/kgを入力"
+    },
+    "contract_date": {
+      "label": "契約日",
+      "placeholder": "契約日を入力"
+    },
+    "contract_id": {
+      "label": "契約番号",
+      "placeholder": "契約番号を入力"
+    },
+    "partnership_status": {
+      "label": "提携ステータス",
+      "placeholder": "提携ステータスを選択"
+    },
+    "waste_characteristic": {
+      "label": "廃棄物特性",
+      "placeholder": "廃棄物特性を選択"
+    }
+  },
+  "detail": {
+    "third_party_info": "外部業者の提携情報",
+    "operator_info": "オペレーター情報"
+  },
+  "classification_info": "提携種別が「運搬業者 - 処理業者」「運搬業者 - 埋立業者」「運搬業者 - リサイクル業者」の場合、廃棄物特性は表示されません。",
+  "provider_type": {
+    "LANDFILLER": "埋立",
+    "TREATMENT": "処理",
+    "RECYCLER": "リサイクル"
+  }
+}

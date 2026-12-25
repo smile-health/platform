@@ -1,0 +1,123 @@
+{
+  "list": {
+    "list": "製造業者資産管理",
+    "tab": {
+      "list": "機関一覧",
+      "create": "機関を追加"
+    },
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "資産モデルを検索"
+      },
+      "asset_type": {
+        "label": "資産種別",
+        "placeholder": "資産種別を選択"
+      },
+      "manufacture": {
+        "label": "製造業者",
+        "placeholder": "製造業者を選択"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "asset_type": "資産種別",
+      "manufacture": "製造業者",
+      "asset_model": "資産モデル",
+      "description": "説明",
+      "updated_at": "更新日時",
+      "updated_by": "更新者",
+      "action": "操作"
+    },
+    "options": {
+      "tag": "タグを選択",
+      "type": "種別を選択"
+    },
+    "action": {
+      "activate": {
+        "title": "有効化"
+      },
+      "deactivate": {
+        "title": "無効化"
+      }
+    },
+    "button": {
+      "add": "製造業者資産を追加"
+    }
+  },
+  "title": {
+    "manufacture": "製造業者資産",
+    "list": "製造業者資産一覧",
+    "create": "製造業者資産",
+    "edit": "製造業者資産を編集"
+  },
+  "detail": {
+    "title": "廃棄物特性の詳細",
+    "waste_code": "廃棄物コード",
+    "waste_characteristic": "廃棄物特性",
+    "waste_bag_color": "廃棄物袋の色",
+    "use_cold_storage": "保冷設備の使用",
+    "cold_storage_max_processing": "最長保冷保管期間",
+    "temporary_storage_min_processing": "最短一時保管期間",
+    "temporary_storage_max_processing": "最長一時保管期間",
+    "internal_treatment": "内部処理",
+    "third_party_treatment": "外部業者による処理",
+    "vehicle_type": "車両種別",
+    "storage_rule": "保管ルール",
+    "created_at": "作成日時",
+    "created_by": "作成者",
+    "updated_at": "更新日時",
+    "updated_by": "更新者"
+  },
+  "action": {
+    "activate": {
+      "button": "有効化",
+      "confirmation": "この製品を有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "confirmation": "この製品を無効化しますか？"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "製品テンプレート",
+    "trademark": "製品バリアント",
+    "non_hierarchy": "階層なし"
+  },
+  "form": {
+    "asset_type": {
+      "label": "資産種別",
+      "placeholder": "資産種別を選択",
+      "validation": {
+        "required": "資産種別は必須です。"
+      }
+    },
+    "manufacture": {
+      "label": "製造業者名",
+      "placeholder": "製造業者名を選択",
+      "validation": {
+        "required": "製造業者は必須です。"
+      },
+      "description": "既存の製造業者を選択するか、新しく作成できます。まず会社名を入力してください。見つからない場合は、「入力した名称」を作成する選択肢が表示されます。"
+    },
+    "model": {
+      "label": "モデル",
+      "placeholder": "モデルを入力"
+    },
+    "description": {
+      "label": "説明",
+      "placeholder": "説明を入力"
+    }
+  },
+  "scroll_list": {
+    "title": "品目",
+    "description": "先に機関と入出庫種別を選択してください。",
+    "column": {
+      "material_name": "品目名",
+      "available_stock": "利用可能在庫",
+      "current_stock": "現在の在庫"
+    }
+  }
+}

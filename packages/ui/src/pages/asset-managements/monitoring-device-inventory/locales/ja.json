@@ -1,0 +1,44 @@
+{
+  "monitoring_device": "温度監視機器",
+  "text": {
+    "online": "オンライン",
+    "offline": "オフライン"
+  },
+  "data": {
+    "asset_type": "資産種別",
+    "temperature_threshold": "温度しきい値",
+    "asset_model_name": "資産モデル名",
+    "capacity": "容量",
+    "manufacturer": "製造業者",
+    "vendor": "サプライヤー",
+    "serial_number": "シリアル番号",
+    "production_year": "製造年",
+    "operational_status": "運用状況",
+    "entity": "機関",
+    "person_in_charge": "担当者",
+    "budget_year": "予算年度",
+    "budget_source": "財源",
+    "communication_provider": "通信事業者",
+    "device_status": "機器の状態"
+  },
+  "table": {
+    "column": {
+      "no": "No.",
+      "asset_name": "資産名",
+      "device_status": "機器の状態",
+      "operational_status": "運用状況",
+      "updated_by": "更新者",
+      "action": "操作",
+      "operational_asset_name": "運用資産名",
+      "sensor": "センサー",
+      "asset_temperature": "資産の温度"
+    }
+  },
+  "field": {
+    "serial_number": {
+      "label": "シリアル番号",
+      "placeholder": "シリアル番号を入力",
+      "maxLength": 255
+    }
+  }
+}

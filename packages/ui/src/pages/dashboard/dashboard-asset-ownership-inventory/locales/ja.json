@@ -1,0 +1,168 @@
+{
+  "title": {
+    "page": "資産所有台帳ダッシュボード",
+    "sub_title": "各機関が所有する資産の数量や稼働状況などを効率的に監視します。",
+    "expired_date": "使用期限",
+    "month": "月",
+    "province": "州",
+    "regency": "県・市",
+    "sort_by": "{{type}}IDで並べ替え",
+    "total_asset": "資産合計",
+    "asset_ownership_by_entity": {
+      "total": "{{type}}別の資産所有合計",
+      "detail": "{{type}}別の資産所有詳細"
+    },
+    "entity": {
+      "level": "機関レベル",
+      "tag": "機関タグ"
+    },
+    "tabs": {
+      "all": "すべて",
+      "kemenkes": "保健省",
+      "warehouse": "ワクチン倉庫",
+      "province": "州保健局",
+      "regency": "県・市保健局",
+      "entity": "保健センター（Puskesmas）",
+      "hospital": "病院・検疫所・軍・警察"
+    },
+    "summary": {
+      "vaccine_refrigerator": "ワクチン冷蔵庫合計",
+      "freezer": "冷凍庫合計",
+      "cold_room": "冷蔵室合計",
+      "freezer_room": "冷凍室合計",
+      "ultra_low_temperature": "超低温冷凍庫合計",
+      "total_asset": "資産合計"
+    }
+  },
+  "description": {
+    "stock": {
+      "remaining": "残在庫データは{{title}}別に集計して表示しています。",
+      "in_transit": "輸送中在庫データは{{title}}別に集計して表示しています。"
+    },
+    "information_month": "各品目ロットの期末在庫数を、そのロットの最終入出庫月に基づいて表示します。グラフの各点は、選択した期間内でロットが最後に入出庫された月の期末在庫を示します。"
+  },
+  "form": {
+    "status": {
+      "label": "削除済みですか？",
+      "yes": "はい",
+      "no": "いいえ"
+    },
+    "ownership_status": {
+      "label": "所有状況",
+      "placeholder": "所有状況を選択",
+      "option": {
+        "owned": "自己所有",
+        "borrowed": "借用"
+      }
+    },
+    "power_availability": {
+      "label": "電力供給状況（1日あたり）",
+      "placeholder": "電力供給状況（1日あたり）を選択"
+    },
+    "communication_provider": {
+      "label": "通信事業者",
+      "placeholder": "通信事業者を選択"
+    },
+    "vendor": {
+      "label": "サプライヤー",
+      "placeholder": "サプライヤーを選択"
+    },
+    "capacity_data": {
+      "label": "容量データ",
+      "placeholder": "容量データを選択",
+      "option": {
+        "exist": "あり",
+        "not_exist": "なし",
+        "need_clarification": "要確認"
+      }
+    },
+    "budget_year": {
+      "label": "予算年度",
+      "placeholder": "予算年度を選択"
+    },
+    "asset_model": {
+      "label": "資産モデル",
+      "placeholder": "資産モデルを選択"
+    },
+    "asset_type": {
+      "label": "資産種別",
+      "placeholder": "資産種別を選択"
+    },
+    "working_status": {
+      "label": "運用状況",
+      "placeholder": "運用状況を選択"
+    },
+    "manufacture": {
+      "label": "製造業者",
+      "placeholder": "製造業者を選択"
+    },
+    "production_year": {
+      "label": "製造年",
+      "placeholder": "製造年を選択"
+    },
+    "date": {
+      "periode": {
+        "start": {
+          "label": "入力開始日"
+        },
+        "end": {
+          "label": "入力終了日"
+        }
+      },
+      "expired": {
+        "label": "使用期限"
+      }
+    },
+    "entity_tag": {
+      "label": "機関タグ",
+      "placeholder": "機関タグを選択"
+    },
+    "province": {
+      "label": "州",
+      "placeholder": "州を選択"
+    },
+    "regency": {
+      "label": "県・市",
+      "placeholder": "県・市を選択"
+    },
+    "health_facilities": {
+      "label": "保健センター（Puskesmas）",
+      "placeholder": "保健センター（Puskesmas）を選択"
+    },
+    "information_type": {
+      "label": "情報種別"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "製品バリアント"
+    },
+    "information_type": {
+      "remaining_stock": "残在庫",
+      "in_transit_stock": "輸送中在庫"
+    }
+  },
+  "column": {
+    "province": "州",
+    "regency": "県・市",
+    "activity": "活動",
+    "material": "品目名",
+    "unit": "単位",
+    "entity": {
+      "name": "機関名",
+      "tag": "機関タグ"
+    },
+    "batch": {
+      "code": "ロット番号",
+      "expired": "ロット使用期限"
+    },
+    "stock": {
+      "remaining": "残在庫合計",
+      "in_transit": "輸送中在庫合計",
+      "min": "最小在庫",
+      "max": "最大在庫"
+    },
+    "no": "番号",
+    "total": "合計"
+  }
+}

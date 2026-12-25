@@ -1,0 +1,220 @@
+{
+  "title": "中央配布を新規作成",
+  "section": {
+    "detail": "注文の詳細",
+    "material": "{{form}}の品目",
+    "distribution_table": "中央配布表",
+    "batch": {
+      "list": "ロット一覧",
+      "add": "新しいロットを追加",
+      "edit": "ロットを編集"
+    }
+  },
+  "info": {
+    "confirmation": {
+      "reset": "入力したデータを削除しますか？",
+      "submit": "このデータを保存しますか？"
+    },
+    "material": {
+      "empty": "先に注文の詳細を入力してください。",
+      "available": "チェックボックスをクリックして品目を選択してください。選択した品目は下の中央配布表に表示されます。"
+    },
+    "empty": {
+      "title": "データがありません。",
+      "description": {
+        "material": "この一覧は現在空です。品目を選択してください。",
+        "batch": "この一覧は現在空です。新しいロットを追加してください。"
+      }
+    },
+    "message": {
+      "new_distribution": "新しい中央配布"
+    }
+  },
+  "action": {
+    "save": "保存",
+    "remove": "削除",
+    "cancel": "キャンセル",
+    "edit": "編集",
+    "new_batch": "新規ロット",
+    "quantity": {
+      "batch": {
+        "add": "ロット",
+        "update": "ロットを更新"
+      },
+      "non_batch": {
+        "add": "数量",
+        "update": "数量を更新"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "供給元",
+      "placeholder": "供給元を選択",
+      "validation": {
+        "required": "供給元を選択してください。"
+      }
+    },
+    "customer": {
+      "label": "納入先",
+      "placeholder": "納入先を選択",
+      "validation": {
+        "required": "納入先を選択してください。"
+      }
+    },
+    "activity": {
+      "label": "活動",
+      "placeholder": "活動を選択",
+      "info": "この機関で現在有効な活動のみが表示されます。",
+      "validation": {
+        "required": "活動を選択してください。"
+      }
+    },
+    "delivery": {
+      "label": "出荷種別",
+      "placeholder": "入力して検索",
+      "validation": {
+        "required": "出荷種別を選択してください。"
+      }
+    },
+    "date": {
+      "required": {
+        "label": "希望納期",
+        "validation": {
+          "invalid": "今日以降の日付を入力してください。"
+        }
+      },
+      "expired": {
+        "label": "使用期限",
+        "validation": {
+          "required": "使用期限を入力してください。",
+          "expired_date_can_not_be_in_past": "使用期限に今日より前の日付は指定できません。"
+        }
+      },
+      "production": {
+        "label": "製造日",
+        "validation": {
+          "required": "製造日を入力してください。"
+        }
+      }
+    },
+    "do": {
+      "label": "納品書（DO）番号",
+      "placeholder": "納品書（DO）番号を入力",
+      "validation": {
+        "required": "納品書（DO）番号を入力してください。"
+      }
+    },
+    "po": {
+      "label": "契約番号",
+      "placeholder": "入力または一覧から選択",
+      "validation": {
+        "required": "契約番号を入力してください。"
+      }
+    },
+    "comment": {
+      "label": "コメント",
+      "placeholder": "コメントを入力"
+    },
+    "material": {
+      "search": {
+        "placeholder": "品目を検索"
+      },
+      "add": {
+        "placeholder": "品目を追加"
+      }
+    },
+    "order_items": {
+      "validation": {
+        "required": "品目が選択されていません。"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "ロットのデータを入力してください。"
+      },
+      "id": {
+        "label": "ロットID",
+        "placeholder": "ロットIDを入力",
+        "validation": {
+          "required": "ロットIDを入力してください。"
+        }
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "数量を入力",
+      "validation": {
+        "required": "数量を入力してください。",
+        "min": "数量は0以上で入力してください。",
+        "pieces": "数量は{{value}}の倍数で入力してください。"
+      }
+    },
+    "price": {
+      "total": {
+        "placeholder": "合計金額を入力"
+      },
+      "unit": {
+        "placeholder": "価格/{{unit}}"
+      }
+    },
+    "manufacturer": {
+      "label": "製造業者",
+      "placeholder": "製造業者を選択",
+      "validation": {
+        "required": "製造業者を選択してください。"
+      }
+    },
+    "plan": {
+      "year": {
+        "label": "予算年度",
+        "placeholder": "予算年度を選択",
+        "validation": {
+          "required": "予算年度を選択してください。"
+        }
+      },
+      "source": {
+        "label": "財源",
+        "placeholder": "財源を選択",
+        "validation": {
+          "required": "財源を選択してください。"
+        }
+      }
+    }
+  },
+  "column": {
+    "material_name": "品目名",
+    "selection": "選択",
+    "batch_info": "ロット情報",
+    "quantity": "数量",
+    "quantity_unit": "数量（単位：{{unit}}）",
+    "plan": {
+      "year": "予算年度",
+      "source": "財源"
+    },
+    "price": {
+      "total": "合計金額",
+      "unit": "価格/{{unit}}"
+    },
+    "action": "操作"
+  },
+  "label": {
+    "batch_code": "ロット番号",
+    "manufacturer": "製造業者",
+    "allocated": "引当済み",
+    "plan": {
+      "year": "予算年度",
+      "source": "財源"
+    },
+    "date": {
+      "expired": "使用期限",
+      "production": "製造日"
+    },
+    "option": {
+      "create": "「{{ value }}」を作成"
+    }
+  },
+  "validation": {
+    "batch_code_alread_exist": "同じ製造業者のロットIDがすでに存在します。",
+    "manufacturer_alread_exist": "同じ製造業者の新しいロットは追加できません。"
+  }
+}

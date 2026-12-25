@@ -1,0 +1,89 @@
+{
+  "list": {
+    "list": "発生源",
+    "filter": {
+      "waste_source": {
+        "search": {
+          "label": "検索",
+          "placeholder": "発生源を検索"
+        },
+        "source_type": {
+          "label": "発生源種別",
+          "placeholder": "発生源種別を選択"
+        }
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "source_type": "発生源種別",
+      "waste_source": "発生源",
+      "updated_at": "更新日時",
+      "updated_by": "更新",
+      "action": "操作"
+    },
+    "action": {
+      "activate": {
+        "title": "有効化"
+      },
+      "deactivate": {
+        "title": "無効化"
+      }
+    },
+    "button": {
+      "add_waste_source": "発生源を追加"
+    }
+  },
+  "title": {
+    "waste_source": "発生源",
+    "list_waste_source": "発生源一覧",
+    "create_waste_source": "発生源"
+  },
+  "action": {
+    "activate": {
+      "button": "有効化",
+      "confirmation": "この製品を有効化しますか？"
+    },
+    "deactivate": {
+      "button": "無効化",
+      "confirmation": "この製品を無効化しますか？"
+    }
+  },
+  "button": {},
+  "form": {
+    "source_type": {
+      "label": "発生源種別",
+      "placeholder": "発生源種別を選択"
+    },
+    "internal_waste_source": {
+      "label": "発生源",
+      "placeholder": "発生源を入力"
+    },
+    "external_waste_source": {
+      "label": "保健医療施設名",
+      "placeholder": "保健医療施設を選択",
+      "placeholder_input": "保健医療施設を入力"
+    },
+    "internal_treatment_waste_source": {
+      "label": "発生源",
+      "placeholder": "発生源を選択"
+    },
+    "select_healthcare_facility": {
+      "label": "保健医療施設を選択"
+    },
+    "input_healthcare_facility": {
+      "label": "保健医療施設を入力"
+    }
+  },
+  "scroll_list": {},
+  "source_type": {
+    "INTERNAL": "内部",
+    "EXTERNAL": "外部",
+    "INTERNAL_TREATMENT": "内部処理"
+  },
+  "waste_source_treatment": {
+    "PYROLYSIS": "焼却/熱分解",
+    "DISINFECTION": "滅菌/消毒"
+  }
+}

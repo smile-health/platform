@@ -1,0 +1,55 @@
+{
+  "asset_temperature": "資産の温度",
+  "asset_temperature_list": "資産温度一覧",
+  "columns": {
+    "asset_name": "資産名",
+    "asset_type": "資産種別",
+    "show_logger_temperature": "温度ロガーを表示",
+    "manufacture": "製造業者",
+    "relation": "関連付け",
+    "working_status": "稼働状況",
+    "entity_tag": "機関タグ",
+    "temperature_filter": "温度の絞り込み",
+    "asset_model": "資産モデル",
+    "temperature": "温度",
+    "view_temperature": "温度を見る",
+    "device_status": "機器の状態",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "connected": "接続中",
+    "disconnected": "切断"
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "ワクチン冷蔵庫",
+    "cold_room": "冷蔵室",
+    "freezer": "冷凍庫"
+  },
+  "relationship": {
+    "with_relation": "関連付けあり",
+    "without_relation": "関連付けなし"
+  },
+  "temperature_logger": {
+    "normal": "正常",
+    "above_maximum": "最大値超過",
+    "below_minimum": "最小値未満"
+  },
+  "asset_temperature_detail": "資産温度詳細",
+  "detail": {
+    "asset_type": "資産種別",
+    "production_year": "製造年",
+    "maintainer": "保守担当者",
+    "asset_status": "資産ステータス",
+    "temperature_threshold": "温度しきい値",
+    "asset_temperature": "資産の温度",
+    "change_status": "ステータスを変更",
+    "asset_logger_name": "資産・ロガー名",
+    "asset_logger_relation": "資産とロガーの関連付け",
+    "sensor": "センサー",
+    "logger": "ロガー",
+    "from_date": "開始日",
+    "to_date": "終了日",
+    "date": "日付",
+    "status": "ステータス",
+    "cold_chain_equipment_status": "コールドチェーン機器の状況"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "list": {
+    "list": "資産種別管理",
+    "filter": {
+      "search": {
+        "label": "検索",
+        "placeholder": "資産種別を検索"
+      },
+      "button": {
+        "search": "検索"
+      }
+    },
+    "column": {
+      "name": "資産種別名",
+      "description": "説明",
+      "max_temperature": "温度しきい値の上限（°C）",
+      "min_temperature": "温度しきい値の下限（°C）",
+      "updated_by": "更新者",
+      "action": "操作"
+    },
+    "button": {
+      "add": "資産種別を追加"
+    }
+  },
+  "title": {
+    "asset_type": "資産種別",
+    "list": "資産種別一覧",
+    "create": "資産種別",
+    "edit": "資産種別を編集"
+  },
+  "form": {
+    "asset_type": {
+      "label": "資産種別",
+      "placeholder": "資産種別名を入力"
+    },
+    "description": {
+      "label": "説明",
+      "placeholder": "説明を入力"
+    },
+    "min_temperature": {
+      "label": "温度しきい値の下限（°C）",
+      "placeholder": "例：10"
+    },
+    "max_temperature": {
+      "label": "温度しきい値の上限（°C）",
+      "placeholder": "例：20"
+    }
+  }
+}
