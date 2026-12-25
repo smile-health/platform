@@ -1,0 +1,121 @@
+{
+  "title": {
+    "response_time": "Muda wa kujibu agizo",
+    "order_difference": "Tofauti ya maagizo",
+    "consumption_supply": "Upokeaji na usambazaji",
+    "tabs": {
+      "all": "Kwa ujumla",
+      "entity": "Taasisi",
+      "location": "Eneo",
+      "material": "Bidhaa"
+    },
+    "response_time_axis": "Siku"
+  },
+  "description": {
+    "response_time": "Ripoti ya muda wa kushughulikia maagizo inaonyesha muda unaohitajika tangu agizo lipokelewe hadi lishughulikiwe, litumwe na lipokelewe. Muda unaohitajika hukokotolewa kama wastani <b>kutoka hatua moja hadi hatua inayofuata katika agizo moja</b>.",
+    "order_difference": "Ripoti ya tofauti za maagizo <b>hulinganisha</b> idadi/kiasi cha dozi katika kila hatua ya mchakato wa agizo. Hatua za mchakato wa agizo ni: <b>kuagiza, kupendekeza, kutenga, kutuma na kupokea</b>.",
+    "consumption_supply": "<b>Upokeaji na usambazaji hulinganisha</b> idadi <b>iliyopokelewa na taasisi [upokeaji] na dozi zilizotolewa [usambazaji]</b>."
+  },
+  "information": {
+    "response_time": [
+      "Wastani wa muda kutoka agizo hadi pendekezo: Wastani wa muda tangu agizo <b>liundwe</b> na mpokeaji hadi lipendekezwe na msambazaji.",
+      "Wastani wa muda kutoka pendekezo hadi utengaji: Wastani wa muda tangu agizo <b>lipendekezwe</b> hadi litengwe na msambazaji.",
+      "Wastani wa muda kutoka utengaji hadi kutumwa: Wastani wa muda <b>tangu agizo</b> litengwe hadi litumwe na msambazaji.",
+      "Wastani wa muda kutoka kutumwa hadi kupokelewa: Wastani wa muda <b>tangu agizo</b> litumwe na msambazaji hadi lipokelewe na mpokeaji."
+    ],
+    "order_difference": [
+      "Agizo jipya: <b>kulinganisha</b> idadi/kiasi cha dozi kilichoagizwa na mpokeaji na idadi iliyopendekezwa na mfumo [ili kurudisha akiba kwenye kiwango chake cha juu].",
+      "<b>Pendekezo: kulinganisha idadi iliyoagizwa na mpokeaji na idadi iliyopendekezwa na msambazaji.</b>",
+      "Usafirishaji: <b>kulinganisha</b> idadi iliyoagizwa na mpokeaji na idadi iliyotumwa na msambazaji.",
+      "Upokeaji: <b>kulinganisha</b> idadi iliyotumwa na msambazaji na idadi iliyopokelewa na mpokeaji."
+    ],
+    "consumption_supply": [
+      "<b>Upokeaji</b> unajumuisha aina zote za upokeaji kama vile upokeaji kutoka kwenye usambazaji, <b>uhamisho kutoka taasisi nyingine</b>, na <b>urejeshaji kutoka kwa wapokeaji</b>.",
+      "<b>Usambazaji</b> unajumuisha aina zote za utoaji kama vile usambazaji, <b>uhamisho kwenda taasisi nyingine, urejeshaji kwa wasambazaji,</b> na matumizi."
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "Kipindi"
+    },
+    "range": {
+      "label": "Kipindi cha tarehe"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "level": {
+        "label": "Ngazi ya bidhaa ya KFA",
+        "placeholder": "Chagua ngazi ya bidhaa ya KFA"
+      },
+      "name": {
+        "label": "Bidhaa",
+        "placeholder": "Chagua bidhaa"
+      }
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "information_type": {
+      "label": "Aina ya taarifa",
+      "placeholder": "Chagua aina ya taarifa"
+    },
+    "reason": {
+      "label": "Sababu",
+      "placeholder": "Chagua sababu"
+    }
+  },
+  "columns": {
+    "type": "Aina",
+    "period": "Kipindi",
+    "entity": "Taasisi",
+    "location": "Mahali",
+    "no": "Na.",
+    "material": "Bidhaa"
+  },
+  "data": {
+    "dayly": "Kila siku",
+    "weekly": "Kila wiki",
+    "montly": "Kila mwezi",
+    "material_level": {
+      "active_subtance": "Kiolezo cha bidhaa"
+    },
+    "information_type": {
+      "shipping": "Usafirishaji",
+      "receptions": "Upokeaji",
+      "new_order": "Agizo jipya",
+      "supply": "Upokeaji",
+      "issue": "Utoaji"
+    },
+    "reason": {
+      "population_growth": "Ongezeko la watu",
+      "plague": "Mlipuko",
+      "others": "Nyingine",
+      "stock": {
+        "low": "Akiba ndogo",
+        "sufficient": "Akiba inatosha"
+      }
+    }
+  },
+  "from_to": "Kuanzia {{from}} hadi {{to}}",
+  "last_updated_at": "Ilisasishwa mwisho tarehe"
+}

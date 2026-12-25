@@ -1,0 +1,75 @@
+{
+  "title": "Tableau de bord des mises au rebut",
+  "description": "Le tableau de bord des mises au rebut présente les transactions de mise au rebut selon leur motif. La valeur affichée est la quantité ou le nombre de doses cumulé pour chaque motif au cours d’une période donnée.",
+  "information": [
+    "<b>Motif :</b> motif de la mise au rebut. Aucune sélection n’est nécessaire pour voir tous les motifs."
+  ],
+  "tabs": {
+    "all": "Vue d’ensemble",
+    "entity": "Entité",
+    "location": "Région",
+    "material": "Article"
+  },
+  "form": {
+    "period": {
+      "label": "Période"
+    },
+    "range": {
+      "label": "Plage de dates"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "level": {
+        "label": "Niveau d’article KFA",
+        "placeholder": "Sélectionner le niveau d’article KFA"
+      },
+      "name": {
+        "label": "Article",
+        "placeholder": "Sélectionner un article"
+      }
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "reason": {
+      "label": "Motif",
+      "placeholder": "Sélectionner un motif"
+    }
+  },
+  "columns": {
+    "type": "Type",
+    "entity": "Entité",
+    "location": "Emplacement",
+    "no": "N°",
+    "material": "Article"
+  },
+  "data": {
+    "dayly": "Quotidien",
+    "montly": "Mensuel",
+    "material_level": {
+      "active_subtance": "Modèle de produit"
+    }
+  },
+  "from_to": "Du {{from}} au {{to}}",
+  "last_updated_at": "Dernière mise à jour le"
+}

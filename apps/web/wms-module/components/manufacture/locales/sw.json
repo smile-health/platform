@@ -1,0 +1,123 @@
+{
+  "list": {
+    "list": "Usimamizi wa mali za watengenezaji",
+    "tab": {
+      "list": "Orodha ya taasisi",
+      "create": "Ongeza taasisi"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta modeli ya mali"
+      },
+      "asset_type": {
+        "label": "Aina ya mali",
+        "placeholder": "Chagua aina ya mali"
+      },
+      "manufacture": {
+        "label": "Mtengenezaji",
+        "placeholder": "Chagua mtengenezaji"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "asset_type": "Aina ya mali",
+      "manufacture": "Mtengenezaji",
+      "asset_model": "Modeli ya mali",
+      "description": "Ufafanuzi",
+      "updated_at": "Imesasishwa tarehe",
+      "updated_by": "Imesasishwa na",
+      "action": "Kitendo"
+    },
+    "options": {
+      "tag": "Chagua lebo",
+      "type": "Chagua aina"
+    },
+    "action": {
+      "activate": {
+        "title": "Washa"
+      },
+      "deactivate": {
+        "title": "Zima"
+      }
+    },
+    "button": {
+      "add": "Ongeza mali ya mtengenezaji"
+    }
+  },
+  "title": {
+    "manufacture": "Mali ya mtengenezaji",
+    "list": "Orodha ya mali za watengenezaji",
+    "create": "Mali ya mtengenezaji",
+    "edit": "Hariri mali ya mtengenezaji"
+  },
+  "detail": {
+    "title": "Maelezo ya sifa ya taka",
+    "waste_code": "Msimbo wa taka",
+    "waste_characteristic": "Sifa ya taka",
+    "waste_bag_color": "Rangi ya mfuko wa taka",
+    "use_cold_storage": "Tumia hifadhi baridi",
+    "cold_storage_max_processing": "Muda wa juu katika hifadhi baridi",
+    "temporary_storage_min_processing": "Muda wa chini katika hifadhi ya muda",
+    "temporary_storage_max_processing": "Muda wa juu katika hifadhi ya muda",
+    "internal_treatment": "Uchakataji wa ndani",
+    "third_party_treatment": "Uchakataji wa mtoa huduma wa nje",
+    "vehicle_type": "Aina ya gari",
+    "storage_rule": "Kanuni ya uhifadhi",
+    "created_at": "Imeundwa tarehe",
+    "created_by": "Imeundwa na",
+    "updated_at": "Imesasishwa tarehe",
+    "updated_by": "Imesasishwa na"
+  },
+  "action": {
+    "activate": {
+      "button": "Washa",
+      "confirmation": "Ungependa kuwasha bidhaa hii?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "confirmation": "Ungependa kuzima bidhaa hii?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Kiolezo cha bidhaa",
+    "trademark": "Aina mahususi ya bidhaa",
+    "non_hierarchy": "Bila ngazi"
+  },
+  "form": {
+    "asset_type": {
+      "label": "Aina ya mali",
+      "placeholder": "Chagua aina ya mali",
+      "validation": {
+        "required": "Tafadhali chagua aina ya mali."
+      }
+    },
+    "manufacture": {
+      "label": "Jina la mtengenezaji",
+      "placeholder": "Chagua jina la mtengenezaji",
+      "validation": {
+        "required": "Tafadhali chagua mtengenezaji"
+      },
+      "description": "Unaweza kuchagua kampuni ya utengenezaji iliyopo au kuunda mpya. Kwanza, andika jina la kampuni. Lisipopatikana, chaguo la Create “jina uliloandika” litaonekana."
+    },
+    "model": {
+      "label": "Modeli",
+      "placeholder": "Weka modeli"
+    },
+    "description": {
+      "label": "Ufafanuzi",
+      "placeholder": "Weka ufafanuzi"
+    }
+  },
+  "scroll_list": {
+    "title": "Bidhaa",
+    "description": "Tafadhali chagua taasisi na aina ya muamala kwanza",
+    "column": {
+      "material_name": "Jina la bidhaa",
+      "available_stock": "Akiba inayopatikana",
+      "current_stock": "Akiba ya sasa"
+    }
+  }
+}

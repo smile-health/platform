@@ -1,0 +1,132 @@
+{
+  "list": {
+    "title": "Aina ya mali",
+    "list": "Mipangilio ya aina za mali",
+    "add": "Ongeza aina ya mali",
+    "status": "Hali ya aina ya mali",
+    "tab": {
+      "list": "Orodha ya aina za mali",
+      "create": "Ongeza aina ya mali"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta aina ya mali"
+      },
+      "program": {
+        "label": "Programu",
+        "placeholder": "Chagua programu"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "name": "Jina la aina ya mali",
+      "workspace": "Programu",
+      "update_at": "Imesasishwa tarehe",
+      "update_by": "Imesasishwa na",
+      "action": "Kitendo"
+    },
+    "import": {
+      "asset_type_cce": "Vifaa vya mnyororo baridi",
+      "asset_type_warehouse": "Ghala"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ongeza aina ya mali",
+      "detail": "Maelezo ya aina ya mali",
+      "edit": "Hariri aina ya mali"
+    },
+    "detail": {
+      "header": {
+        "asset_utilization": "Matumizi ya mali",
+        "warning": "Mabadiliko hayaruhusiwi. Aina hii ya mali tayari ina uhusiano na modeli ya mali.",
+        "detail": "Maelezo"
+      },
+      "label": {
+        "name": "Jina la aina ya mali",
+        "description": "Ufafanuzi",
+        "last_updated_at": "Imesasishwa mwisho tarehe",
+        "last_updated_by": "Imesasishwa mwisho na",
+        "is_cce_equipment": "Je, ni kifaa cha mnyororo baridi (CCE)?",
+        "is_warehouse": "Je, ni ghala?",
+        "temperature_threshold": "Kikomo cha halijoto",
+        "is_adjustable": "Je, kikomo cha halijoto kinaweza kurekebishwa?",
+        "humidity_threshold": {
+          "label": "Kikomo cha unyevu",
+          "min_humidity": "Unyevu wa chini",
+          "max_humidity": "Unyevu wa juu"
+        }
+      },
+      "placeholder": {
+        "name": "Jina la aina ya mali",
+        "description": "Ufafanuzi",
+        "temp_treshold_min": "mfano: 10",
+        "temp_treshold_max": "mf. 20"
+      },
+      "validation": {
+        "max_greater_min": "Halijoto ya juu lazima iwe kubwa kuliko au sawa na halijoto ya chini.",
+        "min_greater_max": "Halijoto ya chini lazima iwe ndogo kuliko au sawa na halijoto ya juu."
+      },
+      "is_warehouse": {
+        "label": "Je, ni ghala?",
+        "radio": {
+          "yes": "Ndiyo",
+          "no": "Hapana"
+        }
+      },
+      "is_cce_equipment": {
+        "label": "Je, ni kifaa cha mnyororo baridi (CCE)?",
+        "radio": {
+          "yes": "Ndiyo",
+          "no": "Hapana"
+        }
+      },
+      "temperature_threshold": {
+        "label": "Kikomo cha halijoto",
+        "warning": "Kikomo cha halijoto kilichochaguliwa hakiwezi kutenguliwa (kuondolewa alama) baada ya kuwasilishwa.",
+        "column": {
+          "min_temperature": "Halijoto ya chini",
+          "max_temperature": "Halijoto ya juu"
+        }
+      },
+      "humidity_threshold": {
+        "label": "Kikomo cha unyevu",
+        "warning": "Kikomo cha unyevu kilichochaguliwa hakiwezi kutenguliwa (kuondolewa alama) baada ya kuwasilishwa.",
+        "column": {
+          "min_humidity": "Unyevu wa chini",
+          "max_humidity": "Unyevu wa juu"
+        }
+      },
+      "is_adjustable": {
+        "label": "Je, kikomo cha halijoto kinaweza kurekebishwa?",
+        "radio": {
+          "yes": "Ndiyo",
+          "no": "Hapana"
+        }
+      }
+    },
+    "program": {
+      "title": "Programu",
+      "without_program": "Hakuna programu"
+    }
+  },
+  "detail": {
+    "title": "Maelezo ya aina ya mali"
+  },
+  "action": {
+    "delete": {
+      "button": "Futa",
+      "confirmation": "Ungependa kufuta aina hii ya mali?",
+      "description": "Kilichofutwa hakiwezi kurejeshwa."
+    },
+    "activate": {
+      "confirmation": "Ungependa kuwasha aina hii ya mali?"
+    },
+    "deactivate": {
+      "confirmation": "Ungependa kuzima aina hii ya mali?"
+    }
+  }
+}

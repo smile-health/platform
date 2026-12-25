@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "Acta de entrega",
+    "filter": {
+      "handover_document": {
+        "search": {
+          "label": "Buscar",
+          "placeholder": "Buscar acta de entrega"
+        }
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "no_handover_document": "N.º de acta de entrega",
+      "entity_name": "Nombre de la entidad",
+      "created_by": "Creado por",
+      "handover_document": "Acta de entrega",
+      "description": "Descripción",
+      "status": "Estado",
+      "created_at": "Fecha de solicitud",
+      "material_name": "Nombre del insumo",
+      "qty": "Cant.",
+      "material_id": "ID del insumo",
+      "action": "Acción"
+    },
+    "action": {
+      "approve": "Aprobar",
+      "reject": "Rechazar",
+      "description": "¿Desea aprobar esta acta de entrega {{bast}}?"
+    }
+  },
+  "title": {
+    "handover_document": "Acta de entrega",
+    "handover_document_list": "Lista de actas de entrega",
+    "handover_document_detail": "Detalle del acta de entrega",
+    "handover_document_approval": "Aprobación del acta de entrega"
+  },
+  "bast_status": {
+    "PENDING": "Pendiente de aprobación",
+    "APPROVED": "Aprobado",
+    "REJECTED": "Rechazada"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "list": {
+    "list": "Usuario operador",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar operador"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "username": "Nombre de usuario",
+      "healthcare_facility_consumer": "Establecimiento de salud",
+      "action": "Acción"
+    },
+    "button": {
+      "add": "Agregar operador"
+    }
+  },
+  "title": {
+    "create": "Crear usuario operador",
+    "edit": "Editar usuario operador"
+  },
+  "form": {
+    "operator": {
+      "label": "Seleccione nombre de usuario del operador",
+      "placeholder": "Seleccione operador"
+    },
+    "healthcare_facility": {
+      "label": "Seleccione establecimiento de salud",
+      "placeholder": "Seleccione establecimiento de salud"
+    }
+  }
+}

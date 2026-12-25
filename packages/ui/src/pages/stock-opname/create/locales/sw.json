@@ -1,0 +1,168 @@
+{
+  "meta": "SMILE | Ongeza hesabu ya akiba",
+  "title": "Ongeza hesabu ya akiba",
+  "form": {
+    "detail": {
+      "title": "Maelezo ya hesabu ya akiba",
+      "label": {
+        "entity": "Taasisi",
+        "periode": "Kipindi"
+      },
+      "placeholder": {
+        "entity": "Chagua taasisi",
+        "periode": "Chagua kipindi"
+      },
+      "cold_storage": [
+        "Jumla ya ujazo wa akiba:",
+        "Uwezo halisi wa mali:",
+        "Asilimia iliyotumika:"
+      ],
+      "warning_changes": [
+        "Ungependa kuondoa data hii?",
+        "Taarifa zote ulizoweka kwenye bidhaa hii zitapotea."
+      ]
+    },
+    "material": {
+      "title": "Kiolezo cha bidhaa",
+      "table": {
+        "search": [
+          "Tafuta kiolezo cha bidhaa",
+          "Tafuta bidhaa"
+        ],
+        "description": [
+          "Tafadhali chagua taasisi na kipindi cha hesabu ya akiba kwanza",
+          "Bofya kisanduku tiki ili kuchagua bidhaa. Bidhaa zilizochaguliwa zitaonekana kwenye jedwali la miamala hapa chini"
+        ],
+        "column": {
+          "name": "Jina la bidhaa",
+          "available_stock": "Akiba inayopatikana",
+          "last_update": "Hesabu ya akiba ilisasishwa mwisho {{date}}",
+          "selection": "Uteuzi",
+          "total_on_hand_stock": "Jumla ya akiba iliyopo",
+          "remaining_stock": "Akiba iliyobaki",
+          "mandatory": "Lazima"
+        }
+      },
+      "yes": "Ndiyo",
+      "no": "Hapana"
+    },
+    "trademark": {
+      "title": "Aina mahususi ya bidhaa",
+      "table": {
+        "search": "Tafuta aina mahususi ya bidhaa",
+        "column": {
+          "name": "Jina la bidhaa",
+          "so_info": "Taarifa za hesabu ya akiba",
+          "selection": "Uteuzi",
+          "remaining_stock": "Akiba iliyobaki"
+        }
+      }
+    },
+    "transaction": {
+      "title": "Jedwali la hesabu ya akiba",
+      "action": {
+        "add_batch_quantity": "Idadi ya bechi",
+        "update_batch_quantity": "Sasisha idadi ya bechi",
+        "add_detail_quantity": "Maelezo",
+        "update_detail_quantity": "Sasisha maelezo"
+      },
+      "columns": {
+        "material_info": "Taarifa za bidhaa",
+        "activity": "Shughuli",
+        "expired_date": "Mwisho wa matumizi",
+        "remaining_stock": "Akiba iliyobaki kwenye SMILE",
+        "stock_in_transit": "Akiba iliyo njiani",
+        "real_stock": "Akiba halisi iliyobaki",
+        "action": "Kitendo",
+        "batch": "Taarifa za bechi"
+      },
+      "description": {
+        "batch": {
+          "production_date": "Tarehe ya kutengenezwa: {{value}}",
+          "manufacturer": "Mtengenezaji: {{value}}",
+          "expired_date": "Mwisho wa matumizi: {{value}}",
+          "code": "Msimbo wa bechi: {{value}}"
+        },
+        "stock": {
+          "remaining_stock": "Akiba iliyobaki kwenye SMILE: {{value}}",
+          "real_stock": "Akiba halisi iliyobaki: {{value}}"
+        }
+      },
+      "placeholder": {
+        "add_material": "Ongeza bidhaa",
+        "activity": "Chagua shughuli",
+        "batch": "Tafadhali weka msimbo wa bechi",
+        "qty": "Weka idadi"
+      },
+      "detail": {
+        "title": [
+          "Bechi ya bidhaa {{name}}",
+          "Maelezo ya bidhaa {{name}}"
+        ]
+      },
+      "validation": {
+        "qty_unit": "Idadi lazima iwe kigawe cha {{amount}}.",
+        "material": "Hakuna bidhaa zilizochaguliwa"
+      },
+      "drawer": {
+        "title": [
+          "Orodha ya bechi",
+          "Orodha ya maelezo"
+        ],
+        "description": [
+          "Kiolezo cha bidhaa",
+          "Aina mahususi ya bidhaa",
+          "Akiba inayopatikana"
+        ]
+      }
+    },
+    "new_batch": {
+      "title": [
+        "Ongeza bechi mpya",
+        "Ongeza maelezo mapya"
+      ],
+      "label": {
+        "activity": "Shughuli",
+        "batch_code": "Namba ya bechi",
+        "manufacturer": "Mtengenezaji",
+        "production_date": "Tarehe ya kutengenezwa",
+        "expired_date": "Mwisho wa matumizi"
+      },
+      "placeholder": {
+        "activity": "Chagua shughuli",
+        "batch_code": "Weka msimbo wa bechi",
+        "manufacturer": "Chagua mtengenezaji"
+      },
+      "validation": {
+        "production_date": "Tarehe ya kutengenezwa haiwezi kuwa baada ya leo",
+        "expired_date": "Tarehe ya mwisho wa matumizi haiwezi kuwa kabla ya leo",
+        "batch_code_alread_exist": "Msimbo wa bechi tayari upo",
+        "activity_alread_exist": "Haiwezekani kuongeza bechi mpya yenye shughuli ile ile"
+      }
+    },
+    "reset": {
+      "description": "Ungependa kufuta data yote iliyojazwa?"
+    },
+    "submit": {
+      "error": {
+        "no_material": "Hakuna bidhaa iliyochaguliwa"
+      },
+      "warning": {
+        "warning_item": "Hakuna bidhaa iliyochaguliwa. Tafadhali kagua tena bidhaa zilizoongezwa na ubonyeze kitufe cha kuhifadhi kwenye bechi ili kuhifadhi mabadiliko",
+        "out_date": [
+          "Ungependa kusasisha data hii?",
+          "Hesabu ya akiba ya data hii imeshafanyika katika kipindi hiki."
+        ]
+      },
+      "success": {
+        "out_date": "Unafanya hesabu ya akiba nje ya tarehe iliyopangwa na Wizara ya Afya.",
+        "today": "Hesabu ya akiba imehifadhiwa."
+      }
+    }
+  },
+  "modal_confirmation_stock": {
+    "desc_one": "Baadhi ya bidhaa bado hazijajazwa",
+    "desc_two": "Mfumo utachukulia kuwa akiba ya bidhaa hizi ni 0. Una uhakika unataka kuendelea?"
+  },
+  "cut_off_time": "Muda wa kikomo wa akiba"
+}

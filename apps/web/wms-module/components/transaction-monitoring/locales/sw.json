@@ -1,0 +1,110 @@
+{
+  "title": {
+    "page": "Dashibodi ya ufuatiliaji wa uzalishaji wa taka",
+    "month": "Mwezi",
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "total": "Jumla ya uzalishaji wa taka ({{informationType}})",
+    "waste_bag_group": "Uzalishaji wa taka kwa kundi ({{informationType}})",
+    "waste_bag_characteristic": "Uzalishaji wa taka kwa sifa ({{informationType}})",
+    "trend_waste_bag_month": "Mwelekeo wa uzalishaji wa taka kwa mwezi ({{informationType}})",
+    "characteristic": "Sifa ya taka",
+    "by": "Uzalishaji wa taka kwa {{title}} ({{informationType}})",
+    "sort": {
+      "id": "Panga kwa ID ya {{type}}",
+      "name": "Panga kwa jina la {{type}}",
+      "title": "Panga kwa kichwa cha {{type}}"
+    },
+    "sort_province": "Panga kwa ID ya mkoa",
+    "entity": {
+      "main": "Taasisi",
+      "group": "Kundi la taka la taasisi",
+      "complete": "Taasisi zilizokamilika"
+    }
+  },
+  "description": {
+    "information": "Data ya uzalishaji wa taka inayoonyeshwa imejumlishwa kulingana na {{title}}"
+  },
+  "data": {
+    "information_type": {
+      "bag": "Mfuko",
+      "weight": "Uzito"
+    }
+  },
+  "column": {
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "activity": "Shughuli",
+    "material": "Jina la bidhaa",
+    "manufacturer": "Jina la mtengenezaji",
+    "vendor": "Msambazaji",
+    "customer": "Mpokeaji",
+    "created_at": "Imeundwa tarehe",
+    "transaction_type": "Aina ya muamala",
+    "unit": "Kipimo",
+    "total": "Jumla ya uzalishaji wa taka",
+    "waste_group": "Kundi la taka",
+    "waste_characteristic": "Aina / Kundi / Sifa ya taka",
+    "projection_waste_bag": "Makadirio ya uzalishaji wa taka (mwezi)",
+    "max_waste_bag": "Kiwango cha juu cha uzalishaji wa taka (mwezi)",
+    "gap_waste_bag": "Tofauti ya uzalishaji wa taka",
+    "entity": {
+      "tag": "Lebo ya taasisi",
+      "id": "ID ya taasisi",
+      "name": "Jina la taasisi"
+    },
+    "batch": {
+      "code": "Namba ya bechi",
+      "expired": "Mwisho wa matumizi wa bechi"
+    },
+    "no": "Na."
+  },
+  "filter": {
+    "date_range": {
+      "label": "Kipindi cha tarehe"
+    },
+    "waste_type": {
+      "label": "Aina ya taka",
+      "placeholder": "Chagua aina ya taka"
+    },
+    "waste_group": {
+      "label": "Kundi la taka",
+      "placeholder": "Chagua kundi la taka"
+    },
+    "waste_characteristic": {
+      "label": "Sifa ya taka",
+      "placeholder": "Chagua sifa ya taka"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "information_type": {
+      "label": "Aina ya taarifa"
+    }
+  },
+  "all_regions": "Maeneo yote",
+  "empty": "Data haikupatikana",
+  "export_as": "Hamisha kama {{type}}",
+  "last_updated_at": "Imesasishwa mwisho tarehe",
+  "sort": {
+    "asc": "Kupanda",
+    "desc": "Kushuka"
+  },
+  "information": {
+    "title": "Dashibodi ya ufuatiliaji wa uzalishaji wa taka",
+    "description": "Dashibodi ya ufuatiliaji wa uzalishaji wa taka huonyesha data ya uzalishaji wa taka (kiasi na aina ya taka zilizozalishwa) kwa picha, kwa njia shirikishi, na papo hapo kulingana na kipindi, mahali, na kategoria ya chanzo."
+  }
+}

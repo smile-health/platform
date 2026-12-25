@@ -1,0 +1,46 @@
+{
+  "title": "Informe de consumo y solicitud de medicamentos (LPLPO)",
+  "form": {
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "subdistrict": {
+      "label": "Subdistrito",
+      "placeholder": "Seleccione subdistrito"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "entity": {
+      "label": "Entidad",
+      "placeholder": "Seleccione entidad"
+    },
+    "month-year": {
+      "label": "Período",
+      "placeholder": "Seleccione período"
+    },
+    "year": {
+      "label": "Año",
+      "placeholder": "Seleccione año"
+    }
+  },
+  "export_all_entities": "Exportar todas las entidades",
+  "export_with_filter": "Exportar con filtro",
+  "column": {
+    "material": "Información del insumo",
+    "unit": "Unidad",
+    "opening_stock": "Existencias iniciales",
+    "closing_stock": "Existencias finales",
+    "receive": "Recepción",
+    "usage": "Consumo",
+    "budget_source": "Fuente de financiamiento",
+    "description": "Descripción"
+  },
+  "yes": "Sí"
+}

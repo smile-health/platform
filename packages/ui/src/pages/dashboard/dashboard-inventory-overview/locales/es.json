@@ -1,0 +1,97 @@
+{
+  "title": {
+    "page": "Panel de resumen de inventario",
+    "ema": "Insumo-entidad-actividad por estado de existencias",
+    "temperature": "Refrigeradores de vacunas por estado de temperatura",
+    "activity": "Entidades por estado de actividad de los usuarios",
+    "location": "Ubicación",
+    "material": "Insumos por actividad"
+  },
+  "information": {
+    "ema": {
+      "description": "Un <b>gráfico circular</b> que muestra la situación de los insumos en las distintas entidades y actividades según el estado actual de las existencias:",
+      "detail": [
+        "<b>Normal</b>: el nivel de existencias está entre los umbrales mínimo y máximo",
+        "<b>Por debajo del mín.</b>: el nivel de existencias está por debajo del umbral mínimo, pero por encima de cero",
+        "<b>Por encima del máx.</b>: el nivel de existencias supera el umbral máximo",
+        "<b>Sin existencias</b>: el nivel de existencias es cero"
+      ]
+    },
+    "temperature": {
+      "description": "Un <b>gráfico circular</b> que muestra la situación de los refrigeradores de vacunas según el último estado de temperatura:",
+      "detail": [
+        "<b>Normal</b>: la temperatura está dentro de los límites inferior y superior definidos",
+        "<b>Baja</b>: la temperatura está por debajo del límite inferior",
+        "<b>Alta</b>: la temperatura está por encima del límite superior",
+        "<b>Desconocida</b>: no se recibieron datos de temperatura del registrador"
+      ]
+    },
+    "activity": {
+      "description": "Un <b>gráfico de barras horizontales apiladas</b> que muestra la distribución de las entidades según el estado de actividad de los usuarios en los últimos 7 días a partir de la «Fecha de corte» seleccionada:",
+      "detail": [
+        "<b>Verde</b>: número de entidades activas",
+        "<b>Rojo</b>: número de entidades inactivas"
+      ]
+    }
+  },
+  "form": {
+    "date": {
+      "period": {
+        "start": {
+          "label": "Inicio del período"
+        },
+        "end": {
+          "label": "Fin del período"
+        }
+      }
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "name": {
+        "label": "Nombre del insumo",
+        "placeholder": "Seleccione nombre de insumo"
+      }
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "operational_status": {
+      "label": "Estado operativo",
+      "placeholder": "Seleccione estado operativo"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "information_type": {
+      "label": "Tipo de información"
+    }
+  },
+  "all": "Todos",
+  "last_updated": "Última actualización",
+  "last_updated_at": "Última actualización",
+  "entity_tooltip": "{{value}}, {{count}} de 1",
+  "functional": "Operativo",
+  "with_relation": "Con vínculo",
+  "no_access_asset_management": "No tiene acceso a esa página",
+  "temperature": {
+    "above": "Por encima del umbral",
+    "below": "Por debajo del umbral"
+  }
+}

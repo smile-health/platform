@@ -1,0 +1,231 @@
+{
+  "global": {
+    "title": "Configuración de entidades"
+  },
+  "list": {
+    "list": "Configuración de entidades",
+    "tab": {
+      "list": "Lista de entidades",
+      "create": "Agregar entidad"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Ingrese el nombre de la entidad"
+      },
+      "type": {
+        "label": "Tipo",
+        "placeholder": "Seleccione tipo"
+      },
+      "tag": {
+        "placeholder": "Seleccione etiqueta"
+      },
+      "button": {
+        "search": "Buscar"
+      },
+      "program": {
+        "placeholder": "Seleccione programa"
+      },
+      "without_program": "Ningún programa asignado"
+    },
+    "column": {
+      "name": "Nombre de la entidad",
+      "location": "Ubicación",
+      "tag": "Etiquetas de entidad",
+      "code": "Código de entidad",
+      "update": "Última actualización",
+      "action": "Acción",
+      "configuration": "Detalle y configuración"
+    },
+    "options": {
+      "tag": "Seleccione etiqueta",
+      "type": "Seleccione tipo"
+    },
+    "action": {
+      "activate": {
+        "title": "Activar"
+      },
+      "deactivate": {
+        "title": "Desactivar"
+      }
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Agregar entidad",
+      "detail": "Detalle de la entidad",
+      "edit": "Editar entidad"
+    },
+    "information": {
+      "title": "Información de la entidad",
+      "label": {
+        "code": "Código de entidad",
+        "name": "Nombre de la entidad",
+        "type": "Tipo",
+        "vendor": "¿Es proveedor?",
+        "hc": "¿Es centro de salud (Puskesmas)?",
+        "asik": "¿Integración con ASIK?"
+      },
+      "placeholder": {
+        "code": "Código de entidad",
+        "name": "Nombre de la entidad",
+        "type": "Seleccione tipo",
+        "tag": "Seleccione etiqueta"
+      }
+    },
+    "location": {
+      "title": "Ubicación",
+      "label": {
+        "province": "Provincia",
+        "city": "Ciudad/distrito",
+        "district": "Subdistrito",
+        "subdistrict": "Aldea",
+        "postal": "Código postal",
+        "address": "Dirección"
+      },
+      "placeholder": {
+        "select": "Seleccione"
+      }
+    },
+    "time": {
+      "title": "Período de ejecución de la actividad",
+      "label": {
+        "start": "Fecha de inicio",
+        "end": "Fecha de fin"
+      },
+      "setup_data": "Configurar datos"
+    },
+    "programs": {
+      "description": "Los programas seleccionados no se pueden desmarcar una vez guardados los datos.",
+      "search": "Buscar programa",
+      "selected": "Seleccionados",
+      "logistics": "Logística"
+    },
+    "users": {
+      "search": "Nombre de usuario"
+    },
+    "errors": {
+      "at_least_one_required": "No se pueden guardar los datos. Ingrese al menos una fecha de inicio.",
+      "invalid_date_format": "El formato de fecha no es válido.",
+      "invalid_only_end_date": "La fecha de inicio es obligatoria si se ingresa la fecha de finalización.",
+      "invalid_end_date": "La fecha de finalización debe ser posterior a la fecha de inicio.",
+      "invalid_start_date": "La fecha de inicio debe ser anterior a la fecha de finalización.",
+      "invalid_current_start_date": "La fecha de inicio debe ser posterior a la fecha de finalización anterior.",
+      "prev_end_date_required": "Si ingresa una fecha de inicio siguiente, la fecha de finalización anterior es obligatoria.",
+      "max_greater_than_min": "El valor máximo debe ser mayor que el valor mínimo.",
+      "min_less_than_max": "El valor mínimo debe ser menor que el valor máximo.",
+      "insert_with_number": "Ingrese un número.",
+      "error_fetching_data": "Error al obtener los datos."
+    },
+    "success": {
+      "activity_implementation_time": "Datos del período de ejecución de la actividad actualizados correctamente.",
+      "success_update_customer": "Datos de {{customerType}} actualizados correctamente.",
+      "success_import_customer": "Datos del destinatario importados correctamente.",
+      "success_delete_customer": "Datos del destinatario eliminados correctamente.",
+      "success_update_material_entity": "Relación entre insumo y entidad editada correctamente.",
+      "success_add_material_entity": "Relación entre insumo y entidad agregada correctamente.",
+      "success_delete_material_entity": "Relación entre insumo y entidad eliminada correctamente.",
+      "save": "Entidad guardada correctamente.",
+      "update": "Entidad actualizada correctamente.",
+      "import": "Datos de la entidad importados correctamente."
+    }
+  },
+  "detail": {
+    "title": "Detalle de la entidad",
+    "details": {
+      "title": "Detalle",
+      "tag": "Etiquetas de entidad",
+      "last_update": "Última actualización"
+    },
+    "users": {
+      "title": "Usuarios",
+      "placeholder": "Buscar nombre de usuario"
+    },
+    "tabs_title": {
+      "detail": "Detalles",
+      "activity_implementation_time": "Período de ejecución de la actividad",
+      "customer_vendor": "Destinatarios y proveedores",
+      "entity_material_activity_relation": "Gestión de insumos de la entidad"
+    },
+    "information": {
+      "table_title": {
+        "distribution_customer": "Destinatario de distribución",
+        "consumption_customer": "Destinatario de última milla",
+        "vendor": "Proveedor"
+      },
+      "entity_type": "Tipo de entidad"
+    },
+    "additional": {
+      "title": "Detalles adicionales",
+      "vendor": "Es proveedor",
+      "is_primary_health_care": "Es centro de salud (Puskesmas)",
+      "asik": "Integración con ASIK",
+      "relocation": "Acceso a reubicación",
+      "active_transaction": "Entidad con transacciones activas"
+    },
+    "customer_vendor": {
+      "customer_add": "Agregar {{type}}",
+      "activity": "Actividad",
+      "customer": "Destinatario",
+      "add_customer": "Agregar destinatario",
+      "customer_name": "Nombre del destinatario",
+      "edit_activity": "Editar actividad",
+      "delete_confirmation": "¿Desea eliminar este destinatario?",
+      "delete_description": "El elemento eliminado no se puede recuperar",
+      "edit_activity_on_customer": "Editar actividad en {{type}}",
+      "are_you_sure_discard_customer": "¿Desea descartar la configuración del destinatario?",
+      "your_change_will_not_saved": "Si cancela, se perderán los cambios realizados. ¿Desea cancelar de todos modos?",
+      "import_data_customer": "Importar datos de destinatarios",
+      "vendor_name": "Nombre del proveedor",
+      "customer_cannot_same": "Los destinatarios no pueden repetirse.",
+      "select_customer": "Seleccione destinatario",
+      "select_activity": "Seleccione actividad"
+    },
+    "material_entity": {
+      "title": "Gestión de insumos de la entidad",
+      "add_relation": "Agregar vínculo",
+      "temp_min": "Temperatura mín.",
+      "temp_max": "Temperatura máx.",
+      "view_details": "Ver detalle",
+      "confirmation_ensure_save": "¿Desea guardar los cambios?",
+      "edit_material_entity": "Editar insumo de la entidad",
+      "detail_of_material_on_activities": "Detalle del insumo de la entidad",
+      "consumption_rate": "Tasa de consumo",
+      "retailer_price": "Precio minorista",
+      "tax": "Impuesto",
+      "min": "Mín.",
+      "max": "Máx.",
+      "edit_data": "Editar datos",
+      "delete_confirmation": "¿Desea eliminar este insumo de la entidad?",
+      "delete_material_activity_warning": "El insumo [{{materialName}}] de la actividad [{{activityName}}] ya no aparecerá aquí.",
+      "edit_relation": "Editar relación",
+      "go_to_material_bulk": "Ir a acciones masivas de insumos de la entidad",
+      "select_material": "Seleccione insumo"
+    }
+  },
+  "action": {
+    "activate": {
+      "button": "Activar",
+      "confirmation": "¿Desea activar este elemento?"
+    },
+    "deactivate": {
+      "button": "Desactivar",
+      "confirmation": "¿Desea desactivar este elemento?"
+    },
+    "description": "Descripción o riesgo de la acción"
+  },
+  "message": {
+    "data_currently_empty": "No hay datos por el momento. Realice la configuración para completarlos."
+  },
+  "import": {
+    "description": "Cargue un archivo .xls o .xlsx (máx. 10 MB)"
+  },
+  "modal_relocation": {
+    "title": "¿Desea desactivar la condición de proveedor?",
+    "description": "Esta acción también desactivará el <strong>acceso a reubicación</strong> de insumos.<br />Como la entidad dejará de ser proveedor, los permisos de reubicación se desactivarán automáticamente.",
+    "submit": "Sí, desactivar proveedor"
+  },
+  "satu_sehat_code": "Código SATUSEHAT",
+  "placeholder_satu_sehat_code": "Código SATUSEHAT",
+  "filter_placeholder_satu_sehat_code": "Ingrese el código SATUSEHAT"
+}

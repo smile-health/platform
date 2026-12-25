@@ -1,0 +1,123 @@
+{
+  "page": {
+    "title_create": "Crear dispositivo de monitoreo",
+    "title_edit": "Editar dispositivo de monitoreo"
+  },
+  "section": {
+    "asset_specification": {
+      "title": "Especificación del equipo"
+    },
+    "operational_status": {
+      "title": "Estado operativo"
+    },
+    "entity": {
+      "title": "Entidad"
+    },
+    "budget": {
+      "title": "Presupuesto"
+    }
+  },
+  "field": {
+    "asset_type": {
+      "label": "Tipo de equipo",
+      "placeholder": "Monitoreo remoto de temperatura",
+      "validation": {
+        "required": "El tipo de equipo es obligatorio"
+      }
+    },
+    "asset_model": {
+      "label": "Modelo de equipo",
+      "placeholder": "Seleccione modelo de equipo",
+      "validation": {
+        "required": "El modelo de equipo es obligatorio"
+      }
+    },
+    "manufacturer": {
+      "label": "Fabricante",
+      "placeholder": "Seleccione fabricante",
+      "validation": {
+        "required": "El fabricante es obligatorio"
+      }
+    },
+    "vendor": {
+      "label": "Proveedor",
+      "placeholder": "Seleccione proveedor",
+      "validation": {
+        "required": "El proveedor es obligatorio"
+      }
+    },
+    "communication_provider": {
+      "label": "Proveedor de comunicación",
+      "placeholder": "Seleccione proveedor de comunicación",
+      "validation": {
+        "required": "El proveedor de comunicación es obligatorio"
+      }
+    },
+    "serial_number": {
+      "label": "Número de serie",
+      "placeholder": "Número de serie",
+      "validation": {
+        "required": "El número de serie es obligatorio",
+        "max": "El número de serie no puede superar los 255 caracteres"
+      }
+    },
+    "production_year": {
+      "label": "Año de fabricación",
+      "placeholder": "Seleccione año de fabricación",
+      "validation": {
+        "required": "El año de fabricación es obligatorio",
+        "max": "El año de fabricación no puede ser futuro",
+        "production_year_must_be_less_than_budget_year": "El año de fabricación debe ser anterior al año presupuestario"
+      }
+    },
+    "operational_status": {
+      "label": "Estado operativo",
+      "placeholder": "Seleccione estado operativo",
+      "validation": {
+        "required": "El estado operativo es obligatorio"
+      }
+    },
+    "entity": {
+      "label": "Entidad",
+      "placeholder": "Seleccione entidad",
+      "validation": {
+        "required": "La entidad es obligatoria"
+      }
+    },
+    "contact_person": {
+      "label": "Responsable {{number}}",
+      "placeholder": "Seleccione responsable",
+      "validation": {
+        "required": "El responsable es obligatorio"
+      }
+    },
+    "phone_number": {
+      "label": "Teléfono {{number}}",
+      "placeholder": "Ingrese el teléfono",
+      "validation": {
+        "required": "El teléfono es obligatorio"
+      }
+    },
+    "budget_year": {
+      "label": "Año presupuestario",
+      "placeholder": "Seleccione año presupuestario",
+      "validation": {
+        "required": "El año presupuestario es obligatorio",
+        "budget_year_must_be_greater_than_production_year": "El año presupuestario debe ser posterior al año de fabricación"
+      }
+    },
+    "budget_source": {
+      "label": "Fuente de financiamiento",
+      "placeholder": "Seleccione fuente de financiamiento",
+      "validation": {
+        "required": "La fuente de financiamiento es obligatoria"
+      }
+    }
+  },
+  "api": {
+    "create_success": "El dispositivo de monitoreo se creó correctamente.",
+    "update_success": "El dispositivo de monitoreo se actualizó correctamente.",
+    "create_failed": "No se pudo crear el dispositivo de monitoreo.",
+    "update_failed": "No se pudo actualizar el dispositivo de monitoreo."
+  }
+}

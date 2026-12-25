@@ -1,0 +1,56 @@
+{
+  "title": {
+    "activity": "Shughuli",
+    "settings": "Mipangilio ya shughuli",
+    "list": "Orodha ya shughuli",
+    "create": "Ongeza shughuli",
+    "edit": "Hariri shughuli",
+    "information": "Maelezo ya shughuli",
+    "search": "Tafuta shughuli"
+  },
+  "column": {
+    "name": "Jina la shughuli",
+    "activity_process": "Mchakato wa shughuli",
+    "protocol": "Itifaki"
+  },
+  "action": {
+    "delete": {
+      "button": "Futa shughuli",
+      "confirmation": "Ungependa kufuta shughuli hii?",
+      "description": "Kilichofutwa hakiwezi kurejeshwa."
+    },
+    "status": {
+      "confirmation": [
+        "Ungependa kuwasha shughuli hii?",
+        "Ungependa kuzima shughuli hii?"
+      ],
+      "description": "Hutaweza kutumia shughuli hii kwa miamala au akiba ya bidhaa.",
+      "success": {
+        "activate": "Shughuli imewashwa.",
+        "deactivate": "Shughuli imezimwa."
+      }
+    }
+  },
+  "form": {
+    "name": {
+      "label": "Jina la shughuli",
+      "placeholder": "Jina la shughuli",
+      "validation": {
+        "required": "Tafadhali weka jina la shughuli."
+      }
+    },
+    "process": {
+      "label": "Mchakato wa shughuli",
+      "validation": {
+        "required": "Tafadhali chagua mchakato wa shughuli."
+      }
+    },
+    "protocol": {
+      "label": "Itifaki",
+      "placeholder": "Chagua itifaki"
+    },
+    "is_final_distribution": {
+      "label": "Usambazaji wa mwisho"
+    }
+  }
+}

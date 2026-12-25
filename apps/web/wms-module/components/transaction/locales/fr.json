@@ -1,0 +1,69 @@
+{
+  "list": {
+    "list": "Registre",
+    "logbook": "Registre",
+    "bags": "Sacs",
+    "filter": {
+      "search": {
+        "label": "Rechercher",
+        "placeholder": "Rechercher une transaction"
+      },
+      "date_range": {
+        "label": "Plage de dates",
+        "placeholder": "Sélectionner une période"
+      },
+      "healthcare_facility_name": {
+        "label": "Nom de l’établissement de santé",
+        "placeholder": "Sélectionner un établissement de santé"
+      },
+      "waste_group": {
+        "label": "Groupe de déchets",
+        "placeholder": "Sélectionner un groupe de déchets"
+      },
+      "waste_type": {
+        "label": "Type de déchets",
+        "placeholder": "Sélectionner un type de déchets"
+      },
+      "waste_characteristic": {
+        "label": "Caractéristique de déchets",
+        "placeholder": "Sélectionner une caractéristique de déchets"
+      },
+      "waste_treatment": {
+        "label": "Traitement des déchets",
+        "placeholder": "Sélectionner le traitement des déchets"
+      },
+      "button": {
+        "search": "Rechercher"
+      }
+    },
+    "column": {
+      "waste_group_code": "Code du groupe de déchets",
+      "waste_code": "Code de déchets (PP 22/2021)",
+      "waste_bag_code": "Code du sac de déchets",
+      "waste_characteristic": "Type / Groupe / Caractéristique de déchets",
+      "healthcare_facility": "Établissement de santé",
+      "waste_in_date": "Date d’entrée des déchets",
+      "waste_source": "Source de déchets",
+      "waste_in_weight": "Poids des déchets entrants ({{ unit }})",
+      "storage_date_limit": "Stockage maximal jusqu’au",
+      "waste_out_date": "Date de sortie des déchets",
+      "waste_out_weight": "Poids des déchets sortants ({{ unit }})",
+      "third_party": "Destinataire des déchets",
+      "manifest_number": "N° de bordereau",
+      "remaining_waste_at_collection_place": "Déchets restants au stockage temporaire ({{ unit }})",
+      "action": "Action"
+    },
+    "card": {
+      "total_kg": "Total (kg)",
+      "total_waste_bag": "Total des sacs de déchets",
+      "total_waste_in": "Total des déchets entrants",
+      "total_waste_out": "Total des déchets sortants",
+      "remaining_waste_at_collection_place": "Déchets restants au stockage temporaire"
+    }
+  },
+  "information": {
+    "title": "Registre",
+    "description": "Le registre consigne, dans l’ordre chronologique et en temps réel, toutes les activités, les transactions et les modifications de données effectuées dans le système par chaque établissement de santé.",
+    "sub_description": "Les utilisateurs du <bold>ministère de la Santé</bold> et des <bold>directions de la santé</bold> qui sont producteurs de déchets ne peuvent consulter que les données de transaction qui leur appartiennent ou qu’ils ont eux-mêmes produites."
+  }
+}

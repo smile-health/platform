@@ -2,10 +2,10 @@
 // Dorong terjemahan dari repo ke Tolgee. Tanpa --apply hanya menampilkan rencana.
 //
 //   TOLGEE_URL=https://translation.badr.co.id TOLGEE_PROJECT_ID=... TOLGEE_API_KEY=... \
-//   node scripts/i18n-push.mjs --target web|backend --lang ru|zh|ja|hi|en --backup <dir> [--apply]
+//   node scripts/i18n-push.mjs --target web|backend --lang ru|zh|ja|fr|sw|es|hi|en --backup <dir> [--apply]
 //
 //   web      isi dari berkas locale repo (namespace sama dengan i18n-pull.mjs)
-//   backend  ru, zh, ja, hi: i18n-import/backend-<lang>.json (semua key project backend)
+//   backend  ru, zh, ja, fr, sw, es, hi: i18n-import/backend-<lang>.json (semua key project backend)
 //            en: i18n-import/backend-en-fixes.json (hanya perbaikan terpilih; teks en
 //            backend di Tolgee lebih baru daripada packages/lib/lang/en.json)
 //
@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url'
 import { findEnFiles, flatten, namespaceFor } from './i18n-pull.mjs'
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const WRITABLE = ['ru', 'zh', 'ja', 'hi', 'en']
+const WRITABLE = ['ru', 'zh', 'ja', 'fr', 'sw', 'es', 'hi', 'en']
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(repoRoot, file), 'utf8'))
 const idOf = (ns, key) => `${ns ?? ''}\u0001${key}`
 
@@ -55,7 +55,7 @@ const main = async () => {
   const backupDir = opt('--backup')
   const { TOLGEE_URL, TOLGEE_PROJECT_ID, TOLGEE_API_KEY } = process.env
   if (!['web', 'backend'].includes(target) || !WRITABLE.includes(lang) || !backupDir)
-    throw new Error('Pakai: --target web|backend --lang ru|zh|ja|en --backup <dir> [--apply]')
+    throw new Error('Pakai: --target web|backend --lang ru|zh|ja|fr|sw|es|en --backup <dir> [--apply]')
   if (!TOLGEE_URL || !TOLGEE_PROJECT_ID || !TOLGEE_API_KEY)
     throw new Error('Set TOLGEE_URL, TOLGEE_PROJECT_ID dan TOLGEE_API_KEY')
 

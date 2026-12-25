@@ -1,0 +1,96 @@
+{
+  "last_login_info": "Último inicio de sesión: {{info}}",
+  "via": "desde {{device}}",
+  "information_updated": "Información actualizada",
+  "see_changes": "Ver cambios",
+  "title": {
+    "edit_profile": "Editar perfil",
+    "edit_password": "Cambiar contraseña",
+    "profile_detail": "Información del usuario",
+    "info_login_device": "Información de actividad del usuario",
+    "entity": "Entidad",
+    "history_change_data": "Historial de cambios",
+    "workspace_entity_info": "Información de programa y entidad",
+    "profile_title": "Mi cuenta",
+    "main_info": "Información principal",
+    "additional_info": "Información adicional"
+  },
+  "button": {
+    "edit_profile": "Editar perfil",
+    "edit_password": "Cambiar contraseña"
+  },
+  "change_history": {
+    "firstname": "Nombre",
+    "lastname": "Apellido",
+    "gender": "Sexo",
+    "phone_number": "Teléfono",
+    "password": {
+      "label": "Contraseña",
+      "changed": "Su contraseña se actualizó el {{date}}"
+    }
+  },
+  "form": {
+    "label": {
+      "mobile_phone": "Teléfono",
+      "email": "Correo electrónico",
+      "password": "Contraseña anterior",
+      "new_password": "Contraseña nueva",
+      "password_confirmation": "Confirmación de la contraseña nueva",
+      "firstname": "Nombre",
+      "lastname": "Apellido",
+      "gender": "Sexo",
+      "date_of_birth": "Fecha de nacimiento",
+      "address": "Dirección"
+    },
+    "placeholder": {
+      "mobile_phone": "Teléfono",
+      "email": "Correo electrónico",
+      "password": "Contraseña anterior",
+      "new_password": "Contraseña nueva",
+      "password_confirmation": "Confirmación de la contraseña nueva",
+      "firstname": "Nombre",
+      "lastname": "Apellido",
+      "gender": "Sexo",
+      "address": "Ingrese dirección"
+    },
+    "validation": {
+      "empty_field": "Todos los campos son obligatorios. Ingrese su contraseña actual, la contraseña nueva y su confirmación",
+      "empty_old_password": "La contraseña anterior es obligatoria",
+      "empty_new_password": "La contraseña nueva es obligatoria",
+      "empty_confirmation_password": "La confirmación de la contraseña es obligatoria",
+      "password_validation_text": "Contraseña: 8 o más caracteres, A-Z, a-z, 0-9, símbolo, sin espacios.",
+      "password_confirmation_validation": "La contraseña nueva y su confirmación no coinciden.",
+      "old_password_same_with_new": "La contraseña nueva debe ser diferente de la actual",
+      "first_name_required": "El nombre es obligatorio",
+      "email_required": "El correo electrónico es obligatorio",
+      "email": "El correo electrónico no es válido",
+      "phone_number": "El teléfono debe tener al menos 10 caracteres y comenzar con 08 o 628"
+    },
+    "message": {
+      "change_profile_success": "Datos del perfil actualizados correctamente."
+    }
+  },
+  "field": {
+    "firstname": "Nombre",
+    "lastname": "Apellido",
+    "username": "Nombre de usuario",
+    "name": "Nombre",
+    "role": "Rol",
+    "gender": "Sexo",
+    "birth_date": "Fecha de nacimiento",
+    "phone_number": "Teléfono",
+    "address": "Dirección",
+    "last_login": "Último inicio de sesión",
+    "last_device_access": "Último dispositivo de acceso",
+    "entity": {
+      "name": "Nombre",
+      "address": "Dirección",
+      "type": "Tipo"
+    },
+    "workspace": {
+      "entity_name": "Entidad",
+      "entity_address": "Dirección de la entidad",
+      "entity_type": "Tipo"
+    }
+  }
+}

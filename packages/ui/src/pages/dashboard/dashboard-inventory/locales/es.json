@@ -1,0 +1,117 @@
+{
+  "title": {
+    "abnormal": "Existencias anormales",
+    "availability": "Disponibilidad de existencias",
+    "count": "Aumento/reducción de existencias",
+    "filling": "Reabastecimiento",
+    "tabs": {
+      "all": "General",
+      "entity": "Entidad",
+      "entity-material": "Insumos por entidad",
+      "location": "Región",
+      "material": "Insumo"
+    },
+    "all_reason": "Todos",
+    "availability_duration": "% de duración de la disponibilidad"
+  },
+  "description": {
+    "abnormal": "El informe de existencias anormales muestra las condiciones de existencias fuera de lo normal. Hay tres condiciones o tipos anormales:<br/>«<lt/> mín.»: la cantidad de existencias disponibles está por debajo del límite mínimo de la entidad.<br/>«<gt/> máx.»: la cantidad de existencias disponibles está por encima del límite máximo de la entidad.<br/>«sin existencias»: la entidad tiene 0 existencias o las ha agotado.",
+    "availability": "El informe de disponibilidad de existencias describe el porcentaje de insumos disponibles en una entidad durante un período determinado.",
+    "count": "El informe de inventario físico describe las transacciones de inventario físico, aumento de existencias y reducción de existencias. La transacción de inventario físico ya no se usa; la reemplazan el aumento y la reducción de existencias.\nLa transacción de inventario físico sigue apareciendo en el informe para mostrar las transacciones ya realizadas.",
+    "filling": "El informe de reabastecimiento muestra el tiempo que tardan las existencias en pasar de agotadas a un nivel normal. El nivel es normal cuando las existencias están por encima del límite mínimo y por debajo del límite máximo en el mes en curso."
+  },
+  "information": {
+    "abnormal": [
+      "<b>Frecuencia:</b> número de eventos anormales de cada transacción.",
+      "<b>Duración:</b> tiempo total de los eventos anormales acumulado en un período determinado. Se cuenta hasta la transacción que cambia el estado anormal."
+    ],
+    "count": [
+      "<b>Tipo de transacción:</b> hay 3 transacciones: inventario físico, aumento de existencias y reducción de existencias (obligatorio).",
+      "<b>Motivo:</b> motivos que se mostrarán o calcularán. Si no elige ninguno, aparecerán todos los motivos."
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "Período"
+    },
+    "range": {
+      "label": "Rango de fechas"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "level": {
+        "label": "Nivel KFA de insumo",
+        "placeholder": "Seleccione nivel KFA de insumo"
+      },
+      "name": {
+        "label": "Insumo",
+        "placeholder": "Seleccione insumo"
+      }
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "transaction_type": {
+      "label": "Tipo de transacción",
+      "placeholder": "Seleccione tipo de transacción"
+    },
+    "reason": {
+      "label": "Motivo",
+      "placeholder": "Seleccione motivo"
+    },
+    "information_type": {
+      "label": "Tipo de información",
+      "placeholder": "Seleccione tipo de información"
+    }
+  },
+  "columns": {
+    "type": "Tipo",
+    "period": "Período",
+    "entity": "Entidad",
+    "location": "Ubicación",
+    "no": "N.º",
+    "material": "Insumo"
+  },
+  "data": {
+    "dayly": "Diario",
+    "weekly": "Semanal",
+    "montly": "Mensual",
+    "frequency": "Frecuencia",
+    "duration": "Duración (días)",
+    "material_level": {
+      "active_subtance": "Plantilla de producto"
+    },
+    "stock": {
+      "add": "Aumento de existencias",
+      "empty": "Sin existencias"
+    },
+    "percent": {
+      "availability": "Porcentaje de disponibilidad",
+      "entity": "Porcentaje de disponibilidad por entidad",
+      "material": "Porcentaje de disponibilidad por insumo"
+    }
+  },
+  "stock": "Existencias",
+  "from_to": "Desde {{from}} hasta {{to}}",
+  "last_updated_at": "Última actualización"
+}

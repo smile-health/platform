@@ -1,0 +1,163 @@
+{
+  "title": {
+    "page": "Tableau de bord de suivi des transactions",
+    "month": "Mois",
+    "province": "Province",
+    "regency": "District/Ville",
+    "receipts_by": "Réception par {{title}}",
+    "accept_return_by": "Réception de retour par {{title}}",
+    "issues_by": "Distribution par {{title}}",
+    "return_by": "Retour par {{title}}",
+    "consumption_by": "Consommation par {{title}}",
+    "discards_by": "Mise au rebut par {{title}}",
+    "number": "{{type}} : nombre",
+    "by": "{{type}} par {{title}}",
+    "reason": "Motif",
+    "transaction_reason": "Motif de transaction",
+    "transaction_by": "Transactions par {{section}}",
+    "transaction_by_type": "Transactions ({{type}}) par {{section}}",
+    "endpoint_transactions": "Transactions au point final de distribution",
+    "order_transactions": "Transactions liées aux commandes",
+    "total_transactions": "Total des transactions ({{type}})",
+    "sort": {
+      "id": "Trier par ID ({{type}})",
+      "name": "Trier par nom ({{type}})",
+      "title": "Trier par titre ({{type}})"
+    },
+    "entity": {
+      "main": "Entité",
+      "tag": "Étiquette d’entité",
+      "complete": "Entité complète"
+    },
+    "total": "Total",
+    "material": "Article"
+  },
+  "description": {
+    "page": [
+      {
+        "title": "Distribution",
+        "description": "Expédition d’articles des entités de niveau supérieur vers les entités de niveau inférieur, selon le code de commande."
+      },
+      {
+        "title": "Réception de distribution",
+        "description": "Confirmation de la réception des articles issus de la distribution, selon le code de commande."
+      },
+      {
+        "title": "Retour",
+        "description": "Renvoi d’articles des entités de niveau inférieur vers les entités de niveau supérieur, selon le code de commande."
+      },
+      {
+        "title": "Réception de retour",
+        "description": "Confirmation de la réception des articles retournés, selon le code de commande."
+      },
+      {
+        "title": "Distribution du dernier kilomètre",
+        "description": "Distribution nette d’articles aux entités destinataires pour les prestations de service (total de la distribution finale moins les retours)."
+      },
+      {
+        "title": "Mise au rebut",
+        "description": "La mise au rebut est une transaction qui permet de séparer les articles inutilisables, par exemple périmés, endommagés ou cassés, afin de les retirer du stock actif."
+      },
+      {
+        "title": "Ajout de stock",
+        "description": "L’ajout de stock est une transaction qui permet d’ajouter au stock des articles ne provenant pas de la distribution centrale (APBN), par exemple issus du budget régional (APBD) ou d’achats autonomes, afin que le stock enregistré corresponde à la situation réelle."
+      },
+      {
+        "title": "Retrait de stock",
+        "description": "Le retrait de stock est une transaction qui permet de réduire la quantité d’articles en stock à la suite d’une correction d’enregistrement. Cette transaction ne peut être effectuée que sur présentation d’un justificatif valide."
+      }
+    ],
+    "information": "Les données {{type}} affichées sont cumulées selon {{title}}"
+  },
+  "form": {
+    "period": {
+      "label": "Période"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "level": {
+        "label": "Niveau d’article KFA",
+        "placeholder": "Sélectionner le niveau d’article KFA"
+      },
+      "name": {
+        "label": "Nom de l’article",
+        "placeholder": "Sélectionner un nom d’article"
+      }
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "transaction_type": {
+      "label": "Type de transaction",
+      "placeholder": "Sélectionner le type de transaction"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "information_type": {
+      "label": "Type d’information"
+    }
+  },
+  "data": {
+    "material_level": {
+      "active_subtance": "Modèle de produit"
+    },
+    "information_type": {
+      "frequency": "Fréquence",
+      "quantity": "Quantité"
+    },
+    "transaction_type": {
+      "receipts": "Réception",
+      "accept_return": "Réception de retour",
+      "issues": "Distribution",
+      "return": "Retour",
+      "consumption": "Distribution du dernier kilomètre",
+      "discards": "Mise au rebut",
+      "stock": {
+        "add": "Ajout de stock",
+        "reduce": "Retrait de stock"
+      }
+    }
+  },
+  "column": {
+    "province": "Province",
+    "regency": "District/Ville",
+    "activity": "Activité",
+    "material": "Nom de l’article",
+    "manufacturer": "Nom du fabricant",
+    "vendor": "Fournisseur",
+    "customer": "Destinataire",
+    "created_at": "Créé le",
+    "transaction_type": "Type de transaction",
+    "unit": "Unité",
+    "total": "Total {{type}}",
+    "entity": {
+      "tag": "Étiquette d’entité",
+      "id": "ID de l’entité",
+      "name": "Nom de l’entité"
+    },
+    "batch": {
+      "code": "N° de lot",
+      "expired": "Date de péremption du lot"
+    },
+    "no": "N°",
+    "material_level": "Article {{level}}"
+  }
+}

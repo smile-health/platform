@@ -1,0 +1,12 @@
+{
+  "index": {
+    "title": "Límite de distancia"
+  },
+  "form": {
+    "distance": {
+      "label": "Límite de distancia (metros)",
+      "placeholder": "Metros",
+      "helper_text": "Radio máximo establecido desde la ubicación en el que se puede realizar la entrega de residuos. El límite de distancia indicado corresponde al rango permitido."
+    }
+  }
+}

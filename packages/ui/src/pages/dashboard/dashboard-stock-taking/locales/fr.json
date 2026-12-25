@@ -1,0 +1,100 @@
+{
+  "title": {
+    "page": "Tableau de bord de l’inventaire physique"
+  },
+  "tab": {
+    "entity": "Conformité des entités",
+    "result": "Résultat de l’inventaire physique",
+    "material": "Inventaire physique par modèle de produit"
+  },
+  "information": {
+    "title": "Tableau de bord de l’inventaire physique",
+    "description": "Le tableau de bord de l’inventaire physique présente la conformité des entités et les résultats de stock de l’inventaire physique au cours d’une période donnée.",
+    "item": {
+      "title": "Tableau",
+      "description": [
+        "<bold>Stock dans SMILE déjà inventorié :</bold> total du stock enregistré dans le système SMILE.",
+        "<bold>Stock périmé dans SMILE :</bold> total du stock périmé au moment de l’inventaire physique.",
+        "<bold>Stock en transit :</bold> total du stock de distribution non encore reçu lors de l’inventaire physique + total du stock de retour non encore reçu lors de l’inventaire physique.",
+        "<bold>Stock réel de l’inventaire physique :</bold> total du stock réel d’articles présent lors de l’inventaire physique.",
+        "<bold>Écart :</bold> différence de quantité entre le stock dans SMILE et le stock réel lors de l’inventaire physique."
+      ]
+    }
+  },
+  "form": {
+    "period": {
+      "label": "Période d’inventaire",
+      "placeholder": "Sélectionner la période d’inventaire"
+    },
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "material": {
+      "type": {
+        "label": "Type d’article",
+        "placeholder": "Sélectionner un type d’article"
+      },
+      "name": {
+        "label": "Nom de l’article",
+        "placeholder": "Sélectionner un nom d’article"
+      },
+      "level": {
+        "label": "Niveau d’article KFA",
+        "placeholder": "Sélectionner le niveau d’article KFA"
+      }
+    },
+    "expired": {
+      "label": "Date de péremption"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "regency": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "health_facilities": {
+      "label": "Établissements de santé",
+      "placeholder": "Sélectionner des établissements de santé"
+    },
+    "information_type": {
+      "label": "Type d’information"
+    },
+    "batch": {
+      "label": "Lot",
+      "placeholder": "Lot"
+    }
+  },
+  "column": {
+    "entity": {
+      "main": "Entité",
+      "condition": "Situation des entités",
+      "have_transaction": "Avec transactions",
+      "not_yet": "Inventaire physique non effectué",
+      "done": "Inventaire physique effectué",
+      "total": "Total des entités"
+    },
+    "result": {
+      "difference": "Écart",
+      "stock": {
+        "taking": "Stock dans SMILE déjà inventorié",
+        "expired": "Stock périmé dans SMILE",
+        "in_transit": "Stock en transit",
+        "real": "Stock réel de l’inventaire physique"
+      }
+    },
+    "material": {
+      "real": "Réel"
+    },
+    "opname_recap": "Avancement des articles obligatoires",
+    "display_in_dashboard": "Affichage dans le tableau de bord",
+    "no": "N°"
+  },
+  "last_updated_at": "Dernière mise à jour le"
+}

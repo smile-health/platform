@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "Acerca de"
+  },
+  "title": {
+    "list": "Información",
+    "edit": "Editar información de la entidad"
+  },
+  "info": {
+    "title": "Este formulario solo sirve para modificar datos adicionales de las entidades generadoras de residuos",
+    "body": "Para modificar los datos de la cuenta, acceda al menú «Ver perfil» desde la página de inicio de SMILE"
+  },
+  "button": {
+    "edit": "Editar"
+  },
+  "detail": {
+    "registration_code": "Código de registro de WMS",
+    "satu_sehat_code": "Código SATUSEHAT",
+    "entity_name": "Nombre de la entidad",
+    "entity_tag": "Etiqueta de entidad",
+    "head_name": "Nombre del director",
+    "gender": "Sexo",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "province": "Provincia",
+    "city": "Ciudad/distrito",
+    "address": "Dirección",
+    "latitude": "Latitud",
+    "longitude": "Longitud",
+    "nib": "NIB",
+    "last_updated": "Última actualización",
+    "total_bad_room": "Número de camas",
+    "percentage_bad_room": "Porcentaje de ocupación de camas (%)"
+  },
+  "form": {
+    "nib": {
+      "label": "NIB",
+      "placeholder": "Ingrese NIB"
+    },
+    "head_name": {
+      "label": "Nombre del director",
+      "placeholder": "Ingrese nombre del director"
+    },
+    "gender": {
+      "label": "Sexo",
+      "placeholder": "Ingrese sexo"
+    },
+    "email": {
+      "label": "Correo electrónico",
+      "placeholder": "Ingrese correo electrónico"
+    },
+    "phone": {
+      "label": "Teléfono",
+      "placeholder": "Ingrese teléfono"
+    },
+    "total_bad_room": {
+      "label": "Número de camas",
+      "placeholder": "Ingrese número de camas"
+    },
+    "percentage_bad_room": {
+      "label": "Porcentaje de ocupación de camas (%)",
+      "placeholder": "Ingrese porcentaje de ocupación de camas"
+    }
+  }
+}

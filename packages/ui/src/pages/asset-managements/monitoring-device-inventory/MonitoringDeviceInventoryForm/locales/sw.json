@@ -1,0 +1,123 @@
+{
+  "page": {
+    "title_create": "Unda kifaa cha kufuatilia halijoto",
+    "title_edit": "Hariri kifaa cha kufuatilia halijoto"
+  },
+  "section": {
+    "asset_specification": {
+      "title": "Vipimo mahususi vya mali"
+    },
+    "operational_status": {
+      "title": "Hali ya uendeshaji"
+    },
+    "entity": {
+      "title": "Taasisi"
+    },
+    "budget": {
+      "title": "Bajeti"
+    }
+  },
+  "field": {
+    "asset_type": {
+      "label": "Aina ya mali",
+      "placeholder": "Ufuatiliaji wa halijoto kwa mbali",
+      "validation": {
+        "required": "Tafadhali chagua aina ya mali."
+      }
+    },
+    "asset_model": {
+      "label": "Modeli ya mali",
+      "placeholder": "Chagua modeli ya mali",
+      "validation": {
+        "required": "Tafadhali chagua modeli ya mali."
+      }
+    },
+    "manufacturer": {
+      "label": "Mtengenezaji",
+      "placeholder": "Chagua mtengenezaji",
+      "validation": {
+        "required": "Tafadhali chagua mtengenezaji."
+      }
+    },
+    "vendor": {
+      "label": "Muuzaji",
+      "placeholder": "Chagua muuzaji",
+      "validation": {
+        "required": "Tafadhali chagua muuzaji."
+      }
+    },
+    "communication_provider": {
+      "label": "Mtoa huduma wa mawasiliano",
+      "placeholder": "Chagua mtoa huduma wa mawasiliano",
+      "validation": {
+        "required": "Tafadhali chagua mtoa huduma wa mawasiliano."
+      }
+    },
+    "serial_number": {
+      "label": "Namba ya mfululizo",
+      "placeholder": "Namba ya mfululizo",
+      "validation": {
+        "required": "Tafadhali weka namba ya mfululizo.",
+        "max": "Namba ya mfululizo haiwezi kuzidi herufi 255."
+      }
+    },
+    "production_year": {
+      "label": "Mwaka wa kutengenezwa",
+      "placeholder": "Chagua mwaka wa kutengenezwa",
+      "validation": {
+        "required": "Tafadhali chagua mwaka wa kutengenezwa.",
+        "max": "Mwaka wa kutengenezwa hauwezi kuwa wa baadaye.",
+        "production_year_must_be_less_than_budget_year": "Mwaka wa kutengenezwa lazima uwe kabla ya mwaka wa bajeti."
+      }
+    },
+    "operational_status": {
+      "label": "Hali ya uendeshaji",
+      "placeholder": "Chagua hali ya uendeshaji",
+      "validation": {
+        "required": "Tafadhali chagua hali ya uendeshaji."
+      }
+    },
+    "entity": {
+      "label": "Taasisi",
+      "placeholder": "Chagua taasisi",
+      "validation": {
+        "required": "Tafadhali chagua taasisi."
+      }
+    },
+    "contact_person": {
+      "label": "Mhusika {{number}}",
+      "placeholder": "Chagua mhusika",
+      "validation": {
+        "required": "Tafadhali chagua mhusika."
+      }
+    },
+    "phone_number": {
+      "label": "Namba ya simu {{number}}",
+      "placeholder": "Weka namba ya simu",
+      "validation": {
+        "required": "Tafadhali weka namba ya simu."
+      }
+    },
+    "budget_year": {
+      "label": "Mwaka wa bajeti",
+      "placeholder": "Chagua mwaka wa bajeti",
+      "validation": {
+        "required": "Tafadhali chagua mwaka wa bajeti.",
+        "budget_year_must_be_greater_than_production_year": "Mwaka wa bajeti lazima uwe baada ya mwaka wa kutengenezwa."
+      }
+    },
+    "budget_source": {
+      "label": "Chanzo cha bajeti",
+      "placeholder": "Chagua chanzo cha bajeti",
+      "validation": {
+        "required": "Tafadhali chagua chanzo cha bajeti."
+      }
+    }
+  },
+  "api": {
+    "create_success": "Kifaa cha kufuatilia halijoto kimeundwa.",
+    "update_success": "Kifaa cha kufuatilia halijoto kimesasishwa.",
+    "create_failed": "Imeshindikana kuunda kifaa cha kufuatilia halijoto.",
+    "update_failed": "Imeshindikana kusasisha kifaa cha kufuatilia halijoto."
+  }
+}

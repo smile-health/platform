@@ -1,0 +1,93 @@
+{
+  "title": {
+    "page": "Actividad de usuarios",
+    "tab": {
+      "overview": "Resumen",
+      "entity": "Por entidad"
+    },
+    "type": {
+      "active": "Activo",
+      "inactive": "Inactivo"
+    }
+  },
+  "export": "Exportar como {{type}}",
+  "empty": "No hay datos para mostrar",
+  "percentage": "{b}: {d}% ({c} de {{total}} entidades)",
+  "form": {
+    "period": {
+      "label": "Período",
+      "placeholder": "Seleccione período de mes y año"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "name": {
+        "label": "Insumo",
+        "placeholder": "Seleccione insumo"
+      }
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "show_customer_activity": {
+      "label": "Mostrar actividad de destinatarios"
+    },
+    "customer_tag": {
+      "label": "Etiqueta de destinatario",
+      "placeholder": "Seleccione etiqueta de destinatario"
+    }
+  },
+  "information": {
+    "title": "Informe de actividad de usuarios",
+    "description": "El informe de actividad de usuarios explica el nivel de actividad de las entidades respecto de un insumo específico. El nivel de actividad se basa en las transacciones de salida realizadas por la entidad durante un mes determinado.",
+    "item": {
+      "chart": {
+        "title": "Datos del gráfico circular",
+        "description": "La actividad se mide según las transacciones de salida del insumo seleccionado en el filtro. Si una entidad realiza al menos una transacción de salida durante el mes, se cuenta como entidad activa. La sección verde del gráfico muestra las entidades activas y la sección roja, las inactivas."
+      },
+      "table": {
+        "title": "Tabla de datos",
+        "description": [
+          "Cada fila muestra una entidad que tiene el insumo seleccionado según el filtro.",
+          "Cada columna del mes muestra la fecha de ese mes, y el valor indicado es el número de transacciones de salida de ese día.",
+          "El total de días activos es el número de días con al menos una transacción de salida.",
+          "El total de días inactivos es el número de días sin transacciones de salida.",
+          "La frecuencia total es el número acumulado de transacciones de salida durante el mes.",
+          "La frecuencia promedio es la frecuencia total dividida entre el número de días activos y muestra cuántas transacciones hubo en promedio cada día activo."
+        ]
+      }
+    }
+  },
+  "column": {
+    "entity": "Entidad",
+    "customer": "Entidad destinataria",
+    "active": "Total de días activos",
+    "inactive": "Total de días inactivos",
+    "frequency": {
+      "total": "Frecuencia total",
+      "average": "Frecuencia promedio"
+    }
+  },
+  "yes": "Sí",
+  "no": "No",
+  "community_health_post": "Puesto comunitario de salud (Posyandu)"
+}

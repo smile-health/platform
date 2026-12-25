@@ -1,0 +1,78 @@
+{
+  "list": {
+    "title": "Mipangilio ya wauzaji wa mali",
+    "list": "Mipangilio ya wauzaji wa mali",
+    "add": "Ongeza muuzaji wa mali",
+    "status": "Hali ya muuzaji wa mali",
+    "tab": {
+      "list": "Orodha ya wauzaji wa mali",
+      "create": "Ongeza muuzaji wa mali"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta muuzaji wa mali"
+      },
+      "program": {
+        "label": "Programu",
+        "placeholder": "Chagua programu"
+      },
+      "type": {
+        "label": "Aina ya muuzaji wa mali",
+        "placeholder": "Chagua aina"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "name": "Jina la muuzaji wa mali",
+      "type": "Aina ya muuzaji wa mali",
+      "workspace": "Programu",
+      "last_updated_at": "Imesasishwa mwisho tarehe",
+      "last_updated_by": "Imesasishwa mwisho na",
+      "action": "Kitendo"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ongeza muuzaji wa mali",
+      "detail": "Maelezo ya muuzaji wa mali",
+      "edit": "Hariri muuzaji wa mali"
+    },
+    "detail": {
+      "label": {
+        "name": "Jina la muuzaji wa mali",
+        "type": "Aina ya muuzaji wa mali",
+        "description": "Ufafanuzi",
+        "last_updated_at": "Imesasishwa mwisho tarehe",
+        "last_updated_by": "Imesasishwa mwisho na"
+      },
+      "placeholder": {
+        "name": "Jina la muuzaji wa mali",
+        "type": "Andika ili kutafuta",
+        "description": "Ufafanuzi"
+      }
+    },
+    "program": {
+      "title": "Programu",
+      "without_program": "Hakuna programu"
+    }
+  },
+  "detail": {
+    "title": "Maelezo ya muuzaji wa mali"
+  },
+  "action": {
+    "delete": {
+      "button": "Futa",
+      "confirmation": "Ungependa kufuta muuzaji huyu wa mali?",
+      "description": "Kilichofutwa hakiwezi kurejeshwa."
+    },
+    "activate": {
+      "confirmation": "Ungependa kuwasha muuzaji huyu wa mali?"
+    },
+    "deactivate": {
+      "confirmation": "Ungependa kuzima muuzaji huyu wa mali?"
+    }
+  }
+}

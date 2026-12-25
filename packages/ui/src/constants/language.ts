@@ -1,7 +1,10 @@
 import FlagAr from '#components/icons/FlagAr'
 import FlagId from '#components/icons/FlagId'
 import FlagRu from '#components/icons/FlagRu'
+import FlagSw from '#components/icons/FlagSw'
+import FlagEs from '#components/icons/FlagEs'
 import FlagUs from '#components/icons/FlagUs'
+import FlagFr from '#components/icons/FlagFr'
 import FlagJa from '#components/icons/FlagJa'
 import FlagHi from '#components/icons/FlagHi'
 import FlagZh from '#components/icons/FlagZh'
@@ -37,6 +40,21 @@ export const LANGUAGE = {
     value: 'ja',
     label: '日本語',
     icon: FlagJa,
+  },
+  fr: {
+    value: 'fr',
+    label: 'Français',
+    icon: FlagFr,
+  },
+  sw: {
+    value: 'sw',
+    label: 'Kiswahili',
+    icon: FlagSw,
+  },
+  es: {
+    value: 'es',
+    label: 'Español',
+    icon: FlagEs,
   },
   hi: {
     value: 'hi',

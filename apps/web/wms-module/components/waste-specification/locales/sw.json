@@ -1,0 +1,208 @@
+{
+  "list": {
+    "list": "Vipimo mahususi vya taka",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Weka neno la utafutaji"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "waste_code": "Msimbo wa taka",
+      "waste_type": "Aina ya taka",
+      "waste_group": "Kundi la taka",
+      "waste_characteristic": "Sifa ya taka",
+      "multiple_transporters": "Zaidi ya mtoa huduma mmoja wa nje",
+      "use_cold_storage": "Tumia hifadhi baridi",
+      "internal_treatment": "Uchakataji wa ndani",
+      "external_treatment": "Uchakataji wa nje",
+      "vehicle_type": "Aina ya gari",
+      "updated_at": "Imesasishwa tarehe",
+      "updated_by": "Imesasishwa na",
+      "action": "Kitendo"
+    },
+    "options": {
+      "tag": "Chagua lebo",
+      "type": "Chagua aina"
+    },
+    "action": {
+      "activate": {
+        "title": "Washa"
+      },
+      "deactivate": {
+        "title": "Zima"
+      }
+    }
+  },
+  "title": {
+    "waste_specification": "Vipimo mahususi vya taka",
+    "list": "Orodha ya vipimo mahususi vya taka",
+    "create": "Uainishaji wa taka",
+    "edit": "Hariri vipimo mahususi vya taka"
+  },
+  "detail": {
+    "title": "Maelezo ya vipimo mahususi vya taka",
+    "waste_code": "Msimbo wa taka",
+    "waste_type": "Aina ya taka",
+    "waste_group": "Kundi la taka",
+    "waste_characteristic": "Sifa ya taka",
+    "waste_bag_color": "Rangi ya mfuko wa taka",
+    "minimum_decay_time_process": "Muda wa chini wa kupungua kwa mionzi",
+    "multiple_transporters": "Zaidi ya mtoa huduma mmoja wa nje",
+    "use_cold_storage": "Tumia hifadhi baridi",
+    "cold_storage_max_processing": "Muda wa juu katika hifadhi baridi",
+    "temporary_storage_max_processing": "Muda wa juu katika hifadhi ya muda",
+    "internal_treatment": "Uchakataji wa ndani",
+    "external_treatment": "Uchakataji wa nje",
+    "vehicle_type": "Aina ya gari",
+    "created_at": "Imeundwa tarehe",
+    "created_by": "Imeundwa na",
+    "updated_at": "Imesasishwa tarehe",
+    "updated_by": "Imesasishwa na"
+  },
+  "action": {
+    "activate": {
+      "button": "Washa",
+      "confirmation": "Ungependa kuwasha bidhaa hii?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "confirmation": "Ungependa kuzima bidhaa hii?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Kiolezo cha bidhaa",
+    "trademark": "Aina mahususi ya bidhaa",
+    "non_hierarchy": "Bila ngazi"
+  },
+  "form": {
+    "waste_type": {
+      "label": "Aina ya taka",
+      "placeholder": "Chagua aina ya taka",
+      "validation": {
+        "required": "Tafadhali chagua aina ya taka"
+      }
+    },
+    "waste_group": {
+      "label": "Kundi la taka",
+      "placeholder": "Chagua kundi la taka",
+      "validation": {
+        "required": "Tafadhali chagua kundi la taka"
+      }
+    },
+    "waste_characteristic": {
+      "label": "Sifa ya taka",
+      "placeholder": "Chagua sifa",
+      "validation": {
+        "required": "Tafadhali chagua sifa ya taka"
+      }
+    },
+    "waste_code": {
+      "label": "Msimbo wa taka",
+      "placeholder": "Weka msimbo wa taka"
+    },
+    "waste_bag_color": {
+      "label": "Rangi ya mfuko wa taka",
+      "placeholder": "Chagua rangi ya mfuko wa taka",
+      "validation": {
+        "required": "Tafadhali chagua mfuko wa taka"
+      }
+    },
+    "use_cold_storage": {
+      "label": "Tumia hifadhi baridi",
+      "validation": {
+        "required": "Tafadhali chagua matumizi ya hifadhi baridi"
+      }
+    },
+    "multiple_transporters": {
+      "label": "Zaidi ya mtoa huduma mmoja wa nje"
+    },
+    "storage_rule": {
+      "label": "Kanuni ya uhifadhi",
+      "placeholder": "Weka kanuni ya uhifadhi"
+    },
+    "cold_storage_max_processing_type": {
+      "label": "Muda wa juu katika hifadhi baridi (siku)"
+    },
+    "cold_storage_max_processing_time": {
+      "placeholder": "Weka muda wa juu katika hifadhi baridi"
+    },
+    "temporary_storage_min_processing_type": {
+      "label": "Muda wa chini katika hifadhi ya muda"
+    },
+    "temporary_storage_min_processing_time": {
+      "placeholder": "Weka muda wa chini katika hifadhi ya muda"
+    },
+    "temporary_storage_max_processing_type": {
+      "label": "Muda wa juu katika hifadhi ya muda (siku)"
+    },
+    "minimum_decay_time_process": {
+      "label": "Muda wa chini wa kupungua kwa mionzi (siku)",
+      "placeholder": "Weka muda wa chini wa kupungua kwa mionzi"
+    },
+    "temporary_storage_max_processing_time": {
+      "placeholder": "Weka muda wa juu katika hifadhi ya muda"
+    },
+    "waste_internal_treatment": {
+      "label": "Uchakataji wa ndani wa taka",
+      "placeholder": "Chagua uchakataji wa ndani"
+    },
+    "waste_external_treatment": {
+      "label": "Uchakataji wa nje wa taka",
+      "placeholder": "Chagua uchakataji wa nje",
+      "transport_auto_selected": "Usafirishaji huchaguliwa kiotomatiki uchakataji, urejelezaji, au ufukiaji unapochaguliwa",
+      "validation": {
+        "required": "Tafadhali chagua uchakataji wa nje wa taka"
+      }
+    },
+    "vehicle_type": {
+      "label": "Aina ya gari",
+      "placeholder": "Chagua aina ya gari",
+      "validation": {
+        "required": "Tafadhali chagua aina ya gari"
+      }
+    }
+  },
+  "master_waste_create": "Ongeza uainishaji wa taka",
+  "internal_treatment": {
+    "PYROLYSIS": "Uchomaji/Pirolisisi",
+    "DISINFECTION": "Utakasaji/Uuaji wa vijidudu",
+    "INTERNAL_LANDFILL": "Ufukiaji"
+  },
+  "external_treatment": {
+    "TRANSPORTER_TREATMENT": "Usafirishaji - Uchakataji",
+    "TRANSPORTER_LANDFILL": "Usafirishaji - Ufukiaji",
+    "TRANSPORTER_RECYCLER": "Usafirishaji - Urejelezaji",
+    "SPECIALIZED_TREATMENT_PROVIDER": "Uchakataji maalumu",
+    "TRANSPORTER_GOVERNMENT": "Usafirishaji wa serikali - Dampo",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "Usafirishaji wa serikali - Benki ya taka"
+  },
+  "waste_bag_color": {
+    "BLACK": "Nyeusi",
+    "GRAY": "Kijivu",
+    "PURPLE": "Zambarau",
+    "BROWN": "Kahawia",
+    "RED": "Nyekundu",
+    "YELLOW": "Manjano",
+    "NONE": "Hakuna"
+  },
+  "vehicle_type": {
+    "BOX_TRUCK": "Lori la boksi",
+    "REFRIGERATED_BOX_TRUCK": "Lori la boksi lenye jokofu",
+    "OPEN_BODY_TRUCK": "Lori la bodi wazi",
+    "TANKER": "Lori la tangi",
+    "HAZARDOUS_MATERIAL_TRUCK": "Lori la vifaa hatarishi",
+    "RADIOACTIVE_MATERIAL_TRUCK": "Lori la vifaa vya mionzi",
+    "FLATBED_TRUCK": "Lori la jukwaa bapa",
+    "LOADER_TRUCK": "Lori la kupakia",
+    "TRAILER": "Trela",
+    "VAN": "Gari la van"
+  },
+  "information": {
+    "title": "Vipimo mahususi vya taka",
+    "description": "Vipimo mahususi vya taka hurekodi, hufuatilia, na husimamia data ya uainishaji/vipimo mahususi vya taka kulingana na aina, kundi, sifa, na mbinu za uhifadhi na uchakataji."
+  }
+}

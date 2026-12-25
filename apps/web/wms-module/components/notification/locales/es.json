@@ -1,0 +1,248 @@
+{
+  "title": {
+    "notification": "Notificación"
+  },
+  "info": {
+    "request_accepted": "Solicitud aceptada",
+    "request_accepted_desc": "Se aceptó la solicitud de pesaje manual de {{name}}",
+    "request_rejected": "Solicitud rechazada",
+    "request_rejected_desc": "Se rechazó la solicitud de pesaje manual de {{name}}"
+  },
+  "request": {
+    "title": "Pesaje manual",
+    "description": "Solicitud de pesaje manual de {{name}} "
+  },
+  "button": {
+    "mark_all_as_read": "Marcar todo como leído",
+    "contact_patient": "Contactar al paciente",
+    "mark_as_finished": "Marcar como finalizado",
+    "action": "Acción",
+    "download": "Descargar"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "Tipo de notificación",
+      "placeholder": "Seleccione tipo de notificación"
+    },
+    "program": {
+      "label": "Programa",
+      "placeholder": "Seleccione programa",
+      "without_program": "Sin programa"
+    },
+    "health_center": {
+      "label": "Centro de salud (Puskesmas)",
+      "placeholder": "Seleccione centro de salud"
+    },
+    "receive_date": {
+      "label": "Fecha de recepción de la notificación"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "¿Marcar todo como leído?"
+    },
+    "description": {
+      "mark_all": "Al hacer clic en Sí, usted acepta que todas las notificaciones se marcarán como leídas."
+    }
+  },
+  "partnership.partnership_expired": {
+    "title": "Recordatorio de vencimiento del convenio",
+    "message": "El contrato del convenio vencerá {{dayText}}, el {{expiryDate}}. Revíselo y renuévelo si es necesario."
+  },
+  "partnership.partnership_expired_exceed": {
+    "title": "Convenio vencido",
+    "message": "El contrato del convenio venció el {{expiryDate}}."
+  },
+  "partnership.partnership_created": {
+    "title": "Nuevo convenio creado",
+    "message": "Se creó un nuevo contrato de convenio entre {{healthcareFacility}} y {{thirdParty}}."
+  },
+  "partnership.partnership_updated": {
+    "title": "Convenio actualizado",
+    "message": "Se actualizó el contrato del convenio. Consulte los detalles más recientes."
+  },
+  "partnership.partnership_compliance_alert": {
+    "title": "Alerta de cumplimiento del convenio",
+    "message": "El contrato tiene problemas de cumplimiento que deben revisarse."
+  },
+  "waste_bag.waste_bag_residue_created": {
+    "title": "Bolsa de remanentes creada",
+    "message": "Se creó una nueva bolsa de remanentes."
+  },
+  "waste_bag.waste_bag_domestic_created": {
+    "title": "Bolsa de residuos domésticos creada",
+    "message": "Se creó una nueva bolsa de residuos domésticos."
+  },
+  "waste_bag.waste_bag_in_temporary_storage": {
+    "title": "Residuos trasladados a almacenamiento temporal",
+    "message": "La bolsa de residuos se trasladó al almacenamiento temporal."
+  },
+  "waste_bag.waste_bag_out_temporary_storage": {
+    "title": "Residuos retirados del almacenamiento temporal",
+    "message": "La bolsa de residuos se retiró del almacenamiento temporal."
+  },
+  "waste_bag.waste_bag_temporary_storage_expired": {
+    "title": "Plazo de almacenamiento temporal vencido",
+    "message": "La bolsa de residuos superó el tiempo máximo permitido en almacenamiento temporal."
+  },
+  "waste_bag.waste_bag_in_cold_storage": {
+    "title": "Residuos trasladados a almacenamiento en frío",
+    "message": "La bolsa de residuos se trasladó al almacenamiento en frío."
+  },
+  "waste_bag.waste_bag_out_cold_storage": {
+    "title": "Residuos retirados del almacenamiento en frío",
+    "message": "La bolsa de residuos se retiró del almacenamiento en frío."
+  },
+  "waste_bag.waste_bag_cold_storage_expired": {
+    "title": "Plazo de almacenamiento en frío vencido",
+    "message": "La bolsa de residuos superó el tiempo máximo permitido en almacenamiento en frío."
+  },
+  "waste_bag_group.waste_bag_group_in_temporary_storage": {
+    "title": "Grupo de residuos en almacenamiento temporal",
+    "message": "El grupo de residuos se colocó en almacenamiento temporal."
+  },
+  "waste_bag_group.waste_bag_group_out_temporary_storage": {
+    "title": "Grupo de residuos fuera del almacenamiento temporal",
+    "message": "El grupo de residuos se retiró del almacenamiento temporal."
+  },
+  "waste_bag_group.waste_bag_group_temporary_storage_expired": {
+    "title": "Plazo de almacenamiento temporal del grupo de residuos vencido",
+    "message": "El grupo de residuos superó el tiempo máximo permitido en almacenamiento temporal."
+  },
+  "waste_bag_group.waste_bag_group_in_cold_storage": {
+    "title": "Grupo de residuos en almacenamiento en frío",
+    "message": "El grupo de residuos se colocó en almacenamiento en frío."
+  },
+  "waste_bag_group.waste_bag_group_out_cold_storage": {
+    "title": "Grupo de residuos fuera del almacenamiento en frío",
+    "message": "El grupo de residuos se retiró del almacenamiento en frío."
+  },
+  "waste_bag_group.waste_bag_group_cold_storage_expired": {
+    "title": "Plazo de almacenamiento en frío del grupo de residuos vencido",
+    "message": "El grupo de residuos superó el tiempo máximo permitido en almacenamiento en frío."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfill_in_process": {
+    "title": "Disposición en relleno sanitario interno en proceso",
+    "message": "El grupo de residuos está en proceso de disposición en relleno sanitario interno."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfilled": {
+    "title": "Disposición en relleno sanitario interno completada",
+    "message": "El grupo de residuos se dispuso correctamente en el relleno sanitario interno."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerate_in_process": {
+    "title": "Incineración en proceso",
+    "message": "El grupo de residuos está en proceso de incineración."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerated": {
+    "title": "Incineración completada",
+    "message": "El grupo de residuos se incineró correctamente."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilise_in_process": {
+    "title": "Esterilización en proceso",
+    "message": "El grupo de residuos está en proceso de esterilización."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilised": {
+    "title": "Esterilización completada",
+    "message": "El grupo de residuos se esterilizó correctamente."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled_in_process": {
+    "title": "Disposición en relleno sanitario externo en proceso",
+    "message": "El grupo de residuos está en proceso de disposición en relleno sanitario externo."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled": {
+    "title": "Disposición en relleno sanitario externo completada",
+    "message": "El grupo de residuos se dispuso correctamente en el relleno sanitario externo."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled_in_process": {
+    "title": "Reciclaje en proceso",
+    "message": "El grupo de residuos está en proceso de reciclaje."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled": {
+    "title": "Reciclaje completado",
+    "message": "El grupo de residuos se recicló correctamente."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed_in_process": {
+    "title": "Descarte en proceso",
+    "message": "El grupo de residuos está en proceso de descarte."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed": {
+    "title": "Descarte completado",
+    "message": "El grupo de residuos se descartó correctamente."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_follow_up": {
+    "title": "Se requiere seguimiento del transporte",
+    "message": "Dé seguimiento al estado del transporte del grupo de residuos."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_handover": {
+    "title": "Entrega de residuos completada",
+    "message": "El grupo de residuos se entregó al vehículo {{vehicleNumber}}."
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_pickup": {
+    "title": "Recogida de residuos programada",
+    "message": "Está programada la recogida del grupo de residuos por el transportista."
+  },
+  "waste_bag_group_transport.waste_bag_group_handover_to_treatment": {
+    "title": "Entrega de residuos a tratamiento externo",
+    "message": "El transportista entregó {{totalData}} grupos de residuos al tercero."
+  },
+  "waste_bag_group_treatment.waste_bag_group_treatment_receivment": {
+    "title": "Residuos recibidos por la planta de tratamiento",
+    "message": "La planta de tratamiento recibió el grupo de residuos."
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_end_status": {
+    "title": "Ciclo de residuos completado",
+    "message": "El estado del grupo de residuos se actualizó correctamente: {{status}}."
+  },
+  "manual_request.manual_request_created": {
+    "title": "Solicitud de pesaje manual enviada",
+    "message": "Se envió una solicitud de pesaje manual."
+  },
+  "manual_request.manual_request_approved": {
+    "title": "Solicitud de pesaje manual aprobada",
+    "message": "{{name}} aprobó la solicitud de pesaje manual."
+  },
+  "manual_request.manual_request_rejected": {
+    "title": "Solicitud de pesaje manual rechazada",
+    "message": "{{name}} rechazó la solicitud de pesaje manual."
+  },
+  "asset.asset_inactive": {
+    "title": "Equipo inactivo detectado",
+    "message": "El equipo {{assetName}} está inactivo. Verifique su estado."
+  },
+  "asset.asset_warranty_expired": {
+    "title": "Recordatorio de vencimiento de la garantía del equipo",
+    "message": "La garantía del equipo {{assetName}} vencerá el {{expiryDate}}."
+  },
+  "asset.asset_calibration_due": {
+    "title": "Calibración del equipo pendiente",
+    "message": "El equipo {{assetName}} requiere calibración el {{calibrationDate}}."
+  },
+  "waste.waste_status_changed": {
+    "title": "Estado de residuos actualizado",
+    "message": "El estado de la bolsa de residuos cambió de {{oldStatus}} a {{newStatus}}."
+  },
+  "waste.waste_accumulated_update": {
+    "title": "Actualización diaria de acumulación de residuos",
+    "message": "Total de residuos acumulados procesados hoy: {{summaryData}}."
+  },
+  "bast.create_request": {
+    "title": "Número de acta de entrega (BAST) solicitado",
+    "message": "El acta de entrega (BAST) n.º {{bastNo}} está lista para su revisión."
+  },
+  "waste_classification.deleted": {
+    "title": "Clasificación de residuos desactivada",
+    "message": "Se desactivó la clasificación de residuos con ID {{id}}"
+  },
+  "waste_hierarchy.deleted": {
+    "title": "Jerarquía de residuos desactivada",
+    "message": "Se desactivó la jerarquía de residuos con ID {{id}}"
+  },
+  "waste_bag.waste_bag_in_external_temporary_storage": {
+    "title": "Residuos trasladados a almacenamiento temporal externo",
+    "message": "El grupo de residuos se trasladó al almacenamiento temporal externo"
+  }
+}

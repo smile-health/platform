@@ -1,0 +1,121 @@
+{
+  "title": {
+    "response_time": "Tiempo de respuesta del pedido",
+    "order_difference": "Diferencia de pedidos",
+    "consumption_supply": "Recepción y distribución",
+    "tabs": {
+      "all": "General",
+      "entity": "Entidad",
+      "location": "Región",
+      "material": "Insumo"
+    },
+    "response_time_axis": "Día"
+  },
+  "description": {
+    "response_time": "El informe de tiempo de respuesta del pedido muestra el tiempo necesario [duración] desde que se recibe un pedido hasta que se procesa, se envía y se recibe. El tiempo se calcula como el promedio <b>de una etapa a la siguiente en un mismo pedido</b>.",
+    "order_difference": "El informe de diferencia de pedidos <b>compara</b> la cantidad/número de dosis en cada etapa del proceso de pedido. Las etapas del proceso son: <b>pedido, recomendación, asignación, envío y recepción</b>.",
+    "consumption_supply": "<b>Recepción y distribución compara</b> las cantidades <b>recibidas por la entidad [recepción] y las dosis que salieron [distribución]</b>."
+  },
+  "information": {
+    "response_time": [
+      "Tiempo promedio de pedido a recomendación: duración promedio desde que el destinatario <b>crea</b> un pedido hasta que el proveedor lo recomienda.",
+      "Tiempo promedio de recomendación a asignación: duración promedio desde que el pedido es <b>recomendado</b> hasta que el proveedor lo asigna.",
+      "Tiempo promedio de asignación a envío: duración promedio <b>desde que el pedido</b> es asignado hasta que el proveedor lo envía.",
+      "Tiempo promedio de envío a recepción: duración promedio <b>desde que el pedido</b> es enviado por el proveedor hasta que el destinatario lo recibe."
+    ],
+    "order_difference": [
+      "Pedido nuevo: <b>compara</b> la cantidad/número de dosis que pidió el destinatario con la cantidad recomendada por el sistema [para que las existencias vuelvan a su nivel máximo].",
+      "<b>Recomendación: compara la cantidad que pidió el destinatario con la cantidad recomendada por el proveedor.</b>",
+      "Envío: <b>compara</b> la cantidad que pidió el destinatario con la cantidad enviada por el proveedor.",
+      "Recepción: <b>compara</b> la cantidad enviada por el proveedor con la cantidad recibida por el destinatario."
+    ],
+    "consumption_supply": [
+      "<b>Recepción</b> incluye todos los tipos de recepción, como las recepciones de distribución, las <b>transferencias desde otras entidades</b> y las <b>devoluciones de los destinatarios</b>.",
+      "<b>Distribución</b> incluye todos los tipos de salida, como la distribución, las <b>transferencias a otras entidades, las devoluciones a los proveedores</b> y el consumo."
+    ]
+  },
+  "form": {
+    "period": {
+      "label": "Período"
+    },
+    "range": {
+      "label": "Rango de fechas"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "level": {
+        "label": "Nivel KFA de insumo",
+        "placeholder": "Seleccione nivel KFA de insumo"
+      },
+      "name": {
+        "label": "Insumo",
+        "placeholder": "Seleccione insumo"
+      }
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "information_type": {
+      "label": "Tipo de información",
+      "placeholder": "Seleccione tipo de información"
+    },
+    "reason": {
+      "label": "Motivo",
+      "placeholder": "Seleccione motivo"
+    }
+  },
+  "columns": {
+    "type": "Tipo",
+    "period": "Período",
+    "entity": "Entidad",
+    "location": "Ubicación",
+    "no": "N.º",
+    "material": "Insumo"
+  },
+  "data": {
+    "dayly": "Diario",
+    "weekly": "Semanal",
+    "montly": "Mensual",
+    "material_level": {
+      "active_subtance": "Plantilla de producto"
+    },
+    "information_type": {
+      "shipping": "Envío",
+      "receptions": "Recepciones",
+      "new_order": "Pedido nuevo",
+      "supply": "Recepción",
+      "issue": "Salida"
+    },
+    "reason": {
+      "population_growth": "Crecimiento de la población",
+      "plague": "Brote",
+      "others": "Otros",
+      "stock": {
+        "low": "Existencias bajas",
+        "sufficient": "Existencias suficientes"
+      }
+    }
+  },
+  "from_to": "Desde {{from}} hasta {{to}}",
+  "last_updated_at": "Última actualización"
+}

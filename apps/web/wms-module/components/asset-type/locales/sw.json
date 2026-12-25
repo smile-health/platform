@@ -1,0 +1,49 @@
+{
+  "list": {
+    "list": "Usimamizi wa aina za mali",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta aina ya mali"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "name": "Jina la aina ya mali",
+      "description": "Ufafanuzi",
+      "max_temperature": "Kikomo cha juu cha halijoto (°C)",
+      "min_temperature": "Kikomo cha chini cha halijoto (°C)",
+      "updated_by": "Imesasishwa na",
+      "action": "Kitendo"
+    },
+    "button": {
+      "add": "Ongeza aina ya mali"
+    }
+  },
+  "title": {
+    "asset_type": "Aina ya mali",
+    "list": "Orodha ya aina za mali",
+    "create": "Aina ya mali",
+    "edit": "Hariri aina ya mali"
+  },
+  "form": {
+    "asset_type": {
+      "label": "Aina ya mali",
+      "placeholder": "Weka jina la aina ya mali"
+    },
+    "description": {
+      "label": "Ufafanuzi",
+      "placeholder": "Weka ufafanuzi"
+    },
+    "min_temperature": {
+      "label": "Kikomo cha chini cha halijoto (°C)",
+      "placeholder": "mfano: 10"
+    },
+    "max_temperature": {
+      "label": "Kikomo cha juu cha halijoto (°C)",
+      "placeholder": "mf. 20"
+    }
+  }
+}

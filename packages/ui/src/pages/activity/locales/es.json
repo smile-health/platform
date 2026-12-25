@@ -1,0 +1,56 @@
+{
+  "title": {
+    "activity": "Actividad",
+    "settings": "Configuración de actividades",
+    "list": "Lista de actividades",
+    "create": "Agregar actividad",
+    "edit": "Editar actividad",
+    "information": "Detalle de la actividad",
+    "search": "Buscar actividad"
+  },
+  "column": {
+    "name": "Nombre de la actividad",
+    "activity_process": "Proceso de la actividad",
+    "protocol": "Protocolo"
+  },
+  "action": {
+    "delete": {
+      "button": "Eliminar actividad",
+      "confirmation": "¿Desea eliminar esta actividad?",
+      "description": "El elemento eliminado no se puede recuperar"
+    },
+    "status": {
+      "confirmation": [
+        "¿Desea activar esta actividad?",
+        "¿Desea desactivar esta actividad?"
+      ],
+      "description": "No podrá usar esta actividad en transacciones ni en el inventario",
+      "success": {
+        "activate": "Actividad activada correctamente",
+        "deactivate": "Actividad desactivada correctamente"
+      }
+    }
+  },
+  "form": {
+    "name": {
+      "label": "Nombre de la actividad",
+      "placeholder": "Nombre de la actividad",
+      "validation": {
+        "required": "El nombre de la actividad es obligatorio"
+      }
+    },
+    "process": {
+      "label": "Proceso de la actividad",
+      "validation": {
+        "required": "El proceso de la actividad es obligatorio"
+      }
+    },
+    "protocol": {
+      "label": "Protocolo",
+      "placeholder": "Seleccione protocolo"
+    },
+    "is_final_distribution": {
+      "label": "Distribución final"
+    }
+  }
+}

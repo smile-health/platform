@@ -1,0 +1,93 @@
+{
+  "title": {
+    "page": "Shughuli za mtumiaji",
+    "tab": {
+      "overview": "Muhtasari",
+      "entity": "Kwa kila taasisi"
+    },
+    "type": {
+      "active": "Inatumika",
+      "inactive": "Haitumiki"
+    }
+  },
+  "export": "Hamisha kama {{type}}",
+  "empty": "Hakuna data ya kuonyesha",
+  "percentage": "{b}: {d}% (taasisi {c} kati ya {{total}})",
+  "form": {
+    "period": {
+      "label": "Kipindi",
+      "placeholder": "Chagua kipindi cha mwezi na mwaka"
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "name": {
+        "label": "Bidhaa",
+        "placeholder": "Chagua bidhaa"
+      }
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "show_customer_activity": {
+      "label": "Onyesha shughuli za mpokeaji"
+    },
+    "customer_tag": {
+      "label": "Lebo ya mpokeaji",
+      "placeholder": "Chagua lebo ya mpokeaji"
+    }
+  },
+  "information": {
+    "title": "Ripoti ya shughuli za watumiaji",
+    "description": "Ripoti ya shughuli za watumiaji inaeleza kiwango cha shughuli za taasisi kwa bidhaa fulani. Kiwango hicho hupimwa kwa miamala ya utoaji iliyofanywa na taasisi katika mwezi husika.",
+    "item": {
+      "chart": {
+        "title": "Data ya chati duara",
+        "description": "Shughuli hupimwa kwa miamala ya utoaji inayohusu bidhaa iliyochaguliwa kwenye kichujio. Taasisi ikifanya angalau muamala mmoja wa utoaji katika mwezi huo, inahesabiwa kuwa taasisi yenye shughuli. Sehemu ya kijani kwenye chati inaonyesha taasisi zenye shughuli, na sehemu nyekundu inaonyesha zisizo na shughuli."
+      },
+      "table": {
+        "title": "Jedwali la data",
+        "description": [
+          "Kila safu mlalo inaonyesha taasisi yenye bidhaa iliyochaguliwa kwenye kichujio.",
+          "Kila safu wima ya mwezi inaonyesha tarehe za mwezi huo, na thamani inayoonyeshwa ni idadi ya miamala ya utoaji ya siku hiyo.",
+          "Jumla ya siku zenye shughuli ni idadi ya siku zenye angalau muamala mmoja wa utoaji.",
+          "Jumla ya siku zisizo na shughuli ni idadi ya siku zisizo na miamala ya utoaji.",
+          "Jumla ya marudio ni idadi yote ya miamala ya utoaji katika mwezi huo.",
+          "Wastani wa marudio ni jumla ya marudio ikigawanywa kwa idadi ya siku zenye shughuli, na unaonyesha miamala ilifanyika mara ngapi kwa wastani katika kila siku yenye shughuli."
+        ]
+      }
+    }
+  },
+  "column": {
+    "entity": "Taasisi",
+    "customer": "Taasisi ya mpokeaji",
+    "active": "Jumla ya siku za matumizi",
+    "inactive": "Jumla ya siku bila matumizi",
+    "frequency": {
+      "total": "Jumla ya marudio",
+      "average": "Wastani wa marudio"
+    }
+  },
+  "yes": "Ndiyo",
+  "no": "Hapana",
+  "community_health_post": "Kituo cha afya ya jamii (Posyandu)"
+}

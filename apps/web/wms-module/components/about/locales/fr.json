@@ -1,0 +1,65 @@
+{
+  "list": {
+    "list": "À propos"
+  },
+  "title": {
+    "list": "Infos",
+    "edit": "Modifier les informations de l’entité"
+  },
+  "info": {
+    "title": "Ce formulaire sert uniquement à modifier les données complémentaires des entités productrices de déchets",
+    "body": "Pour modifier les données du compte, veuillez ouvrir le menu « Voir le profil » depuis la page d’accueil de SMILE"
+  },
+  "button": {
+    "edit": "Modifier"
+  },
+  "detail": {
+    "registration_code": "Code d’enregistrement WMS",
+    "satu_sehat_code": "Code SATUSEHAT",
+    "entity_name": "Nom de l’entité",
+    "entity_tag": "Étiquette d’entité",
+    "head_name": "Nom du directeur",
+    "gender": "Sexe",
+    "email": "Adresse e-mail",
+    "phone": "Téléphone",
+    "province": "Province",
+    "city": "District/Ville",
+    "address": "Adresse",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "nib": "NIB",
+    "last_updated": "Dernière mise à jour",
+    "total_bad_room": "Nombre de lits",
+    "percentage_bad_room": "Taux d’occupation des lits (%)"
+  },
+  "form": {
+    "nib": {
+      "label": "NIB",
+      "placeholder": "Saisir le NIB"
+    },
+    "head_name": {
+      "label": "Nom du directeur",
+      "placeholder": "Saisir le nom du directeur"
+    },
+    "gender": {
+      "label": "Sexe",
+      "placeholder": "Saisir le sexe"
+    },
+    "email": {
+      "label": "Adresse e-mail",
+      "placeholder": "Saisir l’adresse e-mail"
+    },
+    "phone": {
+      "label": "Téléphone",
+      "placeholder": "Saisir le téléphone"
+    },
+    "total_bad_room": {
+      "label": "Nombre de lits",
+      "placeholder": "Saisir le nombre de lits"
+    },
+    "percentage_bad_room": {
+      "label": "Taux d’occupation des lits (%)",
+      "placeholder": "Saisir le taux d’occupation des lits"
+    }
+  }
+}

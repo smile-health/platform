@@ -1,0 +1,75 @@
+{
+  "title": "Panel de descarte",
+  "description": "El panel de descarte es un informe que muestra las transacciones de descarte clasificadas por motivo. El valor mostrado es la cantidad/número de dosis acumulado de cada motivo en un período determinado.",
+  "information": [
+    "<b>Motivo:</b> motivo del descarte. No es necesario seleccionarlo si desea ver todos los motivos."
+  ],
+  "tabs": {
+    "all": "General",
+    "entity": "Entidad",
+    "location": "Región",
+    "material": "Insumo"
+  },
+  "form": {
+    "period": {
+      "label": "Período"
+    },
+    "range": {
+      "label": "Rango de fechas"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "type": {
+        "label": "Tipo de insumo",
+        "placeholder": "Seleccione tipo de insumo"
+      },
+      "level": {
+        "label": "Nivel KFA de insumo",
+        "placeholder": "Seleccione nivel KFA de insumo"
+      },
+      "name": {
+        "label": "Insumo",
+        "placeholder": "Seleccione insumo"
+      }
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "reason": {
+      "label": "Motivo",
+      "placeholder": "Seleccione motivo"
+    }
+  },
+  "columns": {
+    "type": "Tipo",
+    "entity": "Entidad",
+    "location": "Ubicación",
+    "no": "N.º",
+    "material": "Insumo"
+  },
+  "data": {
+    "dayly": "Diario",
+    "montly": "Mensual",
+    "material_level": {
+      "active_subtance": "Plantilla de producto"
+    }
+  },
+  "from_to": "Desde {{from}} hasta {{to}}",
+  "last_updated_at": "Última actualización"
+}

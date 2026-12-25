@@ -1,0 +1,76 @@
+{
+  "title": "Liste des commandes",
+  "tab": {
+    "all": "Tous",
+    "vendor": "Fournisseur",
+    "customer": "Destinataire"
+  },
+  "create": {
+    "title": "Créer",
+    "order": "Commande",
+    "distribution": "Distribution",
+    "return": "Retour",
+    "central": "Distribution centrale",
+    "relocation": "Redéploiement"
+  },
+  "form": {
+    "activity": {
+      "label": "Activité",
+      "placeholder": "Sélectionner une activité"
+    },
+    "date_range": {
+      "label": "Plage de dates"
+    },
+    "order_number": {
+      "label": "Numéro de commande",
+      "placeholder": "Saisir le numéro de commande"
+    },
+    "status": {
+      "label": "Statut",
+      "placeholder": "Sélectionner un statut"
+    },
+    "delivery": {
+      "label": "Type de livraison",
+      "placeholder": "Sélectionner un type de livraison"
+    },
+    "type": {
+      "label": "Type de commande",
+      "placeholder": "Sélectionner un type de commande"
+    },
+    "integration_type": {
+      "label": "Type d’intégration",
+      "placeholder": "Sélectionner un type d’intégration"
+    },
+    "entity_tag": {
+      "label": "Étiquette d’entité",
+      "placeholder": "Sélectionner une étiquette d’entité"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "district": {
+      "label": "District/Ville",
+      "placeholder": "Sélectionner un district/une ville"
+    },
+    "primary": {
+      "vendor": {
+        "label": "Fournisseur principal",
+        "placeholder": "Sélectionner un fournisseur principal"
+      },
+      "health_care": {
+        "label": "Centre de santé (Puskesmas)",
+        "placeholder": "Sélectionner un centre de santé (Puskesmas)"
+      }
+    }
+  },
+  "column": {
+    "order_number": "Numéro de commande",
+    "activity": "Activité",
+    "vendor": "Fournisseur",
+    "created": "Créé par",
+    "customer": "Destinataire",
+    "device": "Type d’appareil",
+    "action": "Action"
+  }
+}

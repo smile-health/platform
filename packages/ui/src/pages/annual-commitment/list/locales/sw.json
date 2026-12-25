@@ -1,0 +1,43 @@
+{
+  "title": "Ahadi ya mwaka",
+  "table": {
+    "title": "Orodha ya ahadi za mwaka",
+    "column": {
+      "no": "Na.",
+      "contract_number": "Namba ya mkataba",
+      "year": "Mwaka",
+      "material": "Bidhaa",
+      "supplier": "Muuzaji",
+      "lastUpdatedAt": "Ilisasishwa mwisho tarehe",
+      "action": "Kitendo"
+    }
+  },
+  "button": {
+    "create": "Ongeza ahadi ya mwaka",
+    "import": "Ingiza data",
+    "export": "Hamisha data",
+    "downloadTemplate": "Pakua kiolezo"
+  },
+  "field": {
+    "contract_number": {
+      "label": "Namba ya mkataba",
+      "placeholder": "Chagua namba ya mkataba"
+    },
+    "year": {
+      "label": "Mwaka",
+      "placeholder": "Andika ili kutafuta"
+    },
+    "materialName": {
+      "label": "Jina la bidhaa",
+      "placeholder": "Chagua jina la bidhaa"
+    },
+    "supplier": {
+      "label": "Muuzaji",
+      "placeholder": "Chagua muuzaji"
+    },
+    "provinceReceiver": {
+      "label": "Mkoa unaopokea",
+      "placeholder": "Chagua mkoa unaopokea"
+    }
+  }
+}

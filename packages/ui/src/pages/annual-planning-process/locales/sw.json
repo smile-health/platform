@@ -1,0 +1,246 @@
+{
+  "title": "Ukokotoaji wa mahitaji ya mwaka",
+  "meta": "SMILE | Ukokotoaji wa mahitaji ya mwaka",
+  "list": {
+    "title": "Orodha ya ukokotoaji wa mahitaji ya mwaka",
+    "create": "Unda ukokotoaji wa mahitaji",
+    "min_max": {
+      "status_activation": "Hali ya uwashaji wa kiwango cha chini na cha juu",
+      "status_min_max": "Hali ya Chini/Juu",
+      "activated": "Imewashwa",
+      "not_yet_activated": "Bado haijawashwa",
+      "district_min_max_activation": "Uwashaji wa kiwango cha chini na cha juu cha wilaya/jiji",
+      "item_selected": "{{value}} zimechaguliwa",
+      "activate_selected_item": "Washa zilizochaguliwa",
+      "already_activated": "Imewashwa",
+      "toast": {
+        "description": "Ungependa kuwasha kiwango cha chini na cha juu cha mkoa wa {{province}}?",
+        "success": "Kiwango cha chini na cha juu kimewashwa."
+      }
+    },
+    "min_max_level": {
+      "province": "Ngazi ya mkoa:",
+      "district": "Ngazi ya wilaya/jiji:"
+    },
+    "activate": "Washa",
+    "filter": {
+      "program_plan": {
+        "label": "Mpango wa programu",
+        "placeholder": "Chagua mpango wa programu"
+      },
+      "status": {
+        "placeholder": "Chagua hali"
+      }
+    },
+    "column": {
+      "program_plan": "Mpango wa programu",
+      "city_district": "Wilaya/Jiji",
+      "approval_status": "Hali ya uidhinishaji",
+      "min_max_status": "Hali ya Chini/Juu"
+    },
+    "action": {
+      "review_entry": "Kagua data",
+      "continue_calculation": "Endelea na ukokotoaji",
+      "correct_data": "Rekebisha data"
+    },
+    "empty": {
+      "title": "Hakuna kichujio kilichochaguliwa",
+      "description": "Hakuna data kwa sasa. Tafadhali tumia kichujio ili kuona matokeo."
+    },
+    "status": {
+      "approved": "Imeidhinishwa",
+      "desk": "Inakaguliwa",
+      "draft": "Rasimu",
+      "revision": "Inasahihishwa"
+    }
+  },
+  "detail": {
+    "title": "Maelezo ya ukokotoaji wa mahitaji ya mwaka",
+    "meta": "SMILE | Maelezo ya ukokotoaji wa mahitaji ya mwaka",
+    "section": {
+      "area_program_plan": "Eneo na mpango wa programu",
+      "population_adjustment": "Marekebisho ya idadi ya watu",
+      "define_ip": "Weka kielezo cha matumizi (IP) cha wilaya/jiji",
+      "result": "Matokeo ya ukokotoaji wa mahitaji"
+    },
+    "export": {
+      "toast": {
+        "success": "Data ya matokeo ya ukokotoaji wa mahitaji imehamishwa."
+      }
+    }
+  },
+  "table_title": {
+    "needs_calculation": "Jedwali la ukokotoaji wa mahitaji",
+    "material_list": "Orodha ya bidhaa",
+    "health_care_list": "Orodha ya vituo vya huduma za afya"
+  },
+  "status": {
+    "draft": "Rasimu",
+    "desk": "Inakaguliwa",
+    "revision": "Inasahihishwa",
+    "approved": "Imeidhinishwa"
+  },
+  "create": {
+    "title": "Unda ukokotoaji wa mahitaji ya mwaka",
+    "meta": "SMILE | Unda ukokotoaji wa mahitaji ya mwaka",
+    "step": "Hatua",
+    "stepper": {
+      "step_3": [
+        "Marekebisho ya idadi ya watu",
+        "Weka kielezo cha matumizi (IP) cha wilaya/jiji",
+        "Matokeo ya ukokotoaji wa mahitaji"
+      ],
+      "step_4": [
+        "Eneo na mpango wa programu",
+        "Marekebisho ya idadi ya watu",
+        "Weka kielezo cha matumizi (IP) cha wilaya/jiji",
+        "Matokeo ya ukokotoaji wa mahitaji"
+      ]
+    },
+    "form": {
+      "area_program_plan": {
+        "program_plan": {
+          "label": "Mpango wa programu",
+          "placeholder": "Chagua mpango wa programu"
+        }
+      },
+      "adjustment": "Marekebisho",
+      "column": [
+        "Jina la kituo cha afya (Puskesmas)",
+        "Marekebisho ya idadi ya watu",
+        "Ilisasishwa mwisho na",
+        "Asilimia",
+        "Idadi (Pusdatin)",
+        "Marekebisho ya idadi"
+      ],
+      "info_correction": "Makundi lengwa {{filled}} kati ya {{total}} yamehifadhiwa",
+      "info_data_column": {
+        "all_approved": "Zote zimeidhinishwa",
+        "approved": "Zilizoidhinishwa: {{value}}",
+        "revision": "Zinazosahihishwa: {{value}}",
+        "revised": "Makundi lengwa {{revised}} kati ya {{revision}} yamesahihishwa"
+      },
+      "button": {
+        "process": "Chakata",
+        "correction": "Ongeza marekebisho",
+        "update_correction": "Sasisha marekebisho",
+        "fix": "Sahihisha",
+        "update": "Sasisha"
+      },
+      "status": {
+        "placeholder": "Chagua hali"
+      },
+      "drawer_correction_data": {
+        "title": "Ongeza data ya marekebisho",
+        "preview_title": "Hakiki marekebisho ya idadi ya watu",
+        "health_care_list": "Orodha ya vituo vya afya (Puskesmas)",
+        "health_care_name": "Jina la kituo cha afya (Puskesmas)",
+        "column": [
+          "Kundi lengwa",
+          "Asilimia",
+          "Idadi (Pusdatin)",
+          "Marekebisho ya idadi"
+        ],
+        "qty_correction": {
+          "placeholder": "Weka idadi"
+        },
+        "button": {
+          "preview": "Hakiki",
+          "save_and_next": "Hifadhi na uendelee"
+        },
+        "revision": "Masahihisho"
+      },
+      "district_ip": {
+        "column": {
+          "material_name": "Jina la bidhaa",
+          "activity": "Shughuli",
+          "target_group": "Kundi lengwa",
+          "national_ip": "IP ya kitaifa",
+          "district_ip": "IP ya wilaya/jiji",
+          "data_status": "Hali ya data",
+          "latest_updated_by": "Ilisasishwa mwisho na"
+        },
+        "drawer": {
+          "title": "Badilisha kielezo cha matumizi (IP) cha wilaya/jiji",
+          "approve_all": "Idhinisha zote",
+          "revise_all": "Sahihisha zote",
+          "see_calculation_result": "Angalia matokeo ya ukokotoaji"
+        },
+        "validation": {
+          "district_ip": "Kielezo cha matumizi (IP) cha wilaya/jiji hakiwezi kuzidi SKU."
+        }
+      },
+      "calculation_result": {
+        "column": {
+          "health_care_name": "Jina la kituo cha afya (Puskesmas)",
+          "one_year": "Mwaka 1",
+          "one_month": "Mwezi 1",
+          "one_week": "Wiki 1",
+          "monthly_distribution": "Usambazaji wa kila mwezi",
+          "latest_updated_by": "Ilisasishwa mwisho na",
+          "month": "Mwezi",
+          "quantity": "Idadi",
+          "updated_by": "Imesasishwa na",
+          "needs": "Mahitaji ya {{material}} - {{activity}}",
+          "needs_empty": "mahitaji"
+        },
+        "dose": "dozi",
+        "dose_distribution": "{{dose}} (dozi) kwa mwezi",
+        "activity": {
+          "label": "Shughuli",
+          "placeholder": "Chagua shughuli"
+        },
+        "material": {
+          "label": "Bidhaa",
+          "placeholder": "Chagua bidhaa"
+        },
+        "health_care": {
+          "label": "Jina la kituo cha afya (Puskesmas)",
+          "placeholder": "Chagua kituo cha afya (Puskesmas)"
+        },
+        "drawer": {
+          "title": "Maelezo ya usambazaji wa kila mwezi"
+        },
+        "confirmation": {
+          "description": {
+            "submit": "Ungependa kukamilisha mchakato huu wa ukokotoaji?",
+            "review": {
+              "approved": "Ungependa kukamilisha mchakato huu wa ukaguzi na kuidhinisha data zote?",
+              "revised": "Ungependa kukamilisha mchakato huu wa ukaguzi na kuomba baadhi ya data zisahihishwe?"
+            },
+            "revision": "Ungependa kukamilisha mchakato huu wa masahihisho?"
+          }
+        },
+        "information": {
+          "title": "Ukokotoaji wa mahitaji"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Ukokotoaji wa mahitaji ya mwaka umeundwa.",
+        "update": "Ukokotoaji wa mahitaji ya mwaka umesasishwa.",
+        "create_population": "Marekebisho ya idadi ya watu yameundwa.",
+        "update_population": "Marekebisho ya idadi ya watu yamesasishwa.",
+        "create_district_ip": "Kielezo cha matumizi (IP) cha wilaya/jiji kimeundwa.",
+        "update_district_ip": "Kielezo cha matumizi (IP) cha wilaya/jiji kimesasishwa.",
+        "update_status": "Hali ya ukokotoaji wa mahitaji ya mwaka imesasishwa."
+      }
+    }
+  },
+  "review": {
+    "title": "Ukaguzi wa ukokotoaji wa mahitaji ya mwaka",
+    "meta": "SMILE | Ukaguzi wa ukokotoaji wa mahitaji ya mwaka"
+  },
+  "revision": {
+    "title": "Marekebisho ya data ya ukokotoaji wa mahitaji",
+    "meta": "SMILE | Marekebisho ya data ya ukokotoaji wa mahitaji"
+  },
+  "information": {
+    "description": {
+      "column": "<h6 class=\"ui-text-base ui-font-bold\">Maelezo ya safu wima</h6><ul class=\"ui-list-disc ui-ml-4\"><li><b>Mwaka 1:</b><div>Inaonyesha jumla ya mahitaji ya bidhaa kwa mwaka mmoja, inayokokotolewa kwa kujumlisha mahitaji ya idadi ya watu wa makundi lengwa yote.</div></li><li><b>Mwezi 1:</b><div>Inaonyesha wastani wa mahitaji ya bidhaa kwa mwezi. Thamani hii ni ya taarifa tu na haipaswi kutumika kama msingi wa kukokotoa kinyume ili kupata mahitaji ya mwaka.</div></li><li><b>Wiki 1:</b><div>Inaonyesha wastani wa mahitaji ya bidhaa kwa wiki. Thamani hii ni ya taarifa tu na haipaswi kutumika kama msingi wa kukokotoa kinyume ili kupata mahitaji ya mwaka.</div></li><li><b>Kiwango cha chini:</b><div>Inaonyesha kiwango cha chini cha akiba ambacho lazima kipatikane katika kila ngazi ya taasisi, kulingana na sera za usimamizi wa logistiki, ili kuzuia akiba kuisha.</div></li><li><b>Kiwango cha juu:</b><div>Inaonyesha kiwango cha juu cha akiba ambacho lazima kipatikane katika kila ngazi ya taasisi, kulingana na sera za usimamizi wa logistiki.</div></li><li><b>Usambazaji wa kila mwezi:</b><div>Inaonyesha mchanganuo wa mahitaji ya bidhaa kwa kila mwezi. Taarifa za kina zinapatikana kwa kubofya kitufe cha “Maelezo”.</div></li></ul>",
+      "formula": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">Kanuni ya mahitaji ya mwaka kwa kila aina ya bidhaa</h6><ol style=\"list-style: decimal\" class=\"ui-ml-4\"><li class=\"ui-font-bold\"><b>Chanjo</b><ol style=\"list-style: lower-alpha\" class=\"ui-font-normal ui-ml-4\"><li>Mahitaji ya vichupa<div>Idadi ya vichupa vinavyohitajika hukokotolewa kwa kanuni ifuatayo: (Idadi ya watu × Lengo la ufikiaji × Idadi ya dozi) ÷ Kielezo cha matumizi ya chanjo</div></li><li>Mahitaji ya dozi<div>Idadi ya dozi zinazohitajika hukokotolewa hivi: Vichupa vinavyohitajika × dozi kwa kila kichupa</div></li></ol></div></li><li class=\"ui-font-bold\"><b>Kiyeyushi</b><div class=\"ui-font-normal\">Kiyeyushi kinachohitajika hukokotolewa hivi: Vichupa vya chanjo vinavyohitajika × uwiano × dozi kwa kila kichupa</div></li><li class=\"ui-font-bold\"><b>Seti ya kichupa cha chanjo (Kidondoshi)</b><div class=\"ui-font-normal\">Seti za vichupa vya chanjo zinazohitajika hukokotolewa hivi: Vichupa vya chanjo vinavyohitajika × uwiano</div></li><li class=\"ui-font-bold\"><b>Kifaa cha sindano</b><div class=\"ui-font-normal\">Vifaa vya sindano vinavyohitajika hukokotolewa hivi: Vichupa vya chanjo vinavyohitajika × uwiano × kielezo cha matumizi</div></li><li class=\"ui-font-bold\"><b>Boksi la usalama</b><div class=\"ui-font-normal\">Maboksi ya usalama yanayohitajika hukokotolewa hivi: Mabomba ya sindano yanayohitajika × uwiano</div></li></ol>",
+      "note": "<h6 class=\"ui-text-base ui-font-bold ui-mt-4\">Dokezo</h6><ul class=\"ui-list-disc ui-ml-4\"><li>Viwango vya chini na vya juu vinahusu tu bidhaa za programu ndogo zinazotumika mwaka mzima.</li></ul>"
+    }
+  }
+}

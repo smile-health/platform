@@ -1,0 +1,136 @@
+{
+  "meta": "Stock",
+  "title": "Voir le stock",
+  "filter": {
+    "label": {
+      "activity": "Activité",
+      "material_type": "Type d’article",
+      "material_hirearchy": "Modèle de produit",
+      "expired_date": "Date de péremption",
+      "entity": "Entité",
+      "entity_tag": "Étiquette d’entité",
+      "province": "Province",
+      "city": "District/Ville",
+      "primary_health_care": "Centre de santé (Puskesmas)",
+      "primary_vendor": "Fournisseur principal"
+    },
+    "placeholder": {
+      "activity": "Rechercher une activité",
+      "material_type": "Rechercher un type d’article",
+      "material": "Rechercher un nom d’article",
+      "expired_date": "jj/mm/aaaa - jj/mm/aaaa",
+      "entity": "Rechercher un nom d’entité",
+      "entity_tag": "Sélectionner une étiquette d’entité",
+      "province": "Sélectionner une province",
+      "city": "Sélectionner un district/une ville",
+      "primary_health_care": "Sélectionner un centre de santé (Puskesmas)",
+      "primary_vendor": "Sélectionner un fournisseur principal",
+      "batch": "Sélectionner un lot"
+    }
+  },
+  "table": {
+    "title": {
+      "trademark": "Variante de produit",
+      "activity": "Activité",
+      "budget_source": "Source de financement du lot {{name}}"
+    },
+    "column": {
+      "material": {
+        "material_hirearchy": "Modèle de produit",
+        "enitity_name": "Nom de l’entité",
+        "stock_on_hand": "Stock physique",
+        "allocated": "Alloué",
+        "available_stock": "Stock disponible",
+        "in_transit": "En transit",
+        "action": "Action",
+        "updated_at": "Mis à jour le",
+        "vial": [
+          "{{value}} (flacons entamés)",
+          "{{value}} (flacons non entamés)",
+          "{{value}} (flacons entamés)",
+          "{{value}} (flacons non entamés)"
+        ],
+        "open_vial": "Flacon entamé",
+        "close_vial": "Flacon non entamé"
+      },
+      "activity": {
+        "name": "Activité"
+      },
+      "batch": {
+        "info": "Infos lot",
+        "stock_info": "Infos stock",
+        "budget_info": "Infos financement",
+        "production_date": "Date de production : {{value}}",
+        "expired_date": "Date de péremption : {{value}}",
+        "manufacturer": "Fabricant : {{value}}",
+        "stock": {
+          "on_hand": "Stock physique : {{value}}",
+          "allocated": "Alloué : {{value}}",
+          "available": "Stock disponible : {{value}}",
+          "in_transit": "En transit : {{value}}"
+        }
+      },
+      "budget_source": {
+        "name": "Source de financement : {{value}}",
+        "price": "Prix ({{currency}}) : {{value}}",
+        "total_price": "Prix total ({{currency}}) : {{value}}"
+      }
+    },
+    "action": {
+      "trademark": "Voir la variante de produit",
+      "batch": "Voir le lot",
+      "activity": "Voir l’activité",
+      "budget_source": "Voir la source de financement",
+      "detail": "Détails"
+    }
+  },
+  "popup_batch": {
+    "title": "Détails du lot",
+    "hierarchy": [
+      "Article - Modèle de produit : {{material}}",
+      "Lot de la variante de produit - {{batch}}"
+    ],
+    "non_hierarchy": "Activité {{activity}} et article {{material}}"
+  },
+  "detail": {
+    "title": "Détails du stock",
+    "entity": {
+      "title": "Entité",
+      "name": "Nom de l’entité",
+      "address": "Adresse",
+      "updated_at": "Mis à jour le"
+    },
+    "material": {
+      "name": [
+        "Nom de l’article (modèle de produit)",
+        "Nom de l’article"
+      ],
+      "stock": {
+        "on_hand": "Stock physique",
+        "allocated": "Alloué",
+        "available": "Stock disponible",
+        "in_transit": "En transit"
+      }
+    },
+    "title_table": [
+      "Variante de produit",
+      "Activité"
+    ],
+    "drawer": {
+      "title": [
+        "Liste des activités",
+        "Liste des lots"
+      ],
+      "description": {
+        "hiearchy": [
+          "Modèle de produit",
+          "Variante de produit"
+        ],
+        "non_hiearchy": [
+          "Activité",
+          "Article"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "list": {
+    "list": "Hati ya makabidhiano (BAST)",
+    "filter": {
+      "handover_document": {
+        "search": {
+          "label": "Tafuta",
+          "placeholder": "Tafuta hati ya makabidhiano (BAST)"
+        }
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "no_handover_document": "Namba ya hati ya makabidhiano (BAST)",
+      "entity_name": "Jina la taasisi",
+      "created_by": "Imeundwa na",
+      "handover_document": "Hati ya makabidhiano (BAST)",
+      "description": "Ufafanuzi",
+      "status": "Hali",
+      "created_at": "Tarehe ya kuwasilishwa",
+      "material_name": "Jina la bidhaa",
+      "qty": "Idadi",
+      "material_id": "ID ya bidhaa",
+      "action": "Kitendo"
+    },
+    "action": {
+      "approve": "Idhinisha",
+      "reject": "Kataa",
+      "description": "Una uhakika unataka kuidhinisha hati hii ya makabidhiano {{bast}}?"
+    }
+  },
+  "title": {
+    "handover_document": "Hati ya makabidhiano (BAST)",
+    "handover_document_list": "Orodha ya hati za makabidhiano (BAST)",
+    "handover_document_detail": "Maelezo ya hati ya makabidhiano (BAST)",
+    "handover_document_approval": "Uidhinishaji wa hati ya makabidhiano (BAST)"
+  },
+  "bast_status": {
+    "PENDING": "Inasubiri idhini",
+    "APPROVED": "Imeidhinishwa",
+    "REJECTED": "Imekataliwa"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "list": {
+    "list": "Chapisha lebo",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta chanzo cha taka / sifa ya taka"
+      },
+      "activity": {
+        "label": "Shughuli",
+        "placeholder": "Chagua shughuli"
+      },
+      "hierarchical": {
+        "label": "Yenye ngazi"
+      },
+      "source_type": {
+        "label": "Aina ya chanzo",
+        "placeholder": "Chagua aina ya chanzo"
+      },
+      "material_type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "material_level": {
+        "label": "Ngazi ya bidhaa",
+        "placeholder": "Chagua ngazi ya bidhaa",
+        "radio": {
+          "all": "Zote",
+          "active_substance": "Kiolezo cha bidhaa",
+          "trademark": "Aina mahususi ya bidhaa",
+          "non_hierarchy": "Bila ngazi"
+        }
+      },
+      "program": {
+        "label": "Programu",
+        "placeholder": "Chagua programu"
+      },
+      "without_program": "Hakuna programu",
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "select": "Chagua",
+      "source_type": "Aina ya chanzo",
+      "waste_source_group": "Kundi la chanzo cha taka",
+      "waste_source": "Chanzo cha taka",
+      "waste_classification": "Uainishaji wa taka",
+      "waste_characteristic": "Sifa ya taka",
+      "total_label": "Jumla ya lebo",
+      "updated_at": "Imesasishwa tarehe",
+      "updated_by": "Imesasishwa na",
+      "print": "Chapisha",
+      "action": "Kitendo"
+    },
+    "options": {
+      "tag": "Chagua lebo",
+      "type": "Chagua aina"
+    },
+    "action": {
+      "activate": {
+        "title": "Washa"
+      },
+      "deactivate": {
+        "title": "Zima"
+      }
+    },
+    "button": {
+      "add": "Ongeza uchapishaji wa lebo"
+    }
+  },
+  "title": {
+    "master_waste": "Chapisha lebo",
+    "list": "Orodha ya uchapishaji wa lebo",
+    "create": "Unda uchapishaji wa lebo",
+    "edit": "Hariri uchapishaji wa lebo"
+  },
+  "detail": {
+    "title": "Maelezo ya sifa ya taka",
+    "waste_code": "Msimbo wa taka",
+    "waste_characteristic": "Sifa ya taka",
+    "waste_bag_color": "Rangi ya mfuko wa taka",
+    "use_cold_storage": "Tumia hifadhi baridi",
+    "cold_storage_max_processing": "Muda wa juu katika hifadhi baridi",
+    "temporary_storage_min_processing": "Muda wa chini katika hifadhi ya muda",
+    "temporary_storage_max_processing": "Muda wa juu katika hifadhi ya muda",
+    "internal_treatment": "Uchakataji wa ndani",
+    "third_party_treatment": "Uchakataji wa mtoa huduma wa nje",
+    "vehicle_type": "Aina ya gari",
+    "storage_rule": "Kanuni ya uhifadhi",
+    "created_at": "Imeundwa tarehe",
+    "created_by": "Imeundwa na",
+    "updated_at": "Imesasishwa tarehe",
+    "updated_by": "Imesasishwa na"
+  },
+  "action": {
+    "activate": {
+      "button": "Washa",
+      "confirmation": "Ungependa kuwasha bidhaa hii?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "confirmation": "Ungependa kuzima bidhaa hii?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Kiolezo cha bidhaa",
+    "trademark": "Aina mahususi ya bidhaa",
+    "non_hierarchy": "Bila ngazi",
+    "print": "Chapisha lebo",
+    "explain_waste_classification": "Ufafanuzi wa uainishaji wa taka"
+  },
+  "form": {
+    "source_type": {
+      "label": "Aina ya chanzo",
+      "placeholder": "Chagua aina ya chanzo",
+      "validation": {
+        "required": "Tafadhali chagua aina ya chanzo"
+      }
+    },
+    "waste_source": {
+      "label": "Chanzo cha taka",
+      "placeholder": "Chagua chanzo cha taka",
+      "validation": {
+        "required": "Tafadhali chagua chanzo cha taka"
+      }
+    },
+    "waste_type": {
+      "label": "Aina ya taka",
+      "placeholder": "Chagua aina ya taka",
+      "validation": {
+        "required": "Tafadhali chagua aina ya taka"
+      }
+    },
+    "waste_group": {
+      "label": "Kundi la taka",
+      "placeholder": "Chagua kundi la taka",
+      "validation": {
+        "required": "Tafadhali chagua kundi la taka"
+      }
+    },
+    "waste_characteristic": {
+      "label": "Sifa ya taka",
+      "placeholder": "Chagua sifa",
+      "validation": {
+        "required": "Tafadhali chagua sifa ya taka"
+      }
+    },
+    "total_number": {
+      "label": "Jumla ya nakala zinazochapishwa",
+      "placeholder": "Weka jumla ya nakala zinazochapishwa",
+      "validation": {
+        "required": "Tafadhali weka jumla ya nakala"
+      }
+    }
+  },
+  "scroll_list": {
+    "title": "Bidhaa",
+    "description": "Tafadhali chagua taasisi na aina ya muamala kwanza",
+    "column": {
+      "material_name": "Jina la bidhaa",
+      "available_stock": "Akiba inayopatikana",
+      "current_stock": "Akiba ya sasa"
+    }
+  },
+  "modal": {
+    "confirmation": "Uthibitisho",
+    "description": "Karatasi itachapishwa, tafadhali ibandike mahali panapoonekana kwa urahisi",
+    "copies": "Idadi ya nakala"
+  },
+  "message": {
+    "max_characteristics": "Unaweza kuchapisha sifa za taka zisizozidi {{max}} kwa wakati mmoja."
+  }
+}

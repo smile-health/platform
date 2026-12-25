@@ -1,0 +1,368 @@
+{
+  "title": "Muamala wa {{type}}",
+  "transaction_form": "Fomu ya muamala",
+  "transaction_detail": "Maelezo ya muamala",
+  "select_activity": "Chagua shughuli",
+  "placeholder_select_activity": "Chagua shughuli",
+  "caption_activity": "Shughuli zinazoonyeshwa ni zile tu ambazo bado zinatumika kwenye taasisi hii",
+  "entity_name": "Jina la taasisi",
+  "select_entity": "Chagua jina la taasisi",
+  "transaction_type": "Aina ya muamala",
+  "select_transaction_type": "Chagua aina ya muamala",
+  "transaction_table": "Jedwali la miamala",
+  "send": "Tuma",
+  "reset": "Weka upya",
+  "search_material": "Tafuta bidhaa",
+  "caption_choose_material": "Bofya kisanduku tiki ili kuchagua bidhaa. Bidhaa zilizochaguliwa zitaonekana kwenye jedwali la miamala hapa chini",
+  "table": {
+    "column": {
+      "material_name": "Jina la bidhaa",
+      "activity": "Shughuli",
+      "stock_on_hand": "Akiba iliyopo",
+      "available_stock": "Akiba inayopatikana",
+      "quantity": "Idadi",
+      "action": "Kitendo",
+      "stock_on_acitvity": "Akiba katika {{activity_name}}",
+      "total_available_stock": "Jumla ya akiba inayopatikana",
+      "selection": "Uteuzi"
+    },
+    "placeholder": {
+      "reason": "Chagua sababu",
+      "material_status": "Chagua hali ya bidhaa",
+      "add_material": "Ongeza bidhaa"
+    }
+  },
+  "transaction_remove_stock": {
+    "title": "Muamala wa kupunguza akiba",
+    "batch_list": "Orodha ya bechi",
+    "material_detail": "Maelezo ya bidhaa",
+    "input_table": {
+      "column": {
+        "activity": "Shughuli",
+        "material": "Bidhaa",
+        "material_info": "Taarifa za bidhaa",
+        "stock_info": "Taarifa za akiba",
+        "stock_on_hand": "Akiba iliyopo",
+        "available_stock": "Akiba inayopatikana",
+        "quantity": "Idadi",
+        "reason": "Sababu",
+        "action": "Kitendo",
+        "batch": "Bechi",
+        "other": "Nyingine",
+        "placeholder": {
+          "reason": "Chagua sababu",
+          "other": "Weka nyingine"
+        },
+        "validation": {
+          "min_qty": "Tafadhali jaza angalau idadi 1",
+          "max_input_qty": "Huwezi kuweka idadi inayozidi akiba inayopatikana",
+          "quantity_must_multiply": "Idadi lazima iwe kigawe cha {{number}}"
+        },
+        "toast": {
+          "success": {
+            "create": "Muamala wa kupunguza akiba umehifadhiwa."
+          }
+        },
+        "reset": "Weka upya",
+        "budget_source": "Chanzo cha bajeti",
+        "restricted_budget_source": "Chanzo cha bajeti kilichozuiliwa"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{batchOrDetail}} kutoka {{source}}",
+        "batch_code": "Namba ya bechi",
+        "batch_info": "Taarifa za bechi",
+        "stock_info": "Taarifa za akiba",
+        "production_date": "Tarehe ya kutengenezwa",
+        "manufacturer": "Mtengenezaji",
+        "expired_date": "Mwisho wa matumizi",
+        "allocated": "Imetengwa",
+        "material_status": "Hali ya bidhaa",
+        "placeholder": {
+          "status": "Chagua hali",
+          "qty": "Weka idadi"
+        }
+      }
+    }
+  },
+  "transaction_return_from_facility": {
+    "title_table": "Urejeshaji kutoka usambazaji wa mwisho",
+    "batch_list": "Orodha ya bechi",
+    "material_detail": "Maelezo ya bidhaa",
+    "take_stock_from_ohter_activities": "Chukua akiba kutoka shughuli nyingine",
+    "taken_from": "Imechukuliwa kutoka",
+    "transaction_date": "Tarehe ya muamala",
+    "taken_from_activity": "Imechukuliwa kutoka shughuli",
+    "description_select_transaction": "Chagua kichujio ili kuonyesha miamala unayotaka kurejesha",
+    "description_consumption_table": "Bofya safu mlalo ya jedwali ili kuchagua miamala unayotaka kurejesha",
+    "patient_part": {
+      "patient_id": "ID ya mgonjwa",
+      "vaccination_sequence": "Mfuatano wa chanjo",
+      "identity_type": "Aina ya kitambulisho",
+      "phone_number": "Namba ya simu",
+      "nik": "NIK",
+      "passport": "Pasipoti",
+      "vaccination_info": "Taarifa za chanjo",
+      "type": "Aina",
+      "method": "Njia"
+    },
+    "input_table": {
+      "column": {
+        "activity": "Shughuli",
+        "material": "Bidhaa",
+        "material_info": "Taarifa za bidhaa",
+        "stock_info": "Taarifa za akiba",
+        "stock_on_hand": "Akiba iliyopo",
+        "available_stock": "Akiba inayopatikana",
+        "quantity": "Idadi",
+        "quantity_info": "Taarifa za idadi",
+        "max_return_qty": "Idadi ya juu ya urejeshaji",
+        "max_consumption_qty": "Idadi ya juu ya usambazaji wa mwisho",
+        "returned_amount": "Idadi iliyorejeshwa",
+        "discarded_amount": "Idadi iliyotupwa",
+        "discard_reason": "Sababu ya utupaji",
+        "number_or_returns_in_stock": "Idadi iliyorejeshwa kwenye akiba",
+        "reason": "Sababu",
+        "action": "Kitendo",
+        "batch": "Bechi",
+        "patient_info": "Taarifa za mgonjwa",
+        "stock_from_activity": "Akiba kutoka shughuli",
+        "other": "Nyingine",
+        "open_vial": "Kichupa kilichofunguliwa",
+        "close_vial": "Kichupa kisichofunguliwa",
+        "placeholder": {
+          "reason": "Chagua sababu ya utupaji",
+          "other": "Weka nyingine"
+        },
+        "validation": {
+          "max_input_qty": "Thamani ya {{input}} haiwezi kuzidi {{target}}",
+          "quantity_must_multiply": "Thamani ya {{target}} lazima igawanyike kwa {{number}}",
+          "error_actual_date": "Tarehe halisi haiwezi kuwa kabla ya leo",
+          "minimum_1": "Idadi lazima iwe zaidi ya 0.",
+          "cannot_more_than": "Idadi haiwezi kuzidi {{max}}",
+          "must_less_than": "Idadi lazima iwe chini ya {{max}}",
+          "must_equal_open_vial": "Idadi ya vichupa vilivyofunguliwa vinavyotupwa lazima iwe sawa na idadi ya vichupa vilivyofunguliwa vilivyorejeshwa"
+        },
+        "toast": {
+          "success": {
+            "create": "Muamala wa urejeshaji umehifadhiwa."
+          }
+        },
+        "reset": "Weka upya"
+      },
+      "detail_column": {
+        "batch_detail_from": "{{batchOrDetail}} kutoka {{source}}",
+        "batch_code": "Namba ya bechi",
+        "batch_info": "Taarifa za bechi",
+        "max_return": "Idadi ya juu ya kurejesha",
+        "return_amount": "Idadi ya urejeshaji",
+        "close_vial": "Kichupa kisichofunguliwa",
+        "open_vial": "Kichupa kilichofunguliwa",
+        "is_anything_discarded": "Je, kuna kilichotupwa?",
+        "qty_discarded": "Idadi iliyotupwa",
+        "close_vial_discarded": "Vichupa visivyofunguliwa vilivyotupwa",
+        "discard_reason": "Sababu ya utupaji",
+        "number_of_returns_in_stock": "Idadi iliyorejeshwa kwenye akiba",
+        "production_date": "Tarehe ya kutengenezwa",
+        "manufacturer": "Mtengenezaji",
+        "expired_date": "Mwisho wa matumizi",
+        "allocated": "Imetengwa",
+        "material_status": "Hali ya bidhaa",
+        "placeholder": {
+          "status": "Chagua hali",
+          "qty": "Weka idadi"
+        }
+      }
+    }
+  },
+  "transaction_discard": {
+    "detail": {
+      "title": "Bechi kutoka shughuli {{activity}} na {{material}}"
+    },
+    "form": {
+      "validation": {
+        "qty": {
+          "unit": "Idadi lazima iwe kigawe cha {{amount}}.",
+          "amount": "Idadi lazima iwe zaidi ya 0.",
+          "max": "Idadi haiwezi kuzidi kiwango cha juu cha urejeshaji."
+        },
+        "open_vial": "Idadi ya vichupa vilivyofunguliwa lazima iwe sawa na idadi ya vichupa vilivyofunguliwa kwenye akiba",
+        "close_vial": "Idadi ya vichupa visivyofunguliwa lazima igawanyike kwa {{value}}",
+        "qty_cannot_more_than": "Idadi haiwezi kuzidi {{value}}",
+        "close_vial_cannot_more_than": "Idadi ya vichupa visivyofunguliwa haiwezi kuzidi {{value}}"
+      },
+      "table": {
+        "title": {
+          "detail": "Orodha ya maelezo",
+          "batch": "Orodha ya bechi"
+        },
+        "column": {
+          "material": "Taarifa za bidhaa",
+          "batch": "Taarifa za bechi",
+          "stock": "Taarifa za akiba",
+          "activity": "Shughuli",
+          "quantity": "Idadi",
+          "material_status": "Hali ya bidhaa",
+          "reason": "Sababu",
+          "action": "Kitendo",
+          "open_vial": "Kichupa kilichofunguliwa",
+          "close_vial": "Kichupa kisichofunguliwa",
+          "open_close_vial": "{{open}} (vichupa vilivyofunguliwa) {{close}} (vichupa visivyofunguliwa)"
+        },
+        "description": {
+          "stock": {
+            "on_hand": [
+              "Akiba iliyopo: {{value}}",
+              "Akiba iliyopo"
+            ],
+            "available": [
+              "Akiba inayopatikana: {{value}}",
+              "Akiba inayopatikana"
+            ],
+            "allocated": "Iliyotengwa: {{value}}"
+          },
+          "batch": {
+            "production_date": "Tarehe ya kutengenezwa: {{value}}",
+            "manufacturer": "Mtengenezaji: {{value}}",
+            "expired_date": "Mwisho wa matumizi: {{value}}",
+            "code": "Msimbo wa bechi: {{value}}",
+            "reason": "Sababu: {{value}}"
+          }
+        },
+        "placeholder": {
+          "qty": "Weka idadi",
+          "status": "Chagua hali",
+          "reason": "Chagua sababu"
+        }
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Muamala wa utupaji umehifadhiwa."
+      }
+    }
+  },
+  "transaction_type_list": {
+    "stock_count": "Hesabu ya akiba",
+    "last_mile": "Usambazaji wa mwisho",
+    "receive": "Upokeaji",
+    "discard": "Utupaji",
+    "return_of_health_facilities": "Urejeshaji kutoka usambazaji wa mwisho",
+    "open_vial_acceptance": "Upokeaji wa vichupa vilivyofunguliwa",
+    "add_stock": "Ongeza akiba",
+    "remove_stock": "Punguza akiba",
+    "cancellation_of_discard": "Kughairi utupaji",
+    "transfer_stock": "Uhamisho kati ya programu"
+  },
+  "cancel_transaction_discard": {
+    "description": "Chagua kichujio ili kuonyesha miamala unayotaka kughairi",
+    "table": {
+      "discard": {
+        "title": "Jedwali la miamala ya utupaji",
+        "description": "Bofya safu mlalo ya jedwali ili kuchagua miamala unayotaka kughairi",
+        "column": {
+          "transaction_date": "Tarehe ya muamala",
+          "activity": "Shughuli",
+          "reason": "Sababu",
+          "quantity": "Idadi",
+          "batch": "Taarifa za bechi",
+          "selection": "Uteuzi",
+          "taken": "Imechukuliwa kutoka: {{value}}",
+          "taken_activity": "Imechukuliwa kutoka shughuli",
+          "manufacture": "Mtengenezaji: {{value}}",
+          "expired_date": "Mwisho wa matumizi: {{value}}",
+          "quantity_accumulation": "Jumla ya idadi",
+          "action": "Kitendo",
+          "detail": "Maelezo",
+          "remove": "Ondoa"
+        }
+      },
+      "cancel": {
+        "title": "Jedwali la miamala ya kughairi utupaji"
+      },
+      "detail": {
+        "title": [
+          "Namba ya bechi",
+          "Mtengenezaji",
+          "Mwisho wa matumizi",
+          "Jumla ya idadi"
+        ]
+      }
+    },
+    "toast": {
+      "success": {
+        "create": "Muamala wa kughairi utupaji umehifadhiwa."
+      }
+    }
+  },
+  "label_back": "Rudi kwenye orodha",
+  "title_material_select": "Bidhaa katika {{entity_name}}",
+  "customer": "Mpokeaji",
+  "select_customer": "Chagua mpokeaji",
+  "actual_last_mile_date": "Tarehe halisi ya usambazaji wa mwisho",
+  "actual_return_date": "Tarehe halisi ya urejeshaji",
+  "remove_dialog": {
+    "question_one": "Ungependa kuondoa data hii?",
+    "question_two": "Taarifa zote ulizoweka kwenye bidhaa hii zitapotea."
+  },
+  "reset_dialog": {
+    "title": "Uthibitisho",
+    "description": "Ungependa kufuta data yote iliyojazwa?"
+  },
+  "alert_save_batch": "Hakuna bidhaa iliyochaguliwa. Tafadhali kagua bidhaa zilizoongezwa na ubonyeze kitufe cha kuhifadhi kwenye bechi ili kuhifadhi mabadiliko.",
+  "transaction_transfer_stock": {
+    "destination_program": {
+      "label": "Programu lengwa",
+      "placeholder": "Tafuta jina la programu"
+    },
+    "table_material": {
+      "caption_table_material": "Tafadhali chagua kwanza taasisi na programu lengwa",
+      "warning": "Ni bidhaa zinazopatikana katika programu zote mbili zilizochaguliwa tu zitakazoonekana kwenye orodha",
+      "material_name": "Jina la bidhaa",
+      "total_available_stock": "Jumla ya akiba inayopatikana",
+      "selection": "Uteuzi"
+    },
+    "validation": {
+      "quantity_must_multiply": "Idadi lazima iwe kigawe cha {{number}}",
+      "required_materials": "Bado hakuna bidhaa zilizoongezwa",
+      "max_qty": "Idadi haiwezi kuzidi akiba inayopatikana",
+      "min_qty": "Idadi lazima iwe kubwa kuliko 0"
+    },
+    "table": {
+      "material_info": "Taarifa za bidhaa",
+      "available_stock": "Akiba inayopatikana",
+      "quantity": "Idadi",
+      "destination_activity": "Shughuli lengwa",
+      "action": "Kitendo"
+    },
+    "table_batch": {
+      "batch_info": "Taarifa za {{type}}",
+      "activity": "Shughuli",
+      "total_available_stock": "Jumla ya akiba inayopatikana",
+      "budget_info": "Taarifa za bajeti",
+      "quantity": "Idadi",
+      "production_date": "Tarehe ya kutengenezwa",
+      "manufacturer": "Mtengenezaji",
+      "expired_date": "Mwisho wa matumizi",
+      "budget_source": "Chanzo cha bajeti",
+      "price": "Bei",
+      "total_price": "Jumla ya bei"
+    },
+    "caption_detail_batch": "Orodha ya {{type}}",
+    "enter_qty": "Weka idadi",
+    "stock_from_activity": "Akiba kutoka shughuli",
+    "batch_code": "Msimbo wa bechi",
+    "toast": {
+      "success": {
+        "create": "Muamala wa uhamisho kati ya programu umehifadhiwa."
+      }
+    },
+    "empty_material": "Orodha hii ni tupu kwa sasa. Hakuna bidhaa inayokidhi vigezo.",
+    "empty_program": "Orodha hii ni tupu kwa sasa. Tafadhali chagua taasisi.",
+    "empty_transaction_table": "Orodha hii ni tupu kwa sasa. Tafadhali chagua bidhaa.",
+    "empty_program_already_requested": "Orodha hii ni tupu kwa sasa. Tafadhali wasiliana na dawati la msaada ili kuomba data mpya.",
+    "no_data_found": "Hakuna data iliyopatikana",
+    "desc_acknowledge_one": "Tafadhali hakikisha kuwa programu lengwa imearifiwa kuhusu uhamisho huu",
+    "desc_acknowledge_two": "Programu zote lengwa tayari zina taarifa kuhusu uhamisho huu"
+  },
+  "save": "Hifadhi"
+}

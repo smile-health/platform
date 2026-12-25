@@ -1,0 +1,136 @@
+{
+  "title": {
+    "reconciliation": "Conciliación",
+    "tab": {
+      "list": "Lista",
+      "report": "Informe"
+    },
+    "list": "Lista de conciliaciones",
+    "report": {
+      "reconciliation_activity": "Informe de conciliación"
+    },
+    "create": {
+      "reconciliation": "Agregar conciliación"
+    },
+    "history": {
+      "reconciliation": "Ver historial"
+    }
+  },
+  "filter": {
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material": {
+      "label": "Insumo",
+      "placeholder": "Seleccione insumo"
+    },
+    "material_type": {
+      "label": "Tipo de insumo",
+      "placeholder": "Seleccione tipo de insumo"
+    },
+    "period": {
+      "label": "Período"
+    },
+    "created_date": {
+      "label": "Fecha de creación"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "city": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "primary_health_care": {
+      "label": "Centro de salud (Puskesmas)",
+      "placeholder": "Seleccione centro de salud"
+    },
+    "material_kfa_level": {
+      "label": "Nivel KFA de insumo",
+      "placeholder": "Seleccione nivel KFA de insumo"
+    },
+    "search": "Buscar",
+    "export": "Exportar"
+  },
+  "list": {
+    "table": {
+      "column": {
+        "no": "N.º",
+        "entity": "Entidad",
+        "entity_name": "Nombre de la entidad",
+        "material_info": "Información del insumo",
+        "activity": "Actividad",
+        "period": "Período",
+        "remaining_stock": "Existencias restantes",
+        "created_by": "Creado por",
+        "action": "Acción"
+      },
+      "view_history": "Ver historial",
+      "from": "Desde",
+      "to": "Hasta",
+      "real": "Real",
+      "at": "el",
+      "close": "Cerrar",
+      "description": "Descripción",
+      "reason_action": "Motivo y acción",
+      "reason": "Motivo",
+      "action": "Acción",
+      "add_reconciliation": "Agregar conciliación"
+    }
+  },
+  "create": {
+    "title_material_select": "Insumos en {{entity_name}}",
+    "caption_choose_material": "Haga clic en el botón de opción para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de conciliación de abajo",
+    "search_material": "Buscar insumo",
+    "material_name": "Nombre del insumo",
+    "selection": "Selección",
+    "reconciliation_detail": "Detalle de la conciliación",
+    "entity": {
+      "label": "Entidad",
+      "placeholder": "Seleccione entidad"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "table": {
+      "title": "Tabla de conciliación",
+      "material_selected": "Insumo seleccionado"
+    },
+    "reset": "Restablecer",
+    "send": "Enviar",
+    "real_placeholder": "Ingrese cantidad",
+    "add": "Agregar",
+    "reason": {
+      "label": "Motivo",
+      "placeholder": "Seleccione motivo"
+    },
+    "action": {
+      "label": "Acción",
+      "placeholder": "Seleccione acción"
+    },
+    "add_new_reason": "Agregar nuevo motivo",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "validation": {
+      "required": "Obligatorio",
+      "error_combination": "La combinación de motivo y acción no debe repetirse",
+      "numeric_only": "Solo números"
+    },
+    "reset_dialog": {
+      "title": "Confirmación",
+      "description": "¿Desea eliminar todos los datos ingresados?"
+    },
+    "change_dialog": {
+      "question_material": "¿Desea cambiar el insumo?",
+      "question_detail": "¿Desea cambiar estos datos?",
+      "description": "Se perderá toda la información que ingresó en este insumo."
+    }
+  }
+}

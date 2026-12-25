@@ -1,0 +1,72 @@
+{
+  "list": {
+    "list": "Ufuatiliaji wa taka",
+    "waste_source": "Muhtasari kwa chanzo cha taka",
+    "waste_bag": "Muhtasari kwa mfuko wa taka",
+    "waste_characteristic": "Muhtasari kwa sifa ya taka",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta msimbo wa mfuko wa taka"
+      },
+      "date_range": {
+        "label": "Kipindi cha tarehe",
+        "placeholder": "Chagua kipindi cha tarehe"
+      },
+      "healthcare_facility_name": {
+        "label": "Jina la kituo cha huduma za afya",
+        "placeholder": "Chagua jina la kituo cha huduma za afya"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column_waste_source": {
+      "source_type": "Aina ya chanzo",
+      "waste_source_name": "Jina la chanzo cha taka",
+      "total_waste_bag": "Jumla ya mifuko ya taka",
+      "total_weight_in_kgs": "Jumla ya uzito ({{ unit }})"
+    },
+    "column_waste_bag": {
+      "waste_bag_code": "Msimbo wa mfuko wa taka",
+      "healthcare_facility": "Kituo cha huduma za afya",
+      "carrier": "Msafirishaji",
+      "waste_treatment_facilitator": "Mchakataji wa taka",
+      "waste_characteristic": "Aina / Kundi / Sifa za taka",
+      "waste_source": "Chanzo cha taka",
+      "waste_in_date": "Tarehe ya kuingia",
+      "storage_date_limit": "Muda wa juu wa uhifadhi (siku)",
+      "status": "Hali",
+      "weight_kg": "Uzito ({{ unit }})",
+      "healthcare_facility_operator": "Opereta wa kituo cha huduma za afya",
+      "action": "Kitendo"
+    },
+    "column_waste_characteristics": {
+      "healthcare_facility": "Kituo cha huduma za afya",
+      "waste_characteristic": "Aina / Kundi / Sifa za taka",
+      "waste_action": "Ufuatiliaji",
+      "total_weight": "Jumla ya uzito ({{ unit }})",
+      "average_weight": "Wastani wa uzito kwa siku ({{ unit }})",
+      "total_bag": "Jumla ya mifuko (mifuko)",
+      "average_bag": "Wastani wa idadi ya mifuko kwa siku (mifuko)"
+    },
+    "emptyDescription": "Chagua kipindi cha tarehe cha ufuatiliaji wa taka"
+  },
+  "modal": {
+    "title": "Historia ya miamala",
+    "info": {
+      "transaction_code": "Msimbo wa ufuatiliaji",
+      "healthcare_facility": "Jina la kituo cha huduma za afya",
+      "waste_characteristic": "Sifa ya taka"
+    },
+    "column": {
+      "updated_status": "Tarehe ya kusasishwa kwa hali",
+      "waste_action": "Hatua ya taka",
+      "waste_status": "Hali ya taka"
+    }
+  },
+  "information": {
+    "title": "Ufuatiliaji wa taka",
+    "description": "Ufuatiliaji wa taka hufuatilia na kurekodi data ya vyanzo vya taka, ikiwemo jumla ya mifuko ya taka na jumla ya uzito wa taka."
+  }
+}

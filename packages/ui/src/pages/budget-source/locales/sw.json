@@ -1,0 +1,73 @@
+{
+  "list": {
+    "title": "Chanzo cha bajeti",
+    "list": "Mipangilio ya vyanzo vya bajeti",
+    "add": "Ongeza chanzo cha bajeti",
+    "status": "Hali ya chanzo cha bajeti",
+    "tab": {
+      "list": "Orodha ya vyanzo vya bajeti",
+      "create": "Ongeza chanzo cha bajeti"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta chanzo cha bajeti"
+      },
+      "program": {
+        "label": "Programu",
+        "placeholder": "Chagua programu"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "name": "Jina la chanzo cha bajeti",
+      "workspace": "Programu",
+      "update_at": "Imesasishwa tarehe",
+      "update_by": "Imesasishwa na",
+      "action": "Kitendo"
+    }
+  },
+  "form": {
+    "title": {
+      "add": "Ongeza chanzo cha bajeti",
+      "detail": "Maelezo ya chanzo cha bajeti",
+      "edit": "Hariri chanzo cha bajeti"
+    },
+    "detail": {
+      "label": {
+        "name": "Jina la chanzo cha bajeti",
+        "description": "Ufafanuzi",
+        "restricted_usage": "Matumizi yenye vizuizi"
+      },
+      "placeholder": {
+        "name": "Jina la chanzo cha bajeti",
+        "description": "Ufafanuzi",
+        "restricted_usage": "Bechi zinazohusika hazitaweza kuongezewa au kupunguziwa akiba"
+      }
+    },
+    "program": {
+      "title": "Programu",
+      "without_program": "Hakuna programu"
+    }
+  },
+  "detail": {
+    "title": "Maelezo ya chanzo cha bajeti"
+  },
+  "action": {
+    "delete": {
+      "button": "Futa",
+      "confirmation": "Ungependa kufuta chanzo hiki cha bajeti?",
+      "description": "Kilichofutwa hakiwezi kurejeshwa."
+    },
+    "activate": {
+      "confirmation": "Ungependa kuwasha chanzo hiki cha bajeti?"
+    },
+    "deactivate": {
+      "confirmation": "Ungependa kuzima chanzo hiki cha bajeti?"
+    }
+  },
+  "yes": "Ndiyo",
+  "no": "Hapana"
+}

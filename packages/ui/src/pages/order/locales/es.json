@@ -1,0 +1,34 @@
+{
+  "back": "Volver a la lista",
+  "close": "Cerrar",
+  "status": {
+    "draft": "Borrador",
+    "pending": "Pendiente",
+    "confirmed": "Confirmado",
+    "allocated": "Asignado",
+    "shipped": "Enviado",
+    "fulfilled": "Completado",
+    "cancelled": "Cancelado"
+  },
+  "reason": {
+    "dwindling_supplies": "Existencias en disminución",
+    "population_increase": "Aumento de la población",
+    "plague": "Brote",
+    "supplies_sufficient": "Existencias suficientes",
+    "others": "Otros"
+  },
+  "batch_warning": {
+    "title": "Confirmar",
+    "description": "No hay ningún artículo seleccionado. Revise los insumos agregados y presione el botón Guardar del lote para guardar los cambios."
+  },
+  "modal_companion": {
+    "title": "¿Continuar sin insumos complementarios?",
+    "description": "Al hacer clic en <bold>Sí</bold>, usted reconoce que procesa este insumo sin los siguientes insumos complementarios. ¿Desea continuar?",
+    "button": {
+      "order": "Sí, continuar"
+    }
+  },
+  "placeholder": {
+    "search_material": "Buscar insumo"
+  }
+}

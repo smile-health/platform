@@ -1,0 +1,349 @@
+{
+  "list": {
+    "title": "Mipangilio ya bidhaa",
+    "tab": {
+      "list": "Orodha ya taasisi",
+      "create": "Ongeza taasisi"
+    },
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta bidhaa"
+      },
+      "activity": {
+        "label": "Shughuli",
+        "placeholder": "Chagua shughuli"
+      },
+      "hierarchical": {
+        "label": "Yenye ngazi"
+      },
+      "material_type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "material_level": {
+        "label": "Ngazi ya bidhaa",
+        "placeholder": "Chagua ngazi ya bidhaa",
+        "radio": {
+          "all": "Zote",
+          "active_substance": "Kiolezo cha bidhaa",
+          "trademark": "Aina mahususi ya bidhaa",
+          "non_hierarchy": "Bila ngazi"
+        }
+      },
+      "program": {
+        "label": "Programu",
+        "placeholder": "Chagua programu"
+      },
+      "without_program": "Hakuna programu",
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "material_name": "Jina la bidhaa",
+      "material_type": "Aina ya bidhaa",
+      "material_subtype": "Aina ndogo ya bidhaa",
+      "updated_by": "Imesasishwa na",
+      "managed_by_batch": "Inasimamiwa kwa bechi?",
+      "activity_name": "Jina la shughuli",
+      "min_temperature": "Halijoto ya chini",
+      "max_temperature": "Halijoto ya juu",
+      "action": "Kitendo",
+      "material_level": {
+        "label": "Ngazi ya bidhaa",
+        "kfa_93": "Aina mahususi ya bidhaa",
+        "kfa_92": "Kiolezo cha bidhaa",
+        "non_hierarchy": "Bila ngazi"
+      }
+    },
+    "options": {
+      "tag": "Chagua lebo",
+      "type": "Chagua aina"
+    },
+    "action": {
+      "activate": {
+        "title": "Washa"
+      },
+      "deactivate": {
+        "title": "Zima"
+      }
+    },
+    "button": {
+      "add": "Ongeza bidhaa"
+    }
+  },
+  "title": {
+    "material": "Bidhaa",
+    "list": "Orodha ya bidhaa",
+    "create": "Ongeza bidhaa",
+    "edit": "Hariri bidhaa"
+  },
+  "detail": {
+    "title": "Maelezo ya bidhaa",
+    "active_substance": "Kiolezo cha bidhaa",
+    "active_substance_and_strength": "Kiolezo cha bidhaa",
+    "trademark": "Aina mahususi ya bidhaa",
+    "packaging": "Vifungashio",
+    "name": "Jina la bidhaa",
+    "level": "Ngazi ya bidhaa",
+    "description": "Ufafanuzi",
+    "code": "Msimbo wa bidhaa",
+    "kfa_92_code": "Msimbo wa kiolezo cha bidhaa",
+    "kfa_93_code": "Msimbo wa aina mahususi ya bidhaa",
+    "unit": {
+      "consumption": "Kipimo cha matumizi",
+      "distribution": "Kipimo cha usambazaji",
+      "distribution_pieces": "Idadi ya vipimo vya matumizi kwa kila kipimo cha usambazaji"
+    },
+    "retail": {
+      "price_min": "Bei ya chini ya rejareja",
+      "price_max": "Bei ya juu ya rejareja",
+      "validation": {
+        "max_greater_min": "Bei ya juu ya rejareja haiwezi kuwa ndogo kuliko bei ya chini ya rejareja",
+        "min_greater_max": "Bei ya chini ya rejareja haiwezi kuwa kubwa kuliko bei ya juu ya rejareja"
+      }
+    },
+    "temperature": {
+      "sensitive": "Huathiriwa na halijoto",
+      "min": "Halijoto ya chini",
+      "max": "Halijoto ya juu",
+      "validation": {
+        "max_greater_min": "Halijoto ya juu haiwezi kuwa ndogo kuliko halijoto ya chini",
+        "min_greater_max": "Halijoto ya chini haiwezi kuwa kubwa kuliko halijoto ya juu"
+      }
+    },
+    "batch": "Inasimamiwa kwa bechi",
+    "manufacture": "Mtengenezaji",
+    "manufactured": "Imetengenezwa na",
+    "activity": "Shughuli",
+    "material": {
+      "type": "Aina ya bidhaa",
+      "subtype": "Aina ndogo ya bidhaa",
+      "companion": "Bidhaa ambatani",
+      "vaccine": "Bidhaa ya chanjo",
+      "sequence": "Inahitaji mfuatano wa utoaji"
+    },
+    "patient": "Mgonjwa",
+    "stock": {
+      "adjust": "Inaweza kuongeza/kupunguza akiba",
+      "entity": "Taasisi za kuongeza/kupunguza akiba",
+      "role": "Majukumu ya kuongeza/kupunguza akiba"
+    },
+    "so_required": "Lazima kwa hesabu ya akiba"
+  },
+  "action": {
+    "activate": {
+      "button": "Washa",
+      "confirmation": "Ungependa kuwasha bidhaa hii?"
+    },
+    "deactivate": {
+      "button": "Zima",
+      "confirmation": "Ungependa kuzima bidhaa hii?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "Kiolezo cha bidhaa",
+    "trademark": "Aina mahususi ya bidhaa",
+    "non_hierarchy": "Bila ngazi"
+  },
+  "form": {
+    "title": "Taarifa za bidhaa",
+    "global_info": "Taarifa za jumla",
+    "material_name": {
+      "label": "Jina la bidhaa",
+      "placeholder": "Jina la bidhaa",
+      "validation": {
+        "required": "Tafadhali weka jina la bidhaa"
+      }
+    },
+    "hierarchical": {
+      "label": "Mbinu ya uainishaji",
+      "placeholder": "Mbinu ya uainishaji",
+      "option": {
+        "yes": "KFA",
+        "no": "Bila uainishaji"
+      },
+      "validation": {
+        "required": "Tafadhali chagua mbinu ya uainishaji"
+      }
+    },
+    "material_level": {
+      "label": "Ngazi ya bidhaa",
+      "placeholder": "Ngazi ya bidhaa",
+      "validation": {
+        "required": "Tafadhali chagua ngazi ya bidhaa"
+      },
+      "radio": {
+        "active_substance": "Kiolezo cha bidhaa",
+        "trademark": "Aina mahususi ya bidhaa"
+      }
+    },
+    "material_active_substance": {
+      "label": "Kiolezo cha bidhaa",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali chagua kiolezo cha bidhaa"
+      }
+    },
+    "kfa_93_code": {
+      "label": "Msimbo wa aina mahususi ya bidhaa",
+      "placeholder": "Mfano: 93766587",
+      "validation": {
+        "required": "Tafadhali chagua msimbo wa bidhaa yenye chapa"
+      }
+    },
+    "kfa_92_code": {
+      "label": "Msimbo wa kiolezo cha bidhaa",
+      "placeholder": "Mfano: 92766587",
+      "validation": {
+        "required": "Tafadhali chagua msimbo wa kiolezo cha bidhaa"
+      }
+    },
+    "material_code": {
+      "label": "Msimbo wa bidhaa",
+      "placeholder": "Mfano: 123ABC",
+      "validation": {
+        "required": "Tafadhali weka msimbo wa bidhaa"
+      }
+    },
+    "unit_of_consumption": {
+      "label": "Kipimo cha matumizi",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali weka kipimo cha matumizi"
+      }
+    },
+    "unit_of_distribution": {
+      "label": "Kipimo cha usambazaji",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali weka kipimo cha usambazaji"
+      }
+    },
+    "number_of_unit_consumption_per_unit_distribution": {
+      "label": "Idadi ya vipimo vya matumizi kwa kila kipimo cha usambazaji",
+      "placeholder": "Mfano: 1",
+      "validation": {
+        "required": "Tafadhali weka idadi ya vipimo vya matumizi kwa kila kipimo cha usambazaji"
+      }
+    },
+    "minimum_retail_price": {
+      "label": "Bei ya chini ya rejareja",
+      "placeholder": "Mfano: 1000",
+      "validation": {
+        "required": "Tafadhali weka bei ya chini ya rejareja"
+      }
+    },
+    "maximum_retail_price": {
+      "label": "Bei ya juu ya rejareja",
+      "placeholder": "Mfano: 5000",
+      "validation": {
+        "required": "Tafadhali weka bei ya juu ya rejareja"
+      }
+    },
+    "temperature_sensitive": {
+      "label": "Huathiriwa na halijoto",
+      "placeholder": "Huathiriwa na halijoto",
+      "validation": {
+        "required": "Tafadhali chagua kama bidhaa huathiriwa na halijoto"
+      }
+    },
+    "minimum_temperature": {
+      "label": "Halijoto ya chini",
+      "placeholder": "Mfano: 5",
+      "validation": {
+        "numeric": "Halijoto ya chini lazima iwe namba pekee"
+      }
+    },
+    "maximum_temperature": {
+      "label": "Halijoto ya juu",
+      "placeholder": "Mfano: 15",
+      "validation": {
+        "numeric": "Halijoto ya juu lazima iwe namba pekee",
+        "diff": "Halijoto ya juu lazima iwe kubwa kuliko halijoto ya chini"
+      }
+    },
+    "material_type": {
+      "label": "Aina ya bidhaa",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali chagua aina ya bidhaa"
+      }
+    },
+    "material_subtype": {
+      "label": "Aina ndogo ya bidhaa",
+      "placeholder": "Chagua aina ndogo ya bidhaa"
+    },
+    "managed_by_batch": {
+      "label": "Inasimamiwa kwa bechi?",
+      "placeholder": "Inasimamiwa kwa bechi"
+    },
+    "description": {
+      "label": "Ufafanuzi",
+      "placeholder": "Ufafanuzi",
+      "validation": {
+        "required": "Tafadhali weka ufafanuzi wa bidhaa"
+      }
+    },
+    "manufacture": {
+      "label": "Imetengenezwa na",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali chagua mtengenezaji"
+      }
+    },
+    "activity": {
+      "label": "Shughuli",
+      "description": "Shughuli zinazohitaji data ya mgonjwa zitaonyesha chaguo la “mfuatano”",
+      "placeholder": "Tafuta shughuli",
+      "is_sequence": "Mfuatano",
+      "requires_patient_data": "Inahitaji data ya mgonjwa",
+      "validation": {
+        "required": "Tafadhali chagua shughuli"
+      },
+      "error": {
+        "not_found": "Shughuli haijapatikana"
+      }
+    },
+    "companion_material": {
+      "label": "Bidhaa ambatani",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali chagua bidhaa ambatani"
+      }
+    },
+    "add_remove_stock": {
+      "label": "Ongeza/punguza akiba",
+      "validation": {
+        "required": "Tafadhali chagua kama akiba inaweza kuongezwa/kupunguzwa"
+      }
+    },
+    "entity_type": {
+      "label": "Aina ya taasisi",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali chagua aina ya taasisi"
+      }
+    },
+    "role": {
+      "label": "Chagua jukumu",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali chagua jukumu"
+      }
+    },
+    "so_required": {
+      "label": "Lazima kwa hesabu ya akiba"
+    }
+  },
+  "scroll_list": {
+    "title": "Bidhaa",
+    "description": "Tafadhali chagua taasisi na aina ya muamala kwanza",
+    "column": {
+      "material_name": "Jina la bidhaa",
+      "available_stock": "Akiba inayopatikana",
+      "current_stock": "Akiba ya sasa"
+    }
+  }
+}

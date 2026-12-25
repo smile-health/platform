@@ -1,0 +1,76 @@
+{
+  "title": "Lista de pedidos",
+  "tab": {
+    "all": "Todos",
+    "vendor": "Proveedor",
+    "customer": "Destinatario"
+  },
+  "create": {
+    "title": "Crear",
+    "order": "Pedido",
+    "distribution": "Distribución",
+    "return": "Devolución",
+    "central": "Distribución central",
+    "relocation": "Reubicación"
+  },
+  "form": {
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "date_range": {
+      "label": "Rango de fechas"
+    },
+    "order_number": {
+      "label": "Número de pedido",
+      "placeholder": "Ingrese número de pedido"
+    },
+    "status": {
+      "label": "Estado",
+      "placeholder": "Seleccione estado"
+    },
+    "delivery": {
+      "label": "Tipo de entrega",
+      "placeholder": "Seleccione tipo de entrega"
+    },
+    "type": {
+      "label": "Tipo de pedido",
+      "placeholder": "Seleccione tipo de pedido"
+    },
+    "integration_type": {
+      "label": "Tipo de integración",
+      "placeholder": "Seleccione tipo de integración"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia"
+    },
+    "district": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "primary": {
+      "vendor": {
+        "label": "Proveedor principal",
+        "placeholder": "Seleccione proveedor principal"
+      },
+      "health_care": {
+        "label": "Centro de salud (Puskesmas)",
+        "placeholder": "Seleccione centro de salud"
+      }
+    }
+  },
+  "column": {
+    "order_number": "Número de pedido",
+    "activity": "Actividad",
+    "vendor": "Proveedor",
+    "created": "Creado por",
+    "customer": "Destinatario",
+    "device": "Tipo de dispositivo",
+    "action": "Acción"
+  }
+}

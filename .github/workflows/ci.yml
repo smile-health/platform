@@ -31,7 +31,7 @@ jobs:
       - name: Run linter
         run: pnpm turbo lint
 
-      - name: Check translation parity (en, ar, ru, zh, ja, hi)
+      - name: Check translation parity (en, ar, ru, zh, ja, fr, sw, es, hi)
         run: pnpm test:i18n
 
   test:

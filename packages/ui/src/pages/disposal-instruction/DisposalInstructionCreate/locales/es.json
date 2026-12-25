@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "Crear instrucción de destrucción"
+  },
+  "section": {
+    "detail_form": {
+      "title": "Detalle de destrucción"
+    },
+    "select_material": {
+      "title": "Insumo",
+      "title_in_entity": "Insumos en {{entity}}",
+      "instruction": "Complete primero el detalle de destrucción",
+      "description": "Haga clic en la casilla para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de destrucción de abajo"
+    },
+    "disposal_table": {
+      "title": "Tabla de destrucción"
+    },
+    "batch_qty_drawer": {
+      "title": "Cantidad por lote"
+    },
+    "add_batch_qty": {
+      "title": "Agregar cantidad por lote"
+    }
+  },
+  "table": {
+    "column": {
+      "activity": "Actividad",
+      "si_no": "N.º",
+      "material_name": "Nombre del insumo",
+      "material_info": "Información del insumo",
+      "stock_qty_on": "Existencias en {{activity}}",
+      "selection": "Selección",
+      "total_discard": "Total de descartes",
+      "quantity": "Cantidad",
+      "action": "Acción",
+      "batch_info": "Información del lote",
+      "production_date": "Fecha de fabricación",
+      "manufacturer": "Fabricante",
+      "expired_date": "Fecha de vencimiento",
+      "discard_from_internal": "Descarte interno",
+      "disposal_instruction_qty_from_internal": "Cant. de instrucción de destrucción de origen interno",
+      "discard_from_external": "Descarte externo",
+      "disposal_instruction_qty_from_external": "Cant. de instrucción de destrucción de origen externo"
+    }
+  },
+  "field": {
+    "discard_qty": {
+      "validation": {
+        "max_qty": "La cantidad no puede superar el máximo de devolución"
+      }
+    },
+    "received_qty": {
+      "validation": {
+        "max_qty": "La cantidad no puede superar el máximo de devolución"
+      }
+    },
+    "bast_no": {
+      "label": "Número de acta de entrega",
+      "placeholder": "Ingrese el número de acta de entrega"
+    },
+    "comment": {
+      "label": "Comentario",
+      "placeholder": "Ingrese un comentario…"
+    }
+  },
+  "form": {
+    "activity": {
+      "info": "Solo se muestran las actividades que siguen activas en esta entidad"
+    },
+    "validation": {
+      "stock_at_least_one_qty": "No hay ningún artículo seleccionado. Revise los insumos agregados y presione el botón Guardar del lote para guardar los cambios.",
+      "qty_unit": "La cantidad debe ser múltiplo de {{amount}}"
+    }
+  },
+  "button": {
+    "add_batch_quantity": "Cantidad por lote",
+    "add_quantity": "Cantidad",
+    "update_batch_quantity": "Actualizar cantidad del lote",
+    "update_quantity": "Actualizar cantidad",
+    "submit_confirmation": "Enviar"
+  },
+  "api": {
+    "create_success": "Instrucción de destrucción creada correctamente"
+  }
+}

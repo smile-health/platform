@@ -1,0 +1,57 @@
+{
+  "title": "Grupo objetivo",
+  "add": "Agregar grupo objetivo",
+  "edit": "Editar grupo objetivo",
+  "target_group": "Grupo objetivo",
+  "search_by_keyword": "Buscar por palabra clave",
+  "message": {
+    "import_success": "Datos de grupos objetivo importados correctamente."
+  },
+  "toast": {
+    "create_and_activate_success": "Grupo objetivo creado y activado correctamente.",
+    "create_success": "Grupo objetivo creado correctamente.",
+    "update_and_activate_success": "Grupo objetivo actualizado y activado correctamente.",
+    "update_success": "Grupo objetivo actualizado correctamente.",
+    "activate_success": "Grupo objetivo activado correctamente.",
+    "deactivate_success": "Grupo objetivo desactivado correctamente.",
+    "change_status_failed": "No se pudo cambiar el estado del grupo objetivo.",
+    "delete_success": "Grupo objetivo eliminado correctamente."
+  },
+  "table": {
+    "target_group_name": "Nombre del grupo objetivo",
+    "group_name": "Nombre del grupo",
+    "year": "Año",
+    "type": "Tipo",
+    "age": "Edad",
+    "status": "Estado de los datos",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "activate": "Activar",
+    "deactivate": "Desactivar"
+  },
+  "add_target_group": "Agregar grupo objetivo",
+  "select_target_group": "Seleccione grupo objetivo",
+  "age": "Edad",
+  "years": "Año(s)",
+  "months": "Mes(es)",
+  "days": "Día(s)",
+  "from": "Desde",
+  "to": "Hasta",
+  "from_to_age": "{{fromYear}} año(s) {{fromMonth}} mes(es) {{fromDay}} día(s) - {{toYear}} año(s) {{toMonth}} mes(es) {{toDay}} día(s)",
+  "from_to_forever_age": "{{fromYear}} año(s) {{fromMonth}} mes(es) {{fromDay}} día(s) - Sin límite",
+  "validation": {
+    "month_max": "El mes no puede ser mayor que 11. Si desea ingresar 12, ingrese 1 año.",
+    "day_max": "El día no puede ser mayor que 29. Si desea ingresar 30 o 31, ingrese 1 mes.",
+    "cannot_greater_than_to": "La edad inicial no puede ser mayor que la edad final."
+  },
+  "confirmation_activation": {
+    "description": "¿Desea {{status}} este elemento?",
+    "subdescription_activate": "Este grupo objetivo aparecerá y se podrá utilizar.",
+    "description_deactivate": "Este grupo objetivo no aparecerá ni se podrá utilizar."
+  },
+  "confirmation_deletion": {
+    "description": "¿Desea eliminar este grupo objetivo?",
+    "subdescription": "Esta acción no se puede deshacer."
+  },
+  "programs": "Programas"
+}

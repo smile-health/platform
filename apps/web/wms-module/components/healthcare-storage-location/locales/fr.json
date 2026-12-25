@@ -1,0 +1,60 @@
+{
+  "index": {
+    "title": "Lieu de stockage des déchets",
+    "edit": "Modifier le lieu de stockage des déchets"
+  },
+  "filter": {
+    "search": {
+      "label": "Rechercher",
+      "placeholder": "Rechercher un nom de lieu"
+    }
+  },
+  "form": {
+    "facility_name": {
+      "label": "Nom de l’établissement",
+      "placeholder": "Saisir le nom de l’établissement"
+    },
+    "location_name": {
+      "label": "Nom du lieu",
+      "placeholder": "Saisir le nom du lieu"
+    },
+    "latitude": {
+      "label": "Latitude",
+      "placeholder": "Saisir la latitude"
+    },
+    "longitude": {
+      "label": "Longitude",
+      "placeholder": "Saisir la longitude"
+    },
+    "address": {
+      "label": "Adresse",
+      "placeholder": "Saisir l’adresse"
+    },
+    "province": {
+      "label": "Province",
+      "placeholder": "Sélectionner une province"
+    },
+    "city": {
+      "label": "Ville",
+      "placeholder": "Sélectionner la ville"
+    },
+    "distance_limit": {
+      "label": "Distance limite",
+      "placeholder": "Saisir la distance limite (en mètres)"
+    }
+  },
+  "column": {
+    "facility_name": "Nom de l’établissement",
+    "location_name": "Nom du lieu",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "address": "Adresse",
+    "province": "Province",
+    "city": "Ville",
+    "action": "Action"
+  },
+  "information": {
+    "title": "Lieu de stockage des déchets",
+    "description": "Les lieux de stockage des déchets permettent de suivre et de gérer les données sur les lieux de stockage temporaire des déchets médicaux dans les établissements de santé."
+  }
+}

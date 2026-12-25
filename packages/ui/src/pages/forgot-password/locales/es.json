@@ -1,0 +1,10 @@
+{
+  "title": "¿Olvidó su contraseña?",
+  "success": {
+    "description": [
+      "Se envió la solicitud de cambio de contraseña a su correo electrónico",
+      "Revise su correo electrónico para restablecer la contraseña",
+      "¿No recibió el correo electrónico?"
+    ]
+  }
+}

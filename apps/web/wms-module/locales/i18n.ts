@@ -7,6 +7,9 @@ import ar from './ar'
 import ru from './ru'
 import zh from './zh'
 import ja from './ja'
+import fr from './fr'
+import sw from './sw'
+import es from './es'
 import hi from './hi'
 import type { LanguageCode } from '@repo/ui/utils/locale'
 
@@ -17,6 +20,9 @@ const resources = {
   ru,
   zh,
   ja,
+  fr,
+  sw,
+  es,
   hi,
 } as const satisfies Record<LanguageCode, unknown>
 

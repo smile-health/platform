@@ -1,0 +1,24 @@
+{
+  "title": "Historial de exportaciones",
+  "filter": {
+    "search": {
+      "label": "Buscar",
+      "placeholder": "Buscar nombre de archivo"
+    },
+    "request_date": {
+      "label": "Fecha de solicitud"
+    },
+    "program": {
+      "label": "Programa",
+      "placeholder": "Seleccione programa",
+      "without_program": "Sin programa"
+    },
+    "reset": "Restablecer"
+  },
+  "empty": {
+    "title": "No hay datos disponibles",
+    "description": "No se encontraron archivos de exportación. Los archivos exportados aparecen aquí durante 7 días. Para verlos, exporte datos desde la función correspondiente."
+  },
+  "note": "Los elementos de esta lista se eliminarán definitivamente después de 7 días",
+  "download": "Descargar"
+}

@@ -1,0 +1,111 @@
+{
+  "title": {
+    "form": "Detalle del pedido",
+    "list": "Tabla de pedidos",
+    "material_in": "Insumos en",
+    "meta": "Formulario de pedido",
+    "create": "Crear pedido",
+    "new_order": "Pedido nuevo"
+  },
+  "form": {
+    "customer_id": {
+      "label": "Destinatario",
+      "placeholder": "Seleccione destinatario"
+    },
+    "activity_id": {
+      "label": "Seleccione actividad",
+      "placeholder": "Seleccione actividad",
+      "activity_entity_relation_info": "Solo se muestran las actividades que siguen activas en esta entidad"
+    },
+    "vendor_id": {
+      "label": "Proveedor",
+      "placeholder": "Seleccione proveedor"
+    },
+    "required_date": {
+      "label": "Fecha requerida",
+      "placeholder": "Seleccione fecha"
+    },
+    "order_comment": {
+      "label": "Comentario",
+      "placeholder": "Ingrese un comentario"
+    },
+    "search": {
+      "placeholder": "Buscar insumo"
+    }
+  },
+  "material_table": {
+    "click_to_select": "Haga clic en la casilla para seleccionar el insumo. El insumo seleccionado aparecerá en la tabla de pedidos de abajo",
+    "complete_detail_transaction": "Complete primero los detalles de la transacción"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "Actividad",
+        "material_info": {
+          "label": "Insumo",
+          "activity": "Actividad: {{activity}}"
+        },
+        "stock_on_hand": "Existencias actuales",
+        "stock_available": {
+          "label": "Existencias disponibles"
+        },
+        "quantity": {
+          "label": "Cantidad",
+          "recommendation": "Recomendado {{value}}",
+          "input": "Ingrese la cantidad recomendada",
+          "error": {
+            "zero": "La cantidad debe ser mayor que 0",
+            "multiply": "La cantidad debe ser múltiplo de {{value}}",
+            "required": "La cantidad es obligatoria"
+          },
+          "detail": {
+            "material_name": "Insumo: {{name}}",
+            "qty": "Cant.: {{value}}"
+          }
+        },
+        "add_material": "Agregar insumo",
+        "reason": {
+          "label": "Motivo",
+          "placeholder": "Seleccione motivo"
+        },
+        "other_reason": {
+          "placeholder": "Ingrese motivo"
+        },
+        "action": "Acción"
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "Nombre del insumo",
+        "available_stock": "Total de existencias disponibles",
+        "stock_on_activity": "Existencias en {{activity_name}}",
+        "selection": "Selección"
+      }
+    }
+  },
+  "button": {
+    "send": "Enviar",
+    "reset": "Restablecer",
+    "trademark": {
+      "add": "Variante de producto",
+      "update": "Actualizar variante de producto"
+    }
+  },
+  "modal": {
+    "reset": {
+      "title": "Confirmación",
+      "description": "¿Desea eliminar todos los datos ingresados?"
+    },
+    "save": {
+      "title": "Confirmación",
+      "description": "¿Desea guardar estos datos?"
+    }
+  },
+  "drawer": {
+    "header": "Variante de producto",
+    "stock_on_hand": "Existencias actuales",
+    "available_stock": "Existencias disponibles",
+    "min": "Mín.",
+    "max": "Máx."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "title": {
+    "page": "Dashibodi ya akiba",
+    "expired_date": "Mwisho wa matumizi",
+    "month": "Mwezi",
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "sort_by": "Panga kwa ID ya {{type}}",
+    "stock": {
+      "number": "Idadi ya akiba",
+      "by": "Akiba kwa {{title}}",
+      "month": "Akiba ya mwisho kwa kila bechi"
+    },
+    "entity": {
+      "main": "Taasisi",
+      "tag": "Lebo ya taasisi",
+      "material": "Bidhaa za taasisi",
+      "stock": "Akiba ya taasisi"
+    },
+    "material": "Bidhaa",
+    "kfa_material_level": "Ngazi ya bidhaa ya KFA: {{level}}"
+  },
+  "description": {
+    "stock": {
+      "remaining": "Data ya akiba iliyobaki inayoonyeshwa imejumlishwa kulingana na {{title}}",
+      "in_transit": "Data ya akiba iliyo njiani inayoonyeshwa imejumlishwa kulingana na {{title}}"
+    },
+    "information_month": "Inaonyesha idadi ya akiba ya mwisho ya kila bechi ya bidhaa kulingana na mwezi wa muamala wa mwisho wa bechi hiyo. Kila nukta kwenye chati inawakilisha akiba ya mwisho ya bechi katika mwezi ambao bechi hiyo ilifanyiwa muamala mara ya mwisho ndani ya kipindi kilichochaguliwa."
+  },
+  "form": {
+    "date": {
+      "periode": {
+        "start": {
+          "label": "Mwanzo wa kipindi"
+        },
+        "end": {
+          "label": "Mwisho wa kipindi"
+        }
+      },
+      "expired": {
+        "label": "Mwisho wa matumizi"
+      }
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli"
+    },
+    "material": {
+      "type": {
+        "label": "Aina ya bidhaa",
+        "placeholder": "Chagua aina ya bidhaa"
+      },
+      "level": {
+        "label": "Ngazi ya bidhaa ya KFA",
+        "placeholder": "Chagua ngazi ya bidhaa ya KFA"
+      },
+      "name": {
+        "label": "Jina la bidhaa",
+        "placeholder": "Chagua jina la bidhaa"
+      }
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "province": {
+      "label": "Mkoa",
+      "placeholder": "Chagua mkoa"
+    },
+    "regency": {
+      "label": "Wilaya/Jiji",
+      "placeholder": "Chagua wilaya/jiji"
+    },
+    "health_facilities": {
+      "label": "Vituo vya huduma za afya",
+      "placeholder": "Chagua vituo vya huduma za afya"
+    },
+    "information_type": {
+      "label": "Aina ya taarifa"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "Aina mahususi ya bidhaa"
+    },
+    "information_type": {
+      "remaining_stock": "Akiba iliyobaki",
+      "in_transit_stock": "Akiba iliyo njiani"
+    },
+    "default_activity": {
+      "routine": "Kawaida",
+      "ori": "ORI"
+    }
+  },
+  "column": {
+    "province": "Mkoa",
+    "regency": "Wilaya/Jiji",
+    "activity": "Shughuli",
+    "material": "Jina la bidhaa",
+    "unit": "Kipimo",
+    "entity": {
+      "name": "Jina la taasisi",
+      "tag": "Lebo ya taasisi"
+    },
+    "batch": {
+      "code": "Namba ya bechi",
+      "expired": "Mwisho wa matumizi wa bechi"
+    },
+    "stock": {
+      "remaining": "Jumla ya akiba iliyobaki",
+      "in_transit": "Jumla ya akiba iliyo njiani",
+      "min": "Kiwango cha chini cha akiba",
+      "max": "Kiwango cha juu cha akiba"
+    },
+    "no": "Na.",
+    "kfa_level": "Ngazi ya KFA"
+  }
+}

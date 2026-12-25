@@ -1,0 +1,55 @@
+{
+  "title": {
+    "manufacturer": "Configuración de fabricantes",
+    "list": "Lista de fabricantes",
+    "create": "Agregar fabricante",
+    "edit": "Editar fabricante",
+    "detail": "Detalle del fabricante",
+    "status": "Estado del fabricante"
+  },
+  "column": {
+    "name": "Nombre del fabricante"
+  },
+  "action": {
+    "activate": {
+      "confirmation": "¿Desea activar este fabricante?"
+    },
+    "deactivate": {
+      "confirmation": "¿Desea desactivar este fabricante?"
+    }
+  },
+  "form": {
+    "search": {
+      "placeholder": "Buscar fabricante"
+    },
+    "name": {
+      "label": "Nombre del fabricante",
+      "placeholder": "Nombre del fabricante",
+      "validation": {
+        "required": "El nombre del fabricante es obligatorio"
+      }
+    },
+    "type": {
+      "validation": {
+        "required": "El tipo es obligatorio"
+      }
+    },
+    "phone": {
+      "validation": {
+        "match": "El teléfono solo debe contener números",
+        "min": "El teléfono debe tener al menos 10 dígitos",
+        "max": "El teléfono no debe superar los 14 dígitos"
+      }
+    },
+    "email": {
+      "validation": {
+        "invalid": "Formato de correo electrónico no válido"
+      }
+    },
+    "reference_id": {
+      "validation": {
+        "required": "El ID de referencia es obligatorio"
+      }
+    }
+  }
+}

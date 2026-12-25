@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "Orodha ya ufuatiliaji wa halijoto ya hifadhi"
+  },
+  "filter": {
+    "search": {
+      "label": "Tafuta",
+      "placeholder": "Tafuta kwa namba ya mfululizo"
+    },
+    "asset_type": {
+      "label": "Aina ya mali",
+      "placeholder": "Chagua aina ya mali"
+    },
+    "manufacturer": {
+      "label": "Mtengenezaji",
+      "placeholder": "Chagua mtengenezaji"
+    },
+    "asset_relation": {
+      "label": "Uhusiano",
+      "placeholder": "Chagua uhusiano"
+    },
+    "operational_status": {
+      "label": "Hali ya uendeshaji",
+      "placeholder": "Chagua hali ya uendeshaji"
+    },
+    "device_status": {
+      "label": "Hali ya kifaa",
+      "placeholder": "Chagua hali ya kifaa"
+    },
+    "entity_tag": {
+      "label": "Lebo ya taasisi",
+      "placeholder": "Chagua lebo ya taasisi"
+    },
+    "temperature_filter": {
+      "label": "Kichujio cha halijoto",
+      "placeholder": "Chagua kichujio cha halijoto"
+    },
+    "asset_model": {
+      "label": "Modeli ya mali",
+      "placeholder": "Chagua modeli ya mali"
+    }
+  },
+  "table": {
+    "title": "Orodha ya ufuatiliaji wa halijoto ya hifadhi",
+    "column": {
+      "no": "Na.",
+      "asset_name": "Jina la mali",
+      "asset_type": "Aina ya mali",
+      "temperature_humidity": "Halijoto na unyevu",
+      "temperature": "Halijoto",
+      "connection_power": "Muunganisho na umeme",
+      "operational_status": "Hali ya uendeshaji",
+      "not_related": "Bado haijahusishwa",
+      "not_detected": "Haijagunduliwa",
+      "device_status": "Hali ya kifaa"
+    }
+  },
+  "temperature_status": {
+    "normal": "Kawaida",
+    "above_threshold": "Juu ya kikomo",
+    "below_threshold": "Chini ya kikomo"
+  }
+}

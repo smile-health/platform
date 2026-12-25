@@ -1,0 +1,57 @@
+{
+  "title": "Groupe cible",
+  "add": "Ajouter un groupe cible",
+  "edit": "Modifier le groupe cible",
+  "target_group": "Groupe cible",
+  "search_by_keyword": "Rechercher par mot-clé",
+  "message": {
+    "import_success": "Les groupes cibles ont été importés"
+  },
+  "toast": {
+    "create_and_activate_success": "Le groupe cible a été créé et activé",
+    "create_success": "Le groupe cible a été créé",
+    "update_and_activate_success": "Le groupe cible a été mis à jour et activé",
+    "update_success": "Le groupe cible a été mis à jour",
+    "activate_success": "Le groupe cible a été activé",
+    "deactivate_success": "Le groupe cible a été désactivé",
+    "change_status_failed": "Impossible de modifier le statut du groupe cible",
+    "delete_success": "Le groupe cible a été supprimé"
+  },
+  "table": {
+    "target_group_name": "Nom du groupe cible",
+    "group_name": "Nom du groupe",
+    "year": "Année",
+    "type": "Type",
+    "age": "Âge",
+    "status": "Statut des données",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "activate": "Activer",
+    "deactivate": "Désactiver"
+  },
+  "add_target_group": "Ajouter un groupe cible",
+  "select_target_group": "Sélectionner un groupe cible",
+  "age": "Âge",
+  "years": "An(s)",
+  "months": "Mois",
+  "days": "Jour(s)",
+  "from": "Du",
+  "to": "Au",
+  "from_to_age": "{{fromYear}} an(s) {{fromMonth}} mois {{fromDay}} jour(s) - {{toYear}} an(s) {{toMonth}} mois {{toDay}} jour(s)",
+  "from_to_forever_age": "{{fromYear}} an(s) {{fromMonth}} mois {{fromDay}} jour(s) - Sans limite",
+  "validation": {
+    "month_max": "Le nombre de mois ne peut pas dépasser 11. Pour 12 mois, saisissez 1 an.",
+    "day_max": "Le nombre de jours ne peut pas dépasser 29. Pour 30 ou 31 jours, saisissez 1 mois.",
+    "cannot_greater_than_to": "L’âge de début ne peut pas être supérieur à l’âge de fin"
+  },
+  "confirmation_activation": {
+    "description": "Voulez-vous vraiment {{status}} cet élément ?",
+    "subdescription_activate": "Ce groupe cible sera visible et utilisable.",
+    "description_deactivate": "Ce groupe cible ne sera plus visible ni utilisable."
+  },
+  "confirmation_deletion": {
+    "description": "Voulez-vous vraiment supprimer ce groupe cible ?",
+    "subdescription": "Cette action est irréversible."
+  },
+  "programs": "Programmes"
+}

@@ -1,0 +1,129 @@
+{
+  "title": {
+    "material_volume": "Configuración del volumen de empaque de insumos",
+    "list": "Lista de volúmenes de empaque de insumos",
+    "add": "Agregar volumen de empaque de insumo",
+    "detail": "Detalle del volumen de empaque del insumo",
+    "edit": "Editar volumen de empaque del insumo"
+  },
+  "column": {
+    "material_name": "Nombre del insumo",
+    "dimension": "Dimensiones de la caja (largo x ancho x alto)",
+    "last_updated_at": "Última actualización",
+    "action": "Acción"
+  },
+  "detail": {
+    "title": "Detalle del volumen de empaque del insumo",
+    "section": {
+      "detail": {
+        "header": "Detalles",
+        "label": {
+          "material_name": "Nombre del insumo",
+          "manufacturer": "Fabricante",
+          "dose_per_unit": "Dosis por vial/unidad",
+          "unit_per_box": "Unidades por caja",
+          "last_updated_at": "Última actualización",
+          "last_updated_by": "Última actualización por"
+        }
+      },
+      "box_dimension": {
+        "header": "Dimensiones de la caja secundaria",
+        "label": {
+          "length": "Largo (cm)",
+          "width": "Ancho (cm)",
+          "height": "Alto (cm)"
+        }
+      }
+    }
+  },
+  "list": {
+    "filter": {
+      "label": {
+        "material": "Insumo",
+        "manufacturer": "Fabricante",
+        "material_type": "Tipo de insumo"
+      },
+      "placeholder": {
+        "material": "Seleccione insumo",
+        "manufacturer": "Seleccione fabricante",
+        "material_type": "Seleccione tipo de insumo"
+      }
+    },
+    "column": {
+      "material_name": "Nombre del insumo",
+      "manufacturer_name": "Fabricante",
+      "material_type": "Tipo de insumo",
+      "box_dimension": {
+        "label": "Dimensiones de la caja secundaria",
+        "length": "Largo",
+        "width": "Ancho",
+        "height": "Alto",
+        "cm": " {{value}} cm",
+        "unit": " {{value}} unidades",
+        "doses": " {{value}} dosis"
+      },
+      "last_updated_at": "Última actualización",
+      "action": "Acción"
+    }
+  },
+  "action": {
+    "delete": {
+      "button": "Eliminar volumen de empaque del insumo",
+      "confirmation": "¿Desea eliminar este volumen de empaque del insumo?"
+    }
+  },
+  "form": {
+    "material": {
+      "label": "Nombre del insumo",
+      "placeholder": "Seleccione nombre de insumo",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    },
+    "unit_per_box": {
+      "label": "Unidades por caja",
+      "placeholder": "Ejemplo: 10",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    },
+    "pieces_per_unit": {
+      "label": "Dosis por vial/unidad",
+      "placeholder": "Seleccione insumo"
+    },
+    "dimension": {
+      "label": "Dimensiones de la caja (largo x ancho x alto)"
+    },
+    "dose_per_vial_unit": {
+      "label": "Dosis por vial/unidad"
+    },
+    "manufacturer": {
+      "label": "Fabricante",
+      "placeholder": "Seleccione fabricante",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    },
+    "box_length": {
+      "label": "Largo (cm)",
+      "placeholder": "Ejemplo: 10.5cm",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    },
+    "box_width": {
+      "label": "Ancho (cm)",
+      "placeholder": "Ejemplo: 10.5cm",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    },
+    "box_height": {
+      "label": "Alto (cm)",
+      "placeholder": "Ejemplo: 10.5cm",
+      "validation": {
+        "required": "Obligatorio"
+      }
+    }
+  }
+}

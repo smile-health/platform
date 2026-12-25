@@ -1,0 +1,44 @@
+{
+  "monitoring_device": "dispositivo de monitoreo",
+  "text": {
+    "online": "En línea",
+    "offline": "Sin conexión"
+  },
+  "data": {
+    "asset_type": "Tipo de equipo",
+    "temperature_threshold": "Umbral de temperatura",
+    "asset_model_name": "Nombre del modelo de equipo",
+    "capacity": "Capacidad",
+    "manufacturer": "Fabricante",
+    "vendor": "Proveedor",
+    "serial_number": "Número de serie",
+    "production_year": "Año de fabricación",
+    "operational_status": "Estado operativo",
+    "entity": "Entidad",
+    "person_in_charge": "Responsable",
+    "budget_year": "Año presupuestario",
+    "budget_source": "Fuente de financiamiento",
+    "communication_provider": "Proveedor de comunicación",
+    "device_status": "Estado del dispositivo"
+  },
+  "table": {
+    "column": {
+      "no": "N.º",
+      "asset_name": "Nombre del equipo",
+      "device_status": "Estado del dispositivo",
+      "operational_status": "Estado operativo",
+      "updated_by": "Actualizado por",
+      "action": "Acción",
+      "operational_asset_name": "Nombre del equipo operativo",
+      "sensor": "Sensores",
+      "asset_temperature": "Temperatura del equipo"
+    }
+  },
+  "field": {
+    "serial_number": {
+      "label": "Número de serie",
+      "placeholder": "Ingrese el número de serie",
+      "maxLength": 255
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "list": {
+    "list": "Uidhinishaji wa upimaji uzito wa mkono",
+    "by": "Na",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta upimaji uzito wa mkono"
+      },
+      "healthcare_facility_name": {
+        "label": "Kituo cha huduma za afya",
+        "placeholder": "Chagua kituo cha huduma za afya"
+      },
+      "date_range": {
+        "label": "Kipindi cha tarehe",
+        "placeholder": "Chagua kipindi cha tarehe"
+      },
+      "status": {
+        "label": "Hali",
+        "placeholder": "Chagua hali"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "title": "Upimaji uzito wa mkono"
+    }
+  },
+  "manual_scale_status": {
+    "APPROVED": "Imeidhinishwa",
+    "REJECTED": "Imekataliwa",
+    "PENDING": "Inasubiri",
+    "WAITING_FOR_APPROVAL": "Inasubiri idhini",
+    "EXPIRED": "Muda umeisha"
+  },
+  "information": {
+    "title": "Uidhinishaji wa upimaji uzito wa mkono",
+    "description": "Uidhinishaji wa upimaji uzito wa mkono ni wa kukagua na kuhakiki matokeo ya upimaji uzito wa taka."
+  }
+}

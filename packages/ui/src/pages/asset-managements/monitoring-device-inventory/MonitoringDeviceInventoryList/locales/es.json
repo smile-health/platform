@@ -1,0 +1,44 @@
+{
+  "page": {
+    "title": "Lista de dispositivos de monitoreo"
+  },
+  "filter": {
+    "serial_number": {
+      "label": "Número de serie",
+      "placeholder": "Buscar por número de serie"
+    },
+    "manufacturer": {
+      "label": "Fabricante",
+      "placeholder": "Seleccione fabricante"
+    },
+    "operational_status": {
+      "label": "Estado operativo del dispositivo",
+      "placeholder": "Seleccione estado operativo del dispositivo"
+    },
+    "asset_relation": {
+      "label": "Vínculo del equipo",
+      "placeholder": "Seleccione vínculo del equipo"
+    },
+    "device_status": {
+      "label": "Estado del dispositivo",
+      "placeholder": "Seleccione estado del dispositivo"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione etiqueta de entidad"
+    },
+    "asset_model": {
+      "label": "Modelo de equipo",
+      "placeholder": "Seleccione modelo de equipo"
+    }
+  },
+  "table": {
+    "title": "Lista de dispositivos de monitoreo"
+  },
+  "button": {
+    "create": "Agregar dispositivo de monitoreo"
+  },
+  "message": {
+    "import_success": "Los datos de dispositivos de monitoreo se importaron correctamente."
+  }
+}

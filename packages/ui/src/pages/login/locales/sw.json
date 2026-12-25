@@ -1,0 +1,64 @@
+{
+  "policy": "Sera ya faragha",
+  "password": "Nenosiri",
+  "forgot": "Umesahau nenosiri",
+  "login": "Ingia",
+  "help": "Unahitaji msaada?",
+  "processing": "Inachakata",
+  "about": "Kuhusu",
+  "success_login": "Umeingia. Unaelekezwa kwenye ukurasa wa mwanzo",
+  "invalid_login": "Jina la mtumiaji au nenosiri si sahihi.",
+  "success_logout": "Umetoka. Asante kwa kututembelea",
+  "disclaimer": {
+    "title": "Kanusho",
+    "desc": "SMILE (Mfumo wa Kielektroniki wa Kufuatilia Akiba ya Vifaa vya Afya) ni programu jumuishi iliyobuniwa na Wizara ya Afya kwa ajili ya kusimamia mnyororo wa ugavi wa bidhaa za afya na mnyororo baridi kwa wakati halisi. SMILE inatumiwa na wahudumu wa afya na wa afya ya mazingira, mameneja wa ugavi, na watoa maamuzi wa sera na programu za afya nchini Indonesia ili kutoa huduma za afya zenye ufanisi zaidi, uwazi na gharama nafuu.<br /> UNDP Indonesia inaisaidia nchi kujenga SMILE kama suluhisho la kidijitali lililo jumuishi zaidi, linalozingatia maadili na endelevu."
+  },
+  "close": "Funga",
+  "privacy_policy": {
+    "title": "Sera ya faragha",
+    "sub_title_one": "Sera ya faragha ya SMILE",
+    "effective_date": "Tarehe ya kuanza kutumika: 12-09-2023",
+    "desc_one": "Sera hii ya faragha inaeleza jinsi tunavyoendesha programu ya simu ya SMILE (“Programu”), data tunayofikia na kukusanya, na jinsi inavyotumiwa, kuhifadhiwa na kufutwa.",
+    "sub_title_two": "Data tunayokusanya",
+    "desc_two": "Ili kutoa huduma za usimamizi wa afya kupitia Programu, tunafikia na kukusanya data ifuatayo:",
+    "desc_two_list": [
+      "Data ya afya: ikijumuisha lakini si tu rekodi za matibabu, utambuzi wa magonjwa, historia ya ziara, matokeo ya uchunguzi, na taarifa nyingine za afya ulizoweka au zilizowekwa na wahudumu wa afya kwenye Programu.",
+      "Data ya utambulisho: jina, tarehe ya kuzaliwa, namba ya utambulisho ya mgonjwa, na taarifa nyingine za kidemografia.",
+      "Data ya matumizi ya Programu: taarifa zisizo za kibinafsi kama vile aina ya kifaa, toleo la mfumo endeshi, na kumbukumbu za matumizi ya vipengele, zinazotumika tu kuboresha utendaji wa Programu."
+    ],
+    "sub_title_three": "Madhumuni ya kutumia data",
+    "desc_three": "Data tunayokusanya hutumika kwa madhumuni yafuatayo:",
+    "desc_three_list": [
+      "Kutoa huduma za usimamizi wa afya kupitia Programu.",
+      "Kuwasaidia wahudumu wa afya kutoa huduma kwa wagonjwa.",
+      "Kuboresha utendaji wa Programu na hali ya matumizi kwa mtumiaji.",
+      "Kutimiza wajibu wa kisheria na wa kikanuni unaotumika katika sekta ya afya."
+    ],
+    "sub_title_four": "Uhifadhi wa data",
+    "desc_four": "Data ya mtumiaji huhifadhiwa kwenye seva salama kwa muda wote ambao akaunti yako inatumika na kwa muda unaohitajika kutimiza madhumuni ya huduma. Data ya afya huhifadhiwa kulingana na sheria na kanuni husika za Indonesia, ikijumuisha masharti ya rekodi za matibabu yanayotaka data ihifadhiwe kwa angalau miaka 5 (mitano) tangu tarehe ya ziara ya mwisho ya mgonjwa. Data ya matumizi isiyo ya kibinafsi huhifadhiwa kwa muda usiozidi miaka 2 (miwili).",
+    "sub_title_five": "Ufutaji wa data",
+    "desc_five": "Una haki ya kuomba data yako ya kibinafsi ifutwe kwenye Programu. Ili kuwasilisha ombi la kufuta data, tafadhali wasiliana nasi kwa kutumia taarifa zilizo hapa chini. Tutashughulikia ombi lako ndani ya siku 30 (thelathini) za kazi, isipokuwa kama wajibu wa kisheria unatutaka tuhifadhi data hiyo kwa muda mrefu zaidi. Ufutaji wa data ya afya unazingatia kanuni husika za rekodi za matibabu.",
+    "sub_title_six": "Huduma za wahusika wengine",
+    "desc_six": "Programu inaweza kutumia huduma au maktaba za wahusika wengine ambazo zina sera zao za faragha. Tunahakikisha kwamba wahusika wengine wowote tunaofanya nao kazi wamejitolea kudumisha usalama na usiri wa data ya watumiaji. Tafadhali soma sera za faragha za wahusika hao inapohitajika.",
+    "sub_title_seven": "Faragha ya watoto",
+    "desc_seven": "Programu haikusudiwi kutumiwa na watoto walio chini ya umri wa miaka 13. Hatukusanyi wala kuomba kwa makusudi taarifa za kibinafsi kutoka kwa watoto. Ikiwa unaamini kwamba tumekusanya taarifa za kibinafsi za mtoto aliye chini ya miaka 13, tafadhali wasiliana nasi mara moja.",
+    "sub_title_eight": "Mabadiliko ya sera hii ya faragha",
+    "desc_eight": "Tunaweza kusasisha sera hii ya faragha mara kwa mara. Tutakujulisha kuhusu mabadiliko yoyote muhimu kwa kuweka sera ya faragha iliyosasishwa ndani ya Programu. Mabadiliko yataanza kutumika kuanzia tarehe ya usasishaji iliyoonyeshwa.",
+    "sub_title_nine": "Wasiliana nasi",
+    "desc_nine": "Ikiwa una maswali au hoja, au ungependa kuwasilisha ombi la kufuta data kuhusiana na sera hii ya faragha, tafadhali wasiliana nasi kupitia"
+  },
+  "help_center": {
+    "title": "Kituo cha msaada",
+    "send_email": "Tuma barua pepe",
+    "no_handphone": "Namba ya simu ya mkononi",
+    "whatsapp": "WhatsApp",
+    "smile_help_desk": "Dawati la msaada la SMILE",
+    "desc": "Changanua msimbo huu ili kuwasiliana na dawati la msaada"
+  },
+  "username": {
+    "validation": {
+      "invalid": "Jina la mtumiaji linaweza kuwa na herufi, namba, nukta na mistari ya chini pekee."
+    }
+  },
+  "required": "Lazima ijazwe"
+}

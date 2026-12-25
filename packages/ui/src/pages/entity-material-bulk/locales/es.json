@@ -1,0 +1,61 @@
+{
+  "title": "Configuración de importación de insumos por entidad",
+  "list": {
+    "column": {
+      "import": "Importado por",
+      "entities": "Entidades",
+      "file": "Nombre del archivo",
+      "date": "Fecha y hora",
+      "notes": "Notas"
+    },
+    "filter": {
+      "label": {
+        "date": "Fecha de importación"
+      }
+    }
+  },
+  "export": {
+    "title": "Descargar plantilla para preparar la importación de insumos por entidad",
+    "description": "La plantilla filtrará los datos según su selección para optimizar la descarga. Verifique que los filtros seleccionados sean correctos.",
+    "form": {
+      "title": {
+        "entity": "Filtro de entidad",
+        "material": "Filtro de insumo"
+      },
+      "label": {
+        "entity": "Buscar nombre de entidad",
+        "entity_type": "Tipo",
+        "entity_tag": "Etiqueta",
+        "material": "Buscar nombre de insumo",
+        "material_type": "Tipo de insumo",
+        "activity": "Actividad",
+        "level_material": "Nivel de insumo",
+        "option_level_material": [
+          "Plantilla de producto",
+          "Variante de producto"
+        ],
+        "city": "Ciudad/distrito"
+      },
+      "placeholder": {
+        "entity": "Nombre de la entidad",
+        "entity_type": "Todos los tipos",
+        "entity_tag": "Todas las etiquetas",
+        "province": "Todas las provincias",
+        "regency": "Todas las ciudades/distritos",
+        "subdistrict": "Todos los subdistritos",
+        "village": "Todas las aldeas",
+        "material": "Nombre del insumo",
+        "material_type": "Todos los tipos de insumo",
+        "activity": "Todas las actividades"
+      },
+      "result": {
+        "entity": "Resultado de datos de entidades:",
+        "material": "Resultado de datos de insumos:"
+      }
+    },
+    "toast": {
+      "success": "Plantilla de insumos por entidad exportada correctamente.",
+      "import": "Datos de insumos por entidad importados correctamente."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "no_data": {
+    "title": "Aucun programme disponible",
+    "description": [
+      "Aucun programme n’est encore installé. Ajoutez-en un pour commencer.",
+      "Besoin d’aide ? Contactez notre développeur"
+    ]
+  },
+  "column": {
+    "name": "Nom du programme"
+  },
+  "search": "Rechercher un programme"
+}

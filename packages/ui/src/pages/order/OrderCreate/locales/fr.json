@@ -1,0 +1,111 @@
+{
+  "title": {
+    "form": "Détails de la commande",
+    "list": "Tableau des commandes",
+    "material_in": "Articles de l’entité",
+    "meta": "Formulaire de commande",
+    "create": "Créer une commande",
+    "new_order": "Nouvelle commande"
+  },
+  "form": {
+    "customer_id": {
+      "label": "Destinataire",
+      "placeholder": "Sélectionner un destinataire"
+    },
+    "activity_id": {
+      "label": "Sélectionner une activité",
+      "placeholder": "Sélectionner une activité",
+      "activity_entity_relation_info": "Seules les activités encore actives dans cette entité sont affichées"
+    },
+    "vendor_id": {
+      "label": "Fournisseur",
+      "placeholder": "Sélectionner un fournisseur"
+    },
+    "required_date": {
+      "label": "Date de besoin",
+      "placeholder": "Sélectionner une date"
+    },
+    "order_comment": {
+      "label": "Commentaire",
+      "placeholder": "Saisir un commentaire"
+    },
+    "search": {
+      "placeholder": "Rechercher un article"
+    }
+  },
+  "material_table": {
+    "click_to_select": "Cochez la case pour sélectionner l’article. L’article sélectionné apparaîtra dans le tableau des commandes ci-dessous",
+    "complete_detail_transaction": "Veuillez d’abord compléter les détails de la transaction"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "Activité",
+        "material_info": {
+          "label": "Article",
+          "activity": "Activité : {{activity}}"
+        },
+        "stock_on_hand": "Stock physique",
+        "stock_available": {
+          "label": "Stock disponible"
+        },
+        "quantity": {
+          "label": "Quantité",
+          "recommendation": "Recommandé : {{value}}",
+          "input": "Saisir la quantité recommandée",
+          "error": {
+            "zero": "La quantité doit être supérieure à 0",
+            "multiply": "La quantité doit être un multiple de {{value}}",
+            "required": "La quantité est obligatoire"
+          },
+          "detail": {
+            "material_name": "Article : {{name}}",
+            "qty": "Qté : {{value}}"
+          }
+        },
+        "add_material": "Ajouter un article",
+        "reason": {
+          "label": "Motif",
+          "placeholder": "Sélectionner un motif"
+        },
+        "other_reason": {
+          "placeholder": "Saisir un motif"
+        },
+        "action": "Action"
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "Nom de l’article",
+        "available_stock": "Stock disponible total",
+        "stock_on_activity": "Stock pour {{activity_name}}",
+        "selection": "Sélection"
+      }
+    }
+  },
+  "button": {
+    "send": "Envoyer",
+    "reset": "Réinitialiser",
+    "trademark": {
+      "add": "Variante de produit",
+      "update": "Modifier la variante de produit"
+    }
+  },
+  "modal": {
+    "reset": {
+      "title": "Confirmation",
+      "description": "Voulez-vous vraiment supprimer toutes les données saisies ?"
+    },
+    "save": {
+      "title": "Confirmation",
+      "description": "Voulez-vous vraiment enregistrer ces données ?"
+    }
+  },
+  "drawer": {
+    "header": "Variante de produit",
+    "stock_on_hand": "Stock physique",
+    "available_stock": "Stock disponible",
+    "min": "Min.",
+    "max": "Max."
+  }
+}

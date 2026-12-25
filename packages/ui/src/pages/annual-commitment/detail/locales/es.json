@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Detalle del compromiso anual"
+  },
+  "section": {
+    "detail": {
+      "title": "Detalle del compromiso anual"
+    },
+    "centralAllocation": {
+      "title": "Asignación central"
+    },
+    "buffer": {
+      "title": "Reserva"
+    }
+  },
+  "field": {
+    "contract_number": "Número de contrato",
+    "contractDate": "Fecha del contrato",
+    "contract_end_date": "Fecha de fin del contrato",
+    "year": "Año",
+    "supplier": "Proveedor",
+    "information": "Información"
+  },
+  "table": {
+    "column": {
+      "no": "N.º",
+      "material": "Insumo",
+      "materialName": "Nombre del insumo",
+      "provinceReceiver": "Provincia destinataria",
+      "numberVial": "Cantidad (vial/unidad)",
+      "numberDose": "Cantidad (dosis/unidad)",
+      "action": "Acción"
+    }
+  },
+  "button": {
+    "edit": "Editar"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "title": "Transacción",
+  "transaction_list": "Lista de transacciones",
+  "transaction_detail": "Detalle de la transacción",
+  "transaction_create": "Crear transacción",
+  "filter": {
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad"
+    },
+    "material_type": {
+      "label": "Tipo de insumo",
+      "placeholder": "Seleccione el tipo de insumo"
+    },
+    "material": {
+      "label": "Insumo",
+      "placeholder": "Seleccione insumo"
+    },
+    "transaction_type": {
+      "label": "Tipo de transacción",
+      "placeholder": "Seleccione el tipo de transacción"
+    },
+    "reason": {
+      "label": "Motivo",
+      "placeholder": "Seleccione motivo"
+    },
+    "has_order": {
+      "label": "Con pedido",
+      "placeholder": "Seleccione si tiene pedido"
+    },
+    "order_type": {
+      "label": "Tipo de pedido",
+      "placeholder": "Seleccione el tipo de pedido"
+    },
+    "entity_tag": {
+      "label": "Etiqueta de entidad",
+      "placeholder": "Seleccione la etiqueta de entidad"
+    },
+    "primary_vendor": {
+      "label": "Proveedor principal",
+      "placeholder": "Seleccione el proveedor principal"
+    },
+    "integrated_healthcare": {
+      "label": "Centro de salud (Puskesmas)",
+      "placeholder": "Seleccione el centro de salud (Puskesmas)"
+    },
+    "consumption_customer_tag": {
+      "label": "Etiqueta de destinatario de última milla",
+      "placeholder": "Seleccione la etiqueta de destinatario de última milla"
+    },
+    "consumption_customer": {
+      "label": "Destinatario de última milla",
+      "placeholder": "Seleccione el destinatario de última milla"
+    },
+    "material_kfa_level": {
+      "label": "Nivel KFA de insumo",
+      "placeholder": "Seleccione el nivel de insumo KFA"
+    }
+  },
+  "order_number": "Número de pedido",
+  "others": {
+    "active_substance_and_strength": "Plantilla de producto"
+  },
+  "has_order_options": {
+    "yes": "Con pedido",
+    "no": "Sin pedido"
+  },
+  "order_type_options": {
+    "order": "Pedido",
+    "allocation": "Asignación",
+    "return": "Devolución",
+    "routine_allocation": "Asignación de rutina"
+  },
+  "columns": {
+    "si_no": "N.º",
+    "entity_name": "Nombre de la entidad",
+    "material": "Información del insumo",
+    "activity": "Actividad",
+    "opening_stock": "Inicial (dosis/piezas)",
+    "transaction_type": "Tipo de transacción",
+    "order_number": "Número de pedido",
+    "quantity": "Cantidad (dosis/piezas)",
+    "closing_stock": "Final (dosis/piezas)",
+    "action": "Acción",
+    "device_type": "Dispositivo",
+    "mobile_phone": "Teléfono",
+    "web": "Web",
+    "created_by": "Creado por",
+    "view_batch": "Ver lote",
+    "open_vial": "Vial abierto",
+    "close_vial": "Vial cerrado",
+    "stock_history": "Historial de existencias",
+    "created_at": "Creado el"
+  },
+  "batch_columns": {
+    "material_name": "Nombre del insumo",
+    "batch_from": "Lote de",
+    "patient": "Paciente",
+    "taken_from_activity_stock": "Tomado de las existencias de la actividad",
+    "batch_code": "Número de lote",
+    "expired_date": "Fecha de vencimiento",
+    "production_date": "Fecha de fabricación",
+    "manufacturer": "Fabricante",
+    "actual_tranasction_date": "Fecha real de transacción",
+    "source_of_fund": "Fuente de financiamiento",
+    "budget_year": "Año presupuestario",
+    "price": "Precio",
+    "total_price": "Precio total",
+    "view_patient": "Ver paciente"
+  },
+  "patient_columns": {
+    "patient_from": "Paciente del número de lote",
+    "identity_type": "Tipo de identificación",
+    "patient_id": "ID del paciente",
+    "nik": "NIK",
+    "passport": "Pasaporte",
+    "vaccination_method": "Método de vacunación",
+    "vaccination_sequence": "Secuencia de vacunación"
+  },
+  "list_transaction_create": {
+    "dispatching": "Despacho",
+    "discard": "Descarte",
+    "return_health_facilities": "Devolución",
+    "add_stock": "Aumento de existencias",
+    "reduce_stock": "Reducción de existencias",
+    "cancellation_of_discard": "Anulación de descarte",
+    "general_transaction": "Transacción general"
+  },
+  "detail": {
+    "vaccination": {
+      "title": "Vacunación",
+      "alert_updated_by": "{{entityName}} actualizó esta transacción el {{transactionDate}}.",
+      "sequence": "Secuencia",
+      "age_at_vaccination": "Edad al momento de la vacunación",
+      "material_status": "Estado del insumo",
+      "disease_history": "Antecedentes de la enfermedad",
+      "type": "Tipo",
+      "method": "Método"
+    },
+    "side_effect": {
+      "title": "Historial de ESAVI",
+      "reaction": "Reacción",
+      "at": "a las",
+      "add": {
+        "title": "Agregar reporte de ESAVI",
+        "button_add": "Agregar ESAVI",
+        "reaction_type": {
+          "label": "Reacción después de la vacunación",
+          "placeholder": "Seleccione reacción",
+          "error": "El campo Reacción después de la vacunación es obligatorio."
+        },
+        "other_reaction": {
+          "label": "Otra reacción",
+          "placeholder": "Ingrese otra reacción",
+          "error": "El campo Otra reacción es obligatorio."
+        },
+        "actual_reaction_date": {
+          "label": "Fecha real de la reacción",
+          "placeholder": "Seleccione fecha",
+          "error": {
+            "required": "El campo Fecha real de la reacción es obligatorio.",
+            "invalid": "La fecha real de la reacción debe estar entre la fecha de vacunación y 30 días después."
+          }
+        },
+        "success": "Reporte de ESAVI agregado correctamente."
+      }
+    },
+    "patient_identity": {
+      "title": "Identidad del paciente",
+      "number": "Número de identificación",
+      "nik": "NIK",
+      "passport": "Pasaporte",
+      "fullname": "Nombre completo",
+      "gender": "Sexo",
+      "date_of_birth": "Fecha de nacimiento",
+      "current_age": "Edad actual",
+      "status": "Estado civil",
+      "province": "Provincia",
+      "regency": "Ciudad/distrito",
+      "district": "Aldea/subdistrito",
+      "last_education": "Nivel educativo",
+      "occupation": "Ocupación",
+      "religion": "Religión",
+      "ethnicity": "Grupo étnico",
+      "phone_number": "Teléfono",
+      "residential_address": "Dirección de residencia",
+      "registered_address": "Dirección registrada"
+    },
+    "disease_history": {
+      "title": "Antecedentes de la enfermedad y prevención",
+      "dengue": {
+        "has_dengue_question": "¿El paciente ha tenido dengue anteriormente?",
+        "last_time_dengue_question": "¿Cuándo tuvo dengue el paciente por última vez?",
+        "has_vaccination_question": "¿El paciente ha recibido alguna vez la vacuna contra esta enfermedad de forma voluntaria?"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "Gestión de fuentes de financiamiento",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar fuente de financiamiento"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "name": "Fuente de financiamiento",
+      "description": "Descripción",
+      "updated_at": "Actualizado el",
+      "updated_by": "Actualizado por",
+      "action": "Acción"
+    },
+    "button": {
+      "add": "Agregar fuente de financiamiento"
+    }
+  },
+  "title": {
+    "budget_source": "Fuente de financiamiento",
+    "list": "Lista de fuentes de financiamiento",
+    "create": "Fuente de financiamiento",
+    "edit": "Editar fuente de financiamiento"
+  },
+  "form": {
+    "budget_source": {
+      "label": "Fuente de financiamiento",
+      "placeholder": "Ingrese fuente de financiamiento"
+    },
+    "description": {
+      "label": "Descripción",
+      "placeholder": "Ingrese descripción"
+    }
+  }
+}

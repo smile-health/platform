@@ -20,6 +20,8 @@ describe('parseDateTime without an explicit language', () => {
     expect(format('zh')).toBe('2026年12月24日 18:10')
     expect(format('ar')).toBe('24 ديسمبر 2026 18:10')
     expect(format('ru')).toBe('24 дек. 2026 18:10')
+    expect(format('es')).toBe('24 dic 2026 18:10')
+    expect(format('fr')).toBe('24 déc. 2026 18:10')
   })
 
   it('keeps English month names for id, en and when i18n is not ready', () => {

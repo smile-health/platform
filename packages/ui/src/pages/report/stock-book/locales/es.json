@@ -1,0 +1,33 @@
+{
+  "title": {
+    "page": "Informe del libro de existencias"
+  },
+  "action": {
+    "export": "Exportar",
+    "export_all": "Exportar todo"
+  },
+  "form": {
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Seleccione actividad",
+      "required": "La actividad es obligatoria"
+    },
+    "province": {
+      "label": "Provincia",
+      "placeholder": "Seleccione provincia",
+      "required": "La provincia es obligatoria"
+    },
+    "regency": {
+      "label": "Ciudad/distrito",
+      "placeholder": "Seleccione ciudad/distrito"
+    },
+    "health_facilities": {
+      "label": "Establecimientos de salud",
+      "placeholder": "Seleccione establecimientos de salud"
+    },
+    "period": {
+      "label": "Período",
+      "placeholder": "Seleccione período de mes y año"
+    }
+  }
+}

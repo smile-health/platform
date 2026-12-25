@@ -1,0 +1,220 @@
+{
+  "title": "Unda usambazaji mpya wa kitaifa",
+  "section": {
+    "detail": "Maelezo ya agizo",
+    "material": "Bidhaa katika {{form}}",
+    "distribution_table": "Jedwali la usambazaji wa kitaifa",
+    "batch": {
+      "list": "Orodha ya bechi",
+      "add": "Ongeza bechi mpya",
+      "edit": "Hariri bechi"
+    }
+  },
+  "info": {
+    "confirmation": {
+      "reset": "Ungependa kufuta data iliyojazwa?",
+      "submit": "Ungependa kuhifadhi data hii?"
+    },
+    "material": {
+      "empty": "Kamilisha maelezo ya agizo kwanza",
+      "available": "Bofya kisanduku tiki ili kuchagua bidhaa. Bidhaa zilizochaguliwa zitaonekana kwenye jedwali la usambazaji wa kitaifa hapa chini"
+    },
+    "empty": {
+      "title": "Hakuna data",
+      "description": {
+        "material": "Orodha hii haina kitu kwa sasa. Tafadhali chagua bidhaa.",
+        "batch": "Orodha hii haina kitu kwa sasa. Tafadhali ongeza bechi mpya."
+      }
+    },
+    "message": {
+      "new_distribution": "usambazaji mpya wa kitaifa"
+    }
+  },
+  "action": {
+    "save": "Hifadhi",
+    "remove": "Ondoa",
+    "cancel": "Ghairi",
+    "edit": "Hariri",
+    "new_batch": "Bechi mpya",
+    "quantity": {
+      "batch": {
+        "add": "Bechi",
+        "update": "Sasisha bechi"
+      },
+      "non_batch": {
+        "add": "Idadi",
+        "update": "Sasisha idadi"
+      }
+    }
+  },
+  "form": {
+    "vendor": {
+      "label": "Msambazaji",
+      "placeholder": "Chagua msambazaji",
+      "validation": {
+        "required": "Tafadhali chagua msambazaji"
+      }
+    },
+    "customer": {
+      "label": "Mpokeaji",
+      "placeholder": "Chagua mpokeaji",
+      "validation": {
+        "required": "Tafadhali chagua mpokeaji"
+      }
+    },
+    "activity": {
+      "label": "Shughuli",
+      "placeholder": "Chagua shughuli",
+      "info": "Shughuli zinazoonyeshwa ni zile tu ambazo bado zinatumika katika taasisi hii",
+      "validation": {
+        "required": "Tafadhali chagua shughuli"
+      }
+    },
+    "delivery": {
+      "label": "Aina ya uwasilishaji",
+      "placeholder": "Andika ili kutafuta",
+      "validation": {
+        "required": "Tafadhali chagua aina ya uwasilishaji"
+      }
+    },
+    "date": {
+      "required": {
+        "label": "Inahitajika kufikia tarehe",
+        "validation": {
+          "invalid": "Tarehe lazima iwe ya leo au baadaye"
+        }
+      },
+      "expired": {
+        "label": "Mwisho wa matumizi",
+        "validation": {
+          "required": "Tafadhali weka tarehe ya mwisho wa matumizi",
+          "expired_date_can_not_be_in_past": "Tarehe ya mwisho wa matumizi haiwezi kuwa kabla ya leo"
+        }
+      },
+      "production": {
+        "label": "Tarehe ya kutengenezwa",
+        "validation": {
+          "required": "Tafadhali weka tarehe ya kutengenezwa"
+        }
+      }
+    },
+    "do": {
+      "label": "Namba ya DO",
+      "placeholder": "Weka namba ya DO",
+      "validation": {
+        "required": "Tafadhali weka namba ya DO"
+      }
+    },
+    "po": {
+      "label": "Namba ya mkataba",
+      "placeholder": "Andika au chagua kutoka kwenye orodha",
+      "validation": {
+        "required": "Tafadhali weka namba ya mkataba"
+      }
+    },
+    "comment": {
+      "label": "Maoni",
+      "placeholder": "Tafadhali weka maoni"
+    },
+    "material": {
+      "search": {
+        "placeholder": "Tafuta bidhaa"
+      },
+      "add": {
+        "placeholder": "Ongeza bidhaa"
+      }
+    },
+    "order_items": {
+      "validation": {
+        "required": "Hujachagua bidhaa yoyote"
+      }
+    },
+    "batch": {
+      "validation": {
+        "required": "Data ya bechi haiwezi kuwa tupu"
+      },
+      "id": {
+        "label": "ID ya bechi",
+        "placeholder": "Weka ID ya bechi",
+        "validation": {
+          "required": "Tafadhali weka ID ya bechi"
+        }
+      }
+    },
+    "ordered_qty": {
+      "placeholder": "Tafadhali weka idadi",
+      "validation": {
+        "required": "Tafadhali weka idadi",
+        "min": "Idadi ya chini lazima iwe angalau 0",
+        "pieces": "Idadi lazima iwe kigawe cha {{value}}"
+      }
+    },
+    "price": {
+      "total": {
+        "placeholder": "Weka jumla ya bei"
+      },
+      "unit": {
+        "placeholder": "Bei/{{unit}}"
+      }
+    },
+    "manufacturer": {
+      "label": "Mtengenezaji",
+      "placeholder": "Chagua mtengenezaji",
+      "validation": {
+        "required": "Tafadhali chagua mtengenezaji."
+      }
+    },
+    "plan": {
+      "year": {
+        "label": "Mwaka wa bajeti",
+        "placeholder": "Chagua mwaka wa bajeti",
+        "validation": {
+          "required": "Tafadhali chagua mwaka wa bajeti."
+        }
+      },
+      "source": {
+        "label": "Chanzo cha bajeti",
+        "placeholder": "Chagua chanzo cha bajeti",
+        "validation": {
+          "required": "Tafadhali chagua chanzo cha bajeti."
+        }
+      }
+    }
+  },
+  "column": {
+    "material_name": "Jina la bidhaa",
+    "selection": "Uteuzi",
+    "batch_info": "Taarifa za bechi",
+    "quantity": "Idadi",
+    "quantity_unit": "Idadi (Kipimo: {{unit}})",
+    "plan": {
+      "year": "Mwaka wa bajeti",
+      "source": "Chanzo cha bajeti"
+    },
+    "price": {
+      "total": "Jumla ya bei",
+      "unit": "Bei/{{unit}}"
+    },
+    "action": "Kitendo"
+  },
+  "label": {
+    "batch_code": "Namba ya bechi",
+    "manufacturer": "Mtengenezaji",
+    "allocated": "Imetengwa",
+    "plan": {
+      "year": "Mwaka wa bajeti",
+      "source": "Chanzo cha bajeti"
+    },
+    "date": {
+      "expired": "Mwisho wa matumizi",
+      "production": "Tarehe ya kutengenezwa"
+    },
+    "option": {
+      "create": "Unda {{ value }}"
+    }
+  },
+  "validation": {
+    "batch_code_alread_exist": "ID ya bechi tayari ipo kwa mtengenezaji huyo huyo",
+    "manufacturer_alread_exist": "Haiwezekani kuongeza bechi mpya yenye mtengenezaji yule yule"
+  }
+}

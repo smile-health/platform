@@ -1,0 +1,41 @@
+{
+  "list": {
+    "list": "Pesaje manual",
+    "by": "Por",
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar pesaje manual"
+      },
+      "healthcare_facility_name": {
+        "label": "Establecimiento de salud",
+        "placeholder": "Seleccione establecimiento de salud"
+      },
+      "date_range": {
+        "label": "Rango de fechas",
+        "placeholder": "Seleccione rango de fechas"
+      },
+      "status": {
+        "label": "Estado",
+        "placeholder": "Seleccione estado"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "title": "Pesaje manual"
+    }
+  },
+  "manual_scale_status": {
+    "APPROVED": "Aprobado",
+    "REJECTED": "Rechazada",
+    "PENDING": "Pendiente",
+    "WAITING_FOR_APPROVAL": "Pendiente de aprobación",
+    "EXPIRED": "Vencido"
+  },
+  "information": {
+    "title": "Pesaje manual",
+    "description": "Aprobación de pesaje manual para revisar y validar los resultados del pesaje de residuos."
+  }
+}

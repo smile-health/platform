@@ -1,0 +1,40 @@
+{
+  "list": {
+    "list": "Mipangilio ya mizani ya taka",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta jina la taasisi"
+      },
+      "type": {
+        "label": "Aina",
+        "placeholder": "Chagua aina"
+      }
+    },
+    "button": {
+      "search": "Tafuta",
+      "add_asset_dongle": "Ongeza ID ya dongle ya IoT"
+    },
+    "column": {
+      "entity_name": "Jina la taasisi",
+      "location": "Mahali",
+      "province": "Mkoa",
+      "regency": "Wilaya/Jiji",
+      "amount_of_dongle": "Idadi ya dongle za IoT",
+      "dongle_id": "ID ya dongle ya IoT",
+      "created_at": "Imeundwa tarehe",
+      "action": "Kitendo"
+    }
+  },
+  "title": {
+    "list": "Mipangilio ya ID ya dongle ya IoT",
+    "create": "Unda ID ya dongle ya IoT",
+    "dongle_id": "ID ya dongle ya IoT"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "ID ya dongle ya IoT",
+      "placeholder": "Weka ID ya dongle ya IoT"
+    }
+  }
+}

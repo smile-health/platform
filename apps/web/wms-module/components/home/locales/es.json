@@ -1,0 +1,154 @@
+{
+  "title": "Inicio",
+  "group": "Grupo",
+  "home_superadmin": {
+    "filter": {
+      "date_range": {
+        "label": "Rango de fechas"
+      },
+      "waste_type": {
+        "label": "Tipo de residuo",
+        "placeholder": "Seleccione tipo de residuo"
+      },
+      "date_type": {
+        "label": "Tipo de fecha",
+        "placeholder": "Seleccione tipo de fecha"
+      },
+      "healthcare_facility": {
+        "label": "Nombre del establecimiento de salud",
+        "placeholder": "Ingrese nombre del establecimiento de salud"
+      }
+    },
+    "column": {
+      "province": "Provincia",
+      "total_transaction": "Total de transacciones",
+      "city": "Ciudad",
+      "healthcare_facility": "Nombre del establecimiento de salud",
+      "total_weight": "Peso total ({{ unit }})",
+      "view_detail_transaction": "Ver detalle de transacciones",
+      "view_detail_district": "Ver detalle de ciudad/distrito",
+      "view_detail_healthcare": "Ver detalle de establecimientos de salud",
+      "view_history": "Ver historial",
+      "view_detail": "Ver detalle",
+      "waste_type": "Tipo de residuo",
+      "waste_weight": "Peso de residuos ({{ unit }})"
+    },
+    "column_transaction": {
+      "waste_group_number": "Número de grupo de residuos",
+      "waste_transporter": "Transportista de residuos",
+      "waste_treatment_facilitator": "Operador de tratamiento de residuos",
+      "waste_characteristic": "Tipo / grupo / característica de residuo",
+      "waste_source": "Origen de residuos",
+      "waste_in_date": "Fecha de ingreso",
+      "storage_limit": "Límite de almacenamiento",
+      "last_follow_up": "Último seguimiento",
+      "waste_weight": "Peso de residuos ({{ unit }})",
+      "action": "Acción"
+    },
+    "modal": {
+      "waste_status": "Estado de residuos",
+      "updated_status": "Fecha de cambio de estado"
+    },
+    "modal_waste_characteristics_summary": {
+      "waste_characteristic": "Características de residuo",
+      "waste_weight": "Peso de residuos ({{ unit }})"
+    }
+  },
+  "home_hf": {
+    "title": "Resumen de transacciones",
+    "modal": {
+      "title": "Historial de transacciones",
+      "waste_status": "Estado de residuos",
+      "updated_status": "Fecha de cambio de estado"
+    },
+    "filter": {
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar transacción"
+      },
+      "waste_group": {
+        "label": "Grupo de residuo",
+        "placeholder": "Seleccione grupo de residuo"
+      },
+      "waste_type": {
+        "label": "Tipo de residuo",
+        "placeholder": "Seleccione tipo de residuo"
+      },
+      "waste_characteristic": {
+        "label": "Característica de residuo",
+        "placeholder": "Seleccione característica de residuo"
+      },
+      "waste_status": {
+        "label": "Estado de residuos",
+        "placeholder": "Seleccione estado de residuos"
+      },
+      "button": {
+        "search": "Buscar"
+      }
+    },
+    "column": {
+      "waste_group_number": "Número de grupo de residuos",
+      "waste_number": "Número de grupo de residuos",
+      "waste_code": "Número de bolsa de residuos",
+      "waste_transporter": "Transportista de residuos",
+      "waste_treatment": "Tratamiento de residuos",
+      "waste_hierarchy": "Tipo/grupo/característica de residuo",
+      "waste_source": "Origen de residuos",
+      "waste_date": "Fecha de ingreso",
+      "storage_date_limit": "Almacenamiento máximo (días)",
+      "last_follow_up": "Último seguimiento",
+      "weight": "Peso ({{ unit }})",
+      "action": "Acción"
+    }
+  },
+  "home_tp": {
+    "filter": {
+      "date_range": {
+        "label": "Rango de fechas"
+      },
+      "search": {
+        "label": "Buscar",
+        "placeholder": "Buscar nombre de entidad/número de grupo de residuos/responsable de transporte/matrícula"
+      },
+      "healthcare_facility": {
+        "label": "Nombre del establecimiento de salud",
+        "placeholder": "Ingrese nombre del establecimiento de salud"
+      }
+    },
+    "transport_tab": {
+      "column": {
+        "entity_name": "Nombre de la entidad",
+        "waste_group_number": "Número de grupo de residuos",
+        "waste_weight": "Peso de residuos ({{ unit }})",
+        "transport_officer": "Responsable de transporte",
+        "treatment_operator": "Operador de tratamiento",
+        "vehicle_number": "Matrícula",
+        "handover_time_to_transport": "Hora de entrega a {{ handover }}",
+        "action": "Acción"
+      }
+    },
+    "recyle_tab": {
+      "column": {
+        "entity_name": "Nombre de la entidad",
+        "waste_group_number": "Número de grupo de residuos",
+        "waste_weight": "Peso de residuos ({{ unit }})",
+        "transport_officer": "Responsable de transporte",
+        "vehicle_number": "Matrícula",
+        "manifest_number": "Número de manifiesto",
+        "handover_time_to_transport": "Hora de entrega a {{ handover }}",
+        "on_site_recyler": "Reciclador en el sitio",
+        "handover_time_to_recyle": "Hora de entrega a reciclaje",
+        "action": "Acción"
+      }
+    },
+    "tab": {
+      "transport": "Transporte",
+      "recycle": "Reciclaje",
+      "landfill": "Relleno sanitario",
+      "treatment": "Tratamiento",
+      "government": "Gobierno",
+      "waste_bank": "Banco de residuos",
+      "specialized": "Especializado"
+    }
+  }
+}

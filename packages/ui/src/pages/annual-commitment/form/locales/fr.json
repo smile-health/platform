@@ -1,0 +1,75 @@
+{
+  "page": {
+    "title": {
+      "label": "Engagement annuel",
+      "create": "Ajouter un engagement annuel",
+      "edit": "Modifier l’engagement annuel"
+    }
+  },
+  "section": {
+    "detail": {
+      "title": "Détails de l’engagement annuel"
+    },
+    "centralAllocation": {
+      "title": "Allocation centrale"
+    },
+    "buffer": {
+      "title": "Stock tampon"
+    }
+  },
+  "field": {
+    "contract_number": {
+      "label": "Numéro de contrat",
+      "placeholder": "Sélectionner le numéro de contrat"
+    },
+    "year": {
+      "label": "Année",
+      "placeholder": "Sélectionner l’année"
+    },
+    "contract_start_date": {
+      "label": "Date de début du contrat",
+      "placeholder": "Sélectionner une date"
+    },
+    "contract_end_date": {
+      "label": "Date de fin du contrat",
+      "placeholder": "Sélectionner une date"
+    },
+    "supplier": {
+      "label": "Fournisseur",
+      "placeholder": "Sélectionner un fournisseur"
+    },
+    "description": {
+      "label": "Description",
+      "placeholder": "Saisir une description"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "N°",
+      "materialName": "Nom de l’article",
+      "provinceReceiver": "Province destinataire",
+      "numberVial": "Nombre (flacon/unité)",
+      "numberDose": "Nombre (dose/unité)",
+      "action": "Action"
+    },
+    "addMaterial": "Ajouter un article"
+  },
+  "button": {
+    "back": "Retour",
+    "save": "Enregistrer",
+    "remove": "Retirer"
+  },
+  "validation": {
+    "provinces": "La province ne peut pas être la même que celle d’un autre article portant le même nom",
+    "atLeastOneRequired": "Veuillez renseigner au moins une allocation centrale ou un stock tampon"
+  },
+  "option": {
+    "create": "Créer {{value}}"
+  },
+  "modal": {
+    "confirmNoMaterial": {
+      "title": "Confirmation",
+      "description": "Voulez-vous vraiment enregistrer sans saisir d’article ?"
+    }
+  }
+}

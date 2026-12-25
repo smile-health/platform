@@ -1,0 +1,130 @@
+{
+  "list": {
+    "list": "Mshirika wa nje",
+    "filter": {
+      "search": {
+        "label": "Tafuta",
+        "placeholder": "Tafuta namba ya mkataba"
+      },
+      "healthcare_partner": {
+        "label": "Mshirika wa kituo cha huduma za afya",
+        "placeholder": "Chagua mshirika wa kituo cha huduma za afya"
+      },
+      "third_party_patner": {
+        "label": "Mshirika wa nje",
+        "placeholder": "Chagua mshirika wa nje"
+      },
+      "button": {
+        "search": "Tafuta"
+      }
+    },
+    "column": {
+      "partnership_type": "Aina ya ushirikiano",
+      "third_party_name": "Mshirika wa nje",
+      "healthcare_partner": "Mshirika wa kituo cha huduma za afya",
+      "company_name": "Jina la kampuni",
+      "healthcare_facility": "Jina la kituo cha huduma za afya",
+      "entity_name": "Jina la taasisi",
+      "contract_date": "Tarehe ya mkataba",
+      "contract_start_date": "Tarehe ya kuanza kwa mkataba",
+      "contract_end_date": "Tarehe ya mwisho wa mkataba",
+      "contract_id": "Namba ya mkataba",
+      "partnership_status": "Hali ya ushirikiano",
+      "pic_name": "Jina la mhusika",
+      "phone_number": "Namba ya simu",
+      "position": "Cheo",
+      "price_kg": "Bei/Kg",
+      "province": "Mkoa",
+      "city": "Wilaya/Jiji",
+      "address": "Anwani ya ofisi",
+      "latitude": "Latitudo",
+      "longitude": "Longitudo",
+      "last_updated": "Imesasishwa mwisho",
+      "waste_characteristic": "Sifa ya taka",
+      "nib": "NIB",
+      "action": "Kitendo"
+    },
+    "column_operator": {
+      "username ": "Jina la mtumiaji",
+      "name": "Jina",
+      "role": "Jukumu",
+      "company_name": "Jina la kampuni",
+      "email": "Barua pepe",
+      "phone": "Namba ya simu"
+    },
+    "button": {
+      "add": "Ongeza ushirikiano",
+      "add_characteristic": "Ongeza sifa ya taka",
+      "edit_characteristic": "Hariri sifa ya taka"
+    }
+  },
+  "title": {
+    "partnership": "Mshirika wa nje",
+    "list": "Orodha ya washirika wa nje",
+    "create": "Unda mshirika wa nje",
+    "edit": "Hariri mshirika wa nje"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "Je, ni kampuni ileile?"
+    },
+    "partnership_type": {
+      "label": "Aina ya ushirikiano",
+      "placeholder": "Chagua aina ya ushirikiano"
+    },
+    "company_name": {
+      "label": "Jina la kampuni",
+      "placeholder": "Chagua jina la kampuni"
+    },
+    "healthcare_partner": {
+      "label": "Kituo cha huduma za afya",
+      "placeholder": "Chagua kituo cha huduma za afya"
+    },
+    "pic_name": {
+      "label": "Jina la mhusika",
+      "placeholder": "Weka jina la mhusika"
+    },
+    "phone_number": {
+      "label": "Namba ya simu",
+      "placeholder": "Weka namba ya simu"
+    },
+    "position": {
+      "label": "Cheo",
+      "placeholder": "Weka cheo"
+    },
+    "nib": {
+      "label": "Namba ya NIB",
+      "placeholder": "Namba ya NIB"
+    },
+    "price_kg": {
+      "label": "Bei/Kg",
+      "placeholder": "Weka bei/Kg"
+    },
+    "contract_date": {
+      "label": "Tarehe ya mkataba",
+      "placeholder": "Weka tarehe ya mkataba"
+    },
+    "contract_id": {
+      "label": "Namba ya mkataba",
+      "placeholder": "Weka namba ya mkataba"
+    },
+    "partnership_status": {
+      "label": "Hali ya ushirikiano",
+      "placeholder": "Chagua hali ya ushirikiano"
+    },
+    "waste_characteristic": {
+      "label": "Sifa ya taka",
+      "placeholder": "Chagua sifa"
+    }
+  },
+  "detail": {
+    "third_party_info": "Taarifa za ushirikiano na mtoa huduma wa nje",
+    "operator_info": "Taarifa za opereta"
+  },
+  "classification_info": "Sifa za taka hazionekani kama aina ya ushirikiano ni msafirishaji - mchakataji/msafirishaji - mfukiaji/msafirishaji - mrejelezaji",
+  "provider_type": {
+    "LANDFILLER": "Ufukiaji",
+    "TREATMENT": "Uchakataji",
+    "RECYCLER": "Mrejelezaji"
+  }
+}

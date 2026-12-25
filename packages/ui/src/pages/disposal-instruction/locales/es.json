@@ -1,0 +1,31 @@
+{
+  "data": {
+    "bast_no": "N.º de acta de destrucción",
+    "item": "Artículo",
+    "activity": "Actividad",
+    "type": "Tipo",
+    "created_by": "Creado por",
+    "device_type": "Tipo de dispositivo"
+  },
+  "field": {
+    "disposal_report_number": {
+      "label": "N.º de acta de destrucción",
+      "placeholder": "Buscar por número de acta de entrega"
+    },
+    "disposal_instruction_type": {
+      "label": "Tipo de instrucción de destrucción",
+      "placeholder": "Seleccione tipo de instrucción"
+    },
+    "created_date": {
+      "label": "Fecha de creación"
+    },
+    "activity": {
+      "label": "Actividad",
+      "placeholder": "Buscar actividad"
+    },
+    "search_material": {
+      "label": "Buscar insumo",
+      "placeholder": "Buscar insumo"
+    }
+  }
+}

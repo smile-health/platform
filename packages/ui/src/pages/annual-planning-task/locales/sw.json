@@ -1,0 +1,91 @@
+{
+  "title": "Orodha ya kazi",
+  "add": "Ongeza kazi",
+  "list": {
+    "columns": {
+      "task_id": "ID ya kazi",
+      "material_name": "Jina la bidhaa",
+      "activity": "Shughuli",
+      "national_ip": "IP ya kitaifa",
+      "monthly_distribution": "Usambazaji wa kila mwezi",
+      "group_target": "Kundi lengwa",
+      "number_of_doses": "Idadi ya utoaji",
+      "target_coverage": "Lengo la ufikiaji"
+    },
+    "all_province": "Mikoa yote",
+    "all_month": "Miezi yote"
+  },
+  "import": {
+    "description": "Pakia faili ya .xls au .xlsx (isiyozidi 10MB)",
+    "success": "Data ya kazi imeingizwa.",
+    "error": "Imeshindikana kuingiza data ya kazi."
+  },
+  "delete": {
+    "description": "Ungependa kufuta kazi hii?",
+    "success": "Kazi imefutwa.",
+    "error": "Imeshindikana kufuta kazi."
+  },
+  "create": {
+    "success": "Kazi imeongezwa.",
+    "error": "Imeshindikana kuongeza kazi."
+  },
+  "edit": {
+    "title": "Hariri kazi",
+    "success": "Kazi imehaririwa.",
+    "error": "Imeshindikana kuhariri kazi."
+  },
+  "coverage": {
+    "title": "Maelezo ya ufikiaji",
+    "province": {
+      "list": "Orodha ya mikoa",
+      "placeholder": "Tafuta mkoa",
+      "name": "Jina la mkoa"
+    }
+  },
+  "form": {
+    "material_util_index": "Kielezo cha matumizi ya bidhaa",
+    "amount_of_giving": {
+      "title": "Idadi ya utoaji",
+      "add": "Ongeza idadi ya utoaji",
+      "edit": "Hariri idadi ya utoaji",
+      "invalid": "Idadi ya utoaji lazima iwe angalau 1.",
+      "confirmation": {
+        "cancel": {
+          "title": "Ungependa kughairi idadi hii ya utoaji?",
+          "description": "Idadi ya utoaji haitahifadhiwa."
+        }
+      }
+    },
+    "national_ip": {
+      "label": "IP ya kitaifa",
+      "placeholder": "Mfano: 1.00",
+      "invalid": "Kielezo cha matumizi (IP) cha kitaifa lazima kiwe namba ya desimali yenye nafasi zisizozidi 3 za desimali.",
+      "should_not_exceed_sku": "Kielezo cha matumizi (IP) cha kitaifa hakiwezi kuzidi SKU.",
+      "not_negative": "Kielezo cha matumizi (IP) cha kitaifa hakiwezi kuwa hasi."
+    },
+    "monthly_distribution": {
+      "invalid": "Usambazaji wa kila mwezi lazima uwe angalau 1."
+    },
+    "select_all_month": "Chagua miezi yote",
+    "group_target": {
+      "add": "Ongeza kundi lengwa",
+      "placeholder": "Chagua kundi lengwa",
+      "edit": "Hariri kundi lengwa"
+    },
+    "number_of_doses": {
+      "placeholder": "Weka idadi ya utoaji",
+      "edit": "Hariri idadi ya utoaji"
+    },
+    "coverage": {
+      "label": "Ufikiaji",
+      "update": "Sasisha ufikiaji",
+      "add": "Ongeza ufikiaji",
+      "edit": "Hariri ufikiaji",
+      "placeholder": "Weka idadi",
+      "saved": "Mikoa {{coverage}} kati ya {{total}} imehifadhiwa",
+      "target": {
+        "invalid": "Weka asilimia kuanzia 1 hadi 100."
+      }
+    }
+  }
+}
