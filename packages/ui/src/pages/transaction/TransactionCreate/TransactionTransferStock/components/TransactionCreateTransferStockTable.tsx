@@ -141,7 +141,7 @@ const TransactionCreateTransferStockTable = () => {
                       <Plus />
                     </span>
                     <div className="ui:text-sm">
-                      {item.managed_in_batch ? 'Batch' : 'Detail'}
+                      {item.managed_in_batch ? t('common:batch') : t('common:detail')}
                     </div>
                   </div>
                 </Button>

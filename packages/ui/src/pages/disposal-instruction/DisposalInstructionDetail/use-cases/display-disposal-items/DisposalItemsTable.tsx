@@ -15,12 +15,12 @@ export const DisposalItemsTable = () => {
   const columns: ColumnDef<DisposalItem>[] = [
     {
       accessorKey: 'material_id',
-      header: 'Material',
+      header: t('common:form.material.label'),
       cell: ({ row }) => row.original.master_material?.name,
     },
     {
       accessorKey: 'qty',
-      header: 'Qty',
+      header: t('common:qty'),
       cell: ({ row }) => {
         return (
           <div className="space-y-1">

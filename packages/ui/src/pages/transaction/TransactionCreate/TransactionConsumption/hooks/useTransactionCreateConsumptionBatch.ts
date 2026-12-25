@@ -115,7 +115,7 @@ export const TransactionCreateConsumptionBatch = () => {
       },
       {
         header: t('transactionCreateConsumption:table.column.batch_info', {
-          type: managed_in_batch ? 'Batch' : 'Detail',
+          type: managed_in_batch ? t('transactionCreateConsumption:batch') : t('transactionCreateConsumption:detail'),
         }),
         id: 'batch_info',
         size: 240

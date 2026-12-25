@@ -150,7 +150,7 @@ export const TransactionCreateAddStockTable = () => {
                       <Plus />
                     </span>
                     <div className="ui:text-sm">
-                      {item.managed_in_batch ? t('batch') : 'Detail'}
+                      {item.managed_in_batch ? t('batch') : t('detail')}
                     </div>
                   </div>
                 </Button>

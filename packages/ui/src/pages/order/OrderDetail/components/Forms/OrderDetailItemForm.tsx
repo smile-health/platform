@@ -385,7 +385,7 @@ export const OrderDetailItemForm = () => {
           <>
             <div className="ui:flex ui:gap-10">
               <FormControl className="ui:space-y-1">
-                <FormLabel className="text-sm">Material</FormLabel>
+                <FormLabel className="text-sm">{t('common:form.material.label')}</FormLabel>
                 <div className="ui:text-dark-blue ui:font-bold">
                   {selectedMaterialStockData?.material?.name ??
                     orderItemData?.material.name}

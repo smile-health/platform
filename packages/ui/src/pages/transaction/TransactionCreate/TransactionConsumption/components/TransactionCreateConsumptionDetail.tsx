@@ -55,7 +55,7 @@ const TransactionCreateConsumptionDetail: React.FC<Props> = ({
   const {
     t,
     i18n: { language },
-  } = useTranslation('transactionCreateConsumption')
+  } = useTranslation(['transactionCreateConsumption', 'common'])
   const { patientIds } = useDataPatientIds()
   const [warningDuplicateSequence, setWarningDuplicateSequence] = useState({
     open: false,
@@ -162,7 +162,7 @@ const TransactionCreateConsumptionDetail: React.FC<Props> = ({
             <div />
             <h6 className="ui:text-xl ui:text-primary-800 ui:font-medium">
               {t('caption_detail_batch', {
-                type: items?.[idRow]?.managed_in_batch ? 'Batch' : 'Detail',
+                type: items?.[idRow]?.managed_in_batch ? t('batch') : t('detail'),
               })}
             </h6>
             <Button
@@ -181,7 +181,7 @@ const TransactionCreateConsumptionDetail: React.FC<Props> = ({
           <div className="ui:grid ui:grid-cols-[40%_40%_20%] ui:gap-4 ui:mb-1">
             <div>
               <h2 className="ui:text-sm ui:font-medium ui:text-neutral-500">
-                Material
+                {t('common:form.material.label')}
               </h2>
               <p className="ui:font-bold ui:text-primary-800 ui:mb-1">
                 {items?.[idRow]?.material_name}

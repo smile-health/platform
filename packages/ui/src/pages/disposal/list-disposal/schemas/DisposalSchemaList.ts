@@ -71,7 +71,7 @@ export const createFilterSchema = ({
       name: 'material_id',
       label: isHierarchical
         ? t('disposalList:filter.label.material_hirearchy')
-        : 'Material',
+        : t('common:form.material.label'),
       placeholder: t('disposalList:filter.placeholder.material'),
       className: '',
       defaultValue: null,
@@ -87,7 +87,7 @@ export const createFilterSchema = ({
       type: 'select-async-paginate',
       name: 'batch_ids',
       isMulti: true,
-      label: 'Batch',
+      label: t('common:batch'),
       placeholder: t('disposalList:filter.placeholder.batch'),
       className: '',
       defaultValue: null,

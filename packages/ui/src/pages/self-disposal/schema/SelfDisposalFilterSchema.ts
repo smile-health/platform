@@ -21,7 +21,7 @@ type InititalFilter = {
 }
 
 type SelfDisposalFilterSchemaParams = {
-  t: TFunction<'selfDisposal'>
+  t: TFunction<['selfDisposal', 'common']>
   isHierarchical?: boolean
 }
 export default function selfDisposalFilterSchema({ t, isHierarchical }: SelfDisposalFilterSchemaParams) {
@@ -95,7 +95,7 @@ export default function selfDisposalFilterSchema({ t, isHierarchical }: SelfDisp
       type: 'select-async-paginate',
       name: 'material_id',
       isMulti: true,
-      label: 'Material',
+      label: t('common:form.material.label'),
       placeholder: t('placeholder.material'),
       className: '',
       defaultValue: null,

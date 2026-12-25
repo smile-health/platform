@@ -66,7 +66,7 @@ const TransactionCreateTransferStockDetail = ({
             <div />
             <h6 className="ui:text-xl ui:text-primary-800 ui:font-medium">
               {t('transaction_transfer_stock.caption_detail_batch', {
-                type: items?.[idRow]?.managed_in_batch ? 'Batch' : 'Detail',
+                type: items?.[idRow]?.managed_in_batch ? t('transaction_remove_stock.input_table.column.batch') : t('cancel_transaction_discard.table.discard.column.detail'),
               })}
             </h6>
             <Button
@@ -85,7 +85,7 @@ const TransactionCreateTransferStockDetail = ({
           <div className="ui:grid ui:grid-cols-[40%_40%] ui:gap-4 ui:mb-1">
             <div>
               <h2 className="ui:text-sm ui:font-medium ui:text-neutral-500">
-                Material
+                {t('transaction_remove_stock.input_table.column.material')}
               </h2>
               <p className="ui:font-bold ui:text-primary-800 ui:mb-1">
                 {items?.[idRow]?.material_name}

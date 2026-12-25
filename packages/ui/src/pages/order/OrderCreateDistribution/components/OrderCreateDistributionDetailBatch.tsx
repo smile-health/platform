@@ -41,7 +41,7 @@ export default function OrderCreateDistributionDetailBatch({
   const {
     t,
     i18n: { language },
-  } = useTranslation('orderDistribution')
+  } = useTranslation(['orderDistribution', 'common'])
 
   const [openModalWarning, setOpenModalWarning] = useState(false)
 
@@ -94,7 +94,7 @@ export default function OrderCreateDistributionDetailBatch({
           <FormProvider {...methods}>
             <div className="ui:flex ui:gap-10">
               <div>
-                <p className="ui:text-neutral-500">Material</p>
+                <p className="ui:text-neutral-500">{t('common:form.material.label')}</p>
                 <p>
                   <strong>{data?.material?.name ?? '-'}</strong>
                 </p>

@@ -238,7 +238,7 @@ const ReceiveOrderItemsModalFormHierarchy = ({
     >
       <div className="ui:flex ui-flex-rows ui:space-x-5">
         <FormControl className="ui:space-y-1 ui:max-w-3/4">
-          <FormLabel className="text-sm">Material</FormLabel>
+          <FormLabel className="text-sm">{t('common:form.material.label')}</FormLabel>
           <div className="ui:text-dark-blue ui:font-bold">
             {receiveOrderItemsModalForm?.material}
           </div>

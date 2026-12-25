@@ -444,7 +444,7 @@ const SelfDisposalCreatePage = () => {
               type="button"
               onClick={() => setModalReset(true)}
             >
-              Reset
+              {t('common:reset')}
             </Button>
             <Button
               type="submit"

@@ -211,6 +211,9 @@
     "show": "显示全部"
   },
   "active_filter": "当前筛选",
+  "batch": "批次",
+  "qty": "数量",
+  "filter": "筛选",
   "filtered_at": "筛选时间",
   "pagination": {
     "empty": "显示第0条，共0条结果",

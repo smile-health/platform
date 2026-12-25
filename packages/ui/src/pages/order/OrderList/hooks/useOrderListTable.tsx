@@ -120,7 +120,7 @@ export default function useOrderListTable(params: UseOrderListTableParams) {
       minSize: 70,
     },
     {
-      header: 'Status',
+      header: t('common:status.label'),
       accessorKey: 'status',
       size: 80,
       minSize: 80,

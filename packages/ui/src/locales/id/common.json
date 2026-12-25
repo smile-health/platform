@@ -211,6 +211,9 @@
     "show": "Lihat Semua"
   },
   "active_filter": "Filter Aktif",
+  "batch": "Batch",
+  "qty": "Qty",
+  "filter": "Filter",
   "filtered_at": "Difilter pada",
   "pagination": {
     "empty": "menampilkan 0 dari 0 hasil",

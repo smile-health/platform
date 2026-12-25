@@ -81,7 +81,7 @@ const TransactionDiscardTableDetail: React.FC<Props> = (props) => {
                 <div className="ui:grid ui:grid-cols-[40%_40%_20%] ui:gap-4 ui:mb-1">
                   <div>
                     <h2 className="ui:text-sm ui:font-medium ui:text-neutral-500">
-                      Material
+                      {tCommon('form.material.label')}
                     </h2>
                     <p className="ui:font-bold ui:text-primary-800 ui:mb-1 ui:break-normal">{details?.material?.name || '-'}</p>
                   </div>

@@ -75,7 +75,7 @@ export const distributionDisposalFilterSchema = ({
       id: 'distribution_disposal__list__status',
       type: 'select',
       name: 'status',
-      label: 'Status',
+      label: t('common:status.label'),
       placeholder: t('distributionDisposal:filter.placeholder.status'),
       className: '',
       defaultValue: null,

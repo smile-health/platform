@@ -26,7 +26,7 @@ type TableMaterialColumnsParams = {
 }
 
 type TableFormColumnsParams = {
-  t: TFunction<'orderCentralDistribution'>
+  t: TFunction<['orderCentralDistribution', 'common']>
   onClickBatch: (data: TOrderFormItemsValues, index: number) => void
   onRemove: (index: number) => void
   errors: FieldErrors<TOrderFormValues>
@@ -76,7 +76,7 @@ export function tableFormColumns({
 }: TableFormColumnsParams) {
   const schema: Array<ColumnDef<TOrderFormItemsValues>> = [
     {
-      header: 'Material',
+      header: t('common:form.material.label'),
       accessorKey: 'name',
       size: 400,
     },

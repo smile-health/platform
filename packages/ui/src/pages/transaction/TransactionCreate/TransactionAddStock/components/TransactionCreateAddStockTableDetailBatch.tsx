@@ -344,7 +344,7 @@ const TransactionCreateAddStockTableDetailBatch = ({
                 <span>
                   <Plus />
                 </span>
-                <div className="ui:text-sm">Detail</div>
+                <div className="ui:text-sm">{t('detail')}</div>
               </div>
             </Button>
           </Exists>

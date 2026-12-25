@@ -34,7 +34,7 @@ export const columns = ({
       },
     },
     {
-      header: 'Material',
+      header: t('common:form.material.label'),
       accessorKey: 'material.name',
       minSize: 180,
       meta: {

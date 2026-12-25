@@ -31,7 +31,7 @@ export default function OrderCreateCentralDistributionTableForm({
   remove,
   setDrawerQuantity,
 }: Readonly<Props>) {
-  const { t } = useTranslation('orderCentralDistribution')
+  const { t } = useTranslation(['orderCentralDistribution', 'common'])
 
   const {
     watch,

@@ -92,7 +92,7 @@ export const useTransactionCreateAddStockBatch = () => {
       },
       {
         header: t('transactionCreateAddStock:table.column.batch_info', {
-          type: managed_in_batch ? 'Batch' : 'Detail',
+          type: managed_in_batch ? t('transactionCreateAddStock:batch') : t('transactionCreateAddStock:detail'),
         }),
         id: 'batch_info',
       },
