@@ -20,6 +20,15 @@ describe('dayjs Arabic locale', () => {
   })
 })
 
+describe('dayjs Hindi locale', () => {
+  it('uses Hindi month names with Latin digits', () => {
+    const date = dayjs('2026-11-05 09:30').locale('hi')
+    expect(date.format('DD MMMM YYYY HH:mm')).toBe('05 नवंबर 2026 09:30')
+    expect(date.format('DD MMM YYYY')).toBe('05 नव. 2026')
+    expect(date.format('YYYY-MM-DD')).toBe('2026-11-05')
+  })
+})
+
 describe('dayjs year-first locales', () => {
   it('writes Chinese dates year first', () => {
     const date = dayjs('2026-11-05 09:30').locale('zh')

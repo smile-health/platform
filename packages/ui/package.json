@@ -22,6 +22,7 @@
     "#pages/locales/ru/*": "./src/pages/*/locales/ru.json",
     "#pages/locales/zh/*": "./src/pages/*/locales/zh.json",
     "#pages/locales/ja/*": "./src/pages/*/locales/ja.json",
+    "#pages/locales/hi/*": "./src/pages/*/locales/hi.json",
     "#services/*": "./src/services/*.ts",
     "#shared/*": "./src/shared/*.ts",
     "#store/*": "./src/store/*.ts",

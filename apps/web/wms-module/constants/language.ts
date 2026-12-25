@@ -3,6 +3,7 @@ import FlagId from '@/components/icons/FlagId';
 import FlagRu from '@/components/icons/FlagRu';
 import FlagUs from '@/components/icons/FlagUs';
 import FlagJa from '@/components/icons/FlagJa';
+import FlagHi from '@/components/icons/FlagHi';
 import FlagZh from '@/components/icons/FlagZh';
 import type { LanguageCode } from '@repo/ui/utils/locale';
 
@@ -36,6 +37,11 @@ export const LANGUAGE = {
     value: 'ja',
     label: '日本語',
     icon: FlagJa,
+  },
+  hi: {
+    value: 'hi',
+    label: 'हिन्दी',
+    icon: FlagHi,
   },
 } satisfies Record<LanguageCode, unknown>;
 

@@ -345,3 +345,18 @@ describe('Japanese names', () => {
     )
   })
 })
+
+describe('Hindi names', () => {
+  it('translates names from Indonesian or English labels', () => {
+    expect(
+      getLocalizedProgramName({ key: 'immunization', name: 'IMUNISASI' }, 'hi')
+    ).toBe('टीकाकरण')
+    expect(getLocalizedRoleName('Operator Pengangkut', 'hi')).toBe('परिवहन ऑपरेटर')
+    expect(getLocalizedActivityName('Rutin', 'hi-IN')).toBe('नियमित टीकाकरण')
+    expect(getLocalizedMasterName('Pembuangan', 'hi')).toBe('डिस्कार्ड')
+    expect(getLocalizedStaticLabel('Select regency', 'hi')).toBe('ज़िला/शहर चुनें')
+    expect(getLocalizedCompositeName('Domestic - Inorganic - Metal', 'hi')).toBe(
+      'घरेलू - अजैविक - धातु'
+    )
+  })
+})

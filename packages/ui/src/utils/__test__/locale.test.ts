@@ -7,6 +7,10 @@ describe('toIntlLocale', () => {
     expect(new Intl.NumberFormat(toIntlLocale('ar')).format(1234)).toMatch(/1.?234/)
   })
 
+  it('formats Hindi with Latin digits', () => {
+    expect(new Intl.NumberFormat(toIntlLocale('hi')).format(1234)).toBe('1,234')
+  })
+
   it('keeps other languages unchanged and defaults to en-US', () => {
     expect(toIntlLocale('id')).toBe('id')
     expect(toIntlLocale('en-UK')).toBe('en-UK')
@@ -20,6 +24,7 @@ describe('defaultPickerLocale', () => {
     expect(defaultPickerLocale('ru')).toBe('ru')
     expect(defaultPickerLocale('zh-CN')).toBe('zh-CN')
     expect(defaultPickerLocale('ja-JP')).toBe('ja-JP')
+    expect(defaultPickerLocale('hi-IN')).toBe('hi-IN')
     expect(defaultPickerLocale('xx')).toBe('en-UK')
     expect(defaultPickerLocale('ar-SA')).toBe('ar-SA')
     expect(defaultPickerLocale('id')).toBe('en-UK')
@@ -36,6 +41,7 @@ describe('dashboardIntlLocale', () => {
     expect(dashboardIntlLocale('ru')).toBe('ru')
     expect(dashboardIntlLocale('zh')).toBe('zh')
     expect(dashboardIntlLocale('ja')).toBe('ja')
+    expect(dashboardIntlLocale('hi')).toBe('hi')
     expect(dashboardIntlLocale('xx')).toBe('en-US')
     expect(dashboardIntlLocale(undefined)).toBe('en-US')
   })
@@ -43,7 +49,7 @@ describe('dashboardIntlLocale', () => {
 
 describe('isLanguageCode', () => {
   it('only accepts languages shown in the language menu', () => {
-    expect(['id', 'en', 'ar', 'ru', 'zh', 'ja'].every(isLanguageCode)).toBe(true)
+    expect(['id', 'en', 'ar', 'ru', 'zh', 'ja', 'hi'].every(isLanguageCode)).toBe(true)
     expect(isLanguageCode('xx')).toBe(false)
     expect(isLanguageCode(null)).toBe(false)
   })
