@@ -1,0 +1,118 @@
+{
+  "title": {
+    "page": "स्टॉक डैशबोर्ड",
+    "expired_date": "एक्सपायरी तिथि",
+    "month": "महीना",
+    "province": "प्रांत",
+    "regency": "ज़िला/शहर",
+    "sort_by": "{{type}} ID के अनुसार क्रमबद्ध करें",
+    "stock": {
+      "number": "स्टॉक की संख्या",
+      "by": "{{title}} के अनुसार स्टॉक",
+      "month": "प्रति बैच अंतिम स्टॉक"
+    },
+    "entity": {
+      "main": "संस्था",
+      "tag": "संस्था टैग",
+      "material": "सामग्री संस्था",
+      "stock": "स्टॉक संस्था"
+    },
+    "material": "सामग्री",
+    "kfa_material_level": "सामग्री KFA स्तर: {{level}}"
+  },
+  "description": {
+    "stock": {
+      "remaining": "दिखाया गया शेष स्टॉक डेटा {{title}} के आधार पर जोड़ा गया है।",
+      "in_transit": "दिखाया गया मार्ग में स्टॉक का डेटा {{title}} के आधार पर जोड़ा गया है।"
+    },
+    "information_month": "हर सामग्री बैच का अंतिम स्टॉक उस बैच के आखिरी लेनदेन के महीने के आधार पर दिखाता है। चार्ट का हर बिंदु चुनी गई अवधि में बैच के आखिरी लेनदेन वाले महीने का अंतिम स्टॉक दर्शाता है।"
+  },
+  "form": {
+    "date": {
+      "periode": {
+        "start": {
+          "label": "अवधि प्रारंभ"
+        },
+        "end": {
+          "label": "अवधि समाप्ति"
+        }
+      },
+      "expired": {
+        "label": "एक्सपायरी तिथि"
+      }
+    },
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "material": {
+      "type": {
+        "label": "सामग्री प्रकार",
+        "placeholder": "सामग्री प्रकार चुनें"
+      },
+      "level": {
+        "label": "KFA सामग्री स्तर",
+        "placeholder": "KFA सामग्री स्तर चुनें"
+      },
+      "name": {
+        "label": "सामग्री का नाम",
+        "placeholder": "सामग्री का नाम चुनें"
+      }
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "regency": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "health_facilities": {
+      "label": "स्वास्थ्य सुविधाएँ",
+      "placeholder": "स्वास्थ्य सुविधाएँ चुनें"
+    },
+    "information_type": {
+      "label": "जानकारी का प्रकार"
+    }
+  },
+  "data": {
+    "material_level": {
+      "trademark": "उत्पाद वैरिएंट"
+    },
+    "information_type": {
+      "remaining_stock": "शेष स्टॉक",
+      "in_transit_stock": "मार्ग में स्टॉक"
+    },
+    "default_activity": {
+      "routine": "नियमित",
+      "ori": "ORI"
+    }
+  },
+  "column": {
+    "province": "प्रांत",
+    "regency": "ज़िला/शहर",
+    "activity": "गतिविधि",
+    "material": "सामग्री का नाम",
+    "unit": "इकाई",
+    "entity": {
+      "name": "संस्था का नाम",
+      "tag": "संस्था टैग"
+    },
+    "batch": {
+      "code": "बैच नंबर",
+      "expired": "बैच एक्सपायरी तिथि"
+    },
+    "stock": {
+      "remaining": "कुल शेष स्टॉक",
+      "in_transit": "कुल मार्ग में स्टॉक",
+      "min": "न्यूनतम स्टॉक",
+      "max": "अधिकतम स्टॉक"
+    },
+    "no": "क्रमांक",
+    "kfa_level": "KFA स्तर"
+  }
+}

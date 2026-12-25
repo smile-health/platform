@@ -1,0 +1,198 @@
+{
+  "title": "लेनदेन",
+  "transaction_list": "लेनदेन सूची",
+  "transaction_detail": "लेनदेन विवरण",
+  "transaction_create": "नया लेनदेन बनाएँ",
+  "filter": {
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "material_type": {
+      "label": "सामग्री प्रकार",
+      "placeholder": "सामग्री प्रकार चुनें"
+    },
+    "material": {
+      "label": "सामग्री",
+      "placeholder": "सामग्री चुनें"
+    },
+    "transaction_type": {
+      "label": "लेनदेन प्रकार",
+      "placeholder": "लेनदेन प्रकार चुनें"
+    },
+    "reason": {
+      "label": "कारण",
+      "placeholder": "कारण चुनें"
+    },
+    "has_order": {
+      "label": "ऑर्डर है",
+      "placeholder": "चुनें कि ऑर्डर है या नहीं"
+    },
+    "order_type": {
+      "label": "ऑर्डर प्रकार",
+      "placeholder": "ऑर्डर प्रकार चुनें"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "primary_vendor": {
+      "label": "मुख्य आपूर्तिकर्ता",
+      "placeholder": "मुख्य आपूर्तिकर्ता चुनें"
+    },
+    "integrated_healthcare": {
+      "label": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+      "placeholder": "सामुदायिक स्वास्थ्य केंद्र चुनें"
+    },
+    "consumption_customer_tag": {
+      "label": "अंतिम छोर प्राप्तकर्ता टैग",
+      "placeholder": "अंतिम छोर प्राप्तकर्ता टैग चुनें"
+    },
+    "consumption_customer": {
+      "label": "अंतिम छोर प्राप्तकर्ता",
+      "placeholder": "अंतिम छोर प्राप्तकर्ता चुनें"
+    },
+    "material_kfa_level": {
+      "label": "KFA सामग्री स्तर",
+      "placeholder": "सामग्री का KFA स्तर चुनें"
+    }
+  },
+  "order_number": "ऑर्डर नंबर",
+  "others": {
+    "active_substance_and_strength": "उत्पाद टेम्पलेट"
+  },
+  "has_order_options": {
+    "yes": "ऑर्डर है",
+    "no": "ऑर्डर नहीं है"
+  },
+  "order_type_options": {
+    "order": "ऑर्डर",
+    "allocation": "आवंटन",
+    "return": "वापसी",
+    "routine_allocation": "नियमित आवंटन"
+  },
+  "columns": {
+    "si_no": "क्रम संख्या",
+    "entity_name": "संस्था का नाम",
+    "material": "सामग्री जानकारी",
+    "activity": "गतिविधि",
+    "opening_stock": "प्रारंभिक (खुराक/नग)",
+    "transaction_type": "लेनदेन प्रकार",
+    "order_number": "ऑर्डर नंबर",
+    "quantity": "मात्रा (खुराक/नग)",
+    "closing_stock": "अंतिम (खुराक/नग)",
+    "action": "कार्रवाई",
+    "device_type": "उपकरण",
+    "mobile_phone": "मोबाइल फ़ोन",
+    "web": "वेब",
+    "created_by": "बनाने वाला",
+    "view_batch": "बैच देखें",
+    "open_vial": "खुली वायल",
+    "close_vial": "बंद वायल",
+    "stock_history": "स्टॉक इतिहास",
+    "created_at": "बनाने का समय"
+  },
+  "batch_columns": {
+    "material_name": "सामग्री का नाम",
+    "batch_from": "संबंधित बैच",
+    "patient": "रोगी",
+    "taken_from_activity_stock": "गतिविधि के स्टॉक से लिया गया",
+    "batch_code": "बैच नंबर",
+    "expired_date": "एक्सपायरी तिथि",
+    "production_date": "उत्पादन तिथि",
+    "manufacturer": "निर्माता",
+    "actual_tranasction_date": "लेनदेन की वास्तविक तिथि",
+    "source_of_fund": "बजट स्रोत",
+    "budget_year": "बजट वर्ष",
+    "price": "मूल्य",
+    "total_price": "कुल मूल्य",
+    "view_patient": "रोगी देखें"
+  },
+  "patient_columns": {
+    "patient_from": "बैच नंबर के रोगी",
+    "identity_type": "पहचान प्रकार",
+    "patient_id": "रोगी ID",
+    "nik": "NIK",
+    "passport": "पासपोर्ट",
+    "vaccination_method": "टीकाकरण विधि",
+    "vaccination_sequence": "टीकाकरण क्रम"
+  },
+  "list_transaction_create": {
+    "dispatching": "निर्गम",
+    "discard": "डिस्कार्ड",
+    "return_health_facilities": "वापसी",
+    "add_stock": "स्टॉक जोड़ें",
+    "reduce_stock": "स्टॉक घटाएँ",
+    "cancellation_of_discard": "डिस्कार्ड रद्दीकरण",
+    "general_transaction": "सामान्य लेनदेन"
+  },
+  "detail": {
+    "vaccination": {
+      "title": "टीकाकरण",
+      "alert_updated_by": "यह लेनदेन {{entityName}} द्वारा {{transactionDate}} को अपडेट किया गया।",
+      "sequence": "क्रम",
+      "age_at_vaccination": "टीकाकरण के समय आयु",
+      "material_status": "सामग्री की स्थिति",
+      "disease_history": "रोग का इतिहास",
+      "type": "प्रकार",
+      "method": "विधि"
+    },
+    "side_effect": {
+      "title": "AEFI इतिहास",
+      "reaction": "प्रतिक्रिया",
+      "at": "समय",
+      "add": {
+        "title": "AEFI रिपोर्ट जोड़ें",
+        "button_add": "AEFI जोड़ें",
+        "reaction_type": {
+          "label": "टीकाकरण के बाद प्रतिक्रिया",
+          "placeholder": "प्रतिक्रिया चुनें",
+          "error": "टीकाकरण के बाद की प्रतिक्रिया आवश्यक है।"
+        },
+        "other_reaction": {
+          "label": "अन्य प्रतिक्रिया",
+          "placeholder": "अन्य प्रतिक्रिया दर्ज करें",
+          "error": "अन्य प्रतिक्रिया आवश्यक है।"
+        },
+        "actual_reaction_date": {
+          "label": "प्रतिक्रिया की वास्तविक तिथि",
+          "placeholder": "तिथि चुनें",
+          "error": {
+            "required": "प्रतिक्रिया की वास्तविक तिथि आवश्यक है।",
+            "invalid": "प्रतिक्रिया की वास्तविक तिथि टीकाकरण की तिथि और उसके 30 दिन बाद के बीच होनी चाहिए।"
+          }
+        },
+        "success": "AEFI रिपोर्ट सफलतापूर्वक जोड़ी गई।"
+      }
+    },
+    "patient_identity": {
+      "title": "रोगी की पहचान",
+      "number": "पहचान नंबर",
+      "nik": "NIK",
+      "passport": "पासपोर्ट",
+      "fullname": "पूरा नाम",
+      "gender": "लिंग",
+      "date_of_birth": "जन्म तिथि",
+      "current_age": "वर्तमान आयु",
+      "status": "वैवाहिक स्थिति",
+      "province": "प्रांत",
+      "regency": "ज़िला/शहर",
+      "district": "गाँव/उप-ज़िला",
+      "last_education": "अंतिम शिक्षा",
+      "occupation": "पेशा",
+      "religion": "धर्म",
+      "ethnicity": "जातीय समूह",
+      "phone_number": "फ़ोन नंबर",
+      "residential_address": "निवास का पता",
+      "registered_address": "पंजीकृत पता"
+    },
+    "disease_history": {
+      "title": "रोग का इतिहास और रोकथाम",
+      "dengue": {
+        "has_dengue_question": "क्या रोगी को पहले कभी डेंगू हुआ है?",
+        "last_time_dengue_question": "रोगी को पिछली बार डेंगू कब हुआ था?",
+        "has_vaccination_question": "क्या रोगी ने कभी स्वेच्छा से इस रोग का टीका लगवाया है?"
+      }
+    }
+  }
+}

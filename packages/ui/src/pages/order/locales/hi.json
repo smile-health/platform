@@ -1,0 +1,34 @@
+{
+  "back": "सूची पर वापस जाएँ",
+  "close": "बंद करें",
+  "status": {
+    "draft": "ड्राफ़्ट",
+    "pending": "लंबित",
+    "confirmed": "पुष्ट",
+    "allocated": "आवंटित",
+    "shipped": "भेजा गया",
+    "fulfilled": "पूर्ण",
+    "cancelled": "रद्द"
+  },
+  "reason": {
+    "dwindling_supplies": "घटता स्टॉक",
+    "population_increase": "जनसंख्या वृद्धि",
+    "plague": "प्रकोप",
+    "supplies_sufficient": "पर्याप्त स्टॉक",
+    "others": "अन्य"
+  },
+  "batch_warning": {
+    "title": "पुष्टि करें",
+    "description": "कोई आइटम नहीं चुना गया है। कृपया जोड़ी गई सामग्री की समीक्षा करें और बदलाव सहेजने के लिए बैच पर सहेजें बटन दबाएँ।"
+  },
+  "modal_companion": {
+    "title": "सहायक सामग्री के बिना आगे बढ़ें?",
+    "description": "<bold>हाँ</bold> पर क्लिक करके आप स्वीकार करते हैं कि आप इस सामग्री को नीचे दी गई सहायक सामग्री के बिना संसाधित कर रहे हैं।",
+    "button": {
+      "order": "हाँ, जारी रखें"
+    }
+  },
+  "placeholder": {
+    "search_material": "सामग्री खोजें"
+  }
+}

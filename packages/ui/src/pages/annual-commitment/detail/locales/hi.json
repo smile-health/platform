@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "वार्षिक प्रतिबद्धता विवरण"
+  },
+  "section": {
+    "detail": {
+      "title": "वार्षिक प्रतिबद्धता विवरण"
+    },
+    "centralAllocation": {
+      "title": "केंद्रीय आवंटन"
+    },
+    "buffer": {
+      "title": "बफ़र"
+    }
+  },
+  "field": {
+    "contract_number": "अनुबंध नंबर",
+    "contractDate": "अनुबंध तिथि",
+    "contract_end_date": "अनुबंध समाप्ति तिथि",
+    "year": "वर्ष",
+    "supplier": "सप्लायर",
+    "information": "जानकारी"
+  },
+  "table": {
+    "column": {
+      "no": "क्रमांक",
+      "material": "सामग्री",
+      "materialName": "सामग्री का नाम",
+      "provinceReceiver": "प्राप्तकर्ता प्रांत",
+      "numberVial": "संख्या (वायल/इकाई)",
+      "numberDose": "संख्या (खुराक/इकाई)",
+      "action": "कार्रवाई"
+    }
+  },
+  "button": {
+    "edit": "संपादित करें"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "global": {
+    "title": "संस्था सेटिंग्स"
+  },
+  "list": {
+    "status": "संस्था स्थिति",
+    "list": "संस्था सेटिंग्स",
+    "tab": {
+      "list": "संस्था सेटिंग्स",
+      "create": "संस्था जोड़ें"
+    },
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "संस्था का नाम लिखें"
+      },
+      "type": {
+        "label": "प्रकार",
+        "placeholder": "प्रकार चुनें"
+      },
+      "tag": {
+        "placeholder": "टैग चुनें"
+      },
+      "status": {
+        "label": "स्थिति",
+        "placeholder": "स्थिति चुनें",
+        "active": "सक्रिय",
+        "inactive": "निष्क्रिय"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "name": "संस्था का नाम",
+      "location": "स्थान",
+      "province": "प्रांत",
+      "city": "ज़िला/शहर",
+      "status": "स्थिति",
+      "satu_sehat_code": "SATUSEHAT कोड",
+      "action": "कार्रवाई"
+    },
+    "options": {
+      "tag": "टैग चुनें",
+      "type": "प्रकार चुनें"
+    },
+    "action": {
+      "activate": {
+        "title": "सक्रिय करें"
+      },
+      "deactivate": {
+        "title": "निष्क्रिय करें"
+      }
+    }
+  },
+  "form": {
+    "title": {
+      "add": "संस्था जोड़ें",
+      "detail": "संस्था विवरण",
+      "edit": "संस्था संपादित करें"
+    },
+    "information": {
+      "title": "संस्था जानकारी",
+      "label": {
+        "code": "संस्था कोड",
+        "name": "संस्था का नाम",
+        "type": "प्रकार",
+        "vendor": "क्या आपूर्तिकर्ता है?",
+        "hc": "क्या सामुदायिक स्वास्थ्य केंद्र है?",
+        "asik": "ASIK एकीकरण?",
+        "registration_code": "पंजीकरण कोड",
+        "satu_sehat_code": "SATUSEHAT कोड",
+        "head_name": "प्रमुख का नाम",
+        "gender": "लिंग",
+        "email": "ईमेल पता",
+        "phone": "फ़ोन"
+      },
+      "placeholder": {
+        "code": "संस्था कोड",
+        "name": "संस्था का नाम",
+        "type": "प्रकार चुनें",
+        "tag": "टैग चुनें",
+        "head_name": "प्रमुख का नाम दर्ज करें",
+        "email": "ईमेल पता दर्ज करें"
+      }
+    },
+    "location": {
+      "title": "स्थान",
+      "label": {
+        "province": "प्रांत",
+        "city": "ज़िला/शहर",
+        "district": "उप-ज़िला",
+        "subdistrict": "गाँव",
+        "postal": "पिन कोड",
+        "address": "पता"
+      },
+      "placeholder": {
+        "select": "चुनें"
+      }
+    },
+    "time": {
+      "title": "गतिविधि कार्यान्वयन समय",
+      "label": {
+        "start": "प्रारंभ तिथि",
+        "end": "समाप्ति तिथि"
+      },
+      "setup_data": "डेटा सेट करें"
+    },
+    "programs": {
+      "description": "डेटा सहेजने के बाद चुने गए कार्यक्रमों का चयन हटाया नहीं जा सकता।",
+      "search": "कार्यक्रम का नाम खोजें",
+      "selected": "चयनित"
+    },
+    "users": {
+      "search": "उपयोगकर्ता नाम"
+    },
+    "errors": {
+      "at_least_one_required": "डेटा सहेजा नहीं जा सका। कृपया कम से कम एक प्रारंभ तिथि दर्ज करें।",
+      "invalid_date_format": "तिथि का फ़ॉर्मेट अमान्य है।",
+      "invalid_only_end_date": "समाप्ति तिथि भरी है तो प्रारंभ तिथि भी भरनी होगी।",
+      "invalid_end_date": "समाप्ति तिथि प्रारंभ तिथि के बाद की होनी चाहिए।",
+      "invalid_start_date": "प्रारंभ तिथि समाप्ति तिथि से पहले की होनी चाहिए।",
+      "invalid_current_start_date": "प्रारंभ तिथि पिछली समाप्ति तिथि के बाद की होनी चाहिए।",
+      "prev_end_date_required": "अगली प्रारंभ तिथि दर्ज है तो पिछली समाप्ति तिथि आवश्यक है।",
+      "max_greater_than_min": "अधिकतम मान न्यूनतम मान से अधिक होना चाहिए।",
+      "min_less_than_max": "न्यूनतम मान अधिकतम मान से कम होना चाहिए।",
+      "insert_with_number": "कृपया संख्या दर्ज करें।",
+      "error_fetching_data": "डेटा लाने में त्रुटि हुई।"
+    },
+    "success": {
+      "activity_implementation_time": "गतिविधि कार्यान्वयन समय का डेटा सफलतापूर्वक अपडेट किया गया।",
+      "success_update_customer": "{{customerType}} डेटा सफलतापूर्वक अपडेट किया गया।",
+      "success_import_customer": "प्राप्तकर्ता डेटा सफलतापूर्वक इंपोर्ट किया गया।",
+      "success_delete_customer": "प्राप्तकर्ता डेटा सफलतापूर्वक हटाया गया।",
+      "success_update_material_entity": "सामग्री-संस्था संबंध डेटा सफलतापूर्वक संपादित किया गया।",
+      "success_add_material_entity": "सामग्री-संस्था संबंध डेटा सफलतापूर्वक जोड़ा गया।",
+      "success_delete_material_entity": "सामग्री-संस्था संबंध डेटा सफलतापूर्वक हटाया गया।",
+      "save": "संस्था सफलतापूर्वक सहेजी गई।",
+      "update": "संस्था सफलतापूर्वक अपडेट की गई।",
+      "import": "संस्था डेटा सफलतापूर्वक इंपोर्ट किया गया।"
+    },
+    "gender": {
+      "label": "लिंग",
+      "male": "पुरुष",
+      "female": "महिला"
+    },
+    "phone": {
+      "label": "फ़ोन नंबर",
+      "placeholder": "फ़ोन नंबर दर्ज करें"
+    }
+  },
+  "detail": {
+    "title": "संस्था विवरण",
+    "details": {
+      "title": "विवरण",
+      "tag": "संस्था टैग",
+      "last_update": "अंतिम अपडेट"
+    },
+    "users": {
+      "title": "उपयोगकर्ता",
+      "placeholder": "उपयोगकर्ता नाम खोजें"
+    },
+    "tabs_title": {
+      "detail": "विवरण",
+      "activity_implementation_time": "गतिविधि कार्यान्वयन समय",
+      "customer_vendor": "प्राप्तकर्ता और आपूर्तिकर्ता",
+      "entity_material_activity_relation": "संस्था सामग्री प्रबंधन"
+    },
+    "information": {
+      "table_title": {
+        "distribution_customer": "वितरण प्राप्तकर्ता",
+        "consumption_customer": "अंतिम छोर प्राप्तकर्ता",
+        "vendor": "आपूर्तिकर्ता"
+      },
+      "entity_type": "संस्था प्रकार"
+    },
+    "additional": {
+      "title": "अतिरिक्त विवरण",
+      "vendor": "आपूर्तिकर्ता है",
+      "is_primary_health_care": "सामुदायिक स्वास्थ्य केंद्र है",
+      "asik": "ASIK एकीकरण"
+    },
+    "customer_vendor": {
+      "customer_add": "{{type}} जोड़ें",
+      "activity": "गतिविधि",
+      "customer": "प्राप्तकर्ता",
+      "add_customer": "प्राप्तकर्ता जोड़ें",
+      "customer_name": "प्राप्तकर्ता का नाम",
+      "edit_activity": "गतिविधि संपादित करें",
+      "delete_confirmation": "क्या आप वाकई इस प्राप्तकर्ता को हटाना चाहते हैं?",
+      "delete_description": "हटाया गया आइटम वापस नहीं लाया जा सकता।",
+      "edit_activity_on_customer": "{{type}} की गतिविधि संपादित करें",
+      "are_you_sure_discard_customer": "क्या आप वाकई प्राप्तकर्ता सेटिंग के बदलाव छोड़ना चाहते हैं?",
+      "your_change_will_not_saved": "रद्द करने पर आपके बदलाव मिट जाएँगे। क्या आप फिर भी रद्द करना चाहते हैं?",
+      "import_data_customer": "प्राप्तकर्ता डेटा इंपोर्ट करें",
+      "vendor_name": "आपूर्तिकर्ता का नाम",
+      "customer_cannot_same": "प्राप्तकर्ता एक जैसे नहीं हो सकते।",
+      "select_customer": "प्राप्तकर्ता चुनें",
+      "select_activity": "गतिविधि चुनें"
+    },
+    "material_entity": {
+      "title": "संस्था सामग्री प्रबंधन",
+      "add_relation": "संबंध जोड़ें",
+      "temp_min": "न्यूनतम तापमान",
+      "temp_max": "अधिकतम तापमान",
+      "view_details": "विवरण देखें",
+      "confirmation_ensure_save": "क्या आप वाकई इसे सहेजना चाहते हैं?",
+      "edit_material_entity": "संस्था सामग्री संपादित करें",
+      "detail_of_material_on_activities": "संस्था सामग्री विवरण",
+      "consumption_rate": "खपत दर",
+      "retailer_price": "खुदरा मूल्य",
+      "tax": "कर",
+      "min": "न्यूनतम",
+      "max": "अधिकतम",
+      "edit_data": "डेटा संपादित करें",
+      "delete_confirmation": "क्या आप वाकई यह संस्था सामग्री हटाना चाहते हैं?",
+      "delete_material_activity_warning": "गतिविधि [{{activityName}}] की सामग्री [{{materialName}}] यहाँ दिखाई नहीं देगी।",
+      "edit_relation": "संबंध संपादित करें",
+      "go_to_material_bulk": "संस्था सामग्री की थोक कार्रवाई पर जाएँ",
+      "select_material": "सामग्री चुनें"
+    },
+    "partnership": {
+      "thirdparty_transporter": "तृतीय पक्ष परिवहनकर्ता",
+      "thirdparty_treatment": "तृतीय पक्ष उपचार",
+      "thirdparty_landfill": "तृतीय पक्ष लैंडफ़िल संचालक",
+      "thirdparty_recycler": "तृतीय पक्ष पुनर्चक्रणकर्ता"
+    }
+  },
+  "action": {
+    "activate": {
+      "button": "सक्रिय करें",
+      "confirmation": "क्या आप वाकई इसे सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "button": "निष्क्रिय करें",
+      "confirmation": "क्या आप इसे निष्क्रिय करना चाहते हैं?"
+    },
+    "description": "कार्रवाई का विवरण या जोखिम"
+  },
+  "message": {
+    "data_currently_empty": "अभी यहाँ कोई डेटा नहीं है। कृपया सेटअप करके यह डेटा पूरा करें।"
+  },
+  "import": {
+    "description": ".xls या .xlsx फ़ाइल अपलोड करें (अधिकतम 10MB)"
+  },
+  "information": {
+    "title": "संस्था सूची",
+    "description": "संस्था सेटिंग्स में ज़रूरत के अनुसार सिस्टम के संस्था डेटा का प्रबंधन होता है।"
+  }
+}

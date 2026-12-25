@@ -1,0 +1,123 @@
+{
+  "page": {
+    "title_create": "निगरानी उपकरण बनाएँ",
+    "title_edit": "निगरानी उपकरण संपादित करें"
+  },
+  "section": {
+    "asset_specification": {
+      "title": "परिसंपत्ति विनिर्देश"
+    },
+    "operational_status": {
+      "title": "परिचालन स्थिति"
+    },
+    "entity": {
+      "title": "संस्था"
+    },
+    "budget": {
+      "title": "बजट"
+    }
+  },
+  "field": {
+    "asset_type": {
+      "label": "परिसंपत्ति प्रकार",
+      "placeholder": "रिमोट तापमान निगरानी",
+      "validation": {
+        "required": "परिसंपत्ति प्रकार आवश्यक है।"
+      }
+    },
+    "asset_model": {
+      "label": "परिसंपत्ति मॉडल",
+      "placeholder": "परिसंपत्ति मॉडल चुनें",
+      "validation": {
+        "required": "परिसंपत्ति मॉडल आवश्यक है।"
+      }
+    },
+    "manufacturer": {
+      "label": "निर्माता",
+      "placeholder": "निर्माता चुनें",
+      "validation": {
+        "required": "निर्माता आवश्यक है।"
+      }
+    },
+    "vendor": {
+      "label": "सप्लायर",
+      "placeholder": "सप्लायर चुनें",
+      "validation": {
+        "required": "सप्लायर आवश्यक है।"
+      }
+    },
+    "communication_provider": {
+      "label": "संचार सेवा प्रदाता",
+      "placeholder": "संचार सेवा प्रदाता चुनें",
+      "validation": {
+        "required": "संचार सेवा प्रदाता आवश्यक है।"
+      }
+    },
+    "serial_number": {
+      "label": "सीरियल नंबर",
+      "placeholder": "सीरियल नंबर",
+      "validation": {
+        "required": "सीरियल नंबर आवश्यक है।",
+        "max": "सीरियल नंबर 255 अक्षरों से अधिक नहीं हो सकता।"
+      }
+    },
+    "production_year": {
+      "label": "उत्पादन वर्ष",
+      "placeholder": "उत्पादन वर्ष चुनें",
+      "validation": {
+        "required": "उत्पादन वर्ष आवश्यक है।",
+        "max": "उत्पादन वर्ष भविष्य का नहीं हो सकता।",
+        "production_year_must_be_less_than_budget_year": "उत्पादन वर्ष बजट वर्ष से पहले का होना चाहिए।"
+      }
+    },
+    "operational_status": {
+      "label": "परिचालन स्थिति",
+      "placeholder": "परिचालन स्थिति चुनें",
+      "validation": {
+        "required": "परिचालन स्थिति आवश्यक है।"
+      }
+    },
+    "entity": {
+      "label": "संस्था",
+      "placeholder": "संस्था चुनें",
+      "validation": {
+        "required": "संस्था आवश्यक है।"
+      }
+    },
+    "contact_person": {
+      "label": "प्रभारी {{number}}",
+      "placeholder": "प्रभारी चुनें",
+      "validation": {
+        "required": "प्रभारी आवश्यक है।"
+      }
+    },
+    "phone_number": {
+      "label": "फ़ोन नंबर {{number}}",
+      "placeholder": "फ़ोन नंबर दर्ज करें",
+      "validation": {
+        "required": "फ़ोन नंबर आवश्यक है।"
+      }
+    },
+    "budget_year": {
+      "label": "बजट वर्ष",
+      "placeholder": "बजट वर्ष चुनें",
+      "validation": {
+        "required": "बजट वर्ष आवश्यक है।",
+        "budget_year_must_be_greater_than_production_year": "बजट वर्ष उत्पादन वर्ष के बाद का होना चाहिए।"
+      }
+    },
+    "budget_source": {
+      "label": "बजट स्रोत",
+      "placeholder": "बजट स्रोत चुनें",
+      "validation": {
+        "required": "बजट स्रोत आवश्यक है।"
+      }
+    }
+  },
+  "api": {
+    "create_success": "निगरानी उपकरण सफलतापूर्वक बनाया गया।",
+    "update_success": "निगरानी उपकरण सफलतापूर्वक अपडेट किया गया।",
+    "create_failed": "निगरानी उपकरण नहीं बनाया जा सका।",
+    "update_failed": "निगरानी उपकरण अपडेट नहीं किया जा सका।"
+  }
+}

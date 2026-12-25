@@ -1,0 +1,213 @@
+{
+  "meta": "SMILE | निपटान प्रेषण",
+  "title": "निपटान प्रेषण",
+  "sectionTitle": "निपटान प्रेषण सूची",
+  "create": "नया बनाएँ",
+  "tab": {
+    "all": "सभी",
+    "vendor": "आपूर्तिकर्ता",
+    "customer": "प्राप्तकर्ता"
+  },
+  "filter": {
+    "label": {
+      "activity": "गतिविधि",
+      "shipment_date": "प्रेषण तिथि",
+      "primary_vendor": "मुख्य आपूर्तिकर्ता",
+      "primary_health_care": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+      "entity_tag": "संस्था टैग",
+      "province": "प्रांत",
+      "city": "ज़िला/शहर",
+      "search": "निपटान प्रेषण नंबर"
+    },
+    "placeholder": {
+      "activity": "गतिविधि चुनें",
+      "shipment_date": "dd/mm/yyyy - dd/mm/yyyy",
+      "primary_vendor": "मुख्य आपूर्तिकर्ता चुनें",
+      "primary_health_care": "सामुदायिक स्वास्थ्य केंद्र चुनें",
+      "entity_tag": "संस्था टैग चुनें",
+      "province": "प्रांत चुनें",
+      "city": "ज़िला/शहर चुनें",
+      "search": "निपटान प्रेषण नंबर खोजें",
+      "status": "सभी"
+    },
+    "value": {
+      "status": [
+        "भेजा गया",
+        "पूर्ण",
+        "रद्द"
+      ]
+    },
+    "status": {
+      "shipped": "भेजा गया",
+      "fulfilled": "पूर्ण",
+      "cancelled": "रद्द"
+    }
+  },
+  "table": {
+    "column": {
+      "no": "निपटान प्रेषण नंबर",
+      "activity": "गतिविधि",
+      "total": "आइटम",
+      "sender": "आपूर्तिकर्ता",
+      "created_by": "बनाने वाला",
+      "receiver": "प्राप्तकर्ता",
+      "device_user": "डिवाइस उपयोगकर्ता",
+      "device_type": "डिवाइस प्रकार",
+      "expired_date": "एक्सपायरी तिथि",
+      "production_date": "उत्पादन तिथि",
+      "distribution_discard": "डिस्कार्ड स्टॉक से प्रेषण",
+      "distribution_received": "प्राप्त स्टॉक से प्रेषण",
+      "shipped": "भेजा गया",
+      "received": "प्राप्त",
+      "quantity": "मात्रा",
+      "material": "सामग्री का नाम",
+      "stock_disposal": "कुल डिस्कार्ड",
+      "selection": "चयन",
+      "material_info": "सामग्री जानकारी",
+      "batch_info": "बैच जानकारी",
+      "batch": {
+        "batch_code": "बैच नंबर: {{value}}",
+        "stock_from_activity": "गतिविधि का स्टॉक: {{value}}",
+        "production_date": "उत्पादन तिथि: {{value}}",
+        "manufacturer": "निर्माता: {{value}}",
+        "expired_date": "एक्सपायरी तिथि: {{value}}",
+        "qty": "मात्रा: {{value}}"
+      },
+      "stock_discard": "आंतरिक डिस्कार्ड",
+      "stock_received": "बाहरी डिस्कार्ड",
+      "quantity_from_discard": "आंतरिक डिस्कार्ड",
+      "quantity_from_received": "बाहरी डिस्कार्ड",
+      "total_discard": "कुल डिस्कार्ड"
+    }
+  },
+  "detail": {
+    "title": "निपटान प्रेषण विवरण",
+    "meta": "SMILE | निपटान प्रेषण विवरण",
+    "disposal_shipment_status": "निपटान प्रेषण स्थिति",
+    "action": {
+      "download_memorandum": "आधिकारिक रिपोर्ट डाउनलोड करें",
+      "received": "प्राप्त करें",
+      "cancel": "ऑर्डर रद्द करें",
+      "receive_shipment": "प्रेषण प्राप्त करें",
+      "cancel_shipment": "प्रेषण रद्द करें",
+      "proceed_shipment": "प्रेषण आगे बढ़ाएँ",
+      "submit_comment": "टिप्पणी भेजें",
+      "back_to_detail": "विवरण पर वापस जाएँ",
+      "batch_quantity": "बैच मात्रा",
+      "quantity": "मात्रा",
+      "update_batch_quantity": "बैच मात्रा अपडेट करें",
+      "update_quantity": "मात्रा अपडेट करें"
+    },
+    "info": {
+      "no": "निपटान प्रेषण नंबर {{no}}",
+      "created": "{{date}} को {{name}} द्वारा बनाया गया",
+      "created_at": "बनाने का समय",
+      "no_memorandum": "आधिकारिक रिपोर्ट नंबर"
+    },
+    "status_confirmation": {
+      "title": "निपटान प्रेषण रद्द करें?",
+      "subtitle": "क्या आप इस निपटान प्रेषण को रद्द करना चाहते हैं? इसके बाद इस प्रेषण पर आगे कार्रवाई नहीं की जा सकेगी।",
+      "submit": "भेजें",
+      "success_cancel": "निपटान प्रेषण सफलतापूर्वक रद्द किया गया।"
+    },
+    "status_confirmation_receive": {
+      "title": "निपटान प्रेषण प्राप्त करें?",
+      "subtitle": "इस निपटान प्रेषण को “प्राप्त” चिह्नित करके आप पुष्टि करते हैं कि मिली वस्तुएँ और बैच नंबर एप्लिकेशन के रिकॉर्ड से मेल खाते हैं।",
+      "submit": "भेजें",
+      "success_receive": "निपटान प्रेषण सफलतापूर्वक प्राप्त किया गया।"
+    },
+    "customer_vendor": {
+      "customer": {
+        "title": "प्राप्तकर्ता",
+        "name": "प्राप्तकर्ता का नाम"
+      },
+      "vendor": {
+        "title": "आपूर्तिकर्ता",
+        "name": "आपूर्तिकर्ता का नाम"
+      }
+    },
+    "material": {
+      "title_detail": "सामग्री विवरण",
+      "view_detail": "विवरण देखें"
+    },
+    "comment": {
+      "title": "टिप्पणी",
+      "placeholder": "कृपया टिप्पणी दर्ज करें...",
+      "success_submit": "टिप्पणी सफलतापूर्वक सबमिट की गई।",
+      "status_at_posting": "पोस्ट करते समय स्थिति"
+    },
+    "receive_placeholder": "कृपया प्राप्त मात्रा दर्ज करें",
+    "address": "पता",
+    "process_warning": "अगर वस्तुओं की संख्या और बैच नंबर मेल नहीं खाते, तो “प्रेषण प्राप्त करें” पर क्लिक न करें और कृपया हेल्प डेस्क को सूचित करें।",
+    "proceed_shipment": "प्रेषण आगे बढ़ाएँ",
+    "cancel_shipment": "प्रेषण रद्द करें",
+    "receive_shipment": "प्रेषण प्राप्त करें",
+    "back_to_detail": "विवरण पर वापस जाएँ"
+  },
+  "receive": {
+    "title": "प्राप्ति की पुष्टि",
+    "meta": "SMILE | प्राप्ति की पुष्टि",
+    "description": "यदि आइटमों की संख्या और बैच नंबर मेल नहीं खाते, तो प्राप्त करें पर क्लिक न करें और कृपया हेल्पडेस्क को सूचित करें।",
+    "validation": {
+      "not_same": "मात्रा भेजी गई मात्रा के बराबर होनी चाहिए।"
+    },
+    "success": "निपटान प्रेषण सफलतापूर्वक प्राप्त किया गया।"
+  },
+  "form": {
+    "meta": "SMILE | निपटान प्रेषण बनाएँ",
+    "title": {
+      "detail": "प्रेषण विवरण",
+      "create": "निपटान प्रेषण बनाएँ",
+      "batch_from": "{{activity}} के बैच",
+      "detail_from": "{{activity}} का विवरण"
+    },
+    "label": {
+      "entity_receiver": "प्राप्तकर्ता",
+      "entity_sender": "आपूर्तिकर्ता",
+      "activity": "गतिविधि चुनें",
+      "no_document": "निपटान रिपोर्ट नंबर"
+    },
+    "placeholder": {
+      "entity_receiver": "प्राप्तकर्ता चुनें",
+      "entity_sender": "आपूर्तिकर्ता चुनें",
+      "activity": "गतिविधि चुनें",
+      "no_document": "निपटान रिपोर्ट नंबर दर्ज करें"
+    },
+    "material": {
+      "title": "{{sender}} में सामग्री",
+      "description": "सामग्री चुनने के लिए चेकबॉक्स पर क्लिक करें। चुनी गई सामग्री नीचे प्रेषण तालिका में दिखेगी।",
+      "table_title": "प्रेषण तालिका",
+      "empty_detail": "पहले प्रेषण विवरण पूरा करें",
+      "search": "सामग्री खोजें"
+    },
+    "validation": {
+      "qty": {
+        "unit": "मात्रा {{amount}} के गुणज में होनी चाहिए।",
+        "amount": "मात्रा 0 से अधिक होनी चाहिए।",
+        "max": "मात्रा अधिकतम वापसी से ज़्यादा नहीं हो सकती।",
+        "cannot_more_than": "मात्रा {{amount}} से अधिक नहीं हो सकती।",
+        "has_to_be_equal": "मात्रा {{amount}} के बराबर होनी चाहिए।"
+      }
+    },
+    "add_other_activities": "अन्य गतिविधि से जोड़ें:",
+    "modal": {
+      "warning_item": "कोई आइटम नहीं चुना गया है। कृपया जोड़ी गई सामग्री की समीक्षा करें और बदलाव सहेजने के लिए बैच पर सहेजें बटन दबाएँ।"
+    },
+    "success": "निपटान प्रेषण सफलतापूर्वक बनाया गया।",
+    "table": {
+      "column": {
+        "stock_discard": "आंतरिक डिस्कार्ड",
+        "quantity_from_discard": "आंतरिक निपटान प्रेषण मात्रा",
+        "stock_received": "बाहरी डिस्कार्ड",
+        "quantity_from_received": "बाहरी निपटान प्रेषण मात्रा"
+      }
+    }
+  },
+  "table_material": {
+    "column": {
+      "material": "सामग्री का नाम",
+      "stock_disposal": "{{activity}} में स्टॉक",
+      "selection": "चयन"
+    }
+  }
+}

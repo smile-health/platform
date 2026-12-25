@@ -1,0 +1,208 @@
+{
+  "list": {
+    "list": "अपशिष्ट विनिर्देश",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "कीवर्ड दर्ज करें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "waste_code": "अपशिष्ट कोड",
+      "waste_type": "अपशिष्ट प्रकार",
+      "waste_group": "अपशिष्ट समूह",
+      "waste_characteristic": "अपशिष्ट विशेषता",
+      "multiple_transporters": "एक से अधिक तृतीय पक्ष",
+      "use_cold_storage": "कोल्ड स्टोरेज का उपयोग",
+      "internal_treatment": "आंतरिक उपचार",
+      "external_treatment": "बाहरी उपचार",
+      "vehicle_type": "वाहन प्रकार",
+      "updated_at": "अपडेट का समय",
+      "updated_by": "अपडेट करने वाला",
+      "action": "कार्रवाई"
+    },
+    "options": {
+      "tag": "टैग चुनें",
+      "type": "प्रकार चुनें"
+    },
+    "action": {
+      "activate": {
+        "title": "सक्रिय करें"
+      },
+      "deactivate": {
+        "title": "निष्क्रिय करें"
+      }
+    }
+  },
+  "title": {
+    "waste_specification": "अपशिष्ट विनिर्देश",
+    "list": "अपशिष्ट विनिर्देश सूची",
+    "create": "अपशिष्ट विनिर्देश",
+    "edit": "अपशिष्ट विनिर्देश संपादित करें"
+  },
+  "detail": {
+    "title": "अपशिष्ट विनिर्देश विवरण",
+    "waste_code": "अपशिष्ट कोड",
+    "waste_type": "अपशिष्ट प्रकार",
+    "waste_group": "अपशिष्ट समूह",
+    "waste_characteristic": "अपशिष्ट विशेषता",
+    "waste_bag_color": "अपशिष्ट बैग का रंग",
+    "minimum_decay_time_process": "न्यूनतम क्षय समय प्रक्रिया",
+    "multiple_transporters": "एक से अधिक तृतीय पक्ष",
+    "use_cold_storage": "कोल्ड स्टोरेज का उपयोग",
+    "cold_storage_max_processing": "कोल्ड स्टोरेज की अधिकतम अवधि",
+    "temporary_storage_max_processing": "अस्थायी भंडारण की अधिकतम अवधि",
+    "internal_treatment": "आंतरिक उपचार",
+    "external_treatment": "तृतीय पक्ष उपचार",
+    "vehicle_type": "वाहन प्रकार",
+    "created_at": "बनाने का समय",
+    "created_by": "बनाने वाला",
+    "updated_at": "अपडेट का समय",
+    "updated_by": "अपडेट करने वाला"
+  },
+  "action": {
+    "activate": {
+      "button": "सक्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "button": "निष्क्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद निष्क्रिय करना चाहते हैं?"
+    }
+  },
+  "button": {
+    "material_active_substance_and_strength": "उत्पाद टेम्पलेट",
+    "trademark": "उत्पाद वैरिएंट",
+    "non_hierarchy": "पदानुक्रम रहित"
+  },
+  "form": {
+    "waste_type": {
+      "label": "अपशिष्ट प्रकार",
+      "placeholder": "अपशिष्ट प्रकार चुनें",
+      "validation": {
+        "required": "अपशिष्ट प्रकार आवश्यक है।"
+      }
+    },
+    "waste_group": {
+      "label": "अपशिष्ट समूह",
+      "placeholder": "अपशिष्ट समूह चुनें",
+      "validation": {
+        "required": "अपशिष्ट समूह आवश्यक है।"
+      }
+    },
+    "waste_characteristic": {
+      "label": "अपशिष्ट विशेषता",
+      "placeholder": "विशेषता चुनें",
+      "validation": {
+        "required": "अपशिष्ट विशेषता आवश्यक है।"
+      }
+    },
+    "waste_code": {
+      "label": "अपशिष्ट कोड",
+      "placeholder": "अपशिष्ट कोड दर्ज करें"
+    },
+    "waste_bag_color": {
+      "label": "अपशिष्ट बैग का रंग",
+      "placeholder": "अपशिष्ट बैग का रंग चुनें",
+      "validation": {
+        "required": "अपशिष्ट बैग आवश्यक है।"
+      }
+    },
+    "use_cold_storage": {
+      "label": "कोल्ड स्टोरेज का उपयोग",
+      "validation": {
+        "required": "कोल्ड स्टोरेज का उपयोग आवश्यक है।"
+      }
+    },
+    "multiple_transporters": {
+      "label": "एक से अधिक तृतीय पक्ष"
+    },
+    "storage_rule": {
+      "label": "भंडारण नियम",
+      "placeholder": "भंडारण नियम दर्ज करें"
+    },
+    "cold_storage_max_processing_type": {
+      "label": "कोल्ड स्टोरेज की अधिकतम अवधि (दिन)"
+    },
+    "cold_storage_max_processing_time": {
+      "placeholder": "कोल्ड स्टोरेज की अधिकतम अवधि दर्ज करें"
+    },
+    "temporary_storage_min_processing_type": {
+      "label": "अस्थायी भंडारण की न्यूनतम अवधि"
+    },
+    "temporary_storage_min_processing_time": {
+      "placeholder": "अस्थायी भंडारण की न्यूनतम अवधि दर्ज करें"
+    },
+    "temporary_storage_max_processing_type": {
+      "label": "अस्थायी भंडारण की अधिकतम अवधि (दिन)"
+    },
+    "minimum_decay_time_process": {
+      "label": "न्यूनतम क्षय समय प्रक्रिया (दिन)",
+      "placeholder": "न्यूनतम क्षय समय प्रक्रिया दर्ज करें"
+    },
+    "temporary_storage_max_processing_time": {
+      "placeholder": "अस्थायी भंडारण की अधिकतम अवधि दर्ज करें"
+    },
+    "waste_internal_treatment": {
+      "label": "अपशिष्ट का आंतरिक उपचार",
+      "placeholder": "आंतरिक उपचार चुनें"
+    },
+    "waste_external_treatment": {
+      "label": "अपशिष्ट का बाहरी उपचार",
+      "placeholder": "बाहरी उपचार चुनें",
+      "transport_auto_selected": "उपचार, पुनर्चक्रण या लैंडफ़िल चुनने पर परिवहन अपने आप चुन लिया जाता है",
+      "validation": {
+        "required": "अपशिष्ट का बाहरी उपचार आवश्यक है।"
+      }
+    },
+    "vehicle_type": {
+      "label": "वाहन प्रकार",
+      "placeholder": "वाहन का प्रकार चुनें",
+      "validation": {
+        "required": "वाहन का प्रकार आवश्यक है।"
+      }
+    }
+  },
+  "master_waste_create": "अपशिष्ट विनिर्देश जोड़ें",
+  "internal_treatment": {
+    "PYROLYSIS": "भस्मीकरण/पायरोलिसिस",
+    "DISINFECTION": "स्टरलाइज़ेशन/कीटाणुशोधन",
+    "INTERNAL_LANDFILL": "लैंडफ़िल"
+  },
+  "external_treatment": {
+    "TRANSPORTER_TREATMENT": "परिवहन - उपचार",
+    "TRANSPORTER_LANDFILL": "परिवहन - लैंडफ़िल",
+    "TRANSPORTER_RECYCLER": "परिवहन - पुनर्चक्रण",
+    "SPECIALIZED_TREATMENT_PROVIDER": "विशेष उपचार",
+    "TRANSPORTER_GOVERNMENT": "परिवहन - सरकारी",
+    "TRANSPORTER_GOVERNMENT_WASTE_BANK": "परिवहन - सरकारी कचरा बैंक"
+  },
+  "waste_bag_color": {
+    "BLACK": "काला",
+    "GRAY": "धूसर",
+    "PURPLE": "बैंगनी",
+    "BROWN": "भूरा",
+    "RED": "लाल",
+    "YELLOW": "पीला",
+    "NONE": "कोई नहीं"
+  },
+  "vehicle_type": {
+    "BOX_TRUCK": "बॉक्स ट्रक",
+    "REFRIGERATED_BOX_TRUCK": "रेफ़्रिजरेटेड बॉक्स ट्रक",
+    "OPEN_BODY_TRUCK": "खुला ट्रक",
+    "TANKER": "टैंकर",
+    "HAZARDOUS_MATERIAL_TRUCK": "खतरनाक सामग्री ट्रक",
+    "RADIOACTIVE_MATERIAL_TRUCK": "रेडियोधर्मी सामग्री ट्रक",
+    "FLATBED_TRUCK": "फ़्लैटबेड ट्रक",
+    "LOADER_TRUCK": "लोडर ट्रक",
+    "TRAILER": "ट्रेलर",
+    "VAN": "वैन"
+  },
+  "information": {
+    "title": "अपशिष्ट विनिर्देश",
+    "description": "अपशिष्ट विनिर्देश प्रकार, समूह, विशेषता तथा भंडारण और उपचार की विधियों के आधार पर अपशिष्ट वर्गीकरण/विनिर्देश के डेटा को दर्ज, निगरानी और प्रबंधित करता है।"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "page": {
+    "title": "निगरानी उपकरण सूची"
+  },
+  "filter": {
+    "serial_number": {
+      "label": "सीरियल नंबर",
+      "placeholder": "सीरियल नंबर से खोजें"
+    },
+    "manufacturer": {
+      "label": "निर्माता",
+      "placeholder": "निर्माता चुनें"
+    },
+    "operational_status": {
+      "label": "उपकरण की परिचालन स्थिति",
+      "placeholder": "उपकरण की परिचालन स्थिति चुनें"
+    },
+    "asset_relation": {
+      "label": "परिसंपत्ति संबंध",
+      "placeholder": "परिसंपत्ति संबंध चुनें"
+    },
+    "device_status": {
+      "label": "उपकरण की स्थिति",
+      "placeholder": "उपकरण की स्थिति चुनें"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "asset_model": {
+      "label": "परिसंपत्ति मॉडल",
+      "placeholder": "परिसंपत्ति मॉडल चुनें"
+    }
+  },
+  "table": {
+    "title": "निगरानी उपकरण सूची"
+  },
+  "button": {
+    "create": "निगरानी उपकरण जोड़ें"
+  },
+  "message": {
+    "import_success": "निगरानी उपकरण डेटा सफलतापूर्वक इंपोर्ट किया गया।"
+  }
+}

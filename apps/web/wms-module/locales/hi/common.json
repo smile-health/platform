@@ -1,0 +1,618 @@
+{
+  "item": "आइटम",
+  "action": "कार्रवाई",
+  "all": "सभी",
+  "name": "नाम",
+  "address": "पता",
+  "at": "समय:",
+  "on_for_date": "दिनांक",
+  "at_for_time": "समय",
+  "attach_file": "फ़ाइल संलग्न करें",
+  "back": "वापस",
+  "back_to_list": "सूची पर वापस जाएँ",
+  "by": "द्वारा",
+  "cancel": "रद्द करें",
+  "confirmation": "पुष्टि",
+  "contact_name": "संपर्क व्यक्ति का नाम",
+  "delete": "हटाएँ",
+  "remove": "हटाएँ",
+  "approval": "स्वीकृति",
+  "loading": "लोड हो रहा है",
+  "description": "विवरण",
+  "detail": "विवरण",
+  "download_template": "टेम्पलेट डाउनलोड करें",
+  "edit": "संपादित करें",
+  "add": "जोड़ें",
+  "empty": "खाली",
+  "hours": "घंटे",
+  "days": "दिन",
+  "delete_confirmation": "क्या आप यह डेटा हटाना चाहते हैं?",
+  "delete_all_selected": "चुने गए सभी हटाएँ",
+  "data_has_been_selected": "{{selectedRows}} डेटा चुने गए",
+  "created_at": "बनाने का समय",
+  "updated_at": "अपडेट का समय",
+  "created_by": "बनाने वाला",
+  "updated_by": "अपडेट करने वाला",
+  "see_more": "और देखें",
+  "see_less": "कम देखें",
+  "submit": "सबमिट करें",
+  "example": "उदाहरण",
+  "send": "भेजें",
+  "add_item": "आइटम जोड़ें",
+  "view_detail": "विवरण देखें",
+  "form": {
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "city": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "subdistrict": {
+      "label": "उप-ज़िला",
+      "placeholder": "उप-ज़िला चुनें"
+    },
+    "primary_health_care": {
+      "label": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+      "placeholder": "सामुदायिक स्वास्थ्य केंद्र चुनें"
+    },
+    "village": {
+      "label": "गाँव",
+      "placeholder": "गाँव चुनें"
+    },
+    "entity": {
+      "label": "संस्था",
+      "placeholder": "संस्था चुनें"
+    },
+    "healthcare_facility_name": {
+      "label": "स्वास्थ्य सुविधा का नाम",
+      "placeholder": "स्वास्थ्य सुविधा का नाम चुनें"
+    },
+    "entity_type": {
+      "label": "संस्था प्रकार",
+      "placeholder": "संस्था प्रकार चुनें"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "integrated_healthcare": {
+      "label": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+      "placeholder": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas) चुनें"
+    },
+    "program": {
+      "title": "कार्यक्रम",
+      "information": "डेटा जुड़ जाने के बाद चुने गए कार्यक्रम हटाए (अनचेक) नहीं जा सकते।",
+      "no_program": "कोई कार्यक्रम लागू नहीं",
+      "placeholder": {
+        "name": "कार्यक्रम का नाम खोजें",
+        "select": "कार्यक्रम चुनें"
+      }
+    },
+    "date_range": {
+      "label": "तिथि सीमा",
+      "placeholder": "तिथि सीमा चुनें"
+    },
+    "color": {
+      "placeholder": "रंग चुनें"
+    }
+  },
+  "validation": {
+    "min": "न्यूनतम {{value}} ",
+    "max": "अधिकतम {{value}} ",
+    "char": {
+      "min": "न्यूनतम {{char}} अक्षर",
+      "max": "अधिकतम {{char}} अक्षर"
+    },
+    "phone_start_with": "{{local}} या {{international}} से शुरू होना चाहिए।",
+    "numeric_only": "केवल संख्या",
+    "required": "आवश्यक",
+    "numeric_cannot_negative": "मान ऋणात्मक नहीं हो सकते।",
+    "message_invalid_date": "तिथि का प्रारूप गलत है, कृपया मान्य तिथि दर्ज करें।",
+    "message_invalid_year": "तिथि का वर्ष अमान्य है, कृपया मान्य वर्ष दर्ज करें।",
+    "date_must_be_after_start_date": "समाप्ति तिथि प्रारंभ तिथि के बराबर या उसके बाद की होनी चाहिए।",
+    "max_range_contract": "अनुबंध की अवधि अधिकतम 1 वर्ष है।",
+    "min_date_today": "अनुबंध की समाप्ति तिथि आज की तिथि से पहले की नहीं हो सकती।",
+    "email": "ईमेल का फ़ॉर्मेट अमान्य है।",
+    "coordinate": "अमान्य प्रारूप",
+    "percentage": "प्रतिशत का प्रारूप अमान्य है।"
+  },
+  "export": "एक्सपोर्ट",
+  "gender": {
+    "male": "पुरुष",
+    "female": "महिला"
+  },
+  "import": "इंपोर्ट",
+  "litre": "लीटर",
+  "logistic": "लॉजिस्टिक्स",
+  "message": {
+    "common": {
+      "error": "क्षमा करें, कोई त्रुटि हुई। कृपया थोड़ी देर बाद फिर से प्रयास करें।"
+    },
+    "empty": {
+      "title": "कोई डेटा उपलब्ध नहीं",
+      "description": "यह सूची अभी खाली है। नई प्रविष्टियों के अनुरोध के लिए कृपया हेल्पडेस्क से संपर्क करें।"
+    },
+    "success": {
+      "add": "{{type}} को सफलतापूर्वक जोड़ा गया।",
+      "create": "{{type}} को सफलतापूर्वक बनाया गया।",
+      "update": "{{type}} को सफलतापूर्वक अपडेट किया गया।",
+      "update_status": "{{type}} की स्थिति सफलतापूर्वक अपडेट की गई।",
+      "delete": "{{type}} को सफलतापूर्वक हटाया गया।",
+      "download": "{{type}} सफलतापूर्वक डाउनलोड किया गया।"
+    },
+    "failed": {
+      "add": "{{type}} को नहीं जोड़ा जा सका।",
+      "create": "{{type}} को नहीं बनाया जा सका।",
+      "update": "{{type}} को अपडेट नहीं किया जा सका।",
+      "update_status": "{{type}} की स्थिति अपडेट नहीं की जा सकी।",
+      "delete": "{{type}} को नहीं हटाया जा सका।",
+      "download": "{{type}} डाउनलोड नहीं किया जा सका।"
+    }
+  },
+  "phone_number": "फ़ोन नंबर",
+  "reference": "संदर्भ",
+  "refrigerator": "रेफ़्रिजरेटर",
+  "to": "तक",
+  "from": "से",
+  "save": "सहेजें",
+  "reset": "रीसेट करें",
+  "search": "खोजें",
+  "search_by": "इससे खोजें",
+  "select_activity": "गतिविधि चुनें",
+  "select_type": "प्रकार चुनें",
+  "status": {
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय",
+    "activate": "सक्रिय करें",
+    "deactivate": "निष्क्रिय करें",
+    "success": "सफल",
+    "failed": "विफल"
+  },
+  "temperature": {
+    "min": "न्यूनतम तापमान",
+    "max": "अधिकतम तापमान"
+  },
+  "type": "प्रकार",
+  "vaccine": "वैक्सीन",
+  "yes": "हाँ",
+  "no": "नहीं",
+  "close": "बंद करें",
+  "accept": "स्वीकार करें",
+  "reject": "अस्वीकृत करें",
+  "selected": "चयनित",
+  "updated": {
+    "by": "अपडेट करने वाला",
+    "at": "अपडेट का समय"
+  },
+  "expand_filter": {
+    "hide": "सभी फ़िल्टर बंद करें",
+    "show": "सभी फ़िल्टर देखें"
+  },
+  "expand_active_filter": {
+    "less": "कम दिखाएँ",
+    "show": "सभी दिखाएँ"
+  },
+  "active_filter": "सक्रिय फ़िल्टर",
+  "filtered_at": "फ़िल्टर करने का समय",
+  "pagination": {
+    "empty": "0 में से 0 परिणाम दिख रहे हैं",
+    "data": "{{result}} में से {{start}} से {{end}} तक के परिणाम दिख रहे हैं",
+    "showing": "दिखाए जा रहे हैं",
+    "items_per_page": "आइटम प्रति पृष्ठ",
+    "previous": "पिछला",
+    "next": "आगे"
+  },
+  "show_report": "रिपोर्ट दिखाएँ",
+  "tab": {
+    "asset_type": "परिसंपत्ति प्रकार",
+    "entity": "संस्था",
+    "user": "उपयोगकर्ता",
+    "budget_source": "बजट स्रोत",
+    "manufacturer": "निर्माता",
+    "model_asset_management": "परिसंपत्ति मॉडल",
+    "asset_vendor": "परिसंपत्ति सप्लायर"
+  },
+  "dropdown_setting": {
+    "view_profile": "प्रोफ़ाइल देखें",
+    "global_settings": "वैश्विक सेटिंग्स",
+    "logout": "लॉग आउट",
+    "back_to_smile": "SMILE पर वापस जाएँ"
+  },
+  "file": {
+    "title": "फ़ाइल चुनें",
+    "placeholder": "कोई फ़ाइल नहीं चुनी गई",
+    "file_size": "फ़ाइल का आकार {{size}} MB से कम या उसके बराबर होना चाहिए।",
+    "cannot_file_type": "इस प्रकार की फ़ाइल की अनुमति नहीं है।"
+  },
+  "error": {
+    "403": {
+      "title": "इस पेज पर जाने की अनुमति नहीं है",
+      "description": "आपको यह पेज देखने की अनुमति नहीं है <strong>(403 त्रुटि)।</strong>",
+      "list": {
+        "title": "कृपया ये उपाय आज़माएँ:",
+        "description": "",
+        "content": [
+          "सुनिश्चित करें कि आपने सही URL दर्ज किया है।",
+          "अगर आपको लगता है कि यह गलती है, तो अपने सिस्टम एडमिनिस्ट्रेटर से संपर्क करें।"
+        ]
+      },
+      "button": "होम पर वापस जाएँ"
+    },
+    "500": {
+      "title": "सिस्टम में आंतरिक सर्वर त्रुटि आई है",
+      "description": "सिस्टम अभी ठीक से काम नहीं कर रहा है <strong>(500 त्रुटि)।</strong> हमारी टीम इसे ठीक करने में जुटी है।",
+      "list": {
+        "title": "तब तक आप ये उपाय आज़मा सकते हैं:",
+        "description": "आपकी समझ और धैर्य के लिए धन्यवाद।",
+        "content": [
+          "कुछ बार <strong>पेज फिर से लोड करें</strong>।",
+          "थोड़ी देर बाद <strong>फिर से प्रयास करें</strong>।"
+        ]
+      },
+      "button": "फिर से लोड करें"
+    },
+    "502": {
+      "title": "सिस्टम में गेटवे त्रुटि आई है",
+      "description": "अभी सर्वरों के बीच संचार में समस्या है <strong>(502 त्रुटि)।</strong> हमारी टीम इसे ठीक करने में जुटी है।",
+      "list": {
+        "title": "तब तक आप ये उपाय आज़मा सकते हैं:",
+        "description": "आपकी समझ और धैर्य के लिए धन्यवाद।",
+        "content": [
+          "कुछ बार <strong>पेज फिर से लोड करें</strong>।",
+          "थोड़ी देर बाद <strong>फिर से प्रयास करें</strong>।"
+        ]
+      },
+      "button": "फिर से लोड करें"
+    },
+    "504": {
+      "title": "सिस्टम अपनी पूरी क्षमता पर है",
+      "description": "अभी सिस्टम पर लोड बहुत बढ़ गया है, इसलिए डेटा लाने में सामान्य से अधिक समय लग रहा है <strong>(504 त्रुटि)।</strong> हमारी टीम इसे ठीक करने में जुटी है।",
+      "list": {
+        "title": "तब तक आप ये उपाय आज़मा सकते हैं:",
+        "description": "आपकी समझ और धैर्य के लिए धन्यवाद।",
+        "content": [
+          "कुछ बार <strong>पेज फिर से लोड करें</strong>।",
+          "थोड़ी देर बाद <strong>फिर से प्रयास करें</strong>।",
+          "अन्य फ़ीचर का उपयोग करें।"
+        ]
+      },
+      "button": "फिर से लोड करें"
+    },
+    "404_pages": {
+      "title": "यह पेज मौजूद नहीं है",
+      "description": "आप जो पेज खोज रहे हैं, वह हटाया गया हो सकता है, उसका नाम बदला गया हो सकता है या वह अस्थायी रूप से अनुपलब्ध हो सकता है <strong>(404 त्रुटि)।</strong>",
+      "list": {
+        "title": "कृपया ये उपाय आज़माएँ:",
+        "description": "",
+        "content": [
+          "सुनिश्चित करें कि आपने सही URL दर्ज किया है।",
+          "किसी परिचित पेज पर लौटने के लिए नेविगेशन मेनू का उपयोग करें।"
+        ]
+      },
+      "button": "होम पर वापस जाएँ"
+    },
+    "404_data": {
+      "title": "यह डेटा मौजूद नहीं है",
+      "description": "आप जो डेटा खोज रहे हैं, वह हटाया गया हो सकता है या अस्थायी रूप से अनुपलब्ध हो सकता है <strong>(404 त्रुटि)।</strong>",
+      "list": {
+        "title": "कृपया ये उपाय आज़माएँ:",
+        "description": "",
+        "content": [
+          "सुनिश्चित करें कि आपने सही URL दर्ज किया है।",
+          "किसी परिचित पेज पर लौटने के लिए नेविगेशन मेनू का उपयोग करें।"
+        ]
+      },
+      "button": "होम पर वापस जाएँ"
+    },
+    "connection": {
+      "title": "इंटरनेट कनेक्शन नहीं मिला",
+      "description": "लगता है आप अभी ऑफ़लाइन हैं।",
+      "list": {
+        "title": "कृपया ये उपाय आज़माएँ:",
+        "description": "",
+        "content": [
+          "अपना इंटरनेट कनेक्शन जाँचें और फिर से प्रयास करें।",
+          "अपने डिवाइस की नेटवर्क सेटिंग्स जाँचें।"
+        ]
+      },
+      "button": "फिर से लोड करें"
+    }
+  },
+  "modal_import_error": {
+    "title": "{{total}} पंक्तियाँ इंपोर्ट नहीं हो सकीं",
+    "description": "त्रुटि ठीक करने के बाद फ़ाइल फिर से इंपोर्ट करें।",
+    "list": {
+      "title": "पंक्ति {{row}}"
+    }
+  },
+  "loading_popup": {
+    "title": "कृपया प्रतीक्षा करें!",
+    "description": "आपका अनुरोध प्रोसेस हो रहा है"
+  },
+  "download_async_popup": {
+    "title": "आपका अनुरोध प्रोसेस हो रहा है",
+    "description": "सूचना की घंटी नियमित रूप से देखते रहें",
+    "action": "एक्सपोर्ट इतिहास देखें"
+  },
+  "modal_export_async_popup": {
+    "title": "आपका अनुरोध प्रोसेस हो रहा है",
+    "description": "एक्सपोर्ट इतिहास नियमित रूप से देखते रहें",
+    "action": "एक्सपोर्ट इतिहास देखें"
+  },
+  "up_to_abbr": "से",
+  "programs": "कार्यक्रम",
+  "item_selected": "आइटम चुने गए",
+  "order": {
+    "type": {
+      "order": "ऑर्डर",
+      "distribution": "वितरण",
+      "return": "वापसी",
+      "central_distribution": "केंद्रीय वितरण",
+      "relocation": "स्थानांतरण"
+    }
+  },
+  "date": {
+    "preset": {
+      "today": "आज",
+      "this": {
+        "week": "इस सप्ताह",
+        "month": "इस माह",
+        "year": "इस वर्ष"
+      },
+      "last": {
+        "days": "पिछले {{day}} दिन",
+        "month": "पिछला माह",
+        "months": "पिछले {{month}} माह",
+        "year": "पिछला वर्ष"
+      }
+    }
+  },
+  "menu": {
+    "dashboard": {
+      "title": "डैशबोर्ड",
+      "item": {
+        "inventory_overview": "इन्वेंटरी अवलोकन",
+        "in_transit": "मार्ग में",
+        "stock_taking": "स्टॉक गणना",
+        "asset_ownership": "परिसंपत्ति स्वामित्व",
+        "download": "रिपोर्ट डाउनलोड करें",
+        "storage_capacity": "भंडारण क्षमता",
+        "monitoring": "लेनदेन निगरानी",
+        "planning": "योजना",
+        "stock": "स्टॉक",
+        "compliance_transaction_input": "लेनदेन प्रविष्टि अनुपालन",
+        "transaction": {
+          "title": "लेनदेन",
+          "item": {
+            "general": "सामान्य लेनदेन",
+            "detail": "विस्तृत लेनदेन"
+          }
+        },
+        "consumed": {
+          "item": {
+            "asik": "SMILE बनाम ASIK डैशबोर्ड"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "title": "इन्वेंटरी",
+      "item": {
+        "transaction": "लेनदेन सूची",
+        "reconciliation": "मिलान",
+        "stock": {
+          "view": "स्टॉक देखें",
+          "opname": "स्टॉक गणना"
+        }
+      }
+    },
+    "order": {
+      "title": "ऑर्डर",
+      "item": {
+        "list": "ऑर्डर सूची",
+        "ticketing": "टिकट प्रणाली"
+      }
+    },
+    "disposal": {
+      "title": "निपटान",
+      "item": {
+        "view": "कुल डिस्कार्ड देखें",
+        "distribution": "निपटान प्रेषण",
+        "self": "स्व-निपटान"
+      }
+    },
+    "report": {
+      "title": "रिपोर्ट",
+      "item": {
+        "monthly": "मासिक रिपोर्ट",
+        "yearly": "वार्षिक रिपोर्ट",
+        "stock_book": "स्टॉक बुक रिपोर्ट",
+        "activity": {
+          "title": "गतिविधि",
+          "item": {
+            "user": "उपयोगकर्ता गतिविधि",
+            "immunization": "टीकाकरण पोस्ट गतिविधि",
+            "count_transaction": "लेनदेन गणना",
+            "adjust_stock": "स्टॉक जोड़ें/घटाएँ",
+            "reconciliation": "मिलान गतिविधि"
+          }
+        },
+        "inventory": {
+          "title": "इन्वेंटरी",
+          "item": {
+            "supply_consumption": "आपूर्ति और खपत",
+            "discard": "डिस्कार्ड",
+            "stock": {
+              "abnormal": "असामान्य स्टॉक",
+              "zero": "शून्य स्टॉक",
+              "filling": "स्टॉक भरना",
+              "availability": "स्टॉक उपलब्धता"
+            }
+          }
+        },
+        "order": {
+          "title": "ऑर्डर",
+          "item": {
+            "time": "ऑर्डर प्रतिक्रिया समय",
+            "difference": "ऑर्डर अंतर"
+          }
+        },
+        "asset": {
+          "title": "परिसंपत्ति",
+          "item": {
+            "excursion": "तापमान विचलन"
+          }
+        },
+        "planning": {
+          "title": "योजना",
+          "item": {
+            "annual": "वार्षिक योजना"
+          }
+        }
+      }
+    },
+    "asset": {
+      "title": "परिसंपत्ति इन्वेंटरी",
+      "item": {
+        "temperature": "तापमान",
+        "inventory": "परिसंपत्ति इन्वेंटरी",
+        "storage_capacity_dashboard": "वैक्सीन भंडारण क्षमता डैशबोर्ड देखें",
+        "capacity_annual_planning": "वार्षिक योजना के लिए क्षमता",
+        "healthcare": "स्वास्थ्य सुविधा",
+        "healthcare_hf": "स्वास्थ्य सुविधा",
+        "manufacture": "निर्माता"
+      }
+    },
+    "setting": {
+      "title": "सेटिंग्स",
+      "item": {
+        "about": "परिचय",
+        "user": "उपयोगकर्ता",
+        "activity": "गतिविधि",
+        "entity": "संस्था",
+        "material_volume": "सामग्री आयतन",
+        "manufacturer": "निर्माता",
+        "communication_provider": "संचार सेवा प्रदाता",
+        "temperature_device": "रिमोट तापमान निगरानी उपकरण (RTMD)",
+        "budget_source": "बजट स्रोत",
+        "stocktacking_period": "स्टॉक गणना अवधि",
+        "freeze_transaction": "लेनदेन फ़्रीज़ करें",
+        "import_material_entity": "संस्था सामग्री इंपोर्ट करें",
+        "asset": {
+          "model": "परिसंपत्ति मॉडल",
+          "vendor": "परिसंपत्ति सप्लायर",
+          "type": "परिसंपत्ति प्रकार"
+        },
+        "annual_planning": {
+          "title": "वार्षिक योजना",
+          "item": {
+            "pusdatin_target": "मास्टर डेटा Pusdatin लक्ष्य",
+            "national_ip": "मास्टर डेटा राष्ट्रीय उपयोग सूचकांक",
+            "group_target": "मास्टर डेटा लक्षित समूह",
+            "amount_of_giving": "मास्टर डेटा खुराक संख्या"
+          }
+        },
+        "distance": "हस्तांतरण दूरी सीमा",
+        "waste_source_group": "अपशिष्ट स्रोत समूह",
+        "partnership": "साझेदारी",
+        "healthcare_storage_location": "अपशिष्ट भंडारण स्थान",
+        "treatment_location": "उपचार स्थान",
+        "healthcare_partner": "स्वास्थ्य सुविधा साझेदार",
+        "third_party_partner": "तृतीय पक्ष साझेदार",
+        "transport_vehicle": "परिवहन वाहन",
+        "user_operator": "ऑपरेटर",
+        "user_setting": "उपयोगकर्ता",
+        "asset_dongle": "अपशिष्ट तौल मशीन"
+      }
+    },
+    "home": {
+      "title": "डैशबोर्ड"
+    },
+    "logistic_kesling": {
+      "title": "Kesling लॉजिस्टिक्स"
+    },
+    "reporting": {
+      "title": "रिपोर्ट और विश्लेषण",
+      "item": {
+        "transaction": "अपशिष्ट लेनदेन",
+        "tracking": "अपशिष्ट ट्रैकिंग",
+        "waste_disposal": "अपशिष्ट निपटान लेनदेन",
+        "logbook": "लॉगबुक",
+        "user_activity": "उपयोगकर्ता गतिविधि",
+        "transaction_monitoring": "अपशिष्ट बैग निगरानी डैशबोर्ड"
+      }
+    },
+    "waste": {
+      "title": "अपशिष्ट प्रबंधन",
+      "item": {
+        "waste_hierarchy": "अपशिष्ट पदानुक्रम",
+        "waste_specification": "अपशिष्ट वर्गीकरण",
+        "waste_source": "अपशिष्ट स्रोत",
+        "print_label": "लेबल प्रिंट करें",
+        "manual_scale": "मैन्युअल तौल स्वीकृति",
+        "bast": "हस्तांतरण रिपोर्ट (BAST)"
+      }
+    }
+  },
+  "notification": {
+    "title": "सूचना",
+    "no_data": "कोई सूचना नहीं",
+    "more": "और देखें",
+    "mark_all_as_read": "सभी को पढ़ा हुआ चिह्नित करें",
+    "loading": "लोड हो रहा है...",
+    "error": "कोई त्रुटि हुई",
+    "refreshing": "रीफ़्रेश हो रहा है..."
+  },
+  "titleHeader": "अपशिष्ट प्रबंधन",
+  "waste_status": {
+    "IN_TEMPORARY_STORAGE": "अस्थायी भंडारण में",
+    "IN_COLD_STORAGE": "कोल्ड स्टोरेज में",
+    "INTERNAL_LANDFILLED": "आंतरिक लैंडफ़िल किया गया",
+    "INCINERATED": "भस्म किया गया",
+    "INCINERATION_IN_PROCESS": "भस्मीकरण प्रक्रिया जारी",
+    "STERILISED": "स्टरलाइज़ किया गया",
+    "STERILIZATION_IN_PROCESS": "स्टरलाइज़ेशन जारी",
+    "IN_TRANSIT": "मार्ग में",
+    "HANDOVER_TO_TREATMENT": "उपचार के लिए हस्तांतरित",
+    "READY_FOR_TRANSPORT": "परिवहन के लिए तैयार",
+    "TRANSPORTATION_REQUEST_CREATED": "परिवहन अनुरोध बनाया गया",
+    "READY_FOR_TREATMENT": "उपचार के लिए तैयार",
+    "RECYCLED": "{{recycledEn}}",
+    "LANDFILLED": "{{landfilledEn}}",
+    "COLLECTED": "एकत्र किया गया",
+    "DISPOSED": "निपटान किया गया",
+    "IN_THIRD_PARTY_STORAGE": "तृतीय पक्ष के भंडारण में"
+  },
+  "asset_type": {
+    "COLD_STORAGE": "कोल्ड स्टोरेज",
+    "INCINERATOR": "इंसिनरेटर",
+    "AUTOCLAVE": "ऑटोक्लेव",
+    "SCALE": "तौल मशीन"
+  },
+  "excel_filename": {
+    "logbook": "लॉगबुक",
+    "recap_characteristics": "अपशिष्ट-विशेषता-सारांश",
+    "recap_waste_source": "अपशिष्ट-स्रोत-सारांश",
+    "recap_waste_bag": "अपशिष्ट-बैग-सारांश",
+    "waste_tracking_all": "अपशिष्ट-ट्रैकिंग-सभी",
+    "waste_disposal": "बाहर-गया-अपशिष्ट-ट्रैकिंग",
+    "user_activity": "उपयोगकर्ता-गतिविधि",
+    "wastebag_monitoring_dashboard": "उत्पन्न-अपशिष्ट-निगरानी-डैशबोर्ड-{{typeInfo}}",
+    "partnership_vehicle": "परिवहन-वाहन",
+    "params": {
+      "bag": "बैग",
+      "weight": "वज़न"
+    }
+  },
+  "setting_latlong": {
+    "title": "अक्षांश और देशांतर निर्धारित करने का ट्यूटोरियल"
+  },
+  "text_direction": {
+    "label": "टेक्स्ट की दिशा",
+    "auto": "स्वचालित",
+    "ltr": "बाएँ से दाएँ",
+    "rtl": "दाएँ से बाएँ"
+  }
+}

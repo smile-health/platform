@@ -1,0 +1,88 @@
+{
+  "page": {
+    "title": "निपटान निर्देश विवरण"
+  },
+  "item": {
+    "title": "आइटम"
+  },
+  "section": {
+    "handover_info": {
+      "title": "हस्तांतरण जानकारी"
+    },
+    "sender": {
+      "title": "आपूर्तिकर्ता"
+    },
+    "receiver": {
+      "title": "प्राप्तकर्ता"
+    },
+    "details": {
+      "title": "विवरण"
+    },
+    "comment": {
+      "title": "टिप्पणी"
+    },
+    "view_qty_detail": {
+      "title": "मात्रा विवरण देखें"
+    },
+    "view_wms_detail": {
+      "title": "WMS विवरण देखें"
+    },
+    "opening_and_closing_of_total_discard": {
+      "title": "कुल डिस्कार्ड: प्रारंभिक और अंतिम"
+    },
+    "view_wms_status_history": {
+      "title": "WMS स्थिति इतिहास देखें"
+    }
+  },
+  "data": {
+    "name": "नाम",
+    "unit": "इकाई",
+    "entity": "संस्था",
+    "address": "पता",
+    "bast_no": "हस्तांतरण रिपोर्ट नंबर",
+    "instruction_type": "निपटान निर्देश प्रकार",
+    "activity": "गतिविधि",
+    "created_at": "बनाने का समय",
+    "created_by": "बनाने वाला",
+    "batch_info": "बैच जानकारी",
+    "disposal_instruction_from_internal": "आंतरिक स्रोत से निपटान निर्देश",
+    "disposal_instruction_from_external": "बाहरी स्रोत से निपटान निर्देश",
+    "opening_of_total_discard": "प्रारंभिक कुल डिस्कार्ड",
+    "closing_of_total_discard": "अंतिम कुल डिस्कार्ड",
+    "total_weight": "कुल वज़न (kg)",
+    "waste_bag_code": "अपशिष्ट बैग कोड",
+    "waste_type": "अपशिष्ट प्रकार",
+    "weight_per_bag": "प्रति बैग वज़न (kg)",
+    "landfilled": "लैंडफ़िल किया गया",
+    "ready_for_treatment": "उपचार के लिए तैयार",
+    "in_transit": "मार्ग में",
+    "incinerated": "भस्म किया गया",
+    "in_temporary_storage": "अस्थायी भंडारण में",
+    "wms_status_history": "WMS स्थिति इतिहास"
+  },
+  "form": {
+    "field": {
+      "comment": {
+        "label": "टिप्पणी",
+        "placeholder": "कृपया टिप्पणी दर्ज करें...",
+        "validation": {
+          "required": "टिप्पणी खाली नहीं हो सकती।"
+        }
+      }
+    }
+  },
+  "info": {
+    "wms_not_available": "WMS डेटा अभी उपलब्ध नहीं है।"
+  },
+  "button": {
+    "submit_comment": "टिप्पणी भेजें",
+    "view_qty_detail": "मात्रा विवरण देखें",
+    "view_wms_detail": "WMS विवरण देखें",
+    "download_handover_report_letter": "हस्तांतरण रिपोर्ट",
+    "view_history": "इतिहास देखें"
+  },
+  "api_response": {
+    "comment_success": "टिप्पणी सफलतापूर्वक भेजी गई।",
+    "comment_failed": "टिप्पणी नहीं भेजी जा सकी।"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "list": {
+    "list": "मैन्युअल तौल",
+    "by": "द्वारा",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "मैन्युअल तौल खोजें"
+      },
+      "healthcare_facility_name": {
+        "label": "स्वास्थ्य सुविधा",
+        "placeholder": "स्वास्थ्य सुविधा चुनें"
+      },
+      "date_range": {
+        "label": "तिथि सीमा",
+        "placeholder": "तिथि सीमा चुनें"
+      },
+      "status": {
+        "label": "स्थिति",
+        "placeholder": "स्थिति चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "title": "मैन्युअल तौल"
+    }
+  },
+  "manual_scale_status": {
+    "APPROVED": "स्वीकृत",
+    "REJECTED": "अस्वीकृत",
+    "PENDING": "लंबित",
+    "WAITING_FOR_APPROVAL": "स्वीकृति की प्रतीक्षा में",
+    "EXPIRED": "एक्सपायर्ड"
+  },
+  "information": {
+    "title": "मैन्युअल तौल",
+    "description": "मैन्युअल तौल स्वीकृति: अपशिष्ट तौल के परिणामों की समीक्षा और सत्यापन के लिए।"
+  }
+}

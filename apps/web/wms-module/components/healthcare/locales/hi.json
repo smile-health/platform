@@ -1,0 +1,165 @@
+{
+  "list": {
+    "list": "स्वास्थ्य सुविधा परिसंपत्ति प्रबंधन",
+    "tab": {
+      "list": "संस्था सूची",
+      "create": "संस्था जोड़ें"
+    },
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "मॉडल खोजें"
+      },
+      "healthcare_facility": {
+        "label": "स्वास्थ्य सुविधा",
+        "placeholder": "स्वास्थ्य सुविधा चुनें"
+      },
+      "asset_type": {
+        "label": "परिसंपत्ति प्रकार",
+        "placeholder": "परिसंपत्ति प्रकार चुनें"
+      },
+      "manufacture": {
+        "label": "निर्माता",
+        "placeholder": "निर्माता चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "healthcare_facility": "स्वास्थ्य सुविधा",
+      "asset_type": "परिसंपत्ति प्रकार",
+      "manufacture": "निर्माता",
+      "model": "मॉडल",
+      "asset_id": "परिसंपत्ति ID",
+      "sync_status": "सिंक",
+      "last_maintenance": "अंतिम रखरखाव",
+      "last_calibration": "अंतिम कैलिब्रेशन",
+      "asset_status": "स्थिति",
+      "year_production": "उत्पादन वर्ष",
+      "warranty_start": "वारंटी प्रारंभ तिथि",
+      "warranty_end": "वारंटी समाप्ति तिथि",
+      "action": "कार्रवाई"
+    },
+    "column_maintenance": {
+      "operator_name": "ऑपरेटर का नाम",
+      "maintenance_date": "रखरखाव तिथि"
+    },
+    "column_calibration": {
+      "operator_name": "ऑपरेटर का नाम",
+      "calibration_start_date": "कैलिब्रेशन प्रारंभ तिथि",
+      "calibration_end_date": "कैलिब्रेशन समाप्ति तिथि"
+    },
+    "button": {
+      "add": "स्वास्थ्य सुविधा परिसंपत्ति जोड़ें"
+    }
+  },
+  "title": {
+    "healthcare": "स्वास्थ्य सुविधा परिसंपत्ति",
+    "list": "स्वास्थ्य सुविधा परिसंपत्ति सूची",
+    "create": "स्वास्थ्य सुविधा परिसंपत्ति बनाएँ",
+    "edit": "स्वास्थ्य सुविधा परिसंपत्ति संपादित करें"
+  },
+  "title_asset_activity": {
+    "maintenance": "रखरखाव गतिविधि",
+    "calibration": "कैलिब्रेशन गतिविधि"
+  },
+  "action": {
+    "activate": {
+      "button": "सक्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "button": "निष्क्रिय करें",
+      "confirmation": "क्या आप यह उत्पाद निष्क्रिय करना चाहते हैं?"
+    }
+  },
+  "button": {
+    "add_maintenance": "रखरखाव जोड़ें",
+    "add_calibration": "कैलिब्रेशन जोड़ें"
+  },
+  "form": {
+    "healthcare_facility": {
+      "label": "स्वास्थ्य सुविधा",
+      "placeholder": "स्वास्थ्य सुविधा चुनें",
+      "validation": {
+        "required": "स्वास्थ्य सुविधा आवश्यक है।"
+      }
+    },
+    "asset_type": {
+      "label": "परिसंपत्ति प्रकार",
+      "placeholder": "परिसंपत्ति प्रकार चुनें",
+      "validation": {
+        "required": "परिसंपत्ति प्रकार आवश्यक है।"
+      }
+    },
+    "manufacture": {
+      "label": "निर्माता",
+      "placeholder": "निर्माता चुनें",
+      "validation": {
+        "required": "निर्माता आवश्यक है।"
+      }
+    },
+    "model": {
+      "label": "मॉडल",
+      "placeholder": "मॉडल चुनें",
+      "validation": {
+        "required": "मॉडल आवश्यक है।"
+      }
+    },
+    "asset_id": {
+      "label": "परिसंपत्ति ID",
+      "placeholder": "परिसंपत्ति ID दर्ज करें"
+    },
+    "asset_status": {
+      "label": "परिसंपत्ति स्थिति",
+      "placeholder": "परिसंपत्ति स्थिति दर्ज करें"
+    },
+    "sync": {
+      "label": "सिंक"
+    },
+    "year_production": {
+      "label": "उत्पादन वर्ष",
+      "placeholder": "उत्पादन वर्ष दर्ज करें (उदाहरण: 2024)"
+    },
+    "warranty_start": {
+      "label": "वारंटी प्रारंभ तिथि",
+      "placeholder": "वारंटी प्रारंभ तिथि दर्ज करें"
+    },
+    "warranty_end": {
+      "label": "वारंटी समाप्ति तिथि",
+      "placeholder": "वारंटी समाप्ति तिथि दर्ज करें"
+    }
+  },
+  "form_asset_activity": {
+    "operator_name": {
+      "label": "ऑपरेटर का नाम",
+      "placeholder": "ऑपरेटर का नाम दर्ज करें"
+    },
+    "calibration_start_date": {
+      "label": "कैलिब्रेशन प्रारंभ तिथि",
+      "placeholder": "तिथि चुनें"
+    },
+    "calibration_end_date": {
+      "label": "कैलिब्रेशन समाप्ति तिथि",
+      "placeholder": "तिथि चुनें"
+    },
+    "maintenance_date": {
+      "label": "रखरखाव तिथि",
+      "placeholder": "तिथि चुनें"
+    }
+  },
+  "detail": {
+    "title": "स्वास्थ्य सुविधा परिसंपत्ति का परिचय",
+    "calibration_act": "कैलिब्रेशन गतिविधि",
+    "maintenance_act": "रखरखाव गतिविधि"
+  },
+  "asset_status": {
+    "OPERATIONAL": "चालू",
+    "UNDER_MAINTAINENCE": "मरम्मत में",
+    "OUT_OF_SERVICE": "क्षतिग्रस्त",
+    "IDLE": "स्टैंडबाय",
+    "NEED_REPAIR": "मरम्मत आवश्यक",
+    "RETIRED": "निपटान किया गया"
+  }
+}

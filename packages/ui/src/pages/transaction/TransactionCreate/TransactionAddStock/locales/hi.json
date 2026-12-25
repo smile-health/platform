@@ -1,0 +1,78 @@
+{
+  "title": "लेनदेन",
+  "transaction_form": "लेनदेन फ़ॉर्म",
+  "transaction_detail": "लेनदेन विवरण",
+  "select_activity": "गतिविधि चुनें",
+  "placeholder_select_activity": "गतिविधि चुनें",
+  "caption_activity": "केवल वे गतिविधियाँ दिखाई गई हैं जो इस संस्था में अभी सक्रिय हैं।",
+  "entity_name": "संस्था का नाम",
+  "select_entity": "संस्था का नाम चुनें",
+  "transaction_type": "लेनदेन प्रकार",
+  "select_transaction_type": "लेनदेन प्रकार चुनें",
+  "transaction_table": "लेनदेन तालिका",
+  "send": "भेजें",
+  "reset": "रीसेट करें",
+  "select_reason": "कारण चुनें",
+  "enter_reason": "कारण दर्ज करें",
+  "batch": "बैच",
+  "detail": "विवरण",
+  "add_material": "सामग्री जोड़ें",
+  "cancel": "रद्द करें",
+  "save": "सहेजें",
+  "from": "से",
+  "select_status": "स्थिति चुनें",
+  "delete": "हटाएँ",
+  "max": "अधिकतम",
+  "close": "बंद करें",
+  "enter_qty": "कृपया मात्रा दर्ज करें",
+  "choose_manufacture": "निर्माता चुनें",
+  "enter_batch_code": "बैच नंबर दर्ज करें",
+  "choose_budget_source": "बजट स्रोत चुनें",
+  "choose_budget_year": "बजट वर्ष चुनें",
+  "enter_total_price": "कुल मूल्य दर्ज करें",
+  "caption_detail_batch": "{{type}} सूची",
+  "info_purchase_price": "जानकारी: मूल्य की गणना के लिए मात्रा और कुल मूल्य दर्ज करें (कुल मूल्य ÷ मात्रा)।",
+  "error_message_complete_data": "सारा डेटा भरें।",
+  "table": {
+    "column": {
+      "activity": "गतिविधि",
+      "stock_on_hand": "मौजूदा स्टॉक",
+      "available_stock": "उपलब्ध स्टॉक",
+      "quantity": "मात्रा",
+      "reason": "कारण",
+      "action": "कार्रवाई",
+      "batch_code": "बैच नंबर",
+      "production_date": "उत्पादन तिथि",
+      "manufacturer": "निर्माता",
+      "expired_date": "एक्सपायरी तिथि",
+      "allocated": "आवंटित",
+      "material_status": "सामग्री की स्थिति",
+      "unit": "इकाई",
+      "budget_source": "बजट स्रोत",
+      "budget_year": "बजट वर्ष",
+      "total_price": "कुल मूल्य",
+      "purchase_per_unit": "मूल्य",
+      "material_info": "सामग्री जानकारी",
+      "stock_info": "स्टॉक जानकारी",
+      "batch_info": "{{type}} जानकारी",
+      "budget_info": "बजट जानकारी",
+      "edit": "संपादित करें"
+    }
+  },
+  "validation": {
+    "quantity_must_multiply": "मात्रा {{number}} के गुणज में होनी चाहिए।",
+    "required_materials": "अभी तक कोई सामग्री नहीं जोड़ी गई है।"
+  },
+  "currency": {
+    "IDR": "IDR"
+  },
+  "add_new_batch": "नया बैच जोड़ें",
+  "error_production_date": "उत्पादन तिथि आज के बाद की नहीं हो सकती।",
+  "error_expired_date": "एक्सपायरी तिथि आज से पहले की नहीं हो सकती।",
+  "toast": {
+    "success": {
+      "create": "स्टॉक जोड़ने का लेनदेन सफलतापूर्वक सहेजा गया।"
+    }
+  },
+  "restricted": "प्रतिबंधित"
+}

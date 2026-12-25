@@ -1,0 +1,95 @@
+{
+  "list": {
+    "list": "स्वास्थ्य सुविधा साझेदार",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "साझेदारी स्थिति खोजें"
+      },
+      "healthcare_partner": {
+        "label": "स्वास्थ्य सुविधा",
+        "placeholder": "स्वास्थ्य सुविधा चुनें"
+      },
+      "partnership_status": {
+        "label": "साझेदारी स्थिति",
+        "placeholder": "साझेदारी स्थिति चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "partnership_type": "साझेदारी प्रकार",
+      "healthcare_facility": "स्वास्थ्य सुविधा",
+      "company_name": "कंपनी का नाम",
+      "entity_name": "संस्था का नाम",
+      "contract_start_date": "अनुबंध प्रारंभ तिथि",
+      "contract_end_date": "अनुबंध समाप्ति तिथि",
+      "partnership_status": "साझेदारी स्थिति",
+      "pic_name": "प्रभारी का नाम",
+      "phone_number": "फ़ोन नंबर",
+      "position": "पद",
+      "price_kg": "मूल्य/kg",
+      "province": "प्रांत",
+      "city": "ज़िला/शहर",
+      "address": "पता",
+      "latitude": "अक्षांश",
+      "longitude": "देशांतर",
+      "last_updated": "पिछला अपडेट",
+      "waste_characteristic": "अपशिष्ट विशेषता",
+      "action": "कार्रवाई"
+    }
+  },
+  "title": {
+    "partnership": "स्वास्थ्य सुविधा साझेदार",
+    "list": "स्वास्थ्य सुविधा साझेदार सूची"
+  },
+  "form": {
+    "is_same_company": {
+      "label": "क्या यह वही कंपनी है?"
+    },
+    "partnership_type": {
+      "label": "साझेदारी प्रकार",
+      "placeholder": "साझेदारी प्रकार चुनें"
+    },
+    "company_name": {
+      "label": "कंपनी का नाम",
+      "placeholder": "कंपनी का नाम चुनें"
+    },
+    "healthcare_partner": {
+      "label": "स्वास्थ्य सुविधा",
+      "placeholder": "स्वास्थ्य सुविधा चुनें"
+    },
+    "pic_name": {
+      "label": "प्रभारी का नाम",
+      "placeholder": "प्रभारी का नाम दर्ज करें"
+    },
+    "phone_number": {
+      "label": "फ़ोन नंबर",
+      "placeholder": "फ़ोन नंबर दर्ज करें"
+    },
+    "position": {
+      "label": "पद",
+      "placeholder": "पद दर्ज करें"
+    },
+    "price_kg": {
+      "label": "मूल्य/kg",
+      "placeholder": "मूल्य/kg दर्ज करें"
+    },
+    "contract_start_date": {
+      "label": "अनुबंध प्रारंभ तिथि",
+      "placeholder": "अनुबंध की प्रारंभ तिथि दर्ज करें"
+    },
+    "contract_end_date": {
+      "label": "अनुबंध समाप्ति तिथि",
+      "placeholder": "अनुबंध की समाप्ति तिथि दर्ज करें"
+    },
+    "partnership_status": {
+      "label": "साझेदारी स्थिति",
+      "placeholder": "साझेदारी स्थिति चुनें"
+    }
+  },
+  "detail": {
+    "healthcare_partner_info": "स्वास्थ्य सुविधा साझेदारी जानकारी"
+  }
+}

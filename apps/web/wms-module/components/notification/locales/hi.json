@@ -1,0 +1,248 @@
+{
+  "title": {
+    "notification": "सूचना"
+  },
+  "info": {
+    "request_accepted": "अनुरोध स्वीकृत",
+    "request_accepted_desc": "{{name}} का मैन्युअल तौल अनुरोध स्वीकृत किया गया",
+    "request_rejected": "अनुरोध अस्वीकृत",
+    "request_rejected_desc": "{{name}} का मैन्युअल तौल अनुरोध अस्वीकृत किया गया"
+  },
+  "request": {
+    "title": "मैन्युअल तौल",
+    "description": "{{name}} का मैन्युअल तौल अनुरोध "
+  },
+  "button": {
+    "mark_all_as_read": "सभी को पढ़ा हुआ चिह्नित करें",
+    "contact_patient": "रोगी से संपर्क करें",
+    "mark_as_finished": "पूरा हुआ चिह्नित करें",
+    "action": "कार्रवाई",
+    "download": "डाउनलोड"
+  },
+  "filter": {
+    "notification_type": {
+      "label": "सूचना प्रकार",
+      "placeholder": "सूचना प्रकार चुनें"
+    },
+    "program": {
+      "label": "कार्यक्रम",
+      "placeholder": "कार्यक्रम चुनें",
+      "without_program": "बिना कार्यक्रम"
+    },
+    "health_center": {
+      "label": "स्वास्थ्य केंद्र",
+      "placeholder": "स्वास्थ्य केंद्र चुनें"
+    },
+    "receive_date": {
+      "label": "सूचना प्राप्ति तिथि"
+    },
+    "entity_tag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    }
+  },
+  "modal": {
+    "title": {
+      "mark_all": "सभी को पढ़ा हुआ चिह्नित करें?"
+    },
+    "description": {
+      "mark_all": "“हाँ” पर क्लिक करके आप स्वीकार करते हैं कि सभी सूचनाएँ पढ़ी हुई चिह्नित की जाएँगी।"
+    }
+  },
+  "partnership.partnership_expired": {
+    "title": "साझेदारी समाप्ति अनुस्मारक",
+    "message": "साझेदारी अनुबंध {{dayText}} {{expiryDate}} को समाप्त होगा। कृपया समीक्षा करें और ज़रूरत हो तो नवीनीकरण करें।"
+  },
+  "partnership.partnership_expired_exceed": {
+    "title": "साझेदारी की अवधि समाप्त",
+    "message": "साझेदारी अनुबंध {{expiryDate}} को समाप्त हो गया है।"
+  },
+  "partnership.partnership_created": {
+    "title": "नई साझेदारी बनाई गई",
+    "message": "{{healthcareFacility}} और {{thirdParty}} के बीच नया साझेदारी अनुबंध बनाया गया है।"
+  },
+  "partnership.partnership_updated": {
+    "title": "साझेदारी अपडेट की गई",
+    "message": "साझेदारी अनुबंध अपडेट किया गया है। कृपया नवीनतम विवरण देखें।"
+  },
+  "partnership.partnership_compliance_alert": {
+    "title": "साझेदारी अनुपालन चेतावनी",
+    "message": "अनुबंध में अनुपालन संबंधी समस्याएँ हैं जिनकी समीक्षा ज़रूरी है।"
+  },
+  "waste_bag.waste_bag_residue_created": {
+    "title": "अवशेष अपशिष्ट बैग बनाया गया",
+    "message": "नया अवशेष अपशिष्ट बैग बनाया गया है।"
+  },
+  "waste_bag.waste_bag_domestic_created": {
+    "title": "घरेलू अपशिष्ट बैग बनाया गया",
+    "message": "नया घरेलू अपशिष्ट बैग बनाया गया है।"
+  },
+  "waste_bag.waste_bag_in_temporary_storage": {
+    "title": "अपशिष्ट अस्थायी भंडारण में रखा गया",
+    "message": "अपशिष्ट बैग अस्थायी भंडारण में रखा गया है।"
+  },
+  "waste_bag.waste_bag_out_temporary_storage": {
+    "title": "अपशिष्ट अस्थायी भंडारण से निकाला गया",
+    "message": "अपशिष्ट बैग अस्थायी भंडारण से निकाला गया है।"
+  },
+  "waste_bag.waste_bag_temporary_storage_expired": {
+    "title": "अस्थायी भंडारण की अवधि समाप्त",
+    "message": "अपशिष्ट बैग अस्थायी भंडारण की अधिकतम अनुमत अवधि पार कर चुका है।"
+  },
+  "waste_bag.waste_bag_in_cold_storage": {
+    "title": "अपशिष्ट कोल्ड स्टोरेज में रखा गया",
+    "message": "अपशिष्ट बैग कोल्ड स्टोरेज में रखा गया है।"
+  },
+  "waste_bag.waste_bag_out_cold_storage": {
+    "title": "अपशिष्ट कोल्ड स्टोरेज से निकाला गया",
+    "message": "अपशिष्ट बैग कोल्ड स्टोरेज से निकाला गया है।"
+  },
+  "waste_bag.waste_bag_cold_storage_expired": {
+    "title": "कोल्ड स्टोरेज की अवधि समाप्त",
+    "message": "अपशिष्ट बैग कोल्ड स्टोरेज की अधिकतम अनुमत अवधि पार कर चुका है।"
+  },
+  "waste_bag_group.waste_bag_group_in_temporary_storage": {
+    "title": "अपशिष्ट समूह अस्थायी भंडारण में",
+    "message": "अपशिष्ट समूह अस्थायी भंडारण में रखा गया है।"
+  },
+  "waste_bag_group.waste_bag_group_out_temporary_storage": {
+    "title": "अपशिष्ट समूह अस्थायी भंडारण से बाहर",
+    "message": "अपशिष्ट समूह अस्थायी भंडारण से निकाला गया है।"
+  },
+  "waste_bag_group.waste_bag_group_temporary_storage_expired": {
+    "title": "अपशिष्ट समूह के अस्थायी भंडारण की अवधि समाप्त",
+    "message": "अपशिष्ट समूह अस्थायी भंडारण की अधिकतम अनुमत अवधि पार कर चुका है।"
+  },
+  "waste_bag_group.waste_bag_group_in_cold_storage": {
+    "title": "अपशिष्ट समूह कोल्ड स्टोरेज में",
+    "message": "अपशिष्ट समूह कोल्ड स्टोरेज में रखा गया है।"
+  },
+  "waste_bag_group.waste_bag_group_out_cold_storage": {
+    "title": "अपशिष्ट समूह कोल्ड स्टोरेज से बाहर",
+    "message": "अपशिष्ट समूह कोल्ड स्टोरेज से निकाला गया है।"
+  },
+  "waste_bag_group.waste_bag_group_cold_storage_expired": {
+    "title": "अपशिष्ट समूह के कोल्ड स्टोरेज की अवधि समाप्त",
+    "message": "अपशिष्ट समूह कोल्ड स्टोरेज की अधिकतम अनुमत अवधि पार कर चुका है।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfill_in_process": {
+    "title": "आंतरिक लैंडफ़िल प्रक्रिया जारी",
+    "message": "अपशिष्ट समूह की आंतरिक लैंडफ़िल प्रक्रिया अभी जारी है।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_internal_landfilled": {
+    "title": "आंतरिक लैंडफ़िल पूरा हुआ",
+    "message": "अपशिष्ट समूह का आंतरिक लैंडफ़िल सफलतापूर्वक पूरा हुआ।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerate_in_process": {
+    "title": "भस्मीकरण प्रक्रिया जारी",
+    "message": "अपशिष्ट समूह की भस्मीकरण प्रक्रिया अभी जारी है।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_incinerated": {
+    "title": "भस्मीकरण पूरा हुआ",
+    "message": "अपशिष्ट समूह का भस्मीकरण सफलतापूर्वक पूरा हुआ।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilise_in_process": {
+    "title": "स्टरलाइज़ेशन प्रक्रिया जारी",
+    "message": "अपशिष्ट समूह की स्टरलाइज़ेशन प्रक्रिया अभी जारी है।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_sterilised": {
+    "title": "स्टरलाइज़ेशन पूरा हुआ",
+    "message": "अपशिष्ट समूह का स्टरलाइज़ेशन सफलतापूर्वक पूरा हुआ।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled_in_process": {
+    "title": "बाहरी लैंडफ़िल प्रक्रिया जारी",
+    "message": "अपशिष्ट समूह की बाहरी लैंडफ़िल प्रक्रिया अभी जारी है।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_external_landfilled": {
+    "title": "बाहरी लैंडफ़िल पूरा हुआ",
+    "message": "अपशिष्ट समूह का बाहरी लैंडफ़िल सफलतापूर्वक पूरा हुआ।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled_in_process": {
+    "title": "पुनर्चक्रण प्रक्रिया जारी",
+    "message": "अपशिष्ट समूह की पुनर्चक्रण प्रक्रिया अभी जारी है।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_recycled": {
+    "title": "पुनर्चक्रण पूरा हुआ",
+    "message": "अपशिष्ट समूह का पुनर्चक्रण सफलतापूर्वक पूरा हुआ।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed_in_process": {
+    "title": "निपटान प्रक्रिया जारी",
+    "message": "अपशिष्ट समूह की निपटान प्रक्रिया अभी जारी है।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_disposed": {
+    "title": "निपटान पूरा हुआ",
+    "message": "अपशिष्ट समूह का निपटान सफलतापूर्वक पूरा हुआ।"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_follow_up": {
+    "title": "परिवहन पर अनुवर्ती कार्रवाई आवश्यक",
+    "message": "कृपया अपशिष्ट समूह की परिवहन स्थिति पर अनुवर्ती कार्रवाई करें।"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_handover": {
+    "title": "अपशिष्ट हस्तांतरण पूरा हुआ",
+    "message": "अपशिष्ट समूह वाहन {{vehicleNumber}} को सौंप दिया गया है।"
+  },
+  "waste_bag_group_transport.waste_bag_group_transport_pickup": {
+    "title": "अपशिष्ट पिकअप निर्धारित",
+    "message": "परिवहनकर्ता द्वारा अपशिष्ट समूह का पिकअप निर्धारित है।"
+  },
+  "waste_bag_group_transport.waste_bag_group_handover_to_treatment": {
+    "title": "बाहरी उपचार के लिए अपशिष्ट हस्तांतरण",
+    "message": "परिवहनकर्ता ने {{totalData}} अपशिष्ट समूह तृतीय पक्ष को सौंप दिए हैं।"
+  },
+  "waste_bag_group_treatment.waste_bag_group_treatment_receivment": {
+    "title": "उपचार सुविधा को अपशिष्ट प्राप्त हुआ",
+    "message": "उपचार सुविधा को अपशिष्ट समूह प्राप्त हो गया है।"
+  },
+  "waste_bag_treatment_group.waste_bag_treatment_group_end_status": {
+    "title": "अपशिष्ट की पूरी प्रक्रिया समाप्त",
+    "message": "अपशिष्ट समूह की प्रक्रिया सफलतापूर्वक पूरी हुई: {{status}}।"
+  },
+  "manual_request.manual_request_created": {
+    "title": "मैन्युअल तौल अनुरोध सबमिट किया गया",
+    "message": "मैन्युअल तौल का अनुरोध सबमिट किया गया है।"
+  },
+  "manual_request.manual_request_approved": {
+    "title": "मैन्युअल तौल अनुरोध स्वीकृत",
+    "message": "{{name}} ने मैन्युअल तौल अनुरोध स्वीकृत कर दिया है।"
+  },
+  "manual_request.manual_request_rejected": {
+    "title": "मैन्युअल तौल अनुरोध अस्वीकृत",
+    "message": "{{name}} ने मैन्युअल तौल अनुरोध अस्वीकृत कर दिया है।"
+  },
+  "asset.asset_inactive": {
+    "title": "निष्क्रिय परिसंपत्ति मिली",
+    "message": "परिसंपत्ति {{assetName}} अभी निष्क्रिय है। कृपया इसकी स्थिति जाँचें।"
+  },
+  "asset.asset_warranty_expired": {
+    "title": "परिसंपत्ति वारंटी समाप्ति अनुस्मारक",
+    "message": "परिसंपत्ति {{assetName}} की वारंटी {{expiryDate}} को समाप्त होगी।"
+  },
+  "asset.asset_calibration_due": {
+    "title": "परिसंपत्ति कैलिब्रेशन देय",
+    "message": "परिसंपत्ति {{assetName}} का कैलिब्रेशन {{calibrationDate}} को आवश्यक है।"
+  },
+  "waste.waste_status_changed": {
+    "title": "अपशिष्ट स्थिति अपडेट की गई",
+    "message": "अपशिष्ट बैग की स्थिति {{oldStatus}} से बदलकर {{newStatus}} हो गई है।"
+  },
+  "waste.waste_accumulated_update": {
+    "title": "दैनिक संचित अपशिष्ट अपडेट",
+    "message": "आज प्रोसेस किया गया कुल संचित अपशिष्ट: {{summaryData}}।"
+  },
+  "bast.create_request": {
+    "title": "BAST नंबर का अनुरोध किया गया",
+    "message": "BAST नंबर {{bastNo}} समीक्षा के लिए तैयार है।"
+  },
+  "waste_classification.deleted": {
+    "title": "अपशिष्ट वर्गीकरण निष्क्रिय किया गया",
+    "message": "अपशिष्ट वर्गीकरण ID {{id}} को निष्क्रिय कर दिया गया है"
+  },
+  "waste_hierarchy.deleted": {
+    "title": "अपशिष्ट पदानुक्रम निष्क्रिय किया गया",
+    "message": "अपशिष्ट पदानुक्रम ID {{id}} को निष्क्रिय कर दिया गया है"
+  },
+  "waste_bag.waste_bag_in_external_temporary_storage": {
+    "title": "अपशिष्ट बाहरी अस्थायी भंडारण में रखा गया",
+    "message": "अपशिष्ट समूह बाहरी अस्थायी भंडारण में रखा गया है"
+  }
+}

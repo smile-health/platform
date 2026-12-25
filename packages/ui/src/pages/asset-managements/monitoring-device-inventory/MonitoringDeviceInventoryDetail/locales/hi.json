@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "निगरानी उपकरण विवरण"
+  },
+  "section": {
+    "device_info": {
+      "title": "उपकरण की जानकारी"
+    },
+    "operational_details": {
+      "title": "संचालन विवरण"
+    },
+    "entity": {
+      "title": "संस्था"
+    },
+    "budget": {
+      "title": "बजट"
+    },
+    "operational_asset_monitoring_device_relation": {
+      "title": "परिचालन परिसंपत्ति और निगरानी उपकरण का संबंध"
+    }
+  },
+  "button": {
+    "more_details": "और विवरण"
+  },
+  "modal": {
+    "delete_confirmation": "क्या आप वाकई यह उपकरण हटाना चाहते हैं?"
+  },
+  "data": {
+    "asset_name": "परिसंपत्ति का नाम",
+    "serial_number": "सीरियल नंबर",
+    "device_status": "उपकरण की स्थिति",
+    "operational_status": "परिचालन स्थिति",
+    "updated_by": "अपडेट करने वाला",
+    "updated_at": "अपडेट का समय",
+    "created_by": "बनाने वाला",
+    "created_at": "बनाने का समय"
+  }
+}

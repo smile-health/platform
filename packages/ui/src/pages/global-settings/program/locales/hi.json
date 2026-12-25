@@ -1,0 +1,79 @@
+{
+  "title": {
+    "list": "कार्यक्रम सेटिंग्स",
+    "create": "कार्यक्रम जोड़ें",
+    "edit": "कार्यक्रम संपादित करें",
+    "detail": "कार्यक्रम विवरण"
+  },
+  "create": "कार्यक्रम जोड़ें",
+  "column": {
+    "name": "नाम",
+    "classification_material": "सामग्री वर्गीकरण",
+    "updated_by": "अपडेट करने वाला",
+    "updated_at": "अपडेट का समय",
+    "activity_name": "गतिविधि का नाम",
+    "activity_process": "गतिविधि प्रक्रिया",
+    "protocol": "प्रोटोकॉल"
+  },
+  "filter": {
+    "search": {
+      "label": "खोजें",
+      "placeholder": "कार्यक्रम का नाम लिखें"
+    },
+    "classification_material": {
+      "label": "सामग्री वर्गीकरण",
+      "placeholder": "सामग्री वर्गीकरण चुनें"
+    }
+  },
+  "form": {
+    "success": {
+      "create": "कार्यक्रम सफलतापूर्वक बनाया गया।",
+      "update": "कार्यक्रम सफलतापूर्वक अपडेट किया गया।"
+    },
+    "label": {
+      "key": "कार्यक्रम कुंजी",
+      "name": "कार्यक्रम का नाम",
+      "description": "विवरण",
+      "classification_material": "सामग्री वर्गीकरण",
+      "color": "कार्यक्रम का रंग",
+      "protocol": "प्रोटोकॉल"
+    },
+    "placeholder": {
+      "classification_material": "सामग्री वर्गीकरण चुनें",
+      "description": "विवरण दर्ज करें...",
+      "protocol": "प्रोटोकॉल खोजें"
+    },
+    "error": {
+      "protocol": "कम से कम एक प्रोटोकॉल चुनें।"
+    },
+    "options": {
+      "classification_material": {
+        "hierarchy": "KFA वर्गीकरण (पदानुक्रम)",
+        "non_hierarchy": "गैर-वर्गीकरण (बिना पदानुक्रम)"
+      },
+      "activity_process": {
+        "bottom_up": "बॉटम-अप",
+        "top_down": "टॉप-डाउन"
+      },
+      "protocol": {
+        "default": "डिफ़ॉल्ट",
+        "custom": "रेबीज़",
+        "dengue": "डेंगू"
+      }
+    }
+  },
+  "details": {
+    "title": {
+      "detail": "विवरण",
+      "activity": "गतिविधि सूची"
+    },
+    "button": {
+      "activate": "सक्रिय करें",
+      "deactivate": "निष्क्रिय करें"
+    },
+    "tabs_title": {
+      "detail": "विवरण",
+      "activity": "गतिविधि"
+    }
+  }
+}

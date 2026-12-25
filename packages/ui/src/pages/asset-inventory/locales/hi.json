@@ -1,0 +1,318 @@
+{
+  "asset_inventory": "परिसंपत्ति इन्वेंटरी",
+  "asset_inventory_list": "परिचालन परिसंपत्ति सूची",
+  "deactivate": "निष्क्रिय करें",
+  "activate": "सक्रिय करें",
+  "create_inventory_asset": "परिचालन परिसंपत्ति जोड़ें",
+  "create": "बनाएँ",
+  "working_status": {
+    "unsubscribed": "सदस्यता नहीं",
+    "not_used": "उपयोग में नहीं",
+    "defrosting": "डीफ़्रॉस्टिंग",
+    "unrepairable": "मरम्मत योग्य नहीं",
+    "damaged": "क्षतिग्रस्त",
+    "repair": "मरम्मत में",
+    "standby": "स्टैंडबाय",
+    "function": "चालू",
+    "need_repair": "मरम्मत आवश्यक"
+  },
+  "form": {
+    "title": {
+      "program": "कार्यक्रम",
+      "asset_specifications": "परिसंपत्ति विनिर्देश",
+      "working_status": "कार्य स्थिति",
+      "entity": "संस्था",
+      "ownership": "स्वामित्व",
+      "budget": "बजट",
+      "electricity": "बिजली",
+      "warranty": "वारंटी",
+      "calibration": "कैलिब्रेशन",
+      "maintenance": "रखरखाव"
+    },
+    "validation": {
+      "group_validation": "कृपया इस अनुभाग के सभी फ़ील्ड भरें।",
+      "not_same": "{{ field_1 }} और {{ field_2 }} एक जैसे नहीं होने चाहिए।",
+      "must_be_higher_or_same": "{{ field_1 }} का मान {{ field_2 }} से अधिक या उसके बराबर होना चाहिए।",
+      "must_be_lower_or_same": "{{ field_1 }} का मान {{ field_2 }} से कम या उसके बराबर होना चाहिए।"
+    },
+    "information": {
+      "other_option": {
+        "title": "अगर आप “अन्य” विकल्प चुनते हैं...",
+        "description": " आपस में जुड़े हैं। अगर आप तीनों में से किसी एक के लिए “अन्य” विकल्प चुनते हैं, तो तीनों विकल्प “अन्य” पर सेट हो जाएँगे।",
+        "no_model": "इस परिसंपत्ति प्रकार का अभी कोई परिसंपत्ति मॉडल नहीं है। कृपया पहले मास्टर डेटा में परिसंपत्ति मॉडल जोड़ने के लिए एडमिन से संपर्क करें।",
+        "and": "और"
+      },
+      "serial_number": {
+        "title": "अगर परिसंपत्ति प्रकार गोदाम है...",
+        "description": "तो सीरियल नंबर में गोदाम के डेटा से मेल खाता IMB/PBG/अन्य नंबर दर्ज करें।"
+      },
+      "program": {
+        "title": "केवल वे कार्यक्रम चुनें जो इस परिसंपत्ति का सक्रिय रूप से उपयोग करते हैं",
+        "description": "आपकी संस्था से जुड़े कार्यक्रम अपने आप परिसंपत्ति के उपयोगकर्ता नहीं माने जाते।"
+      }
+    }
+  },
+  "columns": {
+    "related_program": {
+      "label": "कार्यक्रम से संबंधित",
+      "placeholder": "कार्यक्रम चुनें"
+    },
+    "pqs_code": "PQS कोड",
+    "other_option": "(अन्य {{ option }})",
+    "asset_name": "परिसंपत्ति का नाम",
+    "asset_type": {
+      "label": "परिसंपत्ति प्रकार",
+      "placeholder": "परिसंपत्ति प्रकार चुनें"
+    },
+    "temperature_threshold": "तापमान सीमा",
+    "humidity_threshold": "आर्द्रता सीमा",
+    "other_asset_type": "अन्य परिसंपत्ति प्रकार",
+    "other_temperature_threshold": "अन्य तापमान सीमा",
+    "production_year": "उत्पादन वर्ष",
+    "manufacture": {
+      "label": "निर्माता",
+      "placeholder": "निर्माता चुनें"
+    },
+    "other_manufacture": "अन्य निर्माता",
+    "relation": {
+      "label": "संबंध",
+      "placeholder": "संबंध चुनें"
+    },
+    "working_status": {
+      "label": "परिचालन स्थिति",
+      "placeholder": "परिचालन स्थिति चुनें"
+    },
+    "entity_tag": "संस्था टैग",
+    "entity": "संस्था",
+    "contact_person": {
+      "label": "प्रभारी {{ number }}",
+      "placeholder": "उदा.: John Doe"
+    },
+    "phone_number": {
+      "label": "फ़ोन नंबर {{ number }}",
+      "placeholder": "उदा.: 081234567890"
+    },
+    "temperature_filter": "तापमान फ़िल्टर",
+    "vendor": "आपूर्तिकर्ता",
+    "smile_vendor": "तृतीय पक्ष",
+    "communication_provider": "संचार सेवा प्रदाता",
+    "asset_model": "परिसंपत्ति मॉडल",
+    "asset_model_name": "परिसंपत्ति मॉडल का नाम",
+    "other_asset_model": "अन्य परिसंपत्ति मॉडल",
+    "temperature": "तापमान",
+    "view_temperature": "तापमान देखें",
+    "device_status": "उपकरण की स्थिति",
+    "online": "ऑनलाइन",
+    "offline": "ऑफ़लाइन",
+    "connected": "कनेक्टेड",
+    "disconnected": "डिस्कनेक्टेड",
+    "done": "हो चुका",
+    "not_yet": "अभी नहीं",
+    "verified": "सत्यापित",
+    "capacity": "क्षमता",
+    "netto_capacity": "शुद्ध क्षमता {{temperature}}",
+    "serial_number": "सीरियल नंबर",
+    "owned_amount": {
+      "label": "{{ type }} मात्रा",
+      "placeholder": "उदा.: 10",
+      "type": {
+        "owned": "स्वयं का",
+        "borrowed": "उधार लिया गया"
+      }
+    },
+    "electricity": "बिजली उपलब्धता का समय (प्रति दिन)",
+    "own_status": "स्वामित्व स्थिति",
+    "borrowed_from": "किससे उधार लिया",
+    "borrowed_from_others": "किससे उधार लिया (अन्य)",
+    "maintainers": "रखरखावकर्ता",
+    "budget_year": "बजट वर्ष",
+    "budget_source": "बजट स्रोत",
+    "other_budget_source": "अन्य बजट स्रोत",
+    "asset_temperature": "परिसंपत्ति तापमान",
+    "asset_status": "कार्य स्थिति",
+    "ownership_qty": "स्वामित्व की मात्रा",
+    "electricity_available": "बिजली उपलब्धता",
+    "status": {
+      "label": "स्थिति",
+      "placeholder": "स्थिति चुनें"
+    },
+    "warranty": {
+      "start_date": "वारंटी प्रारंभ तिथि",
+      "end_date": "वारंटी समाप्ति तिथि"
+    },
+    "calibration": {
+      "last_calibration_date": "अंतिम कैलिब्रेशन तिथि",
+      "schedule": {
+        "label": "कैलिब्रेशन समय-सारणी",
+        "placeholder": "कैलिब्रेशन समय-सारणी चुनें"
+      }
+    },
+    "maintenance": {
+      "last_maintenance_date": "अंतिम रखरखाव तिथि",
+      "schedule": {
+        "label": "रखरखाव समय-सारणी",
+        "placeholder": "रखरखाव समय-सारणी चुनें"
+      }
+    }
+  },
+  "asset_type_default": {
+    "vaccine_refrigerator": "वैक्सीन रेफ़्रिजरेटर",
+    "cold_room": "कोल्ड रूम",
+    "freezer": "फ़्रीज़र"
+  },
+  "relationship": {
+    "with_relation": "संबंध सहित",
+    "without_relation": "संबंध रहित"
+  },
+  "ownership": {
+    "owned": "स्वयं का",
+    "borrowed": "उधार लिया गया",
+    "status": "स्थिति"
+  },
+  "temperature_logger": {
+    "normal": "सामान्य",
+    "above_maximum": "अधिकतम से अधिक",
+    "below_minimum": "न्यूनतम से कम",
+    "maximum": "अधिकतम",
+    "minimum": "न्यूनतम",
+    "min": "न्यूनतम",
+    "max": "अधिकतम"
+  },
+  "humidity_logger": {
+    "normal": "सामान्य",
+    "above_maximum": "अधिकतम से अधिक",
+    "below_minimum": "न्यूनतम से कम",
+    "maximum": "अधिकतम",
+    "minimum": "न्यूनतम",
+    "min": "न्यूनतम",
+    "max": "अधिकतम"
+  },
+  "capacity": {
+    "button": "परिसंपत्ति मॉडल क्षमता",
+    "netto_capacity": "शुद्ध क्षमता",
+    "gross_capacity": "सकल क्षमता",
+    "litres": "लीटर"
+  },
+  "deletion": {
+    "delete_confirmation": "क्या आप वाकई यह परिसंपत्ति हटाना चाहते हैं?",
+    "delete": "हाँ, हटाएँ",
+    "reason": "कारण",
+    "reason_placeholder": "कारण यहाँ लिखें"
+  },
+  "asset_inventory_detail": "परिचालन परिसंपत्ति विवरण",
+  "detail": {
+    "asset_type": "परिसंपत्ति प्रकार",
+    "production_year": "उत्पादन वर्ष",
+    "maintainer": "रखरखावकर्ता",
+    "asset_status": "परिसंपत्ति स्थिति",
+    "temperature_threshold": "तापमान सीमा",
+    "humidity_threshold": "आर्द्रता सीमा",
+    "asset_inventory": "परिसंपत्ति तापमान",
+    "change_status": "स्थिति बदलें",
+    "asset_logger_name": "परिसंपत्ति/लॉगर का नाम",
+    "asset_logger_relation": "परिसंपत्ति और लॉगर का संबंध",
+    "sensor": "सेंसर",
+    "logger": "लॉगर",
+    "from_date": "तिथि से",
+    "to_date": "तिथि तक",
+    "date": "तिथि",
+    "status": "स्थिति",
+    "cold_chain_equipment_status": "कोल्ड चेन उपकरण की स्थिति",
+    "pqs_code": "PQS कोड",
+    "net_capacity": "शुद्ध क्षमता {{ temperature }}",
+    "more_details": "और विवरण"
+  },
+  "disable_confirmation": "क्या आप वाकई यह परिसंपत्ति निष्क्रिय करना चाहते हैं?",
+  "toast": {
+    "change_status_success": "परिसंपत्ति की स्थिति सफलतापूर्वक बदली गई।",
+    "change_status_failed": "परिसंपत्ति की स्थिति नहीं बदली जा सकी।",
+    "create_success": "परिसंपत्ति इन्वेंटरी सफलतापूर्वक बनाई गई।",
+    "create_failed": "परिसंपत्ति इन्वेंटरी नहीं बनाई जा सकी।",
+    "update_success": "परिसंपत्ति इन्वेंटरी सफलतापूर्वक अपडेट की गई।",
+    "update_failed": "परिसंपत्ति इन्वेंटरी अपडेट नहीं की जा सकी।",
+    "delete_success": "परिसंपत्ति इन्वेंटरी सफलतापूर्वक हटाई गई।",
+    "delete_failed": "परिसंपत्ति इन्वेंटरी नहीं हटाई जा सकी।"
+  },
+  "type_to_search": "खोजने के लिए टाइप करें",
+  "input_qty": "मात्रा दर्ज करें",
+  "back_to_detail": "परिसंपत्ति इन्वेंटरी विवरण पर वापस जाएँ",
+  "add_another_option": "एक और विकल्प जोड़ें",
+  "other_inputs": {
+    "other_asset_temperature_threshold": "अन्य तापमान सीमा",
+    "other_asset_capacity": "अन्य क्षमता",
+    "other_asset_type": "अन्य परिसंपत्ति प्रकार",
+    "other_manufacture": "अन्य निर्माता",
+    "other_asset_model": "अन्य परिसंपत्ति मॉडल",
+    "other_budget_source": "अन्य बजट स्रोत",
+    "asset_type_name": "परिसंपत्ति प्रकार का नाम",
+    "minimum_temperature": "न्यूनतम तापमान सीमा",
+    "maximum_temperature": "अधिकतम तापमान सीमा",
+    "manufacture_name": "निर्माता का नाम",
+    "asset_model_name": "परिसंपत्ति मॉडल का नाम",
+    "gross_capacity": "सकल क्षमता",
+    "netto_capacity": "शुद्ध क्षमता",
+    "budget_source_name": "बजट स्रोत का नाम",
+    "cannot_more_than": "{{max}} से अधिक नहीं हो सकता।",
+    "cannot_less_than": "{{min}} से कम नहीं हो सकता।",
+    "must_more_than": "{{min}} से अधिक होना चाहिए।",
+    "borrowed_from_entity_name": "संस्था का नाम"
+  },
+  "add_relation_asset_logger": "परिसंपत्ति-लॉगर संबंध जोड़ें",
+  "input_sensor": "सेंसर की संख्या दर्ज करें (1 से 10)",
+  "relation": {
+    "delete_relation_confirmation": "क्या आप वाकई यह संबंध हटाना चाहते हैं?",
+    "yes_sure": "हाँ, मुझे यकीन है",
+    "toast": {
+      "success_delete": "संबंध सफलतापूर्वक हटाया गया।",
+      "failed_delete": "संबंध नहीं हटाया जा सका।",
+      "success_create": "संबंध सफलतापूर्वक बनाया गया।",
+      "create_failed": "संबंध नहीं बनाया जा सका।"
+    },
+    "sensor_1_10": "केवल 1 से 10 तक की संख्या भरी जा सकती है।"
+  },
+  "filter": {
+    "primary_health_care": {
+      "label": "सामुदायिक स्वास्थ्य केंद्र (Puskesmas)",
+      "placeholder": "सामुदायिक स्वास्थ्य केंद्र चुनें"
+    }
+  },
+  "device_relation": {
+    "title": {
+      "label": "परिसंपत्ति और तापमान निगरानी उपकरण का संबंध",
+      "table": "परिचालन परिसंपत्ति और निगरानी उपकरण का संबंध",
+      "form": "संबंध जोड़ें"
+    },
+    "form": {
+      "asset_type": {
+        "label": "परिसंपत्ति प्रकार",
+        "placeholder": "परिसंपत्ति प्रकार चुनें"
+      },
+      "sensor": {
+        "label": "सेंसर",
+        "placeholder": "सेंसर चुनें"
+      },
+      "monitoring_device_name": {
+        "label": "निगरानी उपकरण का नाम",
+        "placeholder": "निगरानी उपकरण चुनें"
+      },
+      "description": {
+        "label": "विवरण",
+        "placeholder": "विवरण"
+      }
+    },
+    "table": {
+      "no": "क्रमांक",
+      "name": "नाम",
+      "sensor": "सेंसर",
+      "asset_type": "परिसंपत्ति प्रकार",
+      "asset_temperature": "परिसंपत्ति तापमान",
+      "action": "कार्रवाई",
+      "description": "विवरण"
+    },
+    "button": {
+      "add": "संबंध जोड़ें",
+      "remove_relation": "संबंध हटाएँ",
+      "save_relation": "संबंध सहेजें"
+    }
+  }
+}

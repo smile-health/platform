@@ -1,0 +1,36 @@
+{
+  "list": {
+    "list": "उपयोगकर्ता ऑपरेटर",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "ऑपरेटर खोजें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "username": "उपयोगकर्ता नाम",
+      "healthcare_facility_consumer": "स्वास्थ्य सुविधा",
+      "action": "कार्रवाई"
+    },
+    "button": {
+      "add": "ऑपरेटर जोड़ें"
+    }
+  },
+  "title": {
+    "create": "उपयोगकर्ता ऑपरेटर बनाएँ",
+    "edit": "उपयोगकर्ता ऑपरेटर संपादित करें"
+  },
+  "form": {
+    "operator": {
+      "label": "ऑपरेटर का उपयोगकर्ता नाम चुनें",
+      "placeholder": "ऑपरेटर चुनें"
+    },
+    "healthcare_facility": {
+      "label": "स्वास्थ्य सुविधा चुनें",
+      "placeholder": "स्वास्थ्य सुविधा चुनें"
+    }
+  }
+}

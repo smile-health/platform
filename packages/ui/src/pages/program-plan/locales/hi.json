@@ -1,0 +1,70 @@
+{
+  "title": "कार्यक्रम योजना",
+  "list_program_plan": "कार्यक्रम योजना सूची",
+  "add_program_plan": "कार्यक्रम योजना जोड़ें",
+  "edit_program_plan": "कार्यक्रम योजना संपादित करें",
+  "delete_program_plan": "कार्यक्रम योजना हटाएँ",
+  "program_plan_name": "कार्यक्रम योजना का नाम",
+  "confirm": "पुष्टि करें",
+  "optional": "वैकल्पिक",
+  "message": {
+    "import_success": "कार्यक्रम योजनाएँ सफलतापूर्वक इंपोर्ट की गईं।",
+    "successfully_created": "कार्यक्रम योजना सफलतापूर्वक बनाई गई।"
+  },
+  "table": {
+    "year": "वर्ष",
+    "year_plan": "योजना वर्ष",
+    "previous_year": "कार्यक्रम योजना",
+    "select_data_to_be_copied": "कॉपी करने के लिए डेटा चुनें",
+    "type": "प्रकार",
+    "status": "स्थिति",
+    "approach": "दृष्टिकोण"
+  },
+  "placeholder": {
+    "select_year": "वर्ष चुनें",
+    "select_year_plan": "योजना वर्ष चुनें",
+    "select_previous_year": "कार्यक्रम योजना चुनें"
+  },
+  "tabs": {
+    "target_group": "लक्षित समूह",
+    "population": "जनसंख्या",
+    "task": "कार्य",
+    "ratio": "अनुपात",
+    "substitution": "प्रतिस्थापन",
+    "needs_calculation": "कार्य",
+    "material_ratio": "अनुपात",
+    "material_substitution": "सामग्री प्रतिस्थापन"
+  },
+  "status": {
+    "activate": "सक्रिय करें",
+    "deactivate": "निष्क्रिय करें",
+    "target_group": "लक्षित समूह",
+    "population": "जनसंख्या",
+    "need_calculation": "कार्य",
+    "material_ratio": "अनुपात",
+    "final": "अंतिम",
+    "draft": "ड्राफ़्ट",
+    "mark_as_final": {
+      "label": "अंतिम के रूप में चिह्नित करें",
+      "confirmation": "क्या आप इसे अंतिम के रूप में चिह्नित करना चाहते हैं?"
+    }
+  },
+  "mark_as_final": "अंतिम के रूप में चिह्नित करें",
+  "deactivate": "निष्क्रिय करें",
+  "activate": "सक्रिय करें",
+  "detail_and_configure": "विवरण और कॉन्फ़िगरेशन",
+  "cannot_modify_final_plan": "अंतिम की गई योजना में बदलाव नहीं किया जा सकता।",
+  "confirmation_activation": {
+    "description": "क्या आप इसे अंतिम के रूप में चिह्नित करना चाहते हैं?",
+    "subdescription_top": "जारी रखने से पहले सुनिश्चित करें कि नीचे दिया गया सारा आवश्यक डेटा पूरा है।",
+    "subdescription_bottom": "जब तक सारा आवश्यक डेटा पूरा न हो, आप `हाँ` नहीं दबा सकते।"
+  },
+  "use_data_from_prev_year": "दूसरी कार्यक्रम योजना का डेटा उपयोग करें",
+  "required_when_using_data_from_prev_year": "दूसरी कार्यक्रम योजना का डेटा उपयोग करते समय आवश्यक",
+  "toast": {
+    "activate_success": "कार्यक्रम योजना सफलतापूर्वक सक्रिय की गई।",
+    "deactivate_success": "कार्यक्रम योजना सफलतापूर्वक निष्क्रिय की गई।",
+    "create": "कार्यक्रम योजना सफलतापूर्वक बनाई गई।",
+    "mark_as_final_success": "कार्यक्रम योजना सफलतापूर्वक अंतिम के रूप में चिह्नित की गई।"
+  }
+}

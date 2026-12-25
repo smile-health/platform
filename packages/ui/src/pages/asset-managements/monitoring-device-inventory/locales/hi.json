@@ -1,0 +1,44 @@
+{
+  "monitoring_device": "निगरानी उपकरण",
+  "text": {
+    "online": "ऑनलाइन",
+    "offline": "ऑफ़लाइन"
+  },
+  "data": {
+    "asset_type": "परिसंपत्ति प्रकार",
+    "temperature_threshold": "तापमान सीमा",
+    "asset_model_name": "परिसंपत्ति मॉडल का नाम",
+    "capacity": "क्षमता",
+    "manufacturer": "निर्माता",
+    "vendor": "सप्लायर",
+    "serial_number": "सीरियल नंबर",
+    "production_year": "उत्पादन वर्ष",
+    "operational_status": "परिचालन स्थिति",
+    "entity": "संस्था",
+    "person_in_charge": "प्रभारी",
+    "budget_year": "बजट वर्ष",
+    "budget_source": "बजट स्रोत",
+    "communication_provider": "संचार सेवा प्रदाता",
+    "device_status": "उपकरण की स्थिति"
+  },
+  "table": {
+    "column": {
+      "no": "क्रमांक",
+      "asset_name": "परिसंपत्ति का नाम",
+      "device_status": "उपकरण की स्थिति",
+      "operational_status": "परिचालन स्थिति",
+      "updated_by": "अपडेट करने वाला",
+      "action": "कार्रवाई",
+      "operational_asset_name": "परिचालन परिसंपत्ति का नाम",
+      "sensor": "सेंसर",
+      "asset_temperature": "परिसंपत्ति तापमान"
+    }
+  },
+  "field": {
+    "serial_number": {
+      "label": "सीरियल नंबर",
+      "placeholder": "सीरियल नंबर दर्ज करें",
+      "maxLength": 255
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "वार्षिक प्रतिबद्धता",
+  "table": {
+    "title": "वार्षिक प्रतिबद्धता सूची",
+    "column": {
+      "no": "क्रमांक",
+      "contract_number": "अनुबंध नंबर",
+      "year": "वर्ष",
+      "material": "सामग्री",
+      "supplier": "सप्लायर",
+      "lastUpdatedAt": "पिछले अपडेट का समय",
+      "action": "कार्रवाई"
+    }
+  },
+  "button": {
+    "create": "वार्षिक प्रतिबद्धता जोड़ें",
+    "import": "इंपोर्ट",
+    "export": "एक्सपोर्ट",
+    "downloadTemplate": "टेम्पलेट डाउनलोड करें"
+  },
+  "field": {
+    "contract_number": {
+      "label": "अनुबंध नंबर",
+      "placeholder": "अनुबंध नंबर चुनें"
+    },
+    "year": {
+      "label": "वर्ष",
+      "placeholder": "खोजने के लिए टाइप करें"
+    },
+    "materialName": {
+      "label": "सामग्री का नाम",
+      "placeholder": "सामग्री का नाम चुनें"
+    },
+    "supplier": {
+      "label": "सप्लायर",
+      "placeholder": "सप्लायर चुनें"
+    },
+    "provinceReceiver": {
+      "label": "प्राप्तकर्ता प्रांत",
+      "placeholder": "प्राप्तकर्ता प्रांत चुनें"
+    }
+  }
+}

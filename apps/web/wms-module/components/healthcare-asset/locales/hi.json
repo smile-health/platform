@@ -1,0 +1,68 @@
+{
+  "list": {
+    "list": "स्वास्थ्य सुविधा परिसंपत्ति प्रबंधन",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "सीरियल नंबर खोजें"
+      },
+      "working_status": {
+        "label": "परिचालन स्थिति",
+        "placeholder": "परिचालन स्थिति चुनें"
+      },
+      "status": {
+        "label": "स्थिति",
+        "placeholder": "स्थिति चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column": {
+      "asset_type": "परिसंपत्ति प्रकार",
+      "manufacture": "निर्माता",
+      "model": "मॉडल",
+      "asset_id": "परिसंपत्ति ID",
+      "serial_number": "सीरियल नंबर",
+      "asset_status": "स्थिति",
+      "working_status": "परिचालन स्थिति",
+      "ownership_status": "स्वामित्व स्थिति",
+      "ownership_qty": "स्वामित्व मात्रा",
+      "action": "कार्रवाई"
+    }
+  },
+  "title": {
+    "healthcare": "स्वास्थ्य सुविधा परिसंपत्ति",
+    "list": "स्वास्थ्य सुविधा परिसंपत्ति सूची",
+    "create": "स्वास्थ्य सुविधा परिसंपत्ति बनाएँ",
+    "edit": "स्वास्थ्य सुविधा परिसंपत्ति संपादित करें",
+    "detail": "स्वास्थ्य सुविधा परिसंपत्ति विवरण"
+  },
+  "form": {
+    "dongle_id": {
+      "label": "IoT डोंगल ID",
+      "placeholder": "IoT डोंगल ID दर्ज करें"
+    },
+    "error_dongle_id": "IoT ID प्रमाणित नहीं है। कृपया स्वास्थ्य मंत्रालय से स्वीकृति का अनुरोध करें।"
+  },
+  "asset_status": {
+    "OPERATIONAL": "चालू",
+    "UNDER_MAINTAINENCE": "मरम्मत में",
+    "OUT_OF_SERVICE": "क्षतिग्रस्त",
+    "IDLE": "स्टैंडबाय",
+    "NEED_REPAIR": "मरम्मत आवश्यक",
+    "RETIRED": "निपटान किया गया"
+  },
+  "working_status": {
+    "function": "चालू",
+    "standby": "स्टैंडबाय",
+    "repair": "मरम्मत में",
+    "damaged": "क्षतिग्रस्त",
+    "need_repair": "मरम्मत आवश्यक",
+    "disposed": "निपटान किया गया"
+  },
+  "modal": {
+    "title": "चेतावनी",
+    "description": "विसंगति मिली: ID {{dongleId}} मेल नहीं खाती / कॉन्फ़िगरेशन विफल रहा। कृपया सप्लायर से संपर्क करें।"
+  }
+}

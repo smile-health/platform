@@ -1,0 +1,49 @@
+{
+  "title": {
+    "monthly": "मासिक रिपोर्ट",
+    "yearly": "वार्षिक रिपोर्ट"
+  },
+  "form": {
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "regency": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "subdistrict": {
+      "label": "उप-ज़िला",
+      "placeholder": "उप-ज़िला चुनें"
+    },
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "entity": {
+      "label": "संस्था",
+      "placeholder": "संस्था चुनें"
+    },
+    "month-year": {
+      "label": "महीना और वर्ष",
+      "placeholder": "महीना और वर्ष चुनें"
+    },
+    "year": {
+      "label": "वर्ष",
+      "placeholder": "वर्ष चुनें"
+    }
+  },
+  "export_all_entities": "सभी संस्थाएँ एक्सपोर्ट करें",
+  "column": {
+    "vaccine": "वैक्सीन/लॉजिस्टिक्स",
+    "opening": "महीने का प्रारंभिक स्टॉक",
+    "acceptance": "प्राप्ति",
+    "stock": "स्टॉक + प्राप्ति की मात्रा",
+    "usage": "उपयोग",
+    "disposal": "डिस्कार्ड",
+    "closing": "शेष लॉजिस्टिक्स",
+    "total": "कुल कवरेज",
+    "vaccine_ip": "वैक्सीन उपयोग सूचकांक (IP)",
+    "no": "क्रमांक"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "title": {
+    "index": "उपयोगकर्ता सेटिंग्स",
+    "add": "उपयोगकर्ता जोड़ें",
+    "edit": "उपयोगकर्ता संपादित करें",
+    "list": {
+      "index": "उपयोगकर्ता सूची",
+      "management": "उपयोगकर्ता प्रबंधन"
+    },
+    "user": "उपयोगकर्ता",
+    "detail": "उपयोगकर्ता विवरण",
+    "main": "मुख्य जानकारी",
+    "additional": "अतिरिक्त जानकारी",
+    "status": "उपयोगकर्ता स्थिति",
+    "change_history": "बदलाव इतिहास",
+    "log": "उपयोगकर्ता गतिविधि जानकारी",
+    "entity": "संस्था जानकारी"
+  },
+  "column": {
+    "username": "उपयोगकर्ता नाम",
+    "fullname": "पूरा नाम",
+    "role": "भूमिका",
+    "firstname": "पहला नाम",
+    "lastname": "अंतिम नाम",
+    "location": "स्थान",
+    "entity": {
+      "index": "संस्था",
+      "name": "संस्था का नाम",
+      "address": "संस्था का पता"
+    },
+    "mobile_phone": "फ़ोन नंबर",
+    "birthdate": "जन्म तिथि",
+    "gender": "लिंग",
+    "last": {
+      "login": "पिछला लॉग इन",
+      "device": "पिछले लॉग इन का डिवाइस"
+    },
+    "status": "स्थिति",
+    "action": "कार्रवाई"
+  },
+  "form": {
+    "name": {
+      "placeholder": "उपयोगकर्ता नाम, पहला नाम, अंतिम नाम खोजें",
+      "label": "खोजें"
+    },
+    "role": {
+      "label": "भूमिका",
+      "placeholder": "भूमिका चुनें",
+      "validation": {
+        "required": "भूमिका आवश्यक है।"
+      }
+    },
+    "primary_vendor": {
+      "label": "मुख्य आपूर्तिकर्ता",
+      "placeholder": "मुख्य आपूर्तिकर्ता चुनें"
+    },
+    "date": {
+      "label": "तिथि"
+    },
+    "username": {
+      "label": "उपयोगकर्ता नाम",
+      "placeholder": "उपयोगकर्ता नाम दर्ज करें",
+      "validation": {
+        "required": "उपयोगकर्ता नाम आवश्यक है।",
+        "invalid": "उपयोगकर्ता नाम में केवल अक्षर, अंक, डॉट और अंडरस्कोर हो सकते हैं।"
+      }
+    },
+    "firstname": {
+      "label": "पहला नाम",
+      "placeholder": "पहला नाम दर्ज करें",
+      "validation": {
+        "required": "पहला नाम आवश्यक है।"
+      }
+    },
+    "lastname": {
+      "label": "अंतिम नाम",
+      "placeholder": "अंतिम नाम दर्ज करें"
+    },
+    "email": {
+      "placeholder": "ईमेल दर्ज करें",
+      "validation": {
+        "required": "ईमेल आवश्यक है।",
+        "invalid": "ईमेल मान्य नहीं है।"
+      }
+    },
+    "password": {
+      "label": "पासवर्ड",
+      "placeholder": "पासवर्ड दर्ज करें",
+      "validation": {
+        "required": "पासवर्ड आवश्यक है।",
+        "invalid": "पासवर्ड में कम से कम 1 बड़ा अक्षर, 1 छोटा अक्षर, 1 अंक और 1 विशेष चिह्न होना चाहिए।"
+      }
+    },
+    "password_confirmation": {
+      "label": "पासवर्ड की पुष्टि",
+      "placeholder": "पुष्टि के लिए पासवर्ड दोबारा दर्ज करें",
+      "validation": {
+        "required": "पासवर्ड की पुष्टि आवश्यक है।",
+        "match": "पासवर्ड मेल नहीं खाता।"
+      }
+    },
+    "manufacturer": {
+      "label": "IoT निर्माता/सप्लायर",
+      "placeholder": "IoT निर्माता/सप्लायर चुनें",
+      "validation": {
+        "required": "IoT निर्माता/सप्लायर आवश्यक है।"
+      }
+    },
+    "address": {
+      "label": "पता",
+      "placeholder": "पता दर्ज करें",
+      "other_label": "स्थान"
+    },
+    "mobile_phone": {
+      "label": "मोबाइल नंबर",
+      "placeholder": "मोबाइल नंबर दर्ज करें"
+    },
+    "birthdate": {
+      "label": "जन्म तिथि",
+      "placeholder": "जन्म तिथि दर्ज करें"
+    },
+    "gender": {
+      "label": "लिंग",
+      "male": "पुरुष",
+      "female": "महिला",
+      "validation": {
+        "required": "लिंग आवश्यक है।"
+      }
+    },
+    "view_only": {
+      "label": "केवल देखें"
+    },
+    "entity": {
+      "program": "संस्था चुनने के बाद वर्कस्पेस उपलब्ध होता है।",
+      "validation": {
+        "required": "संस्था आवश्यक है।"
+      }
+    }
+  },
+  "confirmation": {
+    "activate": {
+      "question": "क्या आप वाकई इसे सक्रिय करना चाहते हैं?"
+    },
+    "deactivate": {
+      "question": "क्या आप इसे निष्क्रिय करना चाहते हैं?",
+      "description": "यह उपयोगकर्ता SMILE का उपयोग नहीं कर पाएगा।"
+    }
+  },
+  "action": {
+    "see_changes": "बदलाव देखें"
+  },
+  "history": {
+    "information": "अपडेट की गई जानकारी",
+    "add": "जोड़ा गया",
+    "changed": "बदलकर किया गया",
+    "removed": "हटाया गया",
+    "password": "आपका पासवर्ड {{date}} को अपडेट किया गया।"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "title": "कोल्ड स्टोरेज क्षमता",
+  "info": {
+    "colorCoding": "कोल्ड स्टोरेज क्षमता का उपयोग रंगों से दिखाया जाता है: <20% के लिए पीला, 20%-80% के लिए हरा और >80% के लिए लाल।"
+  },
+  "detail": {
+    "title": "कोल्ड स्टोरेज क्षमता विवरण",
+    "program": {
+      "label": "कार्यक्रम",
+      "placeholder": "कार्यक्रम चुनें"
+    },
+    "headerInfo": {
+      "entityName": "संस्था का नाम",
+      "program": "कार्यक्रम"
+    },
+    "realCapacity": {
+      "title": "वास्तविक कुल क्षमता",
+      "totalVolumeStock": "कुल स्टॉक आयतन (लीटर)",
+      "assetNetoCapacity": "परिसंपत्ति की शुद्ध क्षमता (लीटर)",
+      "usedPercentage": "उपयोग प्रतिशत"
+    },
+    "projectedCapacity": {
+      "title": "अधिकतम मान के आधार पर अनुमानित कुल क्षमता",
+      "totalStockVolume": "अनुमानित कुल स्टॉक आयतन (लीटर)",
+      "assetNettoCapacity": "परिसंपत्ति की अनुमानित शुद्ध क्षमता (लीटर)",
+      "percentageUsed": "अनुमानित उपयोग प्रतिशत (लीटर)"
+    },
+    "warning": {
+      "message": "यदि उपयोग प्रतिशत 100% से अधिक है, तो कृपया संबंधित संस्था से इसकी पुष्टि करें।"
+    },
+    "material": {
+      "title": "सामग्री",
+      "subtitle": "रेफ़्रिजरेटर में संग्रहित"
+    },
+    "temperatureStorage": {
+      "assetName": "परिसंपत्ति का नाम",
+      "capacity": "क्षमता",
+      "temperature": "तापमान",
+      "totalVolumeStock": "कुल स्टॉक आयतन (लीटर)",
+      "assetNetoCapacity": "परिसंपत्ति की शुद्ध क्षमता (लीटर)",
+      "usedPercentage": "उपयोग प्रतिशत",
+      "table": {
+        "no": "क्रमांक",
+        "material": "सामग्री",
+        "stockDose": "स्टॉक (खुराक)",
+        "stockVial": "स्टॉक (वायल)",
+        "stockBox": "स्टॉक (बॉक्स)",
+        "stockVolume": "स्टॉक आयतन (L)",
+        "maxFillBox": "इनमें से किसी एक सामग्री से अधिकतम इतना भरा जा सकता है (बॉक्स)",
+        "maxDose": "अधिकतम खुराक",
+        "orderRecommendation": "अधिकतम के आधार पर ऑर्डर अनुशंसा (खुराक)",
+        "stockQuantityProjection": "अनुमानित स्टॉक मात्रा",
+        "tooltip": "इस सामग्री की आपूर्ति एक से अधिक निर्माता करते हैं। हर निर्माता का पैकेजिंग प्रकार, खुराक आयतन और क्षमता गणना अलग हो सकती है। सिस्टम इन्वेंटरी में अभी दर्ज बैच के आधार पर गणना करता है।"
+      },
+      "emptyState": {
+        "title": "कोई तापमान-नियंत्रित भंडारण नहीं मिला",
+        "description": "इस संस्था के लिए कोई तापमान-नियंत्रित भंडारण उपलब्ध नहीं है।"
+      }
+    }
+  },
+  "table": {
+    "title": "कोल्ड स्टोरेज क्षमता सूची",
+    "column": {
+      "no": "क्रमांक",
+      "entityName": "संस्था का नाम",
+      "totalUtilizationVolume": "कुल उपयोग आयतन (लीटर)",
+      "coldStorageNetCapacity": "कोल्ड स्टोरेज शुद्ध क्षमता (लीटर)",
+      "capacityUtilization": "क्षमता उपयोग (%)",
+      "action": "कार्रवाई"
+    }
+  },
+  "field": {
+    "capacityStatus": {
+      "label": "क्षमता स्थिति",
+      "placeholder": "क्षमता स्थिति चुनें"
+    },
+    "province": {
+      "label": "प्रांत",
+      "placeholder": "प्रांत चुनें"
+    },
+    "cityDistrict": {
+      "label": "ज़िला/शहर",
+      "placeholder": "ज़िला/शहर चुनें"
+    },
+    "healthFacility": {
+      "label": "स्वास्थ्य सुविधा",
+      "placeholder": "स्वास्थ्य सुविधा चुनें"
+    },
+    "entityTag": {
+      "label": "संस्था टैग",
+      "placeholder": "संस्था टैग चुनें"
+    },
+    "period": {
+      "label": "अवधि",
+      "placeholder": "अवधि चुनें"
+    },
+    "activity": {
+      "label": "गतिविधि",
+      "placeholder": "गतिविधि चुनें"
+    },
+    "materialType": {
+      "label": "सामग्री प्रकार",
+      "placeholder": "सामग्री प्रकार चुनें"
+    },
+    "materialName": {
+      "label": "सामग्री का नाम",
+      "placeholder": "सामग्री का नाम चुनें"
+    },
+    "batch": {
+      "label": "बैच",
+      "placeholder": "बैच चुनें"
+    },
+    "expiredDate": {
+      "label": "एक्सपायरी तिथि",
+      "placeholder": "एक्सपायरी तिथि चुनें"
+    }
+  },
+  "button": {
+    "export": "एक्सपोर्ट",
+    "reset": "रीसेट करें",
+    "showReport": "रिपोर्ट दिखाएँ",
+    "detail": "विवरण"
+  },
+  "tooltip": {
+    "capacityWarning": "यदि उपयोग प्रतिशत 100% से अधिक है, तो कृपया संबंधित संस्था से इसकी पुष्टि करें।"
+  },
+  "activeFilter": {
+    "filteredAt": "फ़िल्टर करने का समय"
+  }
+}

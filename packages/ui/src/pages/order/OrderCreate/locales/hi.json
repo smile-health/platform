@@ -1,0 +1,111 @@
+{
+  "title": {
+    "form": "ऑर्डर विवरण",
+    "list": "ऑर्डर तालिका",
+    "material_in": "सामग्री का स्थान:",
+    "meta": "ऑर्डर फ़ॉर्म",
+    "create": "नया ऑर्डर बनाएँ",
+    "new_order": "नया ऑर्डर"
+  },
+  "form": {
+    "customer_id": {
+      "label": "प्राप्तकर्ता",
+      "placeholder": "प्राप्तकर्ता चुनें"
+    },
+    "activity_id": {
+      "label": "गतिविधि चुनें",
+      "placeholder": "गतिविधि चुनें",
+      "activity_entity_relation_info": "केवल वे गतिविधियाँ दिखाई गई हैं जो इस संस्था में अभी सक्रिय हैं।"
+    },
+    "vendor_id": {
+      "label": "आपूर्तिकर्ता",
+      "placeholder": "आपूर्तिकर्ता चुनें"
+    },
+    "required_date": {
+      "label": "आवश्यकता तिथि",
+      "placeholder": "तिथि चुनें"
+    },
+    "order_comment": {
+      "label": "टिप्पणी",
+      "placeholder": "कृपया टिप्पणी दर्ज करें"
+    },
+    "search": {
+      "placeholder": "सामग्री खोजें"
+    }
+  },
+  "material_table": {
+    "click_to_select": "सामग्री चुनने के लिए चेकबॉक्स पर क्लिक करें। चुनी गई सामग्री नीचे ऑर्डर तालिका में दिखाई देगी।",
+    "complete_detail_transaction": "पहले लेनदेन विवरण पूरा करें।"
+  },
+  "list": {
+    "selected": {
+      "column": {
+        "activity": "गतिविधि",
+        "material_info": {
+          "label": "सामग्री",
+          "activity": "गतिविधि: {{activity}}"
+        },
+        "stock_on_hand": "मौजूदा स्टॉक",
+        "stock_available": {
+          "label": "उपलब्ध स्टॉक"
+        },
+        "quantity": {
+          "label": "मात्रा",
+          "recommendation": "अनुशंसित {{value}}",
+          "input": "अनुशंसा के अनुसार मात्रा दर्ज करें",
+          "error": {
+            "zero": "मात्रा 0 से अधिक होनी चाहिए।",
+            "multiply": "मात्रा {{value}} के गुणज में होनी चाहिए।",
+            "required": "मात्रा आवश्यक है।"
+          },
+          "detail": {
+            "material_name": "सामग्री: {{name}}",
+            "qty": "मात्रा: {{value}}"
+          }
+        },
+        "add_material": "सामग्री जोड़ें",
+        "reason": {
+          "label": "कारण",
+          "placeholder": "कारण चुनें"
+        },
+        "other_reason": {
+          "placeholder": "कारण दर्ज करें"
+        },
+        "action": "कार्रवाई"
+      }
+    },
+    "material": {
+      "column": {
+        "material_name": "सामग्री का नाम",
+        "available_stock": "कुल उपलब्ध स्टॉक",
+        "stock_on_activity": "{{activity_name}} में स्टॉक",
+        "selection": "चयन"
+      }
+    }
+  },
+  "button": {
+    "send": "भेजें",
+    "reset": "रीसेट करें",
+    "trademark": {
+      "add": "उत्पाद वैरिएंट सामग्री",
+      "update": "उत्पाद वैरिएंट सामग्री अपडेट करें"
+    }
+  },
+  "modal": {
+    "reset": {
+      "title": "पुष्टि",
+      "description": "क्या आप भरा हुआ सारा डेटा हटाना चाहते हैं?"
+    },
+    "save": {
+      "title": "पुष्टि",
+      "description": "क्या आप यह डेटा सहेजना चाहते हैं?"
+    }
+  },
+  "drawer": {
+    "header": "उत्पाद वैरिएंट सामग्री",
+    "stock_on_hand": "मौजूदा स्टॉक",
+    "available_stock": "उपलब्ध स्टॉक",
+    "min": "न्यूनतम",
+    "max": "अधिकतम"
+  }
+}

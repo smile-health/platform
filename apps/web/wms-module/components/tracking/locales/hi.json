@@ -1,0 +1,72 @@
+{
+  "list": {
+    "list": "अपशिष्ट ट्रैकिंग",
+    "waste_source": "अपशिष्ट स्रोत के अनुसार सारांश",
+    "waste_bag": "अपशिष्ट बैग के अनुसार सारांश",
+    "waste_characteristic": "अपशिष्ट विशेषता के अनुसार सारांश",
+    "filter": {
+      "search": {
+        "label": "खोजें",
+        "placeholder": "लेनदेन कोड खोजें"
+      },
+      "date_range": {
+        "label": "तिथि सीमा",
+        "placeholder": "तिथि सीमा चुनें"
+      },
+      "healthcare_facility_name": {
+        "label": "स्वास्थ्य सुविधा का नाम",
+        "placeholder": "स्वास्थ्य सुविधा का नाम चुनें"
+      },
+      "button": {
+        "search": "खोजें"
+      }
+    },
+    "column_waste_source": {
+      "source_type": "स्रोत प्रकार",
+      "waste_source_name": "अपशिष्ट स्रोत का नाम",
+      "total_waste_bag": "कुल अपशिष्ट बैग",
+      "total_weight_in_kgs": "कुल वज़न ({{ unit }})"
+    },
+    "column_waste_bag": {
+      "waste_bag_code": "अपशिष्ट बैग कोड",
+      "healthcare_facility": "स्वास्थ्य सुविधा",
+      "carrier": "परिवहनकर्ता",
+      "waste_treatment_facilitator": "अपशिष्ट उपचारकर्ता",
+      "waste_characteristic": "अपशिष्ट प्रकार / समूह / विशेषता",
+      "waste_source": "अपशिष्ट स्रोत",
+      "waste_in_date": "अपशिष्ट आने की तिथि",
+      "storage_date_limit": "अधिकतम भंडारण (दिन)",
+      "status": "स्थिति",
+      "weight_kg": "वज़न ({{ unit }})",
+      "healthcare_facility_operator": "स्वास्थ्य सुविधा ऑपरेटर",
+      "action": "कार्रवाई"
+    },
+    "column_waste_characteristics": {
+      "healthcare_facility": "स्वास्थ्य सुविधा",
+      "waste_characteristic": "अपशिष्ट प्रकार / समूह / विशेषता",
+      "waste_action": "अनुवर्ती कार्रवाई",
+      "total_weight": "कुल वज़न ({{ unit }})",
+      "average_weight": "प्रतिदिन औसत वज़न ({{ unit }})",
+      "total_bag": "कुल बैग (बैग)",
+      "average_bag": "प्रतिदिन बैगों की औसत संख्या (बैग)"
+    },
+    "emptyDescription": "अपशिष्ट ट्रैकिंग की तिथि सीमा चुनें"
+  },
+  "modal": {
+    "title": "लेनदेन इतिहास",
+    "info": {
+      "transaction_code": "लेनदेन कोड",
+      "healthcare_facility": "स्वास्थ्य सुविधा का नाम",
+      "waste_characteristic": "अपशिष्ट विशेषता"
+    },
+    "column": {
+      "updated_status": "स्थिति अपडेट की तिथि",
+      "waste_action": "अपशिष्ट कार्रवाई",
+      "waste_status": "अपशिष्ट स्थिति"
+    }
+  },
+  "information": {
+    "title": "अपशिष्ट निपटान लेनदेन",
+    "description": "अपशिष्ट ट्रैकिंग अपशिष्ट स्रोत के डेटा की निगरानी करती है और उसे दर्ज करती है, जिसमें कुल अपशिष्ट बैग और अपशिष्ट का कुल वज़न शामिल है।"
+  }
+}
