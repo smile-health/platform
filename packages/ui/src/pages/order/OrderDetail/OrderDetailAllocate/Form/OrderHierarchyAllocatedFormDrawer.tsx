@@ -721,7 +721,7 @@ const OrderHierarchyAllocatedFormDrawer = ({
             {t('orderDetail:table.trademark.column.material_active_substance')}
           </FormLabel>
           <div className="ui:text-dark-blue ui:font-bold">
-            {selectedRowData?.order_item?.material.name}{' '}
+            {selectedRowData?.order_item?.material.name}
             {selectedRowData?.order_item?.material?.id}
           </div>
         </FormControl>
