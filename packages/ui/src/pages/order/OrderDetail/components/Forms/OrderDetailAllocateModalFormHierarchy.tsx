@@ -583,7 +583,7 @@ export const OrderDetailAllocateModalFormHierarchy = ({
         <FormControl className="ui:space-y-1">
           <FormLabel className="text-sm">{t('common:form.material.label')}</FormLabel>
           <div className="ui:text-dark-blue ui:font-bold">
-            {selectedRowData?.order_item?.material.name}
+            {selectedRowData?.order_item?.material.name}{' '}
             {selectedRowData?.order_item?.material?.id}
           </div>
         </FormControl>

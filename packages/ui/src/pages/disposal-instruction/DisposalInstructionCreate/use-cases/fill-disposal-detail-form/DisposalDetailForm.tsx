@@ -22,11 +22,18 @@ import { useMaterialSelection } from '../material-selection/useMaterialSelection
 
 export const DisposalDetailForm = () => {
   const user = getUserStorage()
-  const { t } = useTranslation([
+  const {
+    t,
+    i18n: { language },
+  } = useTranslation([
     'common',
     'disposalInstruction',
     'disposalInstructionCreate',
   ])
+  // Title case only suits Indonesian and English labels
+  const labelClassName = ['id', 'en'].includes(language)
+    ? 'ui:capitalize'
+    : undefined
   const disposalInstructionCreate = useDisposalInstructionCreate()
   const materialSelection = useMaterialSelection()
 
@@ -81,7 +88,7 @@ export const DisposalDetailForm = () => {
       </FormControl>
 
       <FormControl className="ui:space-y-2">
-        <FormLabel className="ui:capitalize" htmlFor="activity" required>
+        <FormLabel className={labelClassName} htmlFor="activity" required>
           {t('common:select_activity')}
         </FormLabel>
         <ReactSelect
@@ -116,7 +123,7 @@ export const DisposalDetailForm = () => {
       </FormControl>
 
       <FormControl className="ui:space-y-2">
-        <FormLabel className="ui:capitalize" htmlFor="activity" required>
+        <FormLabel className={labelClassName} htmlFor="activity" required>
           {t('disposalInstruction:field.disposal_instruction_type.label')}
         </FormLabel>
         <ReactSelectAsync
